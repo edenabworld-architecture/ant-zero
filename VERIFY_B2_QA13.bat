@@ -6,4 +6,6 @@ if exist "%AZ_PY%" (
 ) else (
   py -3 tools\test_b2_qa13_runtime_art.py
 )
+if errorlevel 1 exit /b %errorlevel%
+node tools\visual_review_gate.cjs B2
 exit /b %errorlevel%

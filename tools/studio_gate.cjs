@@ -7,6 +7,31 @@ const readJSON=(p)=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const exists=(p)=>fs.existsSync(path.join(root,p));
 const hash=(p)=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
 const current=readJSON('production/gates/approvals.json');
+function pythonCandidates(args){
+ const rows=[];
+ const add=(program,prefix=[])=>{if(program&&!rows.some(([p])=>p===program))rows.push([program,[...prefix,...args]])};
+ add(process.env.AZ_PYTHON);
+ const launcher=path.join(root,'VERIFY_B2_QA13.bat');
+ if(fs.existsSync(launcher)){
+  const match=fs.readFileSync(launcher,'utf8').match(/set\s+"AZ_PY=([^"]+)"/i);
+  if(match)add(match[1]);
+ }
+ if(process.platform==='win32'){
+  const apps=path.join(process.env.ProgramFiles||'C:\\Program Files','WindowsApps');
+  try{
+   const runtimes=fs.readdirSync(apps).filter(n=>n.startsWith('OpenAI.CodexPrimaryRuntime.')).sort().reverse();
+   for(const runtime of runtimes)add(path.join(apps,runtime,'dependencies','python','python.exe'));
+  }catch{}
+  add(path.join(process.env.LOCALAPPDATA||'', 'Python','bin','python.exe'));
+  add('py',['-3']);
+  add('python');
+  add('python3');
+ }else{
+  add('python3');
+  add('python');
+ }
+ return rows;
+}
 function standardsCheck(){
  const manifestPath='docs/studio/B0_APPLICABLE_STANDARDS_SHA256.json';
  const required=['AGENTS.md','ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx','ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf'];
@@ -55,10 +80,12 @@ function gate(n){
  if(n==='B1'){
   const validator=path.join(root,'tools','b1_art_preflight.py');
   if(!fs.existsSync(validator))return ['BLOCKED','B1 pixel-evidence validator missing'];
-  const candidates=process.platform==='win32'?[[process.env.AZ_PYTHON,[validator,'verify']],['py',['-3',validator,'verify']],['python',[validator,'verify']],['python3',[validator,'verify']]]:[[process.env.AZ_PYTHON,[validator,'verify']],['python3',[validator,'verify']],['python',[validator,'verify']]];
+  const candidates=pythonCandidates([validator,'verify']);
   let result=null;
   for(const [program,args] of candidates){
    if(!program)continue;
+   const prefix=args.slice(0,-2),probe=child.spawnSync(program,[...prefix,'-c','import PIL'],{cwd:root,encoding:'utf8',timeout:15000,maxBuffer:1024*1024});
+   if(probe.error||probe.status!==0)continue;
    const r=child.spawnSync(program,args,{cwd:root,encoding:'utf8',timeout:90000,maxBuffer:1024*1024});
    if(r.error&&['ENOENT','EACCES','EPERM'].includes(r.error.code))continue;
    result=r;break;

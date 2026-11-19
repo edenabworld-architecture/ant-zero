@@ -18,7 +18,20 @@ function tail(value,limit=5000){const text=String(value||'').replace(/\r\n/g,'\n
 function probe(program,args){const r=spawnSync(program,args,{cwd:root,encoding:'utf8',windowsHide:true,timeout:15000});return !r.error&&r.status===0}
 function findPython(){
  const sibling=path.resolve(path.dirname(process.execPath),'..','..','python',process.platform==='win32'?'python.exe':'python');
- const candidates=process.platform==='win32'?[[process.env.AZ_PYTHON,[]],[sibling,[]],['py',['-3']],['python',[]],['python3',[]]]:[[process.env.AZ_PYTHON,[]],[sibling,[]],['python3',[]],['python',[]]];
+ const candidates=[[process.env.AZ_PYTHON,[]],[sibling,[]]];
+ const launcher=path.join(root,'VERIFY_B2_QA13.bat');
+ if(fs.existsSync(launcher)){
+  const match=fs.readFileSync(launcher,'utf8').match(/set\s+"AZ_PY=([^"]+)"/i);
+  if(match)candidates.push([match[1],[]]);
+ }
+ if(process.platform==='win32'){
+  const apps=path.join(process.env.ProgramFiles||'C:\\Program Files','WindowsApps');
+  try{
+   for(const runtime of fs.readdirSync(apps).filter(n=>n.startsWith('OpenAI.CodexPrimaryRuntime.')).sort().reverse())
+    candidates.push([path.join(apps,runtime,'dependencies','python','python.exe'),[]]);
+  }catch{}
+  candidates.push(['py',['-3']],['python',[]],['python3',[]]);
+ }else candidates.push(['python3',[]],['python',[]]);
  for(const [program,prefix] of candidates)if(program&&probe(program,[...prefix,'--version'])&&probe(program,[...prefix,'-c','import PIL']))return{program,prefix};
  return null;
 }
@@ -35,6 +48,7 @@ const suites=[
  {id:'b2_expected_block',group:'governance',expect:'BLOCKED',...node('tools/studio_gate.cjs','gate','B2')},
  {id:'master_standard_tamper_test',group:'governance',...node('tools/test_master_standard_gate.cjs')},
  {id:'b1_gate_bypass_test',group:'governance',...node('tools/test_studio_b1_gate.cjs')},
+ {id:'b2_direct_visual_evidence',group:'b2_runtime_art',...node('tools/visual_review_gate.cjs','B2')},
  {id:'qa2_isolated_save_and_memory',group:'stability',...node('tools/verify_qa2_stability.cjs'),timeout:120000},
  {id:'current_source_static',group:'current_build',...node('tools/verify_v361_static.cjs'),timeout:180000},
  {id:'current_windows_browser',group:'current_build',...node('tools/verify_v361_visual.cjs'),timeout:240000},

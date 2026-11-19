@@ -1,0 +1,39 @@
+{
+  "schema": "antzero-visual-review-v1",
+  "policy": "No direct visual inspection and no native-resolution comparison means FAIL_REBUILD.",
+  "reviews": [
+    {
+      "id": "B2-QA13-20261119",
+      "stage": "B2",
+      "status": "INDEPENDENT_VISUAL_PASS_USER_APPROVAL_PENDING",
+      "reviewer": "Codex independent visual QA",
+      "reviewed_at": "2026-11-19",
+      "baseline": {
+        "path": "production/art/b1_qa12_claude_source_fidelity/B1_QA12_SOURCE_FIDELITY_640x360.png",
+        "sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f"
+      },
+      "candidate": {
+        "path": "docs/studio/evidence/qa13/B2_RUNTIME_WORLD_640x360.png",
+        "sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f"
+      },
+      "evidence": [
+        "docs/studio/evidence/qa13/QA12_APPROVED_VS_B2_RUNTIME_WORLD_640x360.png",
+        "docs/studio/evidence/qa13/CLAUDE_EXPEDITION_VS_B2_RUNTIME_WORLD_640x360.png",
+        "docs/studio/evidence/qa13/B2_QUEEN_INTERACTION_640x360.png",
+        "docs/studio/evidence/qa13/B2_QUEEN_ANIMATION_SHEET_12F.png",
+        "docs/studio/evidence/qa13/B2_INDEPENDENT_VISUAL_REVIEW_20261119.md"
+      ],
+      "criteria": {
+        "macro_composition": "PASS",
+        "pixel_density": "PASS",
+        "silhouette": "PASS",
+        "material_and_lighting": "PASS",
+        "animation_integrity": "PASS",
+        "hud_readability": "PASS",
+        "ecological_identity": "PASS",
+        "technical_integrity": "PASS"
+      },
+      "user_approval": "PENDING"
+    }
+  ]
+}

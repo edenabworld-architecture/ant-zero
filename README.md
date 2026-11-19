@@ -23,6 +23,9 @@
 - B2 집중검사: `VERIFY_B2_QA13.bat`
 - 제작 규범: `AGENTS.md`
 - 승인 기록: `production/gates/approvals.json`
+- 통합 실행 목록: `docs/current/MASTER_EXECUTION_TODO.md`
+- 직접 미술 검수 규칙: `docs/current/VISUAL_ACCEPTANCE_PROTOCOL.md`
+- 시각 증거 검사: `node tools/visual_review_gate.cjs B2`
 
 자동검사 통과는 미술·수동 플레이 승인과 구분합니다.
 
