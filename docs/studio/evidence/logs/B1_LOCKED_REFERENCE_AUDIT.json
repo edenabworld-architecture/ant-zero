@@ -1,0 +1,21 @@
+{
+  "status": "REFERENCE_LOCK_VALID",
+  "b0": "APPROVED",
+  "b1": "PENDING",
+  "adr001": "PROPOSED",
+  "release_blocked": true,
+  "details": {
+    "ref_expedition": {
+      "hash_match": true,
+      "size": "1280x720"
+    },
+    "ref_rejected_hub": {
+      "hash_match": true,
+      "size": "1280x720"
+    }
+  },
+  "requirements_not_met": [
+    "ADR-001: explicit user viewpoint approval has not been recorded"
+  ],
+  "warnings": []
+}

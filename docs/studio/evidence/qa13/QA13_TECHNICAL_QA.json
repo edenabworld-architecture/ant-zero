@@ -1,0 +1,10 @@
+{
+  "schema": "antzero-b2-qa13-runtime-art-technical-v1",
+  "status": "AUTOTEST_PASS_MANUAL_PENDING",
+  "checks": 43,
+  "B1": "APPROVED_RECORDED",
+  "B2": "IMPLEMENTED_AUTOTEST_PASS_MANUAL_PENDING",
+  "art": "CLAUDE_SOURCE_RUNTIME_ONLY",
+  "gameplay": "QUEEN_E_INTERACTION_AUTOMATED_PASS",
+  "manual_art_approval": false
+}

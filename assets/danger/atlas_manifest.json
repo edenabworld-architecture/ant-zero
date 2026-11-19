@@ -1,0 +1,763 @@
+{
+  "format": 1,
+  "tile": 80,
+  "states": [
+    "idle",
+    "wind",
+    "strike",
+    "recover"
+  ],
+  "frames": 6,
+  "entities": {
+    "spores": {
+      "file": "assets/danger/spores.png",
+      "width": 480,
+      "height": 320,
+      "sha256": "2dc3900ab725da1dd2839c63fd64d83eae97d01dcf6cb9e8dd346c685a324329",
+      "frames": 24,
+      "tile": 80,
+      "bounds": [
+        {
+          "state": "idle",
+          "frame": 0,
+          "bbox": [
+            15,
+            22,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 1,
+          "bbox": [
+            15,
+            23,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 2,
+          "bbox": [
+            15,
+            23,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 3,
+          "bbox": [
+            15,
+            22,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 4,
+          "bbox": [
+            15,
+            21,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 5,
+          "bbox": [
+            15,
+            21,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 0,
+          "bbox": [
+            15,
+            16,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 1,
+          "bbox": [
+            15,
+            15,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 2,
+          "bbox": [
+            15,
+            15,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 3,
+          "bbox": [
+            15,
+            14,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 4,
+          "bbox": [
+            15,
+            13,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 5,
+          "bbox": [
+            15,
+            12,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 0,
+          "bbox": [
+            15,
+            11,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 1,
+          "bbox": [
+            15,
+            10,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 2,
+          "bbox": [
+            13,
+            9,
+            69,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 3,
+          "bbox": [
+            11,
+            8,
+            71,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 4,
+          "bbox": [
+            9,
+            6,
+            73,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 5,
+          "bbox": [
+            7,
+            4,
+            75,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 0,
+          "bbox": [
+            15,
+            22,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 1,
+          "bbox": [
+            15,
+            23,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 2,
+          "bbox": [
+            15,
+            23,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 3,
+          "bbox": [
+            15,
+            22,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 4,
+          "bbox": [
+            15,
+            21,
+            66,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 5,
+          "bbox": [
+            15,
+            21,
+            66,
+            69
+          ]
+        }
+      ]
+    },
+    "phorid": {
+      "file": "assets/danger/phorid.png",
+      "width": 480,
+      "height": 320,
+      "sha256": "ba6d27c528968f3cf03446b2aecd26aadc2519fed6561456915cd3952db96c8a",
+      "frames": 24,
+      "tile": 80,
+      "bounds": [
+        {
+          "state": "idle",
+          "frame": 0,
+          "bbox": [
+            13,
+            14,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 1,
+          "bbox": [
+            13,
+            13,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 2,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 3,
+          "bbox": [
+            13,
+            14,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 4,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 5,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 0,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 1,
+          "bbox": [
+            13,
+            11,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 2,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 3,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 4,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 5,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 0,
+          "bbox": [
+            13,
+            25,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 1,
+          "bbox": [
+            13,
+            26,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 2,
+          "bbox": [
+            13,
+            27,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 3,
+          "bbox": [
+            13,
+            26,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 4,
+          "bbox": [
+            13,
+            25,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 5,
+          "bbox": [
+            13,
+            24,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 0,
+          "bbox": [
+            13,
+            12,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 1,
+          "bbox": [
+            13,
+            14,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 2,
+          "bbox": [
+            13,
+            11,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 3,
+          "bbox": [
+            13,
+            11,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 4,
+          "bbox": [
+            13,
+            13,
+            68,
+            69
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 5,
+          "bbox": [
+            13,
+            11,
+            68,
+            69
+          ]
+        }
+      ]
+    },
+    "antlion": {
+      "file": "assets/danger/antlion.png",
+      "width": 480,
+      "height": 320,
+      "sha256": "71b7ece5b8562e1cbc3cee643b28ca3ba116bccf506f64984ccef1cfc6cb42d2",
+      "frames": 24,
+      "tile": 80,
+      "bounds": [
+        {
+          "state": "idle",
+          "frame": 0,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 1,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 2,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 3,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 4,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "idle",
+          "frame": 5,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 0,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 1,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 2,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 3,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 4,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "wind",
+          "frame": 5,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 0,
+          "bbox": [
+            7,
+            21,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 1,
+          "bbox": [
+            7,
+            21,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 2,
+          "bbox": [
+            7,
+            21,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 3,
+          "bbox": [
+            6,
+            21,
+            75,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 4,
+          "bbox": [
+            4,
+            21,
+            77,
+            73
+          ]
+        },
+        {
+          "state": "strike",
+          "frame": 5,
+          "bbox": [
+            2,
+            21,
+            79,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 0,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 1,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 2,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 3,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 4,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        },
+        {
+          "state": "recover",
+          "frame": 5,
+          "bbox": [
+            7,
+            22,
+            74,
+            73
+          ]
+        }
+      ]
+    }
+  }
+}

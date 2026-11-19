@@ -1,0 +1,14 @@
+{
+  "schema": "antzero-qa10-source-preservation-v1",
+  "source_zip": "C:\\Users\\user\\Downloads\\ANT_ZERO_v30_61_QA7_D2_4_B1_QA9_MATERIAL_STUDY_PLAYABLE.zip",
+  "source_zip_sha256": "40fbda60fc6f522dc93adb95bf185ebf5cfd71f4b3954ef16921fa797579283b",
+  "protected_files_checked": 8485,
+  "missing": [],
+  "mismatched": [],
+  "runtime_and_standards_preserved": true,
+  "qa10_scope": [
+    "tools",
+    "docs/studio/evidence/qa10",
+    "production/art/b1_qa10_natural_exit"
+  ]
+}

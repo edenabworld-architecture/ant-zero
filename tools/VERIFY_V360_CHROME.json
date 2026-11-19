@@ -1,0 +1,269 @@
+{
+  "version": "30.60",
+  "passed": true,
+  "checks": {
+    "version": true,
+    "h1_regression": true,
+    "hub_save_route_gate": true,
+    "nine_chunks": true,
+    "chunk_schema": true,
+    "four_facilities": true,
+    "source_only": true,
+    "zero_boot_errors": true,
+    "h2_audit": true,
+    "lazy_chunk_cache": true,
+    "viewport_chunk_budget": true,
+    "core_travel_10s": true,
+    "hub_dash": true,
+    "camera_follow_edges": true,
+    "minimap_semantics": true,
+    "warm_frame_budget": true
+  },
+  "failures": [],
+  "pageErrors": [],
+  "measurements": {
+    "audit": {
+      "version": "30.60-claude-h2-large-hive",
+      "passed": true,
+      "world": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        640,
+        360
+      ],
+      "chunks": [
+        {
+          "id": "waste",
+          "x": 0,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "exit",
+          "x": 640,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "expedition",
+          "x": 1280,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "depot",
+          "x": 0,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "queen",
+          "x": 640,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "research",
+          "x": 1280,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 2,
+          "unlockSource": "research"
+        },
+        {
+          "id": "brood",
+          "x": 0,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 1,
+          "unlockSource": "nursery"
+        },
+        {
+          "id": "nursery",
+          "x": 640,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 1,
+          "unlockSource": "nursery"
+        },
+        {
+          "id": "archive",
+          "x": 1280,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 3,
+          "unlockSource": "archive"
+        }
+      ],
+      "visibleChunkBudget": 4,
+      "cache": {
+        "cached": 6,
+        "max": 6,
+        "bytes": 5529600,
+        "keys": [
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@0,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@2,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@0,2",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,2",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@2,2"
+        ]
+      },
+      "camera": {
+        "follow": true,
+        "clamped": true,
+        "maxStep": 3.775,
+        "violations": 0
+      },
+      "minimap": {
+        "regions": 9,
+        "lockedSilhouettes": true,
+        "facilityIcons": 9,
+        "sortieIcon": true,
+        "todoMarkers": true
+      },
+      "dash": {
+        "owner": "Player.update",
+        "keys": [
+          "Space",
+          "ShiftLeft"
+        ],
+        "observed": 1
+      },
+      "coreTravel": [
+        {
+          "id": "depot",
+          "distance": 640,
+          "seconds": 6.1,
+          "pass": true
+        },
+        {
+          "id": "nursery",
+          "distance": 360,
+          "seconds": 3.43,
+          "pass": true
+        },
+        {
+          "id": "exit",
+          "distance": 360,
+          "seconds": 3.43,
+          "pass": true
+        }
+      ],
+      "performance": {
+        "samples": 331,
+        "avgMs": 0.725,
+        "p95Ms": 0.8,
+        "worstMs": 78.2
+      },
+      "generatedImages": 0,
+      "failures": []
+    },
+    "h1": {
+      "version": "30.59-claude-h1-asymmetric-cave",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 1,
+      "cacheHits": 6,
+      "lastBuildMs": 34,
+      "frames": 7,
+      "gradedTiles": 2,
+      "gradedPixels": 103163,
+      "palettePassMs": 20.5,
+      "organicClusters": 36,
+      "organicChambers": 2,
+      "legacyRingsRemoved": 2,
+      "continuousRings": 0,
+      "asymmetricVertices": 45,
+      "soilFringePixels": 56,
+      "lightingPreActors": true,
+      "sourceCacheInvalidations": 0,
+      "queenFrameBuilds": 1,
+      "queenFramesDrawn": 6,
+      "tileDraws": 6,
+      "tileCulls": 8,
+      "transparentTileBytes": 1179648,
+      "fullWorldCopies": 0,
+      "sharedExpeditionGlowCalls": 6
+    },
+    "performance": {
+      "frames": 324,
+      "avgMs": 0.458,
+      "p95Ms": 0.5,
+      "worstMs": 47.8
+    },
+    "chunks": {
+      "cached": 6,
+      "max": 6,
+      "bytes": 5529600,
+      "keys": [
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@0,1",
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,1",
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@2,1",
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@0,2",
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,2",
+        "waste|exit|expedition|depot|queen|research|brood|nursery|archive@2,2"
+      ]
+    },
+    "chunkStats": {
+      "version": "30.50-physical-hive-3x3",
+      "entries": 2,
+      "backgroundBuilds": 13,
+      "cameraFrames": 396,
+      "roomChanges": 0,
+      "discoveries": 0,
+      "interactions": 0,
+      "blockedTunnels": 0,
+      "legacyMigrations": 1,
+      "routeCycles": 0,
+      "routeDraws": 0,
+      "savePositions": 8,
+      "assetAdditions": 0,
+      "topologyRebuilds": 1,
+      "topologyCacheHits": 12247,
+      "collisionQueries": 4561,
+      "culledActors": 2646,
+      "culledWorkers": 3533,
+      "culledGlow": 2064,
+      "chunkBuilds": 13,
+      "chunkHits": 329,
+      "chunkEvictions": 7,
+      "chunkDraws": 336,
+      "chunkCulls": 2643,
+      "chunkWarmRequests": 4,
+      "chunkWarmBuilds": 4,
+      "peakChunkBytes": 5529600
+    }
+  },
+  "screenshots": [
+    "docs/hub/H2_queen_minimap_v360.png",
+    "docs/hub/H2_archive_camera_v360.png"
+  ]
+}

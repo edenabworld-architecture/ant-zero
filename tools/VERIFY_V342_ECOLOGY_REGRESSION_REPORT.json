@@ -1,0 +1,233 @@
+{
+  "version": "30.42",
+  "mode": "Chromium production-runtime-inline",
+  "passed": true,
+  "checks": {
+    "loaded": true,
+    "thorn_savanna-real-objects": true,
+    "thorn_savanna-identity": true,
+    "thorn_savanna-no-spawn-obstacle": true,
+    "thorn_savanna-determinism": true,
+    "tideglass_littoral-real-objects": true,
+    "tideglass_littoral-identity": true,
+    "tideglass_littoral-no-spawn-obstacle": true,
+    "tideglass_littoral-determinism": true,
+    "fungal_ossuary-real-objects": true,
+    "fungal_ossuary-identity": true,
+    "fungal_ossuary-no-spawn-obstacle": true,
+    "fungal_ossuary-determinism": true,
+    "authoritative-break": true,
+    "native-pickups": true,
+    "fuse-positive": true,
+    "save-state-valid": true,
+    "save-pending-fuse": true,
+    "actual-restore": true,
+    "real-update-loop": true,
+    "real-fuse-burst": true,
+    "fuse-not-repeated": true,
+    "no-double-burst": true,
+    "saved-burst-state": true,
+    "mineral-reaction": true,
+    "bounded-chain": true,
+    "depth-bounded": true,
+    "canvas-room-render": true,
+    "24-code-art-5-states": true,
+    "no-revisit-props": true,
+    "revisit-guard-recorded": true
+  },
+  "failed": [],
+  "runtimePageErrors": [],
+  "bootErrors": [],
+  "ecologyArt": {
+    "version": "30.38-dynamic-destructible-ecology",
+    "cases": 120,
+    "failed": 0,
+    "unique": 120,
+    "sample": []
+  },
+  "factionLayouts": {
+    "thorn_savanna": {
+      "count": 23,
+      "native": [
+        "sap_pillar",
+        "thorn_root",
+        "sap_pillar"
+      ],
+      "theme": "thorn_savanna"
+    },
+    "tideglass_littoral": {
+      "count": 23,
+      "native": [
+        "crystal_vein",
+        "sap_pillar",
+        "sap_pillar"
+      ],
+      "theme": "tideglass_littoral"
+    },
+    "fungal_ossuary": {
+      "count": 23,
+      "native": [
+        "mushroom",
+        "cocoon",
+        "mushroom"
+      ],
+      "theme": "fungal_ossuary"
+    }
+  },
+  "stats": {
+    "queued": 2,
+    "bursts": 2,
+    "chainHits": 1,
+    "chainBreaks": 1,
+    "depthStopped": 0,
+    "budgetStopped": 0,
+    "playerHits": 0,
+    "enemyHits": 7,
+    "enemySlows": 7,
+    "healing": 0,
+    "fieldTicks": 2,
+    "telegraphs": 0,
+    "rooms": 0,
+    "saved": 0,
+    "restored": 1,
+    "errors": 0,
+    "layout": {
+      "rooms": 7,
+      "targetRooms": 7,
+      "inserted": 19,
+      "revisited": 1,
+      "revisitLootPrevented": 5,
+      "restored": 1,
+      "skipped": 0,
+      "distribution": {
+        "sap_pillar": 8,
+        "thorn_root": 3,
+        "crystal_vein": 2,
+        "mushroom": 4,
+        "cocoon": 2
+      },
+      "failed": 0
+    }
+  },
+  "effectMatrix": {
+    "tested": 13,
+    "fail": [],
+    "items": [
+      {
+        "kind": "resin_cache",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "silk_web",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "thorn_root",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "barricade",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "crystal_vein",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "honeycomb",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "bone_pile",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "alarm_node",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "seal_amber",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "seal_cyan",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "vault_core",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "fossil_plate",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      },
+      {
+        "kind": "sap_pillar",
+        "ready": true,
+        "spent": true,
+        "render": true,
+        "error": ""
+      }
+    ],
+    "sample": {
+      "thorn_savanna": {
+        "total": 540,
+        "added": 78,
+        "max": 23
+      },
+      "tideglass_littoral": {
+        "total": 540,
+        "added": 78,
+        "max": 23
+      },
+      "fungal_ossuary": {
+        "total": 540,
+        "added": 78,
+        "max": 23
+      }
+    },
+    "randomSeeds": 72,
+    "overflow": [],
+    "missing": [],
+    "maxProps": 23,
+    "telegraphs": 13,
+    "bootErrors": []
+  },
+  "versionLoaded": "30.42-native-cave-route-integrity"
+}

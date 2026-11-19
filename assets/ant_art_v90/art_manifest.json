@@ -1,0 +1,148 @@
+{
+  "version": "9.0",
+  "authoring": "native-pixel-compatible, programmatic variants of v6.7 source; not individually hand-painted or AI generated",
+  "families": [
+    "leaf",
+    "jaw",
+    "weave",
+    "fire",
+    "army"
+  ],
+  "frames": {
+    "leaf_drone": {
+      "idle": "assets/ant_art_v90/leaf_drone/idle.png",
+      "walk": "assets/ant_art_v90/leaf_drone/walk.png",
+      "attack": "assets/ant_art_v90/leaf_drone/attack.png",
+      "hurt": "assets/ant_art_v90/leaf_drone/hurt.png"
+    },
+    "leaf_princess": {
+      "idle": "assets/ant_art_v90/leaf_princess/idle.png",
+      "walk": "assets/ant_art_v90/leaf_princess/walk.png",
+      "attack": "assets/ant_art_v90/leaf_princess/attack.png",
+      "hurt": "assets/ant_art_v90/leaf_princess/hurt.png"
+    },
+    "leaf_consort": {
+      "idle": "assets/ant_art_v90/leaf_consort/idle.png",
+      "walk": "assets/ant_art_v90/leaf_consort/walk.png",
+      "attack": "assets/ant_art_v90/leaf_consort/attack.png",
+      "hurt": "assets/ant_art_v90/leaf_consort/hurt.png"
+    },
+    "leaf_super": {
+      "idle": "assets/ant_art_v90/leaf_super/idle.png",
+      "walk": "assets/ant_art_v90/leaf_super/walk.png",
+      "attack": "assets/ant_art_v90/leaf_super/attack.png",
+      "hurt": "assets/ant_art_v90/leaf_super/hurt.png"
+    },
+    "jaw_drone": {
+      "idle": "assets/ant_art_v90/jaw_drone/idle.png",
+      "walk": "assets/ant_art_v90/jaw_drone/walk.png",
+      "attack": "assets/ant_art_v90/jaw_drone/attack.png",
+      "hurt": "assets/ant_art_v90/jaw_drone/hurt.png"
+    },
+    "jaw_princess": {
+      "idle": "assets/ant_art_v90/jaw_princess/idle.png",
+      "walk": "assets/ant_art_v90/jaw_princess/walk.png",
+      "attack": "assets/ant_art_v90/jaw_princess/attack.png",
+      "hurt": "assets/ant_art_v90/jaw_princess/hurt.png"
+    },
+    "jaw_consort": {
+      "idle": "assets/ant_art_v90/jaw_consort/idle.png",
+      "walk": "assets/ant_art_v90/jaw_consort/walk.png",
+      "attack": "assets/ant_art_v90/jaw_consort/attack.png",
+      "hurt": "assets/ant_art_v90/jaw_consort/hurt.png"
+    },
+    "jaw_super": {
+      "idle": "assets/ant_art_v90/jaw_super/idle.png",
+      "walk": "assets/ant_art_v90/jaw_super/walk.png",
+      "attack": "assets/ant_art_v90/jaw_super/attack.png",
+      "hurt": "assets/ant_art_v90/jaw_super/hurt.png"
+    },
+    "weave_drone": {
+      "idle": "assets/ant_art_v90/weave_drone/idle.png",
+      "walk": "assets/ant_art_v90/weave_drone/walk.png",
+      "attack": "assets/ant_art_v90/weave_drone/attack.png",
+      "hurt": "assets/ant_art_v90/weave_drone/hurt.png"
+    },
+    "weave_princess": {
+      "idle": "assets/ant_art_v90/weave_princess/idle.png",
+      "walk": "assets/ant_art_v90/weave_princess/walk.png",
+      "attack": "assets/ant_art_v90/weave_princess/attack.png",
+      "hurt": "assets/ant_art_v90/weave_princess/hurt.png"
+    },
+    "weave_consort": {
+      "idle": "assets/ant_art_v90/weave_consort/idle.png",
+      "walk": "assets/ant_art_v90/weave_consort/walk.png",
+      "attack": "assets/ant_art_v90/weave_consort/attack.png",
+      "hurt": "assets/ant_art_v90/weave_consort/hurt.png"
+    },
+    "weave_super": {
+      "idle": "assets/ant_art_v90/weave_super/idle.png",
+      "walk": "assets/ant_art_v90/weave_super/walk.png",
+      "attack": "assets/ant_art_v90/weave_super/attack.png",
+      "hurt": "assets/ant_art_v90/weave_super/hurt.png"
+    },
+    "fire_drone": {
+      "idle": "assets/ant_art_v90/fire_drone/idle.png",
+      "walk": "assets/ant_art_v90/fire_drone/walk.png",
+      "attack": "assets/ant_art_v90/fire_drone/attack.png",
+      "hurt": "assets/ant_art_v90/fire_drone/hurt.png"
+    },
+    "fire_princess": {
+      "idle": "assets/ant_art_v90/fire_princess/idle.png",
+      "walk": "assets/ant_art_v90/fire_princess/walk.png",
+      "attack": "assets/ant_art_v90/fire_princess/attack.png",
+      "hurt": "assets/ant_art_v90/fire_princess/hurt.png"
+    },
+    "fire_consort": {
+      "idle": "assets/ant_art_v90/fire_consort/idle.png",
+      "walk": "assets/ant_art_v90/fire_consort/walk.png",
+      "attack": "assets/ant_art_v90/fire_consort/attack.png",
+      "hurt": "assets/ant_art_v90/fire_consort/hurt.png"
+    },
+    "fire_super": {
+      "idle": "assets/ant_art_v90/fire_super/idle.png",
+      "walk": "assets/ant_art_v90/fire_super/walk.png",
+      "attack": "assets/ant_art_v90/fire_super/attack.png",
+      "hurt": "assets/ant_art_v90/fire_super/hurt.png"
+    },
+    "army_drone": {
+      "idle": "assets/ant_art_v90/army_drone/idle.png",
+      "walk": "assets/ant_art_v90/army_drone/walk.png",
+      "attack": "assets/ant_art_v90/army_drone/attack.png",
+      "hurt": "assets/ant_art_v90/army_drone/hurt.png"
+    },
+    "army_princess": {
+      "idle": "assets/ant_art_v90/army_princess/idle.png",
+      "walk": "assets/ant_art_v90/army_princess/walk.png",
+      "attack": "assets/ant_art_v90/army_princess/attack.png",
+      "hurt": "assets/ant_art_v90/army_princess/hurt.png"
+    },
+    "army_consort": {
+      "idle": "assets/ant_art_v90/army_consort/idle.png",
+      "walk": "assets/ant_art_v90/army_consort/walk.png",
+      "attack": "assets/ant_art_v90/army_consort/attack.png",
+      "hurt": "assets/ant_art_v90/army_consort/hurt.png"
+    },
+    "army_super": {
+      "idle": "assets/ant_art_v90/army_super/idle.png",
+      "walk": "assets/ant_art_v90/army_super/walk.png",
+      "attack": "assets/ant_art_v90/army_super/attack.png",
+      "hurt": "assets/ant_art_v90/army_super/hurt.png"
+    }
+  },
+  "midboss": {
+    "mid_leaf_princess": "assets/ant_art_v90/midboss/mid_leaf_princess.png",
+    "mid_leaf_winged_royal": "assets/ant_art_v90/midboss/mid_leaf_winged_royal.png",
+    "mid_leaf_war_captain": "assets/ant_art_v90/midboss/mid_leaf_war_captain.png",
+    "mid_weave_princess": "assets/ant_art_v90/midboss/mid_weave_princess.png",
+    "mid_weave_winged_royal": "assets/ant_art_v90/midboss/mid_weave_winged_royal.png",
+    "mid_weave_war_captain": "assets/ant_art_v90/midboss/mid_weave_war_captain.png",
+    "mid_fire_princess": "assets/ant_art_v90/midboss/mid_fire_princess.png",
+    "mid_fire_winged_royal": "assets/ant_art_v90/midboss/mid_fire_winged_royal.png",
+    "mid_fire_war_captain": "assets/ant_art_v90/midboss/mid_fire_war_captain.png",
+    "mid_army_princess": "assets/ant_art_v90/midboss/mid_army_princess.png",
+    "mid_army_winged_royal": "assets/ant_art_v90/midboss/mid_army_winged_royal.png",
+    "mid_army_war_captain": "assets/ant_art_v90/midboss/mid_army_war_captain.png"
+  },
+  "count_png": 92
+}

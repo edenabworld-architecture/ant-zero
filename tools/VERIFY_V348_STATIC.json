@@ -1,0 +1,13 @@
+{
+  "version": "30.48",
+  "passed": true,
+  "checks": {
+    "modules": 182,
+    "png": 8157,
+    "assetFiles": 8291,
+    "assetBytes": 93596937,
+    "originDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+    "noNewGeneratedArt": true
+  },
+  "message": "Original artwork 100% byte-identical. Game source modules parse."
+}

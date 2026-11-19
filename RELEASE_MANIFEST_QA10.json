@@ -1,0 +1,31 @@
+{
+  "schema": "antzero-release-manifest-qa10-v1",
+  "build": "v30.61 B1 QA10 NATURAL EXIT BURROW",
+  "source": "ANT_ZERO_v30_61_QA7_D2_4_B1_QA9_MATERIAL_STUDY_PLAYABLE.zip",
+  "axis": "replace artificial portal with natural ant-burrow connection",
+  "candidate_sha256": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+  "changed_pixels": 15537,
+  "protected_files_checked": 8485,
+  "protected_files_preserved": true,
+  "golden_claude_comparison": "COMPLETE",
+  "technical_verification": {
+    "passed": 27,
+    "expected_blocked": 1,
+    "failed": 0,
+    "total": 28
+  },
+  "optimization": {
+    "deterministic_cached_prebake": true,
+    "random_decoration_calls": 0,
+    "runtime_files_modified": false,
+    "duplicate_background_render": false,
+    "python_cache_excluded_from_zip": true
+  },
+  "approval": {
+    "B1": "PENDING_MANUAL_ART_REVIEW",
+    "B2": "BLOCKED_UNTIL_B1_APPROVAL",
+    "game_applied": false,
+    "art_quality_approved": false
+  },
+  "long_play": "OUT_OF_SCOPE_BY_DIRECTOR"
+}

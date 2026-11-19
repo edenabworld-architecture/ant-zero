@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "builder": "4e427d507cab50768fad32806d609d7ed89d6536fb99f6e283e29b8060129d54",
+    "native_runtime_capture": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+    "golden": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+    "qa11": "b1f258a0e9ddf18a0fd076411c6e39b7da0815cef5ac88868d45639a3b835f4b",
+    "approvals": "5c666f9c26abee18a96193cfe5e56c7f7eb55bc46e1c51406f9dba3e54043265"
+  },
+  "outputs": {
+    "production/art/b1_qa12_claude_source_fidelity/B1_QA12_SOURCE_FIDELITY_1280x720.png": "0ad8c289ad31546618937d3474c843cfae464f5998a8126dab6fe0f78c7a8a70",
+    "docs/studio/evidence/qa12/CLAUDE_GOLDEN_VS_QA12_640x360.png": "d5a68ac6e7a59f9df6719bffca6584443bb63b161f492d5601ca26e4183aa7d8",
+    "docs/studio/evidence/qa12/QA11_VS_QA12_640x360.png": "b4917a252d6e6a5ce6a2782a9cdf7f788768a86a135233e14023bed4ea0c384c",
+    "docs/studio/evidence/qa12/QA12_SOURCE_FIDELITY_REPORT.json": "2299cb935980b71f47f12ab401ce177737fbacd858d05fb1194aed9013c06736"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "30.56",
+  "passed": true,
+  "tests": [
+    {
+      "path": "__az_build.json",
+      "status": 200,
+      "bytes": 50
+    },
+    {
+      "path": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+      "status": 200,
+      "bytes": 1199430
+    },
+    {
+      "path": "modules/hive_claude_slice_v356.js",
+      "status": 200,
+      "bytes": 17763
+    },
+    {
+      "path": "modules/hive_3x3_rebuild_v350.js",
+      "status": 200,
+      "bytes": 22257
+    }
+  ],
+  "testPort": 18765,
+  "productionStableOrigin": "http://127.0.0.1:8765/",
+  "note": "Original production 8765 occupied by pre-existing instance; temporary 18765 for route and asset serving smoke only. Windows launcher still uses 8765."
+}

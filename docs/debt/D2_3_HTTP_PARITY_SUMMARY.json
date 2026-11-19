@@ -1,0 +1,54 @@
+{
+  "schema": "antzero-d2-3-http-transport-parity-v1",
+  "classification": "AUTOTEST_ONLY / HTTP TRANSPORT, NOT CHROMIUM NETWORK TRACE",
+  "checks": {
+    "initial_no_legacy_module_files": true,
+    "initial_eight_archive_hashes_valid": true,
+    "quarantine_http_probe_pass": true,
+    "temporarily_restored_http_probe_pass": true,
+    "both_test_modes_explicitly_recorded": true,
+    "both_17_condition_probes_passed": true,
+    "same_188_http_active_js_responses": true,
+    "same_188_mime_contract": true,
+    "same_shipping_html_source_hash": true,
+    "quarantine_eight_404": true,
+    "temporary_restore_eight_200": true,
+    "temporary_restore_eight_hashes_identical_to_archive": true,
+    "no_restored_js_after_test": true,
+    "no_temporary_restore_lock": true,
+    "archive_original_hashes_unchanged": true,
+    "shipping_html_remains_byte_identical": true,
+    "b1_gate_state_valid": true
+  },
+  "issues": [],
+  "cases": {
+    "quarantined": {
+      "passed": true,
+      "status": 0,
+      "ms": 709,
+      "stdout": "D2_3_HTTP_TRANSPORT quarantined PASS 17/17 module HTTP 188\n",
+      "stderr": ""
+    },
+    "restored": {
+      "passed": true,
+      "status": 0,
+      "ms": 987,
+      "stdout": "D2_3_HTTP_TRANSPORT temporarily_restored PASS 17/17 module HTTP 188\nD2.1_TRANSIENT_RESTORE_CLEAN_PASS: 8 restored modules removed, original archives preserved.\n",
+      "stderr": ""
+    }
+  },
+  "limitations": [
+    "This does not show actual Chrome HTTP requests; Chrome localhost navigation is blocked by administrator in the execution environment",
+    "D2 permanent deletion remains MANUAL_PENDING",
+    "No real historical 3-generation save set, Windows manual test, or B1 art approval",
+    "The 8 archived modules were already unused by active HTML: no game FPS benefit is claimed"
+  ],
+  "networkSummary": {
+    "gameModuleRequests": 188,
+    "quarantinedStatus": "188 HTTP 200; 8 HTTP 404",
+    "temporarilyRestoredStatus": "188 HTTP 200; 8 HTTP 200",
+    "quarantinedBatchMs": 100.4,
+    "restoredBatchMs": 95.86
+  },
+  "status": "AUTOTEST_PASS"
+}

@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "builder": "d166c2c0935753ea1b449d409ad7775f7817bc897750921c788aadbd321a8c9f",
+    "qa9": "026d93447a9ef8e6de614aaa2044d98ae9c749d3fd8e93a27c3f8a48bf68c7a4",
+    "claude_expedition_reference": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+    "approvals": "5c666f9c26abee18a96193cfe5e56c7f7eb55bc46e1c51406f9dba3e54043265"
+  },
+  "outputs": {
+    "production/art/b1_qa10_natural_exit/B1_QA10_NATURAL_EXIT_640x360.png": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+    "production/art/b1_qa10_natural_exit/B1_QA10_NATURAL_EXIT_1280x720.png": "dec061d002bb909d0474719bb08985b3687d15bf1f556d0f05a26c02476f622d",
+    "docs/studio/evidence/qa10/QA9_VS_QA10_640x360.png": "a5a90faee9df9df61ca37bc77894f7c9ce32ad36739c2f6441c824bb74e4f385",
+    "docs/studio/evidence/qa10/QA10_VS_CLAUDE_EXPEDITION_640x360.png": "e7ec8706c1c5df321abaa8e5143d64bf1553c35f4ca1be894895d70b5a2b1b2a",
+    "docs/studio/evidence/qa10/QA10_EXIT_CONTRACT.json": "153de22adbc0487678da6ff35b786f9f1a80b08cccf70c62cb1e625b186e2c13",
+    "docs/studio/evidence/qa10/QA10_NATURAL_EXIT_REPORT.json": "103b1724c5ca0bbd1f47ebf40ec35c70f1d50e66dd1f5412898f9667b98e5e4e"
+  }
+}

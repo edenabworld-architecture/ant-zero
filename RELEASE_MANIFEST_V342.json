@@ -1,0 +1,81 @@
+{
+  "release": "30.42",
+  "based_on": "30.41",
+  "engine": "browser-canvas-native",
+  "modules": 177,
+  "focus": "native cave traversal safety and persistent return routes",
+  "art_integrity": "All 8291 asset files exactly unchanged from v30.41; no new art or generated images",
+  "native_cave_types": 5,
+  "save_field": "azPassages342 (optional, within existing v2 save container)",
+  "new_features": [
+    "reachable door navigation field",
+    "arrival protection and safe reverse entrance",
+    "checkpoint write-failure blocks E travel",
+    "persisted room-door coordinates, corrupted entries rejected"
+  ],
+  "limits": [
+    "Windows full manual run unverified",
+    "one-hour endurance unverified",
+    "visual art quality not approved by user"
+  ],
+  "reports": {
+    "tools/VERIFY_V342_LIVE_BROWSER_REPORT.json": {
+      "passed": true
+    },
+    "tools/VERIFY_V342_HIT_REGRESSION_REPORT.json": {
+      "passed": true
+    },
+    "tools/VERIFY_V342_ECOLOGY_REGRESSION_REPORT.json": {
+      "passed": true
+    },
+    "tools/VERIFY_V342_ART_REGRESSION_REPORT.json": {
+      "passed": true
+    }
+  },
+  "files": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "bytes": 1198846,
+      "sha256": "97aa6ae5d19ef0e56b11327d169e5e703f289175de7a5c58ad3532d7c961c742"
+    },
+    "modules/native_cave_route_integrity_v342.js": {
+      "bytes": 8598,
+      "sha256": "f04cc0bfc3b340ec7e0f8380422d7f6548bcba62e9e6b59c0678218d54d9146b"
+    },
+    "modules/isaac_grid_dungeon_v326.js": {
+      "bytes": 19701,
+      "sha256": "41efb2dff1adc953c0294615a4668cd026da726f23ca2fb710147d89122322d3"
+    },
+    "RUN_WINDOWS_STABLE.bat": {
+      "bytes": 43,
+      "sha256": "23dcfac556aa2ef7620a55b9a2fa5fe9b1f36d6266c5cad504059231ab28a845"
+    },
+    "RUN_WINDOWS_V342.bat": {
+      "bytes": 683,
+      "sha256": "6df9af1daacba57a84fd96a8aed4eb6a8924c790259e66624be83e07337e9b36"
+    },
+    "VERIFY_ALL_V342.bat": {
+      "bytes": 682,
+      "sha256": "3cdfa180dd0fe78b297746a16eb4ef07ea88e8e1f6b28752792f2c4b43e622d4"
+    },
+    "tools/verify_v342_native_route.cjs": {
+      "bytes": 10232,
+      "sha256": "374faa7e648d83585d5e046b4c8b7ca623d26921c0038919d739934cf4d58f76"
+    },
+    "tools/verify_v342_code_native.cjs": {
+      "bytes": 3010,
+      "sha256": "1da1340e931421d96e6800d483697d2b33fdb21f76ff10e4272e8d292794a4e3"
+    },
+    "tools/verify_v342_live_browser.py": {
+      "bytes": 7521,
+      "sha256": "d44cbb5c214b4e733cadebaada513ac61080c922ffeb112da52c9b5bedd296fa"
+    },
+    "README_PLAY_V342.md": {
+      "bytes": 2117,
+      "sha256": "bd30ae5ee698fabf9c702717145771fde51d837c24ce1c8301d488698d6a99de"
+    },
+    "UPDATE_LIST_V342.md": {
+      "bytes": 3309,
+      "sha256": "ee61a2e5d8c68225a456ed4629b86ebda17ea05bd194acc3f398e6c9c5202ac6"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "sourceVersion": "30.51",
+  "stage": "H0",
+  "gameCodeChanges": 0,
+  "artChanges": 0,
+  "runtimeKeys": 59,
+  "localStorageKeys": 7,
+  "assetFiles": 8291,
+  "photosAddedToGameAssets": 0,
+  "h0Documentation": [
+    "docs/hub/H0_survey.md",
+    "docs/hub/H0_runtime_probe.json",
+    "docs/hub/H0_visual_regression_review.png"
+  ],
+  "coreHashes": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "68836bba06dff897018eae7d93948ec67da5b128fca713ff96dafa029185305e",
+    "modules/hive_3x3_rebuild_v350.js": "9fad87b678a0d91a925681ec4a0343a77ecb5d63f25e9f85e3629443cce40ae0",
+    "modules/hive_save_route_gate_v351.js": "fcc8fdc121fc79fb49e5fc1979151ac2528b1a11c385d232b213ff9d1e4a2059",
+    "modules/hub_nest_v260.js": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456"
+  }
+}

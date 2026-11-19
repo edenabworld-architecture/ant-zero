@@ -1,0 +1,15 @@
+{
+  "version": "30.37",
+  "title": "biological-arsenal-and-damage-linked-morphology",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V337.bat",
+  "new_module": "modules/biological_arsenal_morphology_v337.js",
+  "generated_art": false,
+  "combat_organs": 4,
+  "growth_linked": true,
+  "anatomy_linked": true,
+  "projectile_counterplay": true,
+  "browser_report": "tools/VERIFY_V337_BROWSER_REPORT.json",
+  "manual_windows_full_expedition": "pending"
+}

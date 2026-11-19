@@ -1,0 +1,22 @@
+{
+  "status": "TECHNICAL_EVIDENCE_PRESENT_ONLY",
+  "b0": "APPROVED",
+  "b1": "PENDING",
+  "adr001": "APPROVED",
+  "release_blocked": true,
+  "details": {
+    "ref_expedition": {
+      "hash_match": true,
+      "size": "1280x720"
+    },
+    "ref_rejected_hub": {
+      "hash_match": true,
+      "size": "1280x720"
+    }
+  },
+  "requirements_not_met": [],
+  "warnings": [
+    "ART APPROVAL: separate human review; B1 registry = PENDING",
+    "No automatic aesthetic approval or real-user identity verification"
+  ]
+}

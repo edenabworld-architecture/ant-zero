@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "builder": "21156996014a0b60ace7b1fd0d947220db74569fd293b864ca7d8e510e85f57d",
+    "qa8": "439d3798b66398d749d0c9d5ea50a031cde28190c7e279e0cec4e15bd69b2517",
+    "reference": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+    "architecture": "5a0fcab54af2d33c739774b2b2f041a49c2b2f4f92e31138ab93528b751f8248",
+    "background": "1a64f355c196a65299649435a5bf27e7c2cdbdda45e6414e024fe5e828de28d8",
+    "approvals": "5c666f9c26abee18a96193cfe5e56c7f7eb55bc46e1c51406f9dba3e54043265"
+  },
+  "outputs": {
+    "production/art/b1_qa9_material_candidate/B1_QA9_MATERIAL_CANDIDATE_640x360.png": "026d93447a9ef8e6de614aaa2044d98ae9c749d3fd8e93a27c3f8a48bf68c7a4",
+    "production/art/b1_qa9_material_candidate/B1_QA9_MATERIAL_CANDIDATE_1280x720.png": "13e8f2265e170997a87bc43a3ee83232202ed16be3d5481d1f8c945252b94973",
+    "docs/studio/evidence/qa9/QA8_VS_QA9_640x360.png": "39de75c679e62b28fac672a74f288c52851c715eada37649b68a7ace90a3f474",
+    "docs/studio/evidence/qa9/QA9_VS_CLAUDE_EXPEDITION_640x360.png": "713262db11ddee5ff8367accca71cc855fde51014f7c2556b57d9f29bd96c462",
+    "docs/studio/evidence/qa9/QA9_MATERIAL_CANDIDATE_REPORT.json": "6ccd11e067a35bc3f863856c1e74502ff6d0a0aca7de0f18b0d1f8551b5af218"
+  }
+}

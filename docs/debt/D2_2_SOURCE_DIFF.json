@@ -1,0 +1,47 @@
+{
+  "schema": "antzero-d2-2-package-audit-v1",
+  "sourceZip": "ANT_ZERO_v30_61_QA7_D2_1_COMPATIBILITY_SAFE_PLAYABLE.zip",
+  "changeScope": "D2.2 structural-debt verification only; no live game edits",
+  "retainedGeneratedEvidence": [
+    "VERIFY_DEBT_D2.bat",
+    "docs/debt/D1_behavior_lock_results.json",
+    "docs/debt/D1_guard_results.json",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "tools/verify_latest.cjs"
+  ],
+  "originalEvidenceFilesRestoredFromD21Zip": [
+    "docs/studio/evidence/B1_A1_mass_640x360.png",
+    "docs/studio/evidence/B1_queen_room_keyart.png",
+    "docs/studio/evidence/B1_vs_expedition.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+    "docs/studio/evidence/qa5/QA5_ORDERED_LAYOUT_CONTRACT.json",
+    "docs/studio/evidence/qa7/B1_QA7_ORGANIC_ENVIRONMENT_BEFORE_AFTER.png",
+    "docs/studio/evidence/qa7/QA7_ORGANIC_ENVIRONMENT_CONTRACT.json",
+    "production/art/B1_ART_MANIFEST.json",
+    "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "production/art/b1_queen_room_a/architecture_640x360.png",
+    "production/art/b1_queen_room_a/background_640x360.png",
+    "production/art/b1_queen_room_a/foreground_640x360.png",
+    "production/art/b1_queen_room_a/lighting_640x360.png",
+    "tools/__pycache__/b1_art_preflight.cpython-313.pyc",
+    "tools/__pycache__/render_b1_queen_keyart_a.cpython-313.pyc"
+  ],
+  "newFiles": [
+    "tools/debt_d2_runtime_parity.cjs",
+    "docs/debt/D2_2_RUNTIME_PARITY.json",
+    "docs/debt/D2_2_FULL_VERIFICATION.log",
+    "docs/debt/D2_2_FULL_VERIFICATION.exit",
+    "docs/debt/D2_2_SOURCE_DIFF.json",
+    "README_D2_2_PARITY_LOCK.md",
+    "UPDATE_LIST_D2_2.md"
+  ],
+  "gameCodeAndArtOriginalUnchanged": true,
+  "artApproval": "B1 PENDING",
+  "manualAcceptance": "D2 PENDING"
+}

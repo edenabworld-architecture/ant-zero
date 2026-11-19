@@ -1,0 +1,114 @@
+{
+  "schema": "antzero-qa2-isolated-stability-v1",
+  "version": "30.61",
+  "platform": "win32",
+  "mode": "synthetic_save_fixtures_and_accelerated_render",
+  "checks": {
+    "storageIsolated": true,
+    "initialSave": true,
+    "slotWrite": true,
+    "initialEnvelope": true,
+    "secondSave": true,
+    "hasBackup": true,
+    "corruptPrimaryRecovered": true,
+    "slotRead": true,
+    "slotRestore": true,
+    "legacyV1SyntheticRead": true,
+    "legacyMigratesToV2": true,
+    "legacySyntheticRoundTrip": true,
+    "blankFreshStart": true,
+    "sceneEntered": true,
+    "noBrowserExceptions": true,
+    "heapSamplesCollected": true
+  },
+  "samples": [
+    {
+      "stage": 0,
+      "renderedFrames": 0,
+      "renderElapsedMs": null,
+      "jsHeapUsedBytes": 5378816,
+      "jsHeapTotalBytes": 7077888,
+      "nodes": 841,
+      "documents": 1,
+      "cacheSize": null
+    },
+    {
+      "stage": 1,
+      "renderedFrames": 720,
+      "renderElapsedMs": 324.29999999701977,
+      "jsHeapUsedBytes": 6808684,
+      "jsHeapTotalBytes": 7602176,
+      "nodes": 934,
+      "documents": 1,
+      "cacheSize": 9
+    },
+    {
+      "stage": 2,
+      "renderedFrames": 720,
+      "renderElapsedMs": 91.40000000596046,
+      "jsHeapUsedBytes": 6842424,
+      "jsHeapTotalBytes": 7602176,
+      "nodes": 945,
+      "documents": 1,
+      "cacheSize": 9
+    },
+    {
+      "stage": 3,
+      "renderedFrames": 720,
+      "renderElapsedMs": 99.20000000298023,
+      "jsHeapUsedBytes": 6850648,
+      "jsHeapTotalBytes": 7602176,
+      "nodes": 946,
+      "documents": 1,
+      "cacheSize": 9
+    },
+    {
+      "stage": 4,
+      "renderedFrames": 720,
+      "renderElapsedMs": 88.19999998807907,
+      "jsHeapUsedBytes": 6865232,
+      "jsHeapTotalBytes": 7602176,
+      "nodes": 947,
+      "documents": 1,
+      "cacheSize": 9
+    },
+    {
+      "stage": 5,
+      "renderedFrames": 720,
+      "renderElapsedMs": 90.3999999910593,
+      "jsHeapUsedBytes": 6914548,
+      "jsHeapTotalBytes": 7864320,
+      "nodes": 958,
+      "documents": 1,
+      "cacheSize": 9
+    }
+  ],
+  "exceptions": [],
+  "errors": [],
+  "caveats": [
+    "NOT real historical save files",
+    "NOT a real-time continuous play session",
+    "NOT Windows manual play",
+    "ART remains NOT APPROVED (B1 PENDING)",
+    "JavaScript heap samples are GC-conditioned observations, not a leak verdict"
+  ],
+  "runtimeModified": false,
+  "realUserStorageTouched": false,
+  "browserBinary": "chrome.exe",
+  "acceleratedRenderFrames": 3600,
+  "totalRenderMs": 693.4999999850988,
+  "stats": {
+    "heapStartBytes": 5378816,
+    "heapEndBytes": 6914548,
+    "heapDeltaBytes": 1535732
+  },
+  "passed": true,
+  "classification": {
+    "save": "SYNTHETIC_FIXTURES_ONLY",
+    "performance": "ACCELERATED_RENDER_SAMPLE_ONLY",
+    "art": "NOT_APPROVED",
+    "windowsManual": "OUT_OF_SCOPE_BY_DIRECTOR",
+    "historicalThreeGenerations": "NOT_RUN",
+    "release": "BLOCKED_B1"
+  }
+}

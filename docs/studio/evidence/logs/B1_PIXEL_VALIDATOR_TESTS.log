@@ -1,0 +1,18 @@
+test_approval_requires_explicit_evidence (__main__.TestApprovalSafeguards.test_approval_requires_explicit_evidence) ... ok
+test_b0_only_does_not_approve_b1 (__main__.TestApprovalSafeguards.test_b0_only_does_not_approve_b1) ... ok
+test_b0_rejection_blocks (__main__.TestApprovalSafeguards.test_b0_rejection_blocks) ... ok
+test_explicit_adr_evidence_recognized_but_not_art_approval (__main__.TestApprovalSafeguards.test_explicit_adr_evidence_recognized_but_not_art_approval) ... ok
+test_missing_reference_blocks (__main__.TestApprovalSafeguards.test_missing_reference_blocks) ... ok
+test_no_b1_art_is_not_approved (__main__.TestApprovalSafeguards.test_no_b1_art_is_not_approved) ... ok
+test_option_only_does_not_approve (__main__.TestApprovalSafeguards.test_option_only_does_not_approve) ... ok
+test_reference_lock_detects_tamper (__main__.TestApprovalSafeguards.test_reference_lock_detects_tamper) ... ok
+test_decode_filters (__main__.TestImageDecoder.test_decode_filters) ... ok
+test_detect_bad_crc (__main__.TestImageDecoder.test_detect_bad_crc) ... ok
+test_detect_corrupt_signature (__main__.TestImageDecoder.test_detect_corrupt_signature) ... ok
+test_detect_truncated_file (__main__.TestImageDecoder.test_detect_truncated_file) ... ok
+test_hash_streaming (__main__.TestImageDecoder.test_hash_streaming) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.273s
+
+OK

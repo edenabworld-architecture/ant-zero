@@ -1,0 +1,65 @@
+{
+  "schema": "antzero-b1-queen-anatomy-v1",
+  "canvas": [
+    640,
+    360
+  ],
+  "queen_bounds": [
+    374,
+    165,
+    607,
+    300
+  ],
+  "body_regions": {
+    "gaster": [
+      374,
+      181,
+      492,
+      255
+    ],
+    "petiole": [
+      487,
+      207,
+      516,
+      232
+    ],
+    "mesosoma": [
+      510,
+      194,
+      555,
+      241
+    ],
+    "head": [
+      549,
+      192,
+      593,
+      238
+    ],
+    "mandibles": [
+      583,
+      214,
+      604,
+      238
+    ]
+  },
+  "anatomy_counts": {
+    "legs": 6,
+    "joints_per_leg": 5,
+    "hip_sockets": 6,
+    "gaster_tergites": 5,
+    "petiole_nodes": 2,
+    "antennae": 2,
+    "mandibles": 2,
+    "dealation_scars": 2
+  },
+  "quality_rules": [
+    "all six legs remain readable at native 640x360",
+    "each leg carries coxa, femur, tibia, tarsus and terminal claws",
+    "gaster, petiole, mesosoma and head are separated by occlusion edges",
+    "shell highlights follow a single upper-left light direction",
+    "micro-facets and fissures are authored, never randomized",
+    "approved A composition and QA5 functional prop clusters remain unchanged"
+  ],
+  "scope": "static art concept only; no runtime integration",
+  "approval": "B1_PENDING"
+}

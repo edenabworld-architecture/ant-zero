@@ -1,0 +1,30 @@
+{
+  "schema": "antzero-b1-3-keyart-verification-v1",
+  "date": "2026-11-18",
+  "scope": "B1 queen-room keyart A only",
+  "runtime_modified": false,
+  "status": {
+    "B0": "APPROVED",
+    "ADR-001": "APPROVED_A",
+    "B1_technical": "AUTOTEST_PASS",
+    "B1_art": "MANUAL_PENDING",
+    "B2": "BLOCKED",
+    "current_runtime_hub_art": "REJECTED"
+  },
+  "tests": {
+    "master_standards": "PASS",
+    "a0_reference_integrity": "PASS",
+    "b1_pixel_contract": "TECHNICAL_EVIDENCE_PRESENT_ONLY",
+    "b1_pixel_unit_tests": "PASS: 13",
+    "a0_tamper_tests": "PASS: 3",
+    "keyart_reproducibility": "PASS: 7 outputs identical across two builds",
+    "offline_art_build_ms": [1267.692, 1159.947],
+    "baseline_source_fingerprints": "PASS",
+    "v361_static": "PASS: 188 modules / 8291 assets / 8157 PNG",
+    "windows_gate_batch": "PASS_WITH_EXPECTED_B1_APPROVAL_BLOCK",
+    "windows_manual_play": "NOT_VERIFIED_RUNTIME_UNCHANGED",
+    "save": "NOT_RETESTED_RUNTIME_UNCHANGED",
+    "runtime_performance": "NOT_MEASURED_RUNTIME_UNCHANGED"
+  },
+  "note": "Art-build timings are offline generation measurements and do not describe game frame performance."
+}

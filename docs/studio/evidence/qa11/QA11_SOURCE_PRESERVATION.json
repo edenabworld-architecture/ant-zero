@@ -1,0 +1,10 @@
+{
+  "schema": "antzero-qa11-source-preservation-v1",
+  "source_zip": "C:\\Users\\user\\Downloads\\ANT_ZERO_v30_61_QA7_D2_4_B1_QA9_MATERIAL_STUDY_PLAYABLE.zip",
+  "source_zip_sha256": "40fbda60fc6f522dc93adb95bf185ebf5cfd71f4b3954ef16921fa797579283b",
+  "protected_files_checked": 8485,
+  "missing": [],
+  "mismatched": [],
+  "runtime_assets_standards_preserved": true,
+  "qa11_changes_are_preproduction_only": true
+}

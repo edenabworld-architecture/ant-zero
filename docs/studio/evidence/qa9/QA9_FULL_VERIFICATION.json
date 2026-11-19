@@ -1,0 +1,388 @@
+{
+  "schema": "antzero-qa-orchestrator-v1",
+  "build": "30.61",
+  "axis": "P0 unified verification entrypoint",
+  "mode": "full",
+  "startedAt": "2026-11-18T14:56:41.956Z",
+  "finishedAt": "2026-11-18T14:57:56.436Z",
+  "elapsedMs": 74480,
+  "environment": {
+    "platform": "linux",
+    "release": "6.18.57",
+    "arch": "x64",
+    "node": "v22.16.0",
+    "python": "python3",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 5,
+    "totalMemoryBytes": 6236844032
+  },
+  "source": {
+    "htmlSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+    "agentsSha256": "8f8bca12b8dfcda644de3f236cea9df8913410223aedff2395fb90a3db27840e",
+    "runnerSha256": "fdece30841f7ba609e47ed0d945e8140cbc7d79d0b877218a35bc9c269bf6bfb"
+  },
+  "summary": {
+    "autoGate": "PASS",
+    "passed": 26,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 27,
+    "releaseReady": false
+  },
+  "classification": {
+    "art": "NOT_APPROVED",
+    "gameplay": "AUTOMATED_ONLY",
+    "save": "SYNTHETIC_FIXTURES_ONLY; THREE_REAL_GENERATIONS_NOT_RUN",
+    "performance": "WORK_AUTOMATION_ONLY; LONG_PLAY_EXTERNAL_QA",
+    "windowsManualPlay": "OUT_OF_SCOPE_BY_DIRECTOR",
+    "release": "BLOCKED_BY_B1"
+  },
+  "optimization": {
+    "duplicateHistoricalSuitesSkipped": true,
+    "obsoleteExactVersionSuitesSkipped": true,
+    "serialExecutionPreventsPortCollision": true,
+    "outputTailLimit": 5000,
+    "gameRuntimeFilesModified": false
+  },
+  "browserEvidence": {
+    "passed": true,
+    "performance": {
+      "frames": 108,
+      "avgMs": 0.3194444444444444,
+      "p95Ms": 1.400000000023283,
+      "worstMs": 4.200000000069849,
+      "cachePrewarmMs": 6.799999999930151,
+      "allRoomsCached": true,
+      "stats": {
+        "version": "30.61-shared-expedition-native-biome",
+        "source": "genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite",
+        "builds": 15,
+        "hits": 109,
+        "evictions": 0,
+        "topologyChanges": 3,
+        "visibleChunks": 0,
+        "newAssets": 0,
+        "nonNativeImages": 0,
+        "sourceBiomeBuilds": 4,
+        "sourceBiomeHits": 11,
+        "drawCalls": 0,
+        "buildMs": 292.5999999998603,
+        "worstBuildMs": 90.40000000002328,
+        "peakCacheBytes": 8294400,
+        "activeBytes": 8294400,
+        "queenOverlayReplaced": true,
+        "originalHubTilesSkipped": 0,
+        "nativeQueenFrames": 13
+      }
+    },
+    "failures": [],
+    "errors": []
+  },
+  "stabilityEvidence": {
+    "passed": true,
+    "checks": {
+      "storageIsolated": true,
+      "initialSave": true,
+      "slotWrite": true,
+      "initialEnvelope": true,
+      "secondSave": true,
+      "hasBackup": true,
+      "corruptPrimaryRecovered": true,
+      "slotRead": true,
+      "slotRestore": true,
+      "legacyV1SyntheticRead": true,
+      "legacyMigratesToV2": true,
+      "legacySyntheticRoundTrip": true,
+      "blankFreshStart": true,
+      "sceneEntered": true,
+      "noBrowserExceptions": true,
+      "heapSamplesCollected": true
+    },
+    "acceleratedRenderFrames": 3600,
+    "stats": {
+      "heapStartBytes": 5391492,
+      "heapEndBytes": 6822896,
+      "heapDeltaBytes": 1431404
+    },
+    "classification": {
+      "save": "SYNTHETIC_FIXTURES_ONLY",
+      "performance": "ACCELERATED_RENDER_SAMPLE_ONLY",
+      "art": "NOT_APPROVED",
+      "windowsManual": "OUT_OF_SCOPE_BY_DIRECTOR",
+      "historicalThreeGenerations": "NOT_RUN",
+      "release": "BLOCKED_B1"
+    }
+  },
+  "results": [
+    {
+      "id": "standards_integrity",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 39.606734,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/studio_gate.cjs standards",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"description\": \"AGENTS/DOCX/PDF absolute master standards match the locked size and SHA-256 manifest\",\n  \"failed\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "baseline_source_lock",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 40.140699,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/studio_gate.cjs source",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"description\": \"7 selected baseline source files unchanged (does not prove art quality)\",\n  \"failed\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "source_inventory",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 37.520764,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/studio_gate.cjs inventory",
+      "stdout": "{\n  \"status\": \"OBSERVATION_ONLY\",\n  \"modulesOnDisk\": 188,\n  \"loadedScriptTags\": 188,\n  \"hubAdjacent\": 20,\n  \"hiveSliceVersions\": [\n    \"hive_claude_slice_v359.js\"\n  ],\n  \"sourceVersion\": \"antzero-studio-gate-v1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b0_recorded_approval",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 36.469939,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/studio_gate.cjs gate B0",
+      "stdout": "{\n  \"status\": \"RECORDED_APPROVALS_ONLY\",\n  \"note\": \"Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.\",\n  \"checks\": [\n    {\n      \"stage\": \"B0\",\n      \"result\": [\n        \"RECORDED_APPROVAL\",\n        \"B0: verified evidence presence, NOT human identity or subjective art quality\"\n      ]\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_expected_block",
+      "group": "governance",
+      "status": "EXPECTED_BLOCK",
+      "exitCode": 2,
+      "durationMs": 46.516903,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/studio_gate.cjs gate B1",
+      "stdout": "{\n  \"status\": \"BLOCKED\",\n  \"note\": \"Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.\",\n  \"checks\": [\n    {\n      \"stage\": \"B0\",\n      \"result\": [\n        \"RECORDED_APPROVAL\",\n        \"B0: verified evidence presence, NOT human identity or subjective art quality\"\n      ]\n    },\n    {\n      \"stage\": \"B1\",\n      \"result\": [\n        \"BLOCKED\",\n        \"B1 approval is PENDING; user sign-off required\"\n      ]\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "master_standard_tamper_test",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 159.238049,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/test_master_standard_gate.cjs",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"test\": \"locked AGENTS/DOCX/PDF pass; altered AGENTS blocks standards and B0 gate\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_gate_bypass_test",
+      "group": "governance",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1759.383146,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/test_studio_b1_gate.cjs",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"test\": \"fake 1280x720 header + spoofed approval files cannot bypass B1 code/asset validation\",\n  \"rejection_reason\": \"B1 pixel evidence failed or incomplete (exit 3); run python tools/b1_art_preflight.py verify\",\n  \"release\": \"BLOCKED\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "qa2_isolated_save_and_memory",
+      "group": "stability",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 5569.772248,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_qa2_stability.cjs",
+      "stdout": "QA2 PASS 16/16 checks, 3600 synthetic frames; report=docs/studio/evidence/logs/QA2_STABILITY_REPORT.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "current_source_static",
+      "group": "current_build",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 808.920345,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v361_static.cjs",
+      "stdout": "PASS v30.61 source-native static {\"scripts\":188,\"assets\":8291,\"png\":8157,\"assetDigest\":\"052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9\",\"originalCodeAssetsUnmodified\":true,\"codeNativeOnly\":true,\"newPng\":0,\"rooms\":9,\"facilities\":4,\"h1ChangedRooms\":[\"queen\",\"exit\"],\"h1SourceNative\":true,\"asymmetricCave\":true,\"continuousRoomRings\":0,\"h2ChunkSchema\":true,\"h2LazyChunks\":true,\"fullWorldCanvasRemoved\":true,\"h2Minimap\":true,\"h2DashOwnerReused\":true,\"h2CoreTravelGate\":true,\"nativeExpeditionBackground\":true,\"ecologySourceSprite\":true,\"allNineRoomsNative\":true,\"viewportChunkCacheMax\":9,\"collisionNativeFloorAligned\":true,\"offlineFonts\":true,\"snapshotPersistence\":true,\"lockedRouteSafety\":true,\"cachedCaveTopology\":true,\"viewportSpriteCulling\":true,\"preActorLightPass\":true}\n",
+      "stderr": ""
+    },
+    {
+      "id": "current_windows_browser",
+      "group": "current_build",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2120.563034,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v361_visual.cjs",
+      "stdout": "v361 true checks {\n  bootErrors: true,\n  hubInside: true,\n  hubRooms: true,\n  nativeRenderer: true,\n  noNewPng: true,\n  cacheLimit: true,\n  oldH1NotRendered: true,\n  saveRoute: true,\n  h2Map: true,\n  facilities: true,\n  nativeCollisionSuperellipse: true,\n  lockedTopology: true\n} failures [] performance 0.3194444444444444\n",
+      "stderr": ""
+    },
+    {
+      "id": "production_map_1000_seeds",
+      "group": "expedition",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2684.487806,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v331_production_maps.cjs",
+      "stdout": "ANT//ZERO v30.31 PRODUCTION MAPS PASS: 1000 real game genMap seeds, 27804 rooms, 27035 directional edges, one royal guardian+queen and two clue-gated vaults, deterministic repeat (2630 ms).\n",
+      "stderr": ""
+    },
+    {
+      "id": "native_route_1000_seeds",
+      "group": "expedition",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 17938.542452,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v342_native_route.cjs",
+      "stdout": "ANT//ZERO 30.42 ROUTE PASS {\"routeRooms\":276,\"routeMouths\":530,\"travelSpawns\":7,\"planCount\":1213,\"cacheHits\":536,\"maxCells\":2412,\"restored\":7,\"fallback\":0}\nANT//ZERO v30.31 PASS: 1000 deterministic connected maps, 1768 cardinal edge references, 1768 viable/symmetric mouths, E-only travel, reverse travel, world prop/loot cache, resume and all 5 native sprite variants (17904 ms).\n",
+      "stderr": ""
+    },
+    {
+      "id": "rect_room_2048_seeds",
+      "group": "expedition",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 5065.191046,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v331_rect_rooms.cjs",
+      "stdout": "ANT//ZERO v30.31 RECT CHAMBERS PASS: 2048 actual room profiles, 8 sizes, 4-way doors, player/guardian spawns, unchanged hub, visual size and native fallback; floor coverage 0.966–1.008.\n",
+      "stderr": ""
+    },
+    {
+      "id": "white_matte_runtime",
+      "group": "combat_integrity",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 35.146874,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/verify_v332_white_matte_runtime.cjs",
+      "stdout": "ANT//ZERO v30.32 WHITE MATTE RUNTIME PASS: opaque white detected, rollback, native PNG replacement, quarantine; 2 deterministic frames.\n",
+      "stderr": ""
+    },
+    {
+      "id": "d1_regression_behavior_lock",
+      "group": "debt",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2924.598702,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/debt_d1_contract_guard.cjs",
+      "stdout": "D1 contract-guard PASS; 58/58 invariants; 23 golden fields; 2887.6 ms\n",
+      "stderr": ""
+    },
+    {
+      "id": "d2_2_quarantine_runtime_parity",
+      "group": "debt",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 4754.87836,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/debt_d2_runtime_parity.cjs",
+      "stdout": "D2_2_RUNTIME_PARITY AUTOTEST_PASS 21/21 checks; restored modules must not change the observed 58+ gameplay checks / 23 locked fields\n",
+      "stderr": ""
+    },
+    {
+      "id": "d2_3_shipping_http_transport_parity",
+      "group": "debt",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1118.956892,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/debt_d2_http_parity.cjs",
+      "stdout": "D2_3_HTTP_PARITY AUTOTEST_PASS 17/17 {\n  gameModuleRequests: 188,\n  quarantinedStatus: '188 HTTP 200; 8 HTTP 404',\n  temporarilyRestoredStatus: '188 HTTP 200; 8 HTTP 200',\n  quarantinedBatchMs: 118.81,\n  restoredBatchMs: 99.38\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "d2_4_isolated_game_pixel_parity",
+      "group": "debt",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 3887.219929,
+      "command": "/opt/nvm/versions/node/v22.16.0/bin/node tools/debt_d2_visual_parity.cjs",
+      "stdout": "D2_4_ISOLATED_RENDER_PIXEL_PARITY AUTOTEST_PASS 22/22\n",
+      "stderr": ""
+    },
+    {
+      "id": "a0_reference_lock",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 805.824688,
+      "command": "python3 tools/b1_a0_reference_lock.py verify",
+      "stdout": "{\n  \"technical_status\": \"PASS\",\n  \"a0_status\": \"MANUAL_PENDING\",\n  \"b0\": \"APPROVED\",\n  \"adr_001\": \"APPROVED\",\n  \"reference_count\": 5,\n  \"failures\": [],\n  \"requirements_not_met\": [\n    \"user-approved hub direction reference\",\n    \"fresh same-build expedition capture for final A5 comparison\"\n  ],\n  \"note\": \"Technical reference integrity is not art, ADR, or human approval.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "a0_reference_lock_tests",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 3003.436841,
+      "command": "python3 tools/test_b1_a0_reference_lock.py",
+      "stdout": "",
+      "stderr": "test_clean_reference_lock_passes_without_art_approval (__main__.TestA0ReferenceLock.test_clean_reference_lock_passes_without_art_approval) ... ok\ntest_forged_approval_without_evidence_is_blocked (__main__.TestA0ReferenceLock.test_forged_approval_without_evidence_is_blocked) ... ok\ntest_tampered_reference_is_blocked (__main__.TestA0ReferenceLock.test_tampered_reference_is_blocked) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 2.329s\n\nOK\n"
+    },
+    {
+      "id": "b1_preflight",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 5677.624961,
+      "command": "python3 tools/b1_art_preflight.py verify",
+      "stdout": "{\n  \"status\": \"TECHNICAL_EVIDENCE_PRESENT_ONLY\",\n  \"b0\": \"APPROVED\",\n  \"b1\": \"PENDING\",\n  \"adr001\": \"APPROVED\",\n  \"release_blocked\": true,\n  \"details\": {\n    \"ref_expedition\": {\n      \"hash_match\": true,\n      \"size\": \"1280x720\"\n    },\n    \"ref_rejected_hub\": {\n      \"hash_match\": true,\n      \"size\": \"1280x720\"\n    }\n  },\n  \"requirements_not_met\": [],\n  \"warnings\": [\n    \"ART APPROVAL: separate human review; B1 registry = PENDING\",\n    \"No automatic aesthetic approval or real-user identity verification\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_preflight_tests",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1131.122995,
+      "command": "python3 tools/test_b1_art_preflight.py",
+      "stdout": "",
+      "stderr": "test_approval_requires_explicit_evidence (__main__.TestApprovalSafeguards.test_approval_requires_explicit_evidence) ... ok\ntest_b0_only_does_not_approve_b1 (__main__.TestApprovalSafeguards.test_b0_only_does_not_approve_b1) ... ok\ntest_b0_rejection_blocks (__main__.TestApprovalSafeguards.test_b0_rejection_blocks) ... ok\ntest_explicit_adr_evidence_recognized_but_not_art_approval (__main__.TestApprovalSafeguards.test_explicit_adr_evidence_recognized_but_not_art_approval) ... ok\ntest_missing_reference_blocks (__main__.TestApprovalSafeguards.test_missing_reference_blocks) ... ok\ntest_no_b1_art_is_not_approved (__main__.TestApprovalSafeguards.test_no_b1_art_is_not_approved) ... ok\ntest_option_only_does_not_approve (__main__.TestApprovalSafeguards.test_option_only_does_not_approve) ... ok\ntest_reference_lock_detects_tamper (__main__.TestApprovalSafeguards.test_reference_lock_detects_tamper) ... ok\ntest_decode_filters (__main__.TestImageDecoder.test_decode_filters) ... ok\ntest_detect_bad_crc (__main__.TestImageDecoder.test_detect_bad_crc) ... ok\ntest_detect_corrupt_signature (__main__.TestImageDecoder.test_detect_corrupt_signature) ... ok\ntest_detect_truncated_file (__main__.TestImageDecoder.test_detect_truncated_file) ... ok\ntest_hash_streaming (__main__.TestImageDecoder.test_hash_streaming) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.307s\n\nOK\n"
+    },
+    {
+      "id": "b1_keyart_reproducibility",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 6623.134492,
+      "command": "python3 tools/test_b1_keyart_repro.py",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"deterministic_outputs\": 14,\n  \"first_build_ms\": 2651.338,\n  \"second_build_ms\": 2403.179,\n  \"verified_cache_hit_ms\": 669.679,\n  \"note\": \"Offline art-build time only; not game runtime performance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_ordered_layout_contract",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 707.727408,
+      "command": "python3 tools/test_b1_ordered_layout.py",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"functional_clusters\": 5,\n  \"brood_rows\": 3,\n  \"brood_eggs\": 13,\n  \"bounded_fungi\": 6,\n  \"offering_groups\": 3,\n  \"approval\": \"B1_PENDING\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_queen_anatomy_contract",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 674.401592,
+      "command": "python3 tools/test_b1_queen_anatomy.py",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"legs\": 6,\n  \"joints_per_leg\": 5,\n  \"antennae\": 2,\n  \"gaster_tergites\": 5,\n  \"qa6_queen_architecture_preserved\": true,\n  \"queen_region_unique_colors\": 105,\n  \"approval\": \"B1_PENDING\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_environment_morphology_contract",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 808.205698,
+      "command": "python3 tools/test_b1_environment_morphology.py",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"environment_counts\": {\n    \"strata_shelves\": 8,\n    \"wall_buttresses\": 6,\n    \"excavation_scallops\": 12,\n    \"nursery_membranes\": 3,\n    \"nursery_root_anchors\": 7,\n    \"brood_eggs\": 13\n  },\n  \"background_changed_pixels\": 12950,\n  \"background_changed_box\": [\n    26,\n    74,\n    613,\n    328\n  ],\n  \"nursery_changed_pixels\": 15581,\n  \"nursery_changed_box\": [\n    48,\n    89,\n    239,\n    212\n  ],\n  \"foreground_preserved\": true,\n  \"lighting_preserved\": true,\n  \"foreground_rgba_sha256\": \"e7a43be49e27a944ebb477b438b9dfce3515de25a79d26e07af49e062174ee67\",\n  \"lighting_rgba_sha256\": \"56b3e09c7dceb8734dcf779cf1836923239e9be5430effd46b63c54c3ed22908\",\n  \"comparison\": \"decoded RGBA pixels; exact equality, not PNG encoder bytes\",\n  \"approval\": \"B1_PENDING\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "b1_qa9_material_candidate_technical",
+      "group": "b1_technical_only",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 5006.27531,
+      "command": "python3 tools/test_b1_qa9_material_candidate.py",
+      "stdout": "{\n  \"schema\": \"antzero-b1-qa9-technical-v1\",\n  \"status\": \"AUTOTEST_PASS_ART_CONCEPT_ONLY\",\n  \"checks\": 27,\n  \"full_build_ms\": [\n    1865.95,\n    1712.28\n  ],\n  \"cache_build_ms\": 679.01,\n  \"native_sha256\": \"4d2052d1a41a5824e39fc572e44c0f9d38c91060a9a47cd66c9a04127920910b\",\n  \"qa8_sha256\": \"439d3798b66398d749d0c9d5ea50a031cde28190c7e279e0cec4e15bd69b2517\",\n  \"reference_sha256\": \"a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931\",\n  \"B1\": \"PENDING\",\n  \"game_applied\": false,\n  \"art_quality_approved\": false,\n  \"windows_manual\": \"NOT_RUN\",\n  \"game_fps\": \"NOT_MEASURED\"\n}\n",
+      "stderr": ""
+    }
+  ]
+}

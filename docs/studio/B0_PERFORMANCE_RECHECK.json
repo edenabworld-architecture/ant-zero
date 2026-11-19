@@ -1,0 +1,40 @@
+{
+  "baseline": "30.61",
+  "probe": "node tools/verify_v361_visual.cjs",
+  "browser": "isolated Chromium inline 188 modules, memory localStorage substitute",
+  "date": "2026-11-18",
+  "result": "PASS",
+  "checks_passed": 12,
+  "checks_total": 12,
+  "js_errors": [],
+  "measurements": {
+    "frames": 108,
+    "avgMs": 1.2240740740757987,
+    "p95Ms": 6.2999999998137355,
+    "worstMs": 31.200000000186265,
+    "cachePrewarmMs": 27.5,
+    "allRoomsCached": true,
+    "stats": {
+      "version": "30.61-shared-expedition-native-biome",
+      "source": "genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite",
+      "builds": 15,
+      "hits": 109,
+      "evictions": 0,
+      "topologyChanges": 3,
+      "visibleChunks": 0,
+      "newAssets": 0,
+      "nonNativeImages": 0,
+      "sourceBiomeBuilds": 4,
+      "sourceBiomeHits": 11,
+      "drawCalls": 0,
+      "buildMs": 820.3999999999069,
+      "worstBuildMs": 469,
+      "peakCacheBytes": 8294400,
+      "activeBytes": 8294400,
+      "queenOverlayReplaced": true,
+      "originalHubTilesSkipped": 0,
+      "nativeQueenFrames": 13
+    }
+  },
+  "limitation": "Only 108 warm hub renders in isolated Chromium. Cold build and JavaScript overhead environment-sensitive. Not Windows play, not human art approval; not comparable to older measurements without matched machine."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "AUTOTEST_PASS_ART_CONCEPT_ONLY",
+  "qa8_checks": 18,
+  "first_forced_build_ms": 1769.72,
+  "second_forced_build_ms": 1742.228,
+  "validated_cache_hit_ms": 661.825,
+  "queen_luma_before_after": [
+    91.59,
+    114.93
+  ],
+  "fungus_luma_before_after": [
+    60.53,
+    74.52
+  ],
+  "floor_luma_before_after": [
+    32.42,
+    28.77
+  ],
+  "golden_expedition_side_by_side_pixel_match": true,
+  "qa7_source_preserved": true,
+  "B1": "PENDING",
+  "game_applied": false,
+  "note": "Build-only times on current Linux environment; NOT game FPS."
+}

@@ -1,0 +1,2408 @@
+{
+  "version": "25.8",
+  "format": "independent-transparent-png-sequences",
+  "dimensions": [
+    96,
+    96
+  ],
+  "source": "v25.7 original native pixels, noninterpolating pose pacing and restrained damage/impact pixel cues",
+  "queens": 23,
+  "midbosses": 15,
+  "targets": [
+    "abyss",
+    "abyssal_gravecurrent",
+    "ashen_hellforge",
+    "blast",
+    "bloom",
+    "dune",
+    "echo",
+    "fungal_ossuary",
+    "gehenna",
+    "geode",
+    "little_fire",
+    "mana_bloom_canopy",
+    "mycel",
+    "raider",
+    "rime",
+    "ruin",
+    "rune",
+    "storm",
+    "tar",
+    "thorn_savanna",
+    "tide",
+    "tideglass_littoral",
+    "venom",
+    "mid_army_princess",
+    "mid_army_war_captain",
+    "mid_army_winged_royal",
+    "mid_fire_princess",
+    "mid_fire_war_captain",
+    "mid_fire_winged_royal",
+    "mid_jaw_princess",
+    "mid_jaw_war_captain",
+    "mid_jaw_winged_royal",
+    "mid_leaf_princess",
+    "mid_leaf_war_captain",
+    "mid_leaf_winged_royal",
+    "mid_weave_princess",
+    "mid_weave_war_captain",
+    "mid_weave_winged_royal"
+  ],
+  "sequences": {
+    "abyss": {
+      "attack": [
+        "assets/royal_animations_v258/abyss/attack/00.png",
+        "assets/royal_animations_v258/abyss/attack/01.png",
+        "assets/royal_animations_v258/abyss/attack/02.png",
+        "assets/royal_animations_v258/abyss/attack/03.png",
+        "assets/royal_animations_v258/abyss/attack/04.png",
+        "assets/royal_animations_v258/abyss/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/abyss/hurt/00.png",
+        "assets/royal_animations_v258/abyss/hurt/01.png",
+        "assets/royal_animations_v258/abyss/hurt/02.png",
+        "assets/royal_animations_v258/abyss/hurt/03.png",
+        "assets/royal_animations_v258/abyss/hurt/04.png"
+      ]
+    },
+    "abyssal_gravecurrent": {
+      "attack": [
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/00.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/01.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/02.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/03.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/04.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/abyssal_gravecurrent/hurt/00.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/hurt/01.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/hurt/02.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/hurt/03.png",
+        "assets/royal_animations_v258/abyssal_gravecurrent/hurt/04.png"
+      ]
+    },
+    "ashen_hellforge": {
+      "attack": [
+        "assets/royal_animations_v258/ashen_hellforge/attack/00.png",
+        "assets/royal_animations_v258/ashen_hellforge/attack/01.png",
+        "assets/royal_animations_v258/ashen_hellforge/attack/02.png",
+        "assets/royal_animations_v258/ashen_hellforge/attack/03.png",
+        "assets/royal_animations_v258/ashen_hellforge/attack/04.png",
+        "assets/royal_animations_v258/ashen_hellforge/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/ashen_hellforge/hurt/00.png",
+        "assets/royal_animations_v258/ashen_hellforge/hurt/01.png",
+        "assets/royal_animations_v258/ashen_hellforge/hurt/02.png",
+        "assets/royal_animations_v258/ashen_hellforge/hurt/03.png",
+        "assets/royal_animations_v258/ashen_hellforge/hurt/04.png"
+      ]
+    },
+    "blast": {
+      "attack": [
+        "assets/royal_animations_v258/blast/attack/00.png",
+        "assets/royal_animations_v258/blast/attack/01.png",
+        "assets/royal_animations_v258/blast/attack/02.png",
+        "assets/royal_animations_v258/blast/attack/03.png",
+        "assets/royal_animations_v258/blast/attack/04.png",
+        "assets/royal_animations_v258/blast/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/blast/hurt/00.png",
+        "assets/royal_animations_v258/blast/hurt/01.png",
+        "assets/royal_animations_v258/blast/hurt/02.png",
+        "assets/royal_animations_v258/blast/hurt/03.png",
+        "assets/royal_animations_v258/blast/hurt/04.png"
+      ]
+    },
+    "bloom": {
+      "attack": [
+        "assets/royal_animations_v258/bloom/attack/00.png",
+        "assets/royal_animations_v258/bloom/attack/01.png",
+        "assets/royal_animations_v258/bloom/attack/02.png",
+        "assets/royal_animations_v258/bloom/attack/03.png",
+        "assets/royal_animations_v258/bloom/attack/04.png",
+        "assets/royal_animations_v258/bloom/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/bloom/hurt/00.png",
+        "assets/royal_animations_v258/bloom/hurt/01.png",
+        "assets/royal_animations_v258/bloom/hurt/02.png",
+        "assets/royal_animations_v258/bloom/hurt/03.png",
+        "assets/royal_animations_v258/bloom/hurt/04.png"
+      ]
+    },
+    "dune": {
+      "attack": [
+        "assets/royal_animations_v258/dune/attack/00.png",
+        "assets/royal_animations_v258/dune/attack/01.png",
+        "assets/royal_animations_v258/dune/attack/02.png",
+        "assets/royal_animations_v258/dune/attack/03.png",
+        "assets/royal_animations_v258/dune/attack/04.png",
+        "assets/royal_animations_v258/dune/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/dune/hurt/00.png",
+        "assets/royal_animations_v258/dune/hurt/01.png",
+        "assets/royal_animations_v258/dune/hurt/02.png",
+        "assets/royal_animations_v258/dune/hurt/03.png",
+        "assets/royal_animations_v258/dune/hurt/04.png"
+      ]
+    },
+    "echo": {
+      "attack": [
+        "assets/royal_animations_v258/echo/attack/00.png",
+        "assets/royal_animations_v258/echo/attack/01.png",
+        "assets/royal_animations_v258/echo/attack/02.png",
+        "assets/royal_animations_v258/echo/attack/03.png",
+        "assets/royal_animations_v258/echo/attack/04.png",
+        "assets/royal_animations_v258/echo/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/echo/hurt/00.png",
+        "assets/royal_animations_v258/echo/hurt/01.png",
+        "assets/royal_animations_v258/echo/hurt/02.png",
+        "assets/royal_animations_v258/echo/hurt/03.png",
+        "assets/royal_animations_v258/echo/hurt/04.png"
+      ]
+    },
+    "fungal_ossuary": {
+      "attack": [
+        "assets/royal_animations_v258/fungal_ossuary/attack/00.png",
+        "assets/royal_animations_v258/fungal_ossuary/attack/01.png",
+        "assets/royal_animations_v258/fungal_ossuary/attack/02.png",
+        "assets/royal_animations_v258/fungal_ossuary/attack/03.png",
+        "assets/royal_animations_v258/fungal_ossuary/attack/04.png",
+        "assets/royal_animations_v258/fungal_ossuary/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/fungal_ossuary/hurt/00.png",
+        "assets/royal_animations_v258/fungal_ossuary/hurt/01.png",
+        "assets/royal_animations_v258/fungal_ossuary/hurt/02.png",
+        "assets/royal_animations_v258/fungal_ossuary/hurt/03.png",
+        "assets/royal_animations_v258/fungal_ossuary/hurt/04.png"
+      ]
+    },
+    "gehenna": {
+      "attack": [
+        "assets/royal_animations_v258/gehenna/attack/00.png",
+        "assets/royal_animations_v258/gehenna/attack/01.png",
+        "assets/royal_animations_v258/gehenna/attack/02.png",
+        "assets/royal_animations_v258/gehenna/attack/03.png",
+        "assets/royal_animations_v258/gehenna/attack/04.png",
+        "assets/royal_animations_v258/gehenna/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/gehenna/hurt/00.png",
+        "assets/royal_animations_v258/gehenna/hurt/01.png",
+        "assets/royal_animations_v258/gehenna/hurt/02.png",
+        "assets/royal_animations_v258/gehenna/hurt/03.png",
+        "assets/royal_animations_v258/gehenna/hurt/04.png"
+      ]
+    },
+    "geode": {
+      "attack": [
+        "assets/royal_animations_v258/geode/attack/00.png",
+        "assets/royal_animations_v258/geode/attack/01.png",
+        "assets/royal_animations_v258/geode/attack/02.png",
+        "assets/royal_animations_v258/geode/attack/03.png",
+        "assets/royal_animations_v258/geode/attack/04.png",
+        "assets/royal_animations_v258/geode/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/geode/hurt/00.png",
+        "assets/royal_animations_v258/geode/hurt/01.png",
+        "assets/royal_animations_v258/geode/hurt/02.png",
+        "assets/royal_animations_v258/geode/hurt/03.png",
+        "assets/royal_animations_v258/geode/hurt/04.png"
+      ]
+    },
+    "little_fire": {
+      "attack": [
+        "assets/royal_animations_v258/little_fire/attack/00.png",
+        "assets/royal_animations_v258/little_fire/attack/01.png",
+        "assets/royal_animations_v258/little_fire/attack/02.png",
+        "assets/royal_animations_v258/little_fire/attack/03.png",
+        "assets/royal_animations_v258/little_fire/attack/04.png",
+        "assets/royal_animations_v258/little_fire/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/little_fire/hurt/00.png",
+        "assets/royal_animations_v258/little_fire/hurt/01.png",
+        "assets/royal_animations_v258/little_fire/hurt/02.png",
+        "assets/royal_animations_v258/little_fire/hurt/03.png",
+        "assets/royal_animations_v258/little_fire/hurt/04.png"
+      ]
+    },
+    "mana_bloom_canopy": {
+      "attack": [
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/00.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/01.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/02.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/03.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/04.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mana_bloom_canopy/hurt/00.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/hurt/01.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/hurt/02.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/hurt/03.png",
+        "assets/royal_animations_v258/mana_bloom_canopy/hurt/04.png"
+      ]
+    },
+    "mycel": {
+      "attack": [
+        "assets/royal_animations_v258/mycel/attack/00.png",
+        "assets/royal_animations_v258/mycel/attack/01.png",
+        "assets/royal_animations_v258/mycel/attack/02.png",
+        "assets/royal_animations_v258/mycel/attack/03.png",
+        "assets/royal_animations_v258/mycel/attack/04.png",
+        "assets/royal_animations_v258/mycel/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mycel/hurt/00.png",
+        "assets/royal_animations_v258/mycel/hurt/01.png",
+        "assets/royal_animations_v258/mycel/hurt/02.png",
+        "assets/royal_animations_v258/mycel/hurt/03.png",
+        "assets/royal_animations_v258/mycel/hurt/04.png"
+      ]
+    },
+    "raider": {
+      "attack": [
+        "assets/royal_animations_v258/raider/attack/00.png",
+        "assets/royal_animations_v258/raider/attack/01.png",
+        "assets/royal_animations_v258/raider/attack/02.png",
+        "assets/royal_animations_v258/raider/attack/03.png",
+        "assets/royal_animations_v258/raider/attack/04.png",
+        "assets/royal_animations_v258/raider/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/raider/hurt/00.png",
+        "assets/royal_animations_v258/raider/hurt/01.png",
+        "assets/royal_animations_v258/raider/hurt/02.png",
+        "assets/royal_animations_v258/raider/hurt/03.png",
+        "assets/royal_animations_v258/raider/hurt/04.png"
+      ]
+    },
+    "rime": {
+      "attack": [
+        "assets/royal_animations_v258/rime/attack/00.png",
+        "assets/royal_animations_v258/rime/attack/01.png",
+        "assets/royal_animations_v258/rime/attack/02.png",
+        "assets/royal_animations_v258/rime/attack/03.png",
+        "assets/royal_animations_v258/rime/attack/04.png",
+        "assets/royal_animations_v258/rime/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/rime/hurt/00.png",
+        "assets/royal_animations_v258/rime/hurt/01.png",
+        "assets/royal_animations_v258/rime/hurt/02.png",
+        "assets/royal_animations_v258/rime/hurt/03.png",
+        "assets/royal_animations_v258/rime/hurt/04.png"
+      ]
+    },
+    "ruin": {
+      "attack": [
+        "assets/royal_animations_v258/ruin/attack/00.png",
+        "assets/royal_animations_v258/ruin/attack/01.png",
+        "assets/royal_animations_v258/ruin/attack/02.png",
+        "assets/royal_animations_v258/ruin/attack/03.png",
+        "assets/royal_animations_v258/ruin/attack/04.png",
+        "assets/royal_animations_v258/ruin/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/ruin/hurt/00.png",
+        "assets/royal_animations_v258/ruin/hurt/01.png",
+        "assets/royal_animations_v258/ruin/hurt/02.png",
+        "assets/royal_animations_v258/ruin/hurt/03.png",
+        "assets/royal_animations_v258/ruin/hurt/04.png"
+      ]
+    },
+    "rune": {
+      "attack": [
+        "assets/royal_animations_v258/rune/attack/00.png",
+        "assets/royal_animations_v258/rune/attack/01.png",
+        "assets/royal_animations_v258/rune/attack/02.png",
+        "assets/royal_animations_v258/rune/attack/03.png",
+        "assets/royal_animations_v258/rune/attack/04.png",
+        "assets/royal_animations_v258/rune/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/rune/hurt/00.png",
+        "assets/royal_animations_v258/rune/hurt/01.png",
+        "assets/royal_animations_v258/rune/hurt/02.png",
+        "assets/royal_animations_v258/rune/hurt/03.png",
+        "assets/royal_animations_v258/rune/hurt/04.png"
+      ]
+    },
+    "storm": {
+      "attack": [
+        "assets/royal_animations_v258/storm/attack/00.png",
+        "assets/royal_animations_v258/storm/attack/01.png",
+        "assets/royal_animations_v258/storm/attack/02.png",
+        "assets/royal_animations_v258/storm/attack/03.png",
+        "assets/royal_animations_v258/storm/attack/04.png",
+        "assets/royal_animations_v258/storm/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/storm/hurt/00.png",
+        "assets/royal_animations_v258/storm/hurt/01.png",
+        "assets/royal_animations_v258/storm/hurt/02.png",
+        "assets/royal_animations_v258/storm/hurt/03.png",
+        "assets/royal_animations_v258/storm/hurt/04.png"
+      ]
+    },
+    "tar": {
+      "attack": [
+        "assets/royal_animations_v258/tar/attack/00.png",
+        "assets/royal_animations_v258/tar/attack/01.png",
+        "assets/royal_animations_v258/tar/attack/02.png",
+        "assets/royal_animations_v258/tar/attack/03.png",
+        "assets/royal_animations_v258/tar/attack/04.png",
+        "assets/royal_animations_v258/tar/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/tar/hurt/00.png",
+        "assets/royal_animations_v258/tar/hurt/01.png",
+        "assets/royal_animations_v258/tar/hurt/02.png",
+        "assets/royal_animations_v258/tar/hurt/03.png",
+        "assets/royal_animations_v258/tar/hurt/04.png"
+      ]
+    },
+    "thorn_savanna": {
+      "attack": [
+        "assets/royal_animations_v258/thorn_savanna/attack/00.png",
+        "assets/royal_animations_v258/thorn_savanna/attack/01.png",
+        "assets/royal_animations_v258/thorn_savanna/attack/02.png",
+        "assets/royal_animations_v258/thorn_savanna/attack/03.png",
+        "assets/royal_animations_v258/thorn_savanna/attack/04.png",
+        "assets/royal_animations_v258/thorn_savanna/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/thorn_savanna/hurt/00.png",
+        "assets/royal_animations_v258/thorn_savanna/hurt/01.png",
+        "assets/royal_animations_v258/thorn_savanna/hurt/02.png",
+        "assets/royal_animations_v258/thorn_savanna/hurt/03.png",
+        "assets/royal_animations_v258/thorn_savanna/hurt/04.png"
+      ]
+    },
+    "tide": {
+      "attack": [
+        "assets/royal_animations_v258/tide/attack/00.png",
+        "assets/royal_animations_v258/tide/attack/01.png",
+        "assets/royal_animations_v258/tide/attack/02.png",
+        "assets/royal_animations_v258/tide/attack/03.png",
+        "assets/royal_animations_v258/tide/attack/04.png",
+        "assets/royal_animations_v258/tide/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/tide/hurt/00.png",
+        "assets/royal_animations_v258/tide/hurt/01.png",
+        "assets/royal_animations_v258/tide/hurt/02.png",
+        "assets/royal_animations_v258/tide/hurt/03.png",
+        "assets/royal_animations_v258/tide/hurt/04.png"
+      ]
+    },
+    "tideglass_littoral": {
+      "attack": [
+        "assets/royal_animations_v258/tideglass_littoral/attack/00.png",
+        "assets/royal_animations_v258/tideglass_littoral/attack/01.png",
+        "assets/royal_animations_v258/tideglass_littoral/attack/02.png",
+        "assets/royal_animations_v258/tideglass_littoral/attack/03.png",
+        "assets/royal_animations_v258/tideglass_littoral/attack/04.png",
+        "assets/royal_animations_v258/tideglass_littoral/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/tideglass_littoral/hurt/00.png",
+        "assets/royal_animations_v258/tideglass_littoral/hurt/01.png",
+        "assets/royal_animations_v258/tideglass_littoral/hurt/02.png",
+        "assets/royal_animations_v258/tideglass_littoral/hurt/03.png",
+        "assets/royal_animations_v258/tideglass_littoral/hurt/04.png"
+      ]
+    },
+    "venom": {
+      "attack": [
+        "assets/royal_animations_v258/venom/attack/00.png",
+        "assets/royal_animations_v258/venom/attack/01.png",
+        "assets/royal_animations_v258/venom/attack/02.png",
+        "assets/royal_animations_v258/venom/attack/03.png",
+        "assets/royal_animations_v258/venom/attack/04.png",
+        "assets/royal_animations_v258/venom/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/venom/hurt/00.png",
+        "assets/royal_animations_v258/venom/hurt/01.png",
+        "assets/royal_animations_v258/venom/hurt/02.png",
+        "assets/royal_animations_v258/venom/hurt/03.png",
+        "assets/royal_animations_v258/venom/hurt/04.png"
+      ]
+    },
+    "mid_army_princess": {
+      "attack": [
+        "assets/royal_animations_v258/mid_army_princess/attack/00.png",
+        "assets/royal_animations_v258/mid_army_princess/attack/01.png",
+        "assets/royal_animations_v258/mid_army_princess/attack/02.png",
+        "assets/royal_animations_v258/mid_army_princess/attack/03.png",
+        "assets/royal_animations_v258/mid_army_princess/attack/04.png",
+        "assets/royal_animations_v258/mid_army_princess/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_army_princess/hurt/00.png",
+        "assets/royal_animations_v258/mid_army_princess/hurt/01.png",
+        "assets/royal_animations_v258/mid_army_princess/hurt/02.png",
+        "assets/royal_animations_v258/mid_army_princess/hurt/03.png",
+        "assets/royal_animations_v258/mid_army_princess/hurt/04.png"
+      ]
+    },
+    "mid_army_war_captain": {
+      "attack": [
+        "assets/royal_animations_v258/mid_army_war_captain/attack/00.png",
+        "assets/royal_animations_v258/mid_army_war_captain/attack/01.png",
+        "assets/royal_animations_v258/mid_army_war_captain/attack/02.png",
+        "assets/royal_animations_v258/mid_army_war_captain/attack/03.png",
+        "assets/royal_animations_v258/mid_army_war_captain/attack/04.png",
+        "assets/royal_animations_v258/mid_army_war_captain/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_army_war_captain/hurt/00.png",
+        "assets/royal_animations_v258/mid_army_war_captain/hurt/01.png",
+        "assets/royal_animations_v258/mid_army_war_captain/hurt/02.png",
+        "assets/royal_animations_v258/mid_army_war_captain/hurt/03.png",
+        "assets/royal_animations_v258/mid_army_war_captain/hurt/04.png"
+      ]
+    },
+    "mid_army_winged_royal": {
+      "attack": [
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/00.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/01.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/02.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/03.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/04.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_army_winged_royal/hurt/00.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/hurt/01.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/hurt/02.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/hurt/03.png",
+        "assets/royal_animations_v258/mid_army_winged_royal/hurt/04.png"
+      ]
+    },
+    "mid_fire_princess": {
+      "attack": [
+        "assets/royal_animations_v258/mid_fire_princess/attack/00.png",
+        "assets/royal_animations_v258/mid_fire_princess/attack/01.png",
+        "assets/royal_animations_v258/mid_fire_princess/attack/02.png",
+        "assets/royal_animations_v258/mid_fire_princess/attack/03.png",
+        "assets/royal_animations_v258/mid_fire_princess/attack/04.png",
+        "assets/royal_animations_v258/mid_fire_princess/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_fire_princess/hurt/00.png",
+        "assets/royal_animations_v258/mid_fire_princess/hurt/01.png",
+        "assets/royal_animations_v258/mid_fire_princess/hurt/02.png",
+        "assets/royal_animations_v258/mid_fire_princess/hurt/03.png",
+        "assets/royal_animations_v258/mid_fire_princess/hurt/04.png"
+      ]
+    },
+    "mid_fire_war_captain": {
+      "attack": [
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/00.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/01.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/02.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/03.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/04.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_fire_war_captain/hurt/00.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/hurt/01.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/hurt/02.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/hurt/03.png",
+        "assets/royal_animations_v258/mid_fire_war_captain/hurt/04.png"
+      ]
+    },
+    "mid_fire_winged_royal": {
+      "attack": [
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/00.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/01.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/02.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/03.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/04.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_fire_winged_royal/hurt/00.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/hurt/01.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/hurt/02.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/hurt/03.png",
+        "assets/royal_animations_v258/mid_fire_winged_royal/hurt/04.png"
+      ]
+    },
+    "mid_jaw_princess": {
+      "attack": [
+        "assets/royal_animations_v258/mid_jaw_princess/attack/00.png",
+        "assets/royal_animations_v258/mid_jaw_princess/attack/01.png",
+        "assets/royal_animations_v258/mid_jaw_princess/attack/02.png",
+        "assets/royal_animations_v258/mid_jaw_princess/attack/03.png",
+        "assets/royal_animations_v258/mid_jaw_princess/attack/04.png",
+        "assets/royal_animations_v258/mid_jaw_princess/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_jaw_princess/hurt/00.png",
+        "assets/royal_animations_v258/mid_jaw_princess/hurt/01.png",
+        "assets/royal_animations_v258/mid_jaw_princess/hurt/02.png",
+        "assets/royal_animations_v258/mid_jaw_princess/hurt/03.png",
+        "assets/royal_animations_v258/mid_jaw_princess/hurt/04.png"
+      ]
+    },
+    "mid_jaw_war_captain": {
+      "attack": [
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/00.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/01.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/02.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/03.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/04.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_jaw_war_captain/hurt/00.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/hurt/01.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/hurt/02.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/hurt/03.png",
+        "assets/royal_animations_v258/mid_jaw_war_captain/hurt/04.png"
+      ]
+    },
+    "mid_jaw_winged_royal": {
+      "attack": [
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/00.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/01.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/02.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/03.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/04.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/00.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/01.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/02.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/03.png",
+        "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/04.png"
+      ]
+    },
+    "mid_leaf_princess": {
+      "attack": [
+        "assets/royal_animations_v258/mid_leaf_princess/attack/00.png",
+        "assets/royal_animations_v258/mid_leaf_princess/attack/01.png",
+        "assets/royal_animations_v258/mid_leaf_princess/attack/02.png",
+        "assets/royal_animations_v258/mid_leaf_princess/attack/03.png",
+        "assets/royal_animations_v258/mid_leaf_princess/attack/04.png",
+        "assets/royal_animations_v258/mid_leaf_princess/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_leaf_princess/hurt/00.png",
+        "assets/royal_animations_v258/mid_leaf_princess/hurt/01.png",
+        "assets/royal_animations_v258/mid_leaf_princess/hurt/02.png",
+        "assets/royal_animations_v258/mid_leaf_princess/hurt/03.png",
+        "assets/royal_animations_v258/mid_leaf_princess/hurt/04.png"
+      ]
+    },
+    "mid_leaf_war_captain": {
+      "attack": [
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/00.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/01.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/02.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/03.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/04.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_leaf_war_captain/hurt/00.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/hurt/01.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/hurt/02.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/hurt/03.png",
+        "assets/royal_animations_v258/mid_leaf_war_captain/hurt/04.png"
+      ]
+    },
+    "mid_leaf_winged_royal": {
+      "attack": [
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/00.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/01.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/02.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/03.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/04.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/00.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/01.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/02.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/03.png",
+        "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/04.png"
+      ]
+    },
+    "mid_weave_princess": {
+      "attack": [
+        "assets/royal_animations_v258/mid_weave_princess/attack/00.png",
+        "assets/royal_animations_v258/mid_weave_princess/attack/01.png",
+        "assets/royal_animations_v258/mid_weave_princess/attack/02.png",
+        "assets/royal_animations_v258/mid_weave_princess/attack/03.png",
+        "assets/royal_animations_v258/mid_weave_princess/attack/04.png",
+        "assets/royal_animations_v258/mid_weave_princess/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_weave_princess/hurt/00.png",
+        "assets/royal_animations_v258/mid_weave_princess/hurt/01.png",
+        "assets/royal_animations_v258/mid_weave_princess/hurt/02.png",
+        "assets/royal_animations_v258/mid_weave_princess/hurt/03.png",
+        "assets/royal_animations_v258/mid_weave_princess/hurt/04.png"
+      ]
+    },
+    "mid_weave_war_captain": {
+      "attack": [
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/00.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/01.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/02.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/03.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/04.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_weave_war_captain/hurt/00.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/hurt/01.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/hurt/02.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/hurt/03.png",
+        "assets/royal_animations_v258/mid_weave_war_captain/hurt/04.png"
+      ]
+    },
+    "mid_weave_winged_royal": {
+      "attack": [
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/00.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/01.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/02.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/03.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/04.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/attack/05.png"
+      ],
+      "hurt": [
+        "assets/royal_animations_v258/mid_weave_winged_royal/hurt/00.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/hurt/01.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/hurt/02.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/hurt/03.png",
+        "assets/royal_animations_v258/mid_weave_winged_royal/hurt/04.png"
+      ]
+    }
+  },
+  "phase_sequences": {
+    "abyss": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/abyss/phase2/attack/00.png",
+          "assets/royal_animations_v258/abyss/phase2/attack/01.png",
+          "assets/royal_animations_v258/abyss/phase2/attack/02.png",
+          "assets/royal_animations_v258/abyss/phase2/attack/03.png",
+          "assets/royal_animations_v258/abyss/phase2/attack/04.png",
+          "assets/royal_animations_v258/abyss/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/abyss/phase2/hurt/00.png",
+          "assets/royal_animations_v258/abyss/phase2/hurt/01.png",
+          "assets/royal_animations_v258/abyss/phase2/hurt/02.png",
+          "assets/royal_animations_v258/abyss/phase2/hurt/03.png",
+          "assets/royal_animations_v258/abyss/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/abyss/phase3/attack/00.png",
+          "assets/royal_animations_v258/abyss/phase3/attack/01.png",
+          "assets/royal_animations_v258/abyss/phase3/attack/02.png",
+          "assets/royal_animations_v258/abyss/phase3/attack/03.png",
+          "assets/royal_animations_v258/abyss/phase3/attack/04.png",
+          "assets/royal_animations_v258/abyss/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/abyss/phase3/hurt/00.png",
+          "assets/royal_animations_v258/abyss/phase3/hurt/01.png",
+          "assets/royal_animations_v258/abyss/phase3/hurt/02.png",
+          "assets/royal_animations_v258/abyss/phase3/hurt/03.png",
+          "assets/royal_animations_v258/abyss/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "abyssal_gravecurrent": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/00.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/01.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/02.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/03.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/04.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/00.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/01.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/02.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/03.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/00.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/01.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/02.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/03.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/04.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/00.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/01.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/02.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/03.png",
+          "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "ashen_hellforge": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/00.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/01.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/02.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/03.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/04.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/00.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/01.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/02.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/03.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/00.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/01.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/02.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/03.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/04.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/00.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/01.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/02.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/03.png",
+          "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "blast": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/blast/phase2/attack/00.png",
+          "assets/royal_animations_v258/blast/phase2/attack/01.png",
+          "assets/royal_animations_v258/blast/phase2/attack/02.png",
+          "assets/royal_animations_v258/blast/phase2/attack/03.png",
+          "assets/royal_animations_v258/blast/phase2/attack/04.png",
+          "assets/royal_animations_v258/blast/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/blast/phase2/hurt/00.png",
+          "assets/royal_animations_v258/blast/phase2/hurt/01.png",
+          "assets/royal_animations_v258/blast/phase2/hurt/02.png",
+          "assets/royal_animations_v258/blast/phase2/hurt/03.png",
+          "assets/royal_animations_v258/blast/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/blast/phase3/attack/00.png",
+          "assets/royal_animations_v258/blast/phase3/attack/01.png",
+          "assets/royal_animations_v258/blast/phase3/attack/02.png",
+          "assets/royal_animations_v258/blast/phase3/attack/03.png",
+          "assets/royal_animations_v258/blast/phase3/attack/04.png",
+          "assets/royal_animations_v258/blast/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/blast/phase3/hurt/00.png",
+          "assets/royal_animations_v258/blast/phase3/hurt/01.png",
+          "assets/royal_animations_v258/blast/phase3/hurt/02.png",
+          "assets/royal_animations_v258/blast/phase3/hurt/03.png",
+          "assets/royal_animations_v258/blast/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "bloom": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/bloom/phase2/attack/00.png",
+          "assets/royal_animations_v258/bloom/phase2/attack/01.png",
+          "assets/royal_animations_v258/bloom/phase2/attack/02.png",
+          "assets/royal_animations_v258/bloom/phase2/attack/03.png",
+          "assets/royal_animations_v258/bloom/phase2/attack/04.png",
+          "assets/royal_animations_v258/bloom/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/bloom/phase2/hurt/00.png",
+          "assets/royal_animations_v258/bloom/phase2/hurt/01.png",
+          "assets/royal_animations_v258/bloom/phase2/hurt/02.png",
+          "assets/royal_animations_v258/bloom/phase2/hurt/03.png",
+          "assets/royal_animations_v258/bloom/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/bloom/phase3/attack/00.png",
+          "assets/royal_animations_v258/bloom/phase3/attack/01.png",
+          "assets/royal_animations_v258/bloom/phase3/attack/02.png",
+          "assets/royal_animations_v258/bloom/phase3/attack/03.png",
+          "assets/royal_animations_v258/bloom/phase3/attack/04.png",
+          "assets/royal_animations_v258/bloom/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/bloom/phase3/hurt/00.png",
+          "assets/royal_animations_v258/bloom/phase3/hurt/01.png",
+          "assets/royal_animations_v258/bloom/phase3/hurt/02.png",
+          "assets/royal_animations_v258/bloom/phase3/hurt/03.png",
+          "assets/royal_animations_v258/bloom/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "dune": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/dune/phase2/attack/00.png",
+          "assets/royal_animations_v258/dune/phase2/attack/01.png",
+          "assets/royal_animations_v258/dune/phase2/attack/02.png",
+          "assets/royal_animations_v258/dune/phase2/attack/03.png",
+          "assets/royal_animations_v258/dune/phase2/attack/04.png",
+          "assets/royal_animations_v258/dune/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/dune/phase2/hurt/00.png",
+          "assets/royal_animations_v258/dune/phase2/hurt/01.png",
+          "assets/royal_animations_v258/dune/phase2/hurt/02.png",
+          "assets/royal_animations_v258/dune/phase2/hurt/03.png",
+          "assets/royal_animations_v258/dune/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/dune/phase3/attack/00.png",
+          "assets/royal_animations_v258/dune/phase3/attack/01.png",
+          "assets/royal_animations_v258/dune/phase3/attack/02.png",
+          "assets/royal_animations_v258/dune/phase3/attack/03.png",
+          "assets/royal_animations_v258/dune/phase3/attack/04.png",
+          "assets/royal_animations_v258/dune/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/dune/phase3/hurt/00.png",
+          "assets/royal_animations_v258/dune/phase3/hurt/01.png",
+          "assets/royal_animations_v258/dune/phase3/hurt/02.png",
+          "assets/royal_animations_v258/dune/phase3/hurt/03.png",
+          "assets/royal_animations_v258/dune/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "echo": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/echo/phase2/attack/00.png",
+          "assets/royal_animations_v258/echo/phase2/attack/01.png",
+          "assets/royal_animations_v258/echo/phase2/attack/02.png",
+          "assets/royal_animations_v258/echo/phase2/attack/03.png",
+          "assets/royal_animations_v258/echo/phase2/attack/04.png",
+          "assets/royal_animations_v258/echo/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/echo/phase2/hurt/00.png",
+          "assets/royal_animations_v258/echo/phase2/hurt/01.png",
+          "assets/royal_animations_v258/echo/phase2/hurt/02.png",
+          "assets/royal_animations_v258/echo/phase2/hurt/03.png",
+          "assets/royal_animations_v258/echo/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/echo/phase3/attack/00.png",
+          "assets/royal_animations_v258/echo/phase3/attack/01.png",
+          "assets/royal_animations_v258/echo/phase3/attack/02.png",
+          "assets/royal_animations_v258/echo/phase3/attack/03.png",
+          "assets/royal_animations_v258/echo/phase3/attack/04.png",
+          "assets/royal_animations_v258/echo/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/echo/phase3/hurt/00.png",
+          "assets/royal_animations_v258/echo/phase3/hurt/01.png",
+          "assets/royal_animations_v258/echo/phase3/hurt/02.png",
+          "assets/royal_animations_v258/echo/phase3/hurt/03.png",
+          "assets/royal_animations_v258/echo/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "fungal_ossuary": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/00.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/01.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/02.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/03.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/04.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/00.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/01.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/02.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/03.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/00.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/01.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/02.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/03.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/04.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/00.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/01.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/02.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/03.png",
+          "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "gehenna": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/gehenna/phase2/attack/00.png",
+          "assets/royal_animations_v258/gehenna/phase2/attack/01.png",
+          "assets/royal_animations_v258/gehenna/phase2/attack/02.png",
+          "assets/royal_animations_v258/gehenna/phase2/attack/03.png",
+          "assets/royal_animations_v258/gehenna/phase2/attack/04.png",
+          "assets/royal_animations_v258/gehenna/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/gehenna/phase2/hurt/00.png",
+          "assets/royal_animations_v258/gehenna/phase2/hurt/01.png",
+          "assets/royal_animations_v258/gehenna/phase2/hurt/02.png",
+          "assets/royal_animations_v258/gehenna/phase2/hurt/03.png",
+          "assets/royal_animations_v258/gehenna/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/gehenna/phase3/attack/00.png",
+          "assets/royal_animations_v258/gehenna/phase3/attack/01.png",
+          "assets/royal_animations_v258/gehenna/phase3/attack/02.png",
+          "assets/royal_animations_v258/gehenna/phase3/attack/03.png",
+          "assets/royal_animations_v258/gehenna/phase3/attack/04.png",
+          "assets/royal_animations_v258/gehenna/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/gehenna/phase3/hurt/00.png",
+          "assets/royal_animations_v258/gehenna/phase3/hurt/01.png",
+          "assets/royal_animations_v258/gehenna/phase3/hurt/02.png",
+          "assets/royal_animations_v258/gehenna/phase3/hurt/03.png",
+          "assets/royal_animations_v258/gehenna/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "geode": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/geode/phase2/attack/00.png",
+          "assets/royal_animations_v258/geode/phase2/attack/01.png",
+          "assets/royal_animations_v258/geode/phase2/attack/02.png",
+          "assets/royal_animations_v258/geode/phase2/attack/03.png",
+          "assets/royal_animations_v258/geode/phase2/attack/04.png",
+          "assets/royal_animations_v258/geode/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/geode/phase2/hurt/00.png",
+          "assets/royal_animations_v258/geode/phase2/hurt/01.png",
+          "assets/royal_animations_v258/geode/phase2/hurt/02.png",
+          "assets/royal_animations_v258/geode/phase2/hurt/03.png",
+          "assets/royal_animations_v258/geode/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/geode/phase3/attack/00.png",
+          "assets/royal_animations_v258/geode/phase3/attack/01.png",
+          "assets/royal_animations_v258/geode/phase3/attack/02.png",
+          "assets/royal_animations_v258/geode/phase3/attack/03.png",
+          "assets/royal_animations_v258/geode/phase3/attack/04.png",
+          "assets/royal_animations_v258/geode/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/geode/phase3/hurt/00.png",
+          "assets/royal_animations_v258/geode/phase3/hurt/01.png",
+          "assets/royal_animations_v258/geode/phase3/hurt/02.png",
+          "assets/royal_animations_v258/geode/phase3/hurt/03.png",
+          "assets/royal_animations_v258/geode/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "mana_bloom_canopy": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/00.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/01.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/02.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/03.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/04.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/00.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/01.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/02.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/03.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/00.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/01.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/02.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/03.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/04.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/00.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/01.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/02.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/03.png",
+          "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "mycel": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/mycel/phase2/attack/00.png",
+          "assets/royal_animations_v258/mycel/phase2/attack/01.png",
+          "assets/royal_animations_v258/mycel/phase2/attack/02.png",
+          "assets/royal_animations_v258/mycel/phase2/attack/03.png",
+          "assets/royal_animations_v258/mycel/phase2/attack/04.png",
+          "assets/royal_animations_v258/mycel/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/mycel/phase2/hurt/00.png",
+          "assets/royal_animations_v258/mycel/phase2/hurt/01.png",
+          "assets/royal_animations_v258/mycel/phase2/hurt/02.png",
+          "assets/royal_animations_v258/mycel/phase2/hurt/03.png",
+          "assets/royal_animations_v258/mycel/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/mycel/phase3/attack/00.png",
+          "assets/royal_animations_v258/mycel/phase3/attack/01.png",
+          "assets/royal_animations_v258/mycel/phase3/attack/02.png",
+          "assets/royal_animations_v258/mycel/phase3/attack/03.png",
+          "assets/royal_animations_v258/mycel/phase3/attack/04.png",
+          "assets/royal_animations_v258/mycel/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/mycel/phase3/hurt/00.png",
+          "assets/royal_animations_v258/mycel/phase3/hurt/01.png",
+          "assets/royal_animations_v258/mycel/phase3/hurt/02.png",
+          "assets/royal_animations_v258/mycel/phase3/hurt/03.png",
+          "assets/royal_animations_v258/mycel/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "raider": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/raider/phase2/attack/00.png",
+          "assets/royal_animations_v258/raider/phase2/attack/01.png",
+          "assets/royal_animations_v258/raider/phase2/attack/02.png",
+          "assets/royal_animations_v258/raider/phase2/attack/03.png",
+          "assets/royal_animations_v258/raider/phase2/attack/04.png",
+          "assets/royal_animations_v258/raider/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/raider/phase2/hurt/00.png",
+          "assets/royal_animations_v258/raider/phase2/hurt/01.png",
+          "assets/royal_animations_v258/raider/phase2/hurt/02.png",
+          "assets/royal_animations_v258/raider/phase2/hurt/03.png",
+          "assets/royal_animations_v258/raider/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/raider/phase3/attack/00.png",
+          "assets/royal_animations_v258/raider/phase3/attack/01.png",
+          "assets/royal_animations_v258/raider/phase3/attack/02.png",
+          "assets/royal_animations_v258/raider/phase3/attack/03.png",
+          "assets/royal_animations_v258/raider/phase3/attack/04.png",
+          "assets/royal_animations_v258/raider/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/raider/phase3/hurt/00.png",
+          "assets/royal_animations_v258/raider/phase3/hurt/01.png",
+          "assets/royal_animations_v258/raider/phase3/hurt/02.png",
+          "assets/royal_animations_v258/raider/phase3/hurt/03.png",
+          "assets/royal_animations_v258/raider/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "rime": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/rime/phase2/attack/00.png",
+          "assets/royal_animations_v258/rime/phase2/attack/01.png",
+          "assets/royal_animations_v258/rime/phase2/attack/02.png",
+          "assets/royal_animations_v258/rime/phase2/attack/03.png",
+          "assets/royal_animations_v258/rime/phase2/attack/04.png",
+          "assets/royal_animations_v258/rime/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/rime/phase2/hurt/00.png",
+          "assets/royal_animations_v258/rime/phase2/hurt/01.png",
+          "assets/royal_animations_v258/rime/phase2/hurt/02.png",
+          "assets/royal_animations_v258/rime/phase2/hurt/03.png",
+          "assets/royal_animations_v258/rime/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/rime/phase3/attack/00.png",
+          "assets/royal_animations_v258/rime/phase3/attack/01.png",
+          "assets/royal_animations_v258/rime/phase3/attack/02.png",
+          "assets/royal_animations_v258/rime/phase3/attack/03.png",
+          "assets/royal_animations_v258/rime/phase3/attack/04.png",
+          "assets/royal_animations_v258/rime/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/rime/phase3/hurt/00.png",
+          "assets/royal_animations_v258/rime/phase3/hurt/01.png",
+          "assets/royal_animations_v258/rime/phase3/hurt/02.png",
+          "assets/royal_animations_v258/rime/phase3/hurt/03.png",
+          "assets/royal_animations_v258/rime/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "ruin": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/ruin/phase2/attack/00.png",
+          "assets/royal_animations_v258/ruin/phase2/attack/01.png",
+          "assets/royal_animations_v258/ruin/phase2/attack/02.png",
+          "assets/royal_animations_v258/ruin/phase2/attack/03.png",
+          "assets/royal_animations_v258/ruin/phase2/attack/04.png",
+          "assets/royal_animations_v258/ruin/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/ruin/phase2/hurt/00.png",
+          "assets/royal_animations_v258/ruin/phase2/hurt/01.png",
+          "assets/royal_animations_v258/ruin/phase2/hurt/02.png",
+          "assets/royal_animations_v258/ruin/phase2/hurt/03.png",
+          "assets/royal_animations_v258/ruin/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/ruin/phase3/attack/00.png",
+          "assets/royal_animations_v258/ruin/phase3/attack/01.png",
+          "assets/royal_animations_v258/ruin/phase3/attack/02.png",
+          "assets/royal_animations_v258/ruin/phase3/attack/03.png",
+          "assets/royal_animations_v258/ruin/phase3/attack/04.png",
+          "assets/royal_animations_v258/ruin/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/ruin/phase3/hurt/00.png",
+          "assets/royal_animations_v258/ruin/phase3/hurt/01.png",
+          "assets/royal_animations_v258/ruin/phase3/hurt/02.png",
+          "assets/royal_animations_v258/ruin/phase3/hurt/03.png",
+          "assets/royal_animations_v258/ruin/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "rune": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/rune/phase2/attack/00.png",
+          "assets/royal_animations_v258/rune/phase2/attack/01.png",
+          "assets/royal_animations_v258/rune/phase2/attack/02.png",
+          "assets/royal_animations_v258/rune/phase2/attack/03.png",
+          "assets/royal_animations_v258/rune/phase2/attack/04.png",
+          "assets/royal_animations_v258/rune/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/rune/phase2/hurt/00.png",
+          "assets/royal_animations_v258/rune/phase2/hurt/01.png",
+          "assets/royal_animations_v258/rune/phase2/hurt/02.png",
+          "assets/royal_animations_v258/rune/phase2/hurt/03.png",
+          "assets/royal_animations_v258/rune/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/rune/phase3/attack/00.png",
+          "assets/royal_animations_v258/rune/phase3/attack/01.png",
+          "assets/royal_animations_v258/rune/phase3/attack/02.png",
+          "assets/royal_animations_v258/rune/phase3/attack/03.png",
+          "assets/royal_animations_v258/rune/phase3/attack/04.png",
+          "assets/royal_animations_v258/rune/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/rune/phase3/hurt/00.png",
+          "assets/royal_animations_v258/rune/phase3/hurt/01.png",
+          "assets/royal_animations_v258/rune/phase3/hurt/02.png",
+          "assets/royal_animations_v258/rune/phase3/hurt/03.png",
+          "assets/royal_animations_v258/rune/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "storm": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/storm/phase2/attack/00.png",
+          "assets/royal_animations_v258/storm/phase2/attack/01.png",
+          "assets/royal_animations_v258/storm/phase2/attack/02.png",
+          "assets/royal_animations_v258/storm/phase2/attack/03.png",
+          "assets/royal_animations_v258/storm/phase2/attack/04.png",
+          "assets/royal_animations_v258/storm/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/storm/phase2/hurt/00.png",
+          "assets/royal_animations_v258/storm/phase2/hurt/01.png",
+          "assets/royal_animations_v258/storm/phase2/hurt/02.png",
+          "assets/royal_animations_v258/storm/phase2/hurt/03.png",
+          "assets/royal_animations_v258/storm/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/storm/phase3/attack/00.png",
+          "assets/royal_animations_v258/storm/phase3/attack/01.png",
+          "assets/royal_animations_v258/storm/phase3/attack/02.png",
+          "assets/royal_animations_v258/storm/phase3/attack/03.png",
+          "assets/royal_animations_v258/storm/phase3/attack/04.png",
+          "assets/royal_animations_v258/storm/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/storm/phase3/hurt/00.png",
+          "assets/royal_animations_v258/storm/phase3/hurt/01.png",
+          "assets/royal_animations_v258/storm/phase3/hurt/02.png",
+          "assets/royal_animations_v258/storm/phase3/hurt/03.png",
+          "assets/royal_animations_v258/storm/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "tar": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/tar/phase2/attack/00.png",
+          "assets/royal_animations_v258/tar/phase2/attack/01.png",
+          "assets/royal_animations_v258/tar/phase2/attack/02.png",
+          "assets/royal_animations_v258/tar/phase2/attack/03.png",
+          "assets/royal_animations_v258/tar/phase2/attack/04.png",
+          "assets/royal_animations_v258/tar/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tar/phase2/hurt/00.png",
+          "assets/royal_animations_v258/tar/phase2/hurt/01.png",
+          "assets/royal_animations_v258/tar/phase2/hurt/02.png",
+          "assets/royal_animations_v258/tar/phase2/hurt/03.png",
+          "assets/royal_animations_v258/tar/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/tar/phase3/attack/00.png",
+          "assets/royal_animations_v258/tar/phase3/attack/01.png",
+          "assets/royal_animations_v258/tar/phase3/attack/02.png",
+          "assets/royal_animations_v258/tar/phase3/attack/03.png",
+          "assets/royal_animations_v258/tar/phase3/attack/04.png",
+          "assets/royal_animations_v258/tar/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tar/phase3/hurt/00.png",
+          "assets/royal_animations_v258/tar/phase3/hurt/01.png",
+          "assets/royal_animations_v258/tar/phase3/hurt/02.png",
+          "assets/royal_animations_v258/tar/phase3/hurt/03.png",
+          "assets/royal_animations_v258/tar/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "thorn_savanna": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/00.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/01.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/02.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/03.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/04.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/thorn_savanna/phase2/hurt/00.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/hurt/01.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/hurt/02.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/hurt/03.png",
+          "assets/royal_animations_v258/thorn_savanna/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/00.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/01.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/02.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/03.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/04.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/thorn_savanna/phase3/hurt/00.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/hurt/01.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/hurt/02.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/hurt/03.png",
+          "assets/royal_animations_v258/thorn_savanna/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "tide": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/tide/phase2/attack/00.png",
+          "assets/royal_animations_v258/tide/phase2/attack/01.png",
+          "assets/royal_animations_v258/tide/phase2/attack/02.png",
+          "assets/royal_animations_v258/tide/phase2/attack/03.png",
+          "assets/royal_animations_v258/tide/phase2/attack/04.png",
+          "assets/royal_animations_v258/tide/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tide/phase2/hurt/00.png",
+          "assets/royal_animations_v258/tide/phase2/hurt/01.png",
+          "assets/royal_animations_v258/tide/phase2/hurt/02.png",
+          "assets/royal_animations_v258/tide/phase2/hurt/03.png",
+          "assets/royal_animations_v258/tide/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/tide/phase3/attack/00.png",
+          "assets/royal_animations_v258/tide/phase3/attack/01.png",
+          "assets/royal_animations_v258/tide/phase3/attack/02.png",
+          "assets/royal_animations_v258/tide/phase3/attack/03.png",
+          "assets/royal_animations_v258/tide/phase3/attack/04.png",
+          "assets/royal_animations_v258/tide/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tide/phase3/hurt/00.png",
+          "assets/royal_animations_v258/tide/phase3/hurt/01.png",
+          "assets/royal_animations_v258/tide/phase3/hurt/02.png",
+          "assets/royal_animations_v258/tide/phase3/hurt/03.png",
+          "assets/royal_animations_v258/tide/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "tideglass_littoral": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/00.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/01.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/02.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/03.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/04.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/00.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/01.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/02.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/03.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/00.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/01.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/02.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/03.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/04.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/00.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/01.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/02.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/03.png",
+          "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/04.png"
+        ]
+      }
+    },
+    "venom": {
+      "2": {
+        "attack": [
+          "assets/royal_animations_v258/venom/phase2/attack/00.png",
+          "assets/royal_animations_v258/venom/phase2/attack/01.png",
+          "assets/royal_animations_v258/venom/phase2/attack/02.png",
+          "assets/royal_animations_v258/venom/phase2/attack/03.png",
+          "assets/royal_animations_v258/venom/phase2/attack/04.png",
+          "assets/royal_animations_v258/venom/phase2/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/venom/phase2/hurt/00.png",
+          "assets/royal_animations_v258/venom/phase2/hurt/01.png",
+          "assets/royal_animations_v258/venom/phase2/hurt/02.png",
+          "assets/royal_animations_v258/venom/phase2/hurt/03.png",
+          "assets/royal_animations_v258/venom/phase2/hurt/04.png"
+        ]
+      },
+      "3": {
+        "attack": [
+          "assets/royal_animations_v258/venom/phase3/attack/00.png",
+          "assets/royal_animations_v258/venom/phase3/attack/01.png",
+          "assets/royal_animations_v258/venom/phase3/attack/02.png",
+          "assets/royal_animations_v258/venom/phase3/attack/03.png",
+          "assets/royal_animations_v258/venom/phase3/attack/04.png",
+          "assets/royal_animations_v258/venom/phase3/attack/05.png"
+        ],
+        "hurt": [
+          "assets/royal_animations_v258/venom/phase3/hurt/00.png",
+          "assets/royal_animations_v258/venom/phase3/hurt/01.png",
+          "assets/royal_animations_v258/venom/phase3/hurt/02.png",
+          "assets/royal_animations_v258/venom/phase3/hurt/03.png",
+          "assets/royal_animations_v258/venom/phase3/hurt/04.png"
+        ]
+      }
+    }
+  },
+  "hashes": {
+    "assets/royal_animations_v258/abyss/attack/00.png": "7e20a4adfbfcf3b2808f469304a4c5ef3adfb27fd594eaac677c31728d1cd73a",
+    "assets/royal_animations_v258/abyss/phase2/attack/00.png": "16fdba45fd2c28238c55e8bd0033a33e70119fb424085708195b85ea7d9150a1",
+    "assets/royal_animations_v258/abyss/phase3/attack/00.png": "6c79fda4fdb582cd5d8bd2d3208e00d1ecedb1a8de7aafbf4efd208a61004af1",
+    "assets/royal_animations_v258/abyss/attack/01.png": "5c3cd82aecad77452ca52e5e9c84e2d4efe9b64520d91a3a22d5879a41c9fefc",
+    "assets/royal_animations_v258/abyss/phase2/attack/01.png": "1a76d58a9ca5f7875bbb12b19e1ff0668e585a268a19aea3cb54b6d2b223b81a",
+    "assets/royal_animations_v258/abyss/phase3/attack/01.png": "0530c8df0019ed7838ca02f9e260f680c78a7ead17f38f01bb5a0fa17c506122",
+    "assets/royal_animations_v258/abyss/attack/02.png": "116d979101dd16b7752e818750dc3b9d68facc2b2539338b19cc834a18e64bc5",
+    "assets/royal_animations_v258/abyss/phase2/attack/02.png": "7b6d8b4f73b493342655b947411ef233eb1af83b06625995dd59deec09b9c754",
+    "assets/royal_animations_v258/abyss/phase3/attack/02.png": "d461ec91d827bf148ffa0ff7bc8576a7f05f5276290012723f0eddef7067d46b",
+    "assets/royal_animations_v258/abyss/attack/03.png": "1269aac5046da3bbebfa9c1b62042acafc94611bf1ab9058792a356ba30be97b",
+    "assets/royal_animations_v258/abyss/phase2/attack/03.png": "9cb6000eb5724b40455b3f5be50ff249e0c6b67e2c17843d8a380b966ce7b136",
+    "assets/royal_animations_v258/abyss/phase3/attack/03.png": "6cb20ead3960d7a1607e26a78906a3e6d6d9f8c9566099e02f859b8044123de6",
+    "assets/royal_animations_v258/abyss/attack/04.png": "1300d5f7385157ed9bc5f90382d995096af85a044e64eb267a1bda139571eeec",
+    "assets/royal_animations_v258/abyss/phase2/attack/04.png": "bcce324147f07927126f8eda16a2a36d88f0eaf73e664508c63a70867c01fea7",
+    "assets/royal_animations_v258/abyss/phase3/attack/04.png": "7b992837132cd1bde76827ef579b42303d0d1590536adca391cb99ef523a297c",
+    "assets/royal_animations_v258/abyss/attack/05.png": "b3618436dbccd95015534c603200c4bd335dfa1f6991e1fecc391cb59185ac91",
+    "assets/royal_animations_v258/abyss/phase2/attack/05.png": "8a0c6cb50c053d651eae1d3f285768c3563dbd442dca56bf565efafb310ca309",
+    "assets/royal_animations_v258/abyss/phase3/attack/05.png": "d2c410e084598dfa2fafb2e991a67478b14806bc1200d5c64220de5c61f943e8",
+    "assets/royal_animations_v258/abyss/hurt/00.png": "82fb779571d37f7e5efc49dbfd77780884277d366f12146b013117f1c1da16db",
+    "assets/royal_animations_v258/abyss/phase2/hurt/00.png": "ea514d38b75e01244d58c5fb3cfc3b9428077f1f3a41c3fff7da6382825bbf9e",
+    "assets/royal_animations_v258/abyss/phase3/hurt/00.png": "fee9f64653eb336eabb017b059b1f070c2aaa81bdd493ae8c8d6d18670be6b35",
+    "assets/royal_animations_v258/abyss/hurt/01.png": "dfa40e63440f2860436c37a6b1d21d3a1729c21a655261f664bfb482a927b7fb",
+    "assets/royal_animations_v258/abyss/phase2/hurt/01.png": "df6daddd17840e8cf135d6ae7b3496b5d2f4abdd0c4c392b0ce7dcdbfc3d6dd5",
+    "assets/royal_animations_v258/abyss/phase3/hurt/01.png": "77c99d2ea2888a393e5891c2042ba556154e2099842a157cc7c4ecb1c3f82baa",
+    "assets/royal_animations_v258/abyss/hurt/02.png": "068251fa66946b011bfe44aa657fec10f1e251a92d8468e79a455206cfcaa69b",
+    "assets/royal_animations_v258/abyss/phase2/hurt/02.png": "5aa93184c3a1d72a254dadd8a37b25a1415aad033ebcb0dfa048cc4f8343ec31",
+    "assets/royal_animations_v258/abyss/phase3/hurt/02.png": "5fc0a37a383f2bad6e3aa0fabac962350e93301bf70486623d864ab24837071f",
+    "assets/royal_animations_v258/abyss/hurt/03.png": "5a3cbc15db903e5e9bb9fa9c99a571f120097ab09798a12dba85f4800f87dd3b",
+    "assets/royal_animations_v258/abyss/phase2/hurt/03.png": "23d29cbf74eeeaca6fb38845acee8ebdfa7fc5cf90f37daf25e8a93b2e47aa35",
+    "assets/royal_animations_v258/abyss/phase3/hurt/03.png": "73e6410a98bbf0161aaf6d8351e8712577eedf268744d227dcbe6109bb5cfb1d",
+    "assets/royal_animations_v258/abyss/hurt/04.png": "b3618436dbccd95015534c603200c4bd335dfa1f6991e1fecc391cb59185ac91",
+    "assets/royal_animations_v258/abyss/phase2/hurt/04.png": "c50eff9f0f3239e057ef0f7ae077114a516a8a9e7cd2f7b13e5641d1f1888143",
+    "assets/royal_animations_v258/abyss/phase3/hurt/04.png": "6be39f87d7d27e752ce6d5258a7a937815ad04feb20df5aa3f57dfe2a6d4fa63",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/00.png": "419f67982da6b5d7cf97872b3494218f9a4245cb12a6392eee8a3e3dbf2c9a09",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/00.png": "962106cd1e3f9c5c04c0d255ce30dc039e1d633a64640aa6291a6da47326803d",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/00.png": "517f79a248f57a45f58289e2e396fe59d3ac0bc50204375aed2e562523cf80da",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/01.png": "151be8e9f894d85f07c4126c039b41ab125985493c4bb0d6877c7bba1343a713",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/01.png": "d7a519aaef9bb5376ca3492436e462a22958ec42833c3ddc1b9d2897a09cd976",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/01.png": "0648d58daaa8996a1b87544b63323a0020a7d7bbe358e4217f51ebe3b639ebec",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/02.png": "fb8c2773506488c33f4233eff6114ce3101a4abd12309c5b7a8c2f012245b917",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/02.png": "8337c09ed26f873b21f59a93b40fef476b9559591428bb203d59f60233ebb84f",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/02.png": "26295a9dd330ca66cdfd60995a28f2f3643de94044125bc40935e82d48df3472",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/03.png": "daacd153dfd67c8b2a333774d55105f99d9e93241cb532f86ab022011bcc0a12",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/03.png": "cd0f5a1551f3b9e79ff523bf24bffb72f8a012669aff04ce0971f5f9ec6e1db5",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/03.png": "997c33551b92868ebe831bfa001b60bba0e1ad3e5d5895d17557200629236236",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/04.png": "93c43659a25a83567341696d75a2525f4f7ff1b7f57c6d3bb8d1236b76ee05e7",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/04.png": "6a37a770d697f10abcac6b42e6d9206e49020ef6a17b616d320d91716cb0a06b",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/04.png": "04511d841d1e95119864636f4c4ca83cf57f56ac9b673d1c3a5c648bc0c979b2",
+    "assets/royal_animations_v258/abyssal_gravecurrent/attack/05.png": "4775e5ebb11fe245ccde46edda69f8d21e27d9aacec1de1efe58d64634f492ef",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/attack/05.png": "8edaaea09ccafe4db08e70e1680545b1d33c76292028d8f271391ffffefc8786",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/05.png": "93d2e396e55165ae1e43a9576ca7fe535c6ebc8b8911d259433e88f1a4f4db38",
+    "assets/royal_animations_v258/abyssal_gravecurrent/hurt/00.png": "7ae897135625d4a7ea4612eb44e68fbd5155db2546b660328dd9e0883bd4f6e1",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/00.png": "8ba78be27d402ff89ae6814994e3537a882ea9972343825aef8e0f5a3a328bf9",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/00.png": "702929adcc9e187c658649d1982f97dd6c40022558ab4f99d08126b3a03d9b92",
+    "assets/royal_animations_v258/abyssal_gravecurrent/hurt/01.png": "e7bf44ff6f71c259456b49ba20dbd6bcb88c8da4b9c77af2c2c72cf7ade53f9f",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/01.png": "6c01c3c2ecba5a9c013d521fedd0a410dac983d1c707c3858d5656cbeca8b8cb",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/01.png": "94a49e56e28020f592fb42e5f5d83a487a802338e68f466d564fa9f27638951d",
+    "assets/royal_animations_v258/abyssal_gravecurrent/hurt/02.png": "7e12c0d5e306f43753076de8db81d1653369518b1417775c596958f235300c5f",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/02.png": "3d1d33cca07b6af10713e9b7addb96c4a073a8bf2300d82749760f2003ecbe5b",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/02.png": "dbb8763d2fdd5eab48a8c5515b1cc7e15194edc02a275483acaaeb98b810d8a8",
+    "assets/royal_animations_v258/abyssal_gravecurrent/hurt/03.png": "6088465bcb1388acac625d5980ef873b823dd468b5adcbeca4cd5eeefaad06d2",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/03.png": "dc6cd82e27968a40bb17bf120df92eccf41beac85b92db2ee4c728c3214a8386",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/03.png": "538f9d215ca68f34f1ba74063ff817fb4a0f7265700cb2d6657d1fe3b3e3c3c6",
+    "assets/royal_animations_v258/abyssal_gravecurrent/hurt/04.png": "4775e5ebb11fe245ccde46edda69f8d21e27d9aacec1de1efe58d64634f492ef",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase2/hurt/04.png": "f49e547b2a465f5a30bf55a7c117754338e229614f37f0a17c758608a0d0dcfe",
+    "assets/royal_animations_v258/abyssal_gravecurrent/phase3/hurt/04.png": "eeec13b13517ec79dac85ff0de47d86382b7947c49197498b2c993a9e6ff026d",
+    "assets/royal_animations_v258/ashen_hellforge/attack/00.png": "7d55edd94ca33f7ee75ee12671e5f5914206d7a0c7dba976ab503e0c3b659dcf",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/00.png": "60e1d3a57b532ff77851ee11a8d7adc0cca21fc2c71551ab5045a17510d058a4",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/00.png": "68088f55f3ffb6e42599aed0c9992f97657093e26925408c580bc0ecc11a560a",
+    "assets/royal_animations_v258/ashen_hellforge/attack/01.png": "e0e6ad7fff259d1d6c2cdeb12467b366c37bcf3c43f331d0f715beff2f7bbffd",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/01.png": "48f6e6fcc853e94a58685d3c38f7b3c0780f848739b91e64a1b7995dba2b5e0f",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/01.png": "700ff8da76b5431037951db355706b2f5e1daab433ace4bee161561c4a5dc53a",
+    "assets/royal_animations_v258/ashen_hellforge/attack/02.png": "52d65115e1c93dba3c774d3a259b4155ebe6bd91e5de69c6b17b144b17133503",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/02.png": "b523cbfa64b92c836fee01ace29c8e27b9789f5d5c828bb6eb1109b7850d7bf6",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/02.png": "fe1ead9f6f808f855e66318c0ce143253a0a6b3140ceabf969dcbaf621c4ec9d",
+    "assets/royal_animations_v258/ashen_hellforge/attack/03.png": "7954753802ebca0e47df4b875dc007e51876a9ec86a83484cf727efc1706c4fb",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/03.png": "ced915427febdd1b46df53cbc720f43ba1d2a73cb042e8764af19b9a69c3213c",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/03.png": "cbfd32234b63fa5305df35bd15992e383a1fabe83e3f8e1f769dae0ab87209ae",
+    "assets/royal_animations_v258/ashen_hellforge/attack/04.png": "d91bcd45bc74cc1e27efdf43e47d800b4552a67ea87ff3518b263676bd2925cb",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/04.png": "55dde94923bde1b12fc51481dde6aea16fc5b9910815c717d2872599c85c1096",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/04.png": "db2f4f4310f0224d577e88beefffcebf26c86e9ed0a27d33ac8e584ba422f2df",
+    "assets/royal_animations_v258/ashen_hellforge/attack/05.png": "99d5fd86ae319ff189fc54a85ce510f00ef010bd9993a756d5fb0de8183f3b69",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/attack/05.png": "d4852c51a39adeb47426fc5bb41f6852e39053053a4863f45155153aa9b921ad",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/attack/05.png": "8ae83c687b211ef2164150aff894e0a72498998d433c890738cdd3aa23062c35",
+    "assets/royal_animations_v258/ashen_hellforge/hurt/00.png": "18e7386568a5ebf758d608c0fd7f74ec4a73a895b5fa52fe3ad82b71b1e00209",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/00.png": "db8ab96943faf65734108ccfa1a975eab9f632b311c4c2f34b9793c845a5517e",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/00.png": "36a671f11a76e07dfbfe96b9676a3be9dd49a7d682d6944b27105c013be2dd43",
+    "assets/royal_animations_v258/ashen_hellforge/hurt/01.png": "e84020af226f19fc1d62602d010d7d6c91721b3c5911c048042f58d86408d6bb",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/01.png": "b9e83d8e24f8fd0a98b5bd76b6bc8d23011660731d690ba056f712e03666e2ac",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/01.png": "1b5ea30af6710a9ae7152e5e9de9b6e4724099ce569b5fbf2be7f49a56e6f78a",
+    "assets/royal_animations_v258/ashen_hellforge/hurt/02.png": "ab62e292bae2f9f4556bab39537b404793bb382d05853f8e413a99bb2d2d0ffd",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/02.png": "2ed3c87d3e94587be73d85cd97a7d1e3d13faba5566b908c739b7880a885e348",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/02.png": "fa75fca72ac286a0ef3076e5a983287ba5477efa0867e4b19a3e4bdc76451c12",
+    "assets/royal_animations_v258/ashen_hellforge/hurt/03.png": "8237368c44db254425b8a222380b0c3f51612753b9c5eb39e40879dc7018ac57",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/03.png": "ea17f661c2eab1e090eada3797ae16ba205b44b881391b4e2a94be338fe582d2",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/03.png": "634071d306b06aaf0f3a6d3e07645dfb6c465cc1f2c57fac5e92b9705259c3a9",
+    "assets/royal_animations_v258/ashen_hellforge/hurt/04.png": "99d5fd86ae319ff189fc54a85ce510f00ef010bd9993a756d5fb0de8183f3b69",
+    "assets/royal_animations_v258/ashen_hellforge/phase2/hurt/04.png": "dcab4ab123a49dc0c47a0c096827d2434b675d63a44c0ae9e7b6985343c60a06",
+    "assets/royal_animations_v258/ashen_hellforge/phase3/hurt/04.png": "4da33f847f3769e3ddd9e963f8737d35818f7f987214eb5c93f1e63fdb448235",
+    "assets/royal_animations_v258/blast/attack/00.png": "c7bf85327b14d36cfda28503743e7e2edf3813e368223fbb84c159375c89e36f",
+    "assets/royal_animations_v258/blast/phase2/attack/00.png": "948fa28cdeb161caa580be8275862d2a5773bc4551adfb0f2ef97311b9eedb3c",
+    "assets/royal_animations_v258/blast/phase3/attack/00.png": "204188e21f0a5f220b3a32924b9e77befc21fd6603ab12319a1abafcfc71ab2a",
+    "assets/royal_animations_v258/blast/attack/01.png": "38fc3d85cae430404521643d96af76bbaae750175a9af300894104b021ced55c",
+    "assets/royal_animations_v258/blast/phase2/attack/01.png": "fd25adb0a0503353b05e4c8d554978e4c6e74aafbe34195c5ccf1326e55cd3d7",
+    "assets/royal_animations_v258/blast/phase3/attack/01.png": "3d3284fe743a3ce8f1ed6563e95f31168745203967ab0f83f0c6d8ce173eca8f",
+    "assets/royal_animations_v258/blast/attack/02.png": "a820f5ffd5f389a5e4345140d41fea2927969b977e6033f0aa3ad971ac563456",
+    "assets/royal_animations_v258/blast/phase2/attack/02.png": "e320ce39777ddaf5c3e5117c58cdc9252ee4faede90a0a70ac07d1e298654609",
+    "assets/royal_animations_v258/blast/phase3/attack/02.png": "f2a8a1b201984680d2854dabc64ddb5664a8782bce439e3f231758daae3e2a41",
+    "assets/royal_animations_v258/blast/attack/03.png": "1b2c35cee0f436b88d187390c6a9c13ffadde3218a5a0e8d284bfdffd7054092",
+    "assets/royal_animations_v258/blast/phase2/attack/03.png": "a2aa28e2ce1b3ee6892b9d10c9e4b4afc12a3da7b97662ef978d65c72998210c",
+    "assets/royal_animations_v258/blast/phase3/attack/03.png": "78aca8e5682bdd0957a0b112ed4dfc540bfb4b4f988bbd943a096b38932b0a54",
+    "assets/royal_animations_v258/blast/attack/04.png": "1c1df8aa94829b2863bd636a13dad56df0a585339aa04323d712a0693dd6c0e4",
+    "assets/royal_animations_v258/blast/phase2/attack/04.png": "ea03e1d882be6996d33dff2484e242b761f5eedc46447528770301501c3c333b",
+    "assets/royal_animations_v258/blast/phase3/attack/04.png": "3c9c8c0f768c662b657550433023f88218e79306bd34168918cf72f00b56734f",
+    "assets/royal_animations_v258/blast/attack/05.png": "344245bc8101a6d9eda1136ce1af4f1259bc0bb5aacb104c302d280710ba1fb7",
+    "assets/royal_animations_v258/blast/phase2/attack/05.png": "366ec95dd21260d204adb083f412e66390e77872eb0a52b5a551a885b22dfc79",
+    "assets/royal_animations_v258/blast/phase3/attack/05.png": "b39580eb78ca915c0fac4778c9917bff65bc1e34f596f108734f3b8dd506e953",
+    "assets/royal_animations_v258/blast/hurt/00.png": "ba288e79401ad7cf94e874a822fdc8630f50eba96b1fd890620157ff6d611dc6",
+    "assets/royal_animations_v258/blast/phase2/hurt/00.png": "b4756d8b99e6af01d21b3593198cfbf6f1d801f050f4182890aa2d02d3c30dc2",
+    "assets/royal_animations_v258/blast/phase3/hurt/00.png": "7bf9479f7c5c466a85dfe130b81a08ec9a6e7b69f2f3b02e36d8c624dc601409",
+    "assets/royal_animations_v258/blast/hurt/01.png": "5a09e859813e3563c07f70de9652c4e3dafea1204953e9a47cfc8cfcbaa33382",
+    "assets/royal_animations_v258/blast/phase2/hurt/01.png": "598794a8f88f1d6ff416308471ab776e4cb5714f6b0302b10aa5881e174a3755",
+    "assets/royal_animations_v258/blast/phase3/hurt/01.png": "4ded596ef36d047d738e784081d3fbb6219f02bc46f97f5effb4954e4840d4b3",
+    "assets/royal_animations_v258/blast/hurt/02.png": "52bfc05539dc2650b8c19e6b4d09831b4d6b74bf8fb2cb36272c14748816c2d5",
+    "assets/royal_animations_v258/blast/phase2/hurt/02.png": "7ce1524d1bdfb1eaf44a60b8b2721c94f3574dc4607c2b840f592dee104ee9d3",
+    "assets/royal_animations_v258/blast/phase3/hurt/02.png": "5617a6307d0d0c68739ed13d1a3bcc46496137a9714954ae2356647b0ec68c94",
+    "assets/royal_animations_v258/blast/hurt/03.png": "d48ea8cf0d293b9cb2ad57726175dd964a098d6143a97e9e53fe26ebb85de4fa",
+    "assets/royal_animations_v258/blast/phase2/hurt/03.png": "f7424299ba1ed4d299e24d2ef254c5d01487c3a19a53e7e27f92ca7eb538f8f8",
+    "assets/royal_animations_v258/blast/phase3/hurt/03.png": "331ad34037fd781a269e9051d67a650780e9b8e3dde4e4dbea6f66262a1df926",
+    "assets/royal_animations_v258/blast/hurt/04.png": "344245bc8101a6d9eda1136ce1af4f1259bc0bb5aacb104c302d280710ba1fb7",
+    "assets/royal_animations_v258/blast/phase2/hurt/04.png": "b590a0595dff9e302b4bfedd6e434a369d802f28cc09562e5db8bcc39d56a3ad",
+    "assets/royal_animations_v258/blast/phase3/hurt/04.png": "ef830232b06d25b5b2d89a02f62d8c08f5a98876e56309c33a27300b792a8eb4",
+    "assets/royal_animations_v258/bloom/attack/00.png": "854bab660e1a064f9ce6e49cdb98a0c08812e3efa64dd00b08af1fd58df7b652",
+    "assets/royal_animations_v258/bloom/phase2/attack/00.png": "b787f6cf0b996b536bacd8c01ffc75c30214731526ba65db911a5027f1036bd5",
+    "assets/royal_animations_v258/bloom/phase3/attack/00.png": "f499ac85cf08042f2f4789baca6f3ed6a0b68f83b8df739dd300067ad1222d5d",
+    "assets/royal_animations_v258/bloom/attack/01.png": "5ef937c5b062c7f341f64ce023b0f1870403e8087bfdb82296cb4baa4115456f",
+    "assets/royal_animations_v258/bloom/phase2/attack/01.png": "c7a43c503fff6e0d3a2a7a9bf15b2f2034c6f21dea5ac6814d1165d505b19456",
+    "assets/royal_animations_v258/bloom/phase3/attack/01.png": "53c667bc8ee844b9434fd838492803da43998406e5bf0cc252a9c95979ea8e8f",
+    "assets/royal_animations_v258/bloom/attack/02.png": "5a5a167bec74a90b8f36332f30baefccb8bef1a66f653944bd5be596ed0f9835",
+    "assets/royal_animations_v258/bloom/phase2/attack/02.png": "e69a5b63ea1504c6db8fa6c8e4ad20a4613da8627cc289a9e133c14e5bc4adcc",
+    "assets/royal_animations_v258/bloom/phase3/attack/02.png": "9bc85e5afd3ddba8693bce601af75c9d9923d908cd6634fad2e1d4fdb8131316",
+    "assets/royal_animations_v258/bloom/attack/03.png": "fe0eef0944afc6fbec12b20c7793ecf8596db584f972d5f1b1e436541ba78e92",
+    "assets/royal_animations_v258/bloom/phase2/attack/03.png": "a2ef73efa8a0dfb03c7bd40e7f8c021b8f726adc67cb65d29be9f3898c52329a",
+    "assets/royal_animations_v258/bloom/phase3/attack/03.png": "17b87bba2b0af19ef7b203981ecc7d8f95cca88772355619b703f19bf2c801c0",
+    "assets/royal_animations_v258/bloom/attack/04.png": "5247944b739216cf3f0e1937fa49f4e8e892d30c77104151959ad006c43eeddc",
+    "assets/royal_animations_v258/bloom/phase2/attack/04.png": "091400cc58be0c849fd90b709ba62e7a9237a54db4a6530adb06d4b369878023",
+    "assets/royal_animations_v258/bloom/phase3/attack/04.png": "948d4d71061363ba5a6b39e7231e2b2ef576f52688b22f04be13346ef665d2ad",
+    "assets/royal_animations_v258/bloom/attack/05.png": "543f1d1ed458f065d0d2b742f7f94bbd295dd41938f4eb3a890c9364e4a3189c",
+    "assets/royal_animations_v258/bloom/phase2/attack/05.png": "8c1ec8f141ae08bb0c35f112b72f4f9c259a0924e24d1bbc92759f9f3ac1001e",
+    "assets/royal_animations_v258/bloom/phase3/attack/05.png": "afe44e1a9628f6e666b0893425a479736ce09160f754b09583a3c085ad9b1783",
+    "assets/royal_animations_v258/bloom/hurt/00.png": "76cf3570266766106f39690c28f7e088fb4af53ad23485de9e734d958e7b848d",
+    "assets/royal_animations_v258/bloom/phase2/hurt/00.png": "a68e4b2ab1cb252b8a27cfb2996afa6b1bc22aa33f615404ecad30e9ca6089dc",
+    "assets/royal_animations_v258/bloom/phase3/hurt/00.png": "25dcc6fc35828f4824f2e7cac6b8f7fd4b1c314fb59eb6fb493d823063e6af90",
+    "assets/royal_animations_v258/bloom/hurt/01.png": "c7f4f73c2fecc2293d87783f8c5e6a6357b7887f2be9ff0e418053f3efde8f37",
+    "assets/royal_animations_v258/bloom/phase2/hurt/01.png": "199b4ade9d2a3f9fe1b6187253cb094e27fd0c33bf0855c314722e3a88f50d93",
+    "assets/royal_animations_v258/bloom/phase3/hurt/01.png": "4fd468516ee7078bb23ef67fbdfcf9ce0c419bcbc0aaaaf463dfd7f63598104d",
+    "assets/royal_animations_v258/bloom/hurt/02.png": "f0408c6bd7130909a9da0212ad2b502c50a050f2874a21ec969f98ec9a0630f1",
+    "assets/royal_animations_v258/bloom/phase2/hurt/02.png": "f7196413a5c6320e3845da6667de724c53c75856d0c1567b794dc1579bc85e6b",
+    "assets/royal_animations_v258/bloom/phase3/hurt/02.png": "f76a9e2b02da6541790196e96343c508b56b9372ecab01dffc08340db8baa2e4",
+    "assets/royal_animations_v258/bloom/hurt/03.png": "549e1ffbb991e1f5c1d5cf8a6334be0bde1714b4ec300cffb73116f3460b3173",
+    "assets/royal_animations_v258/bloom/phase2/hurt/03.png": "eea5bdc115b449413b506665f3826ba37ca14983a5657d8c220baec0c598d5ce",
+    "assets/royal_animations_v258/bloom/phase3/hurt/03.png": "68f6cfa0e305601ef582009bf2d28d100ca6e9110733e57102d716119dfa992e",
+    "assets/royal_animations_v258/bloom/hurt/04.png": "543f1d1ed458f065d0d2b742f7f94bbd295dd41938f4eb3a890c9364e4a3189c",
+    "assets/royal_animations_v258/bloom/phase2/hurt/04.png": "cb04d6985d232c8e68297d958c80a51ba759bd55676e119a69adc03da7a92f36",
+    "assets/royal_animations_v258/bloom/phase3/hurt/04.png": "cb121f78837ea0a08347732c61a74f662b0f0447f06bcd71177d457d2001fe9a",
+    "assets/royal_animations_v258/dune/attack/00.png": "d3adfe9ccdd4db591330ca8416afe8dcff02dcc8702337815671850f7f9e987b",
+    "assets/royal_animations_v258/dune/phase2/attack/00.png": "c179df0ceaa278bfb451ad4b2c4bdfc8022e2d5a008d04f3f187f1eb269026f0",
+    "assets/royal_animations_v258/dune/phase3/attack/00.png": "097e731ebbf332b3bc9234105d7d85db38c34615cf2fe598e0971c1d47a2d3bf",
+    "assets/royal_animations_v258/dune/attack/01.png": "3ce8257cf1a07248eb8220c4b4b7894c5d964d10d80fc7f85351ddb7354c0557",
+    "assets/royal_animations_v258/dune/phase2/attack/01.png": "e7883d49bfaf0987e0bdf3bd29b36e4e0da718adf716487eade07bea553e786a",
+    "assets/royal_animations_v258/dune/phase3/attack/01.png": "5853b2647193813c469ffc3d3a63dfe183fc49557dd7329101cbc99a40827d6c",
+    "assets/royal_animations_v258/dune/attack/02.png": "58c5c8947e49f3204466b3db135bf450791727f93ff234b880653f031e522e21",
+    "assets/royal_animations_v258/dune/phase2/attack/02.png": "0f3ef437b68a8ff26304eb279e6cf5008380b71b30ba82a6000ceb1ccac5a20b",
+    "assets/royal_animations_v258/dune/phase3/attack/02.png": "4a7e307b8e2dc2aae58e7f13fa4f65413e5183c0a48819af250572d3eb07fbc7",
+    "assets/royal_animations_v258/dune/attack/03.png": "c036d8c44c001ff9443bc22954a3cc74c74d7b9fc542718deceb8eff2255bb9c",
+    "assets/royal_animations_v258/dune/phase2/attack/03.png": "e4e3ef183a3fa418b65d99c732c6f66a8c92e3c88aed63f4332529330e758203",
+    "assets/royal_animations_v258/dune/phase3/attack/03.png": "f297ce28ff4c429a480080f3ca9a152d54b1117909fad7c47e74bcc0a9f7bbe0",
+    "assets/royal_animations_v258/dune/attack/04.png": "3c44c6c0f6108b44946d8cd49ac09bfc8b076cbe0cb748ce2d4fa2ce04d30792",
+    "assets/royal_animations_v258/dune/phase2/attack/04.png": "5199b27f98380d03df6bcd37a47d33f26c97534f71cc8cb3e9d7f0cdb9dd19dc",
+    "assets/royal_animations_v258/dune/phase3/attack/04.png": "b86b95fc9d78560fe100c77eea09212375863185c24af60add57ec04be086aa8",
+    "assets/royal_animations_v258/dune/attack/05.png": "af1fb21f0a95b2fe1448e88911dac57f3ffa1a87174ef861cfc6a649d065931f",
+    "assets/royal_animations_v258/dune/phase2/attack/05.png": "59c33def853908d58ff01e7d19e94fa6954dc699ef39de7cec4b6d95ca234844",
+    "assets/royal_animations_v258/dune/phase3/attack/05.png": "2a318642772b5bf8dc0eeba966313a0247ca61984890bc27635b0a606ab6e68e",
+    "assets/royal_animations_v258/dune/hurt/00.png": "c13d478ac85fa9c696a46e18c6e87c533b45810754ec9be7c4fe57b0201831bc",
+    "assets/royal_animations_v258/dune/phase2/hurt/00.png": "b8150b268b23b2746c60545ab23d24b4436be92cbcb31e1d06ace633fb837a37",
+    "assets/royal_animations_v258/dune/phase3/hurt/00.png": "35babead2bce7b52d405e03f69d1d79109a969442624744fa5ad42d3ced14b34",
+    "assets/royal_animations_v258/dune/hurt/01.png": "d6a9b6e0ce43111a1bbc433fead0040842278aa0a8dd8849cc9602114b5576c4",
+    "assets/royal_animations_v258/dune/phase2/hurt/01.png": "f39e47b9887222d2fa74884eada1159eb6318644e0ffee8726c6ca0346e171e9",
+    "assets/royal_animations_v258/dune/phase3/hurt/01.png": "63877f6748e6d7b13534ee225b3570fdb901865660d58064b1451c509a88d416",
+    "assets/royal_animations_v258/dune/hurt/02.png": "af5f96b50819e34d1ca384e557ffdcd5e9b441642c09e07e5d69bb65ae959783",
+    "assets/royal_animations_v258/dune/phase2/hurt/02.png": "4dbb50165f582be6ee725f5f6d1540a826dd21ad475b9f657ffcf9771965385d",
+    "assets/royal_animations_v258/dune/phase3/hurt/02.png": "cae48f7f3692a7310071eead601a5a37b9fcd646572791d96d6c2f1228a04803",
+    "assets/royal_animations_v258/dune/hurt/03.png": "4c987c5b80b51f085d293f7a748fe6a90eaf6bccb4007b6cc0f589d7f4a5b2f9",
+    "assets/royal_animations_v258/dune/phase2/hurt/03.png": "472f62186f03ea28ae4045b44f6218929d5397d1cfacae0d9dcebfbc044821f8",
+    "assets/royal_animations_v258/dune/phase3/hurt/03.png": "8d954a966828e143558c622c649c0a082f4b64a0a49a7f8b01ae46e95d3e287a",
+    "assets/royal_animations_v258/dune/hurt/04.png": "af1fb21f0a95b2fe1448e88911dac57f3ffa1a87174ef861cfc6a649d065931f",
+    "assets/royal_animations_v258/dune/phase2/hurt/04.png": "5841c2aa85d9a212854ba3721fffe820d3651bcf86cb9e95542f9226b623bf99",
+    "assets/royal_animations_v258/dune/phase3/hurt/04.png": "18fa5da586fe7c79ef5e2fa7652a4199bcf2640f45588e3877974c4c9558a0b1",
+    "assets/royal_animations_v258/echo/attack/00.png": "7c52278e0282dbfbafebf8d6b80f102d3c076cef0bda5a2130ad684307bcfdbb",
+    "assets/royal_animations_v258/echo/phase2/attack/00.png": "cf651e2ecec0bb6d79fb214c5c5439238e93be65fa9bc098f88e5153aac61e4a",
+    "assets/royal_animations_v258/echo/phase3/attack/00.png": "95cb85b2caf8cf09079c2056eae46ea1196cbac96dccba94ebe96b0292f9177c",
+    "assets/royal_animations_v258/echo/attack/01.png": "cb88ac44b131554fb402063ee8fe315ca5aca91973d1b7927a92589eee4e4f1e",
+    "assets/royal_animations_v258/echo/phase2/attack/01.png": "784e5df1dd640b15392dc4b7bab2dc1d6114132a7bef7f4da318949d62170864",
+    "assets/royal_animations_v258/echo/phase3/attack/01.png": "2ddc9ba1253441aa0ab73611923bef2c6a4b310ec294f815f1d51af52900d93d",
+    "assets/royal_animations_v258/echo/attack/02.png": "f231e72d70fac99058fa8cb0cb671cf0b09f3c864b45f6b789e21df06fb21ae5",
+    "assets/royal_animations_v258/echo/phase2/attack/02.png": "a8bdd36857cd81a967bc4abc10cd88aa54423acf63e0fa63157f101c7123c496",
+    "assets/royal_animations_v258/echo/phase3/attack/02.png": "bbc60f585ccb90e4d7d7675b53fea11faa2338982c3dc2abd64ecfd10d28356c",
+    "assets/royal_animations_v258/echo/attack/03.png": "995ffac3a1d51f881fae3ff47cedada71fe83e9d853bcdcaf96d6f7b0c174a6a",
+    "assets/royal_animations_v258/echo/phase2/attack/03.png": "c81d03bc97780994acd19bebd0582f1a4aa4ac46fca00dd4e47b8bf90d97d0fd",
+    "assets/royal_animations_v258/echo/phase3/attack/03.png": "50579b2eea3a1c09d5deb4ea4f3fddaee49ffdf4b8945ce7b964118fd46cfd6e",
+    "assets/royal_animations_v258/echo/attack/04.png": "589a314a4f71622a7f8eb86de786f77f7c7d4dea5fae7e9106636ba0867ae65b",
+    "assets/royal_animations_v258/echo/phase2/attack/04.png": "101c33e83ff992a6a3f79ac536862bf24bbdc668f15565e4f3cb08c8bdb4d359",
+    "assets/royal_animations_v258/echo/phase3/attack/04.png": "c611f450d4fbc20a5e56253c5be4be37873381366fbfa97b20bd3eed06c44726",
+    "assets/royal_animations_v258/echo/attack/05.png": "6a2dda076a005fc39befc5650e1871f560ae51aed30ba66a4dac947c75028355",
+    "assets/royal_animations_v258/echo/phase2/attack/05.png": "201458338adf9ff7ebed8dc72d881a2388ec832e81cdcee56e505d972f627c4d",
+    "assets/royal_animations_v258/echo/phase3/attack/05.png": "75b05d9a58b81e1ef9e18c730658e6030f2352027c75c0387915a8362df6e520",
+    "assets/royal_animations_v258/echo/hurt/00.png": "97e741c48e4130c358a288c62feb4133f7cce9c34211b5fb4a93d408ffcb5cf3",
+    "assets/royal_animations_v258/echo/phase2/hurt/00.png": "907a9b06b5d00cb303bbc3133ad3ed657470c832f73265af16b9b02e078da37b",
+    "assets/royal_animations_v258/echo/phase3/hurt/00.png": "c4cd5a808d36908748d8533b0e6114b564692d76073ff491a7c623640e59a1a7",
+    "assets/royal_animations_v258/echo/hurt/01.png": "cd60078bd584059673a22b0acb415c2dad5c72bda323fbf3ef6d730547c301f9",
+    "assets/royal_animations_v258/echo/phase2/hurt/01.png": "c7fbb679d7605c9a828639cf16c019a861b19a6de89d2a278d659f6ee4936f12",
+    "assets/royal_animations_v258/echo/phase3/hurt/01.png": "5815fe1937717713490f5bb207517b99b48265ebccee3c0cb58789ace1910a01",
+    "assets/royal_animations_v258/echo/hurt/02.png": "61e07b144580cf0bd4b9a744574079b19da50782ebfada97d8298f6290aaaa48",
+    "assets/royal_animations_v258/echo/phase2/hurt/02.png": "f7d8421b467860d26a1ff5f3554c6900be5870df65005857e0066f72cebd1e5a",
+    "assets/royal_animations_v258/echo/phase3/hurt/02.png": "8d1d6492dc8387184cd8f1fecf985a66f39c81f7cdde38cd49775984beb60434",
+    "assets/royal_animations_v258/echo/hurt/03.png": "53907ccf5e7b105489f13f872c51d62c0e9c2d49a3b25e5bfe86933a60db68d3",
+    "assets/royal_animations_v258/echo/phase2/hurt/03.png": "e1a337def5f87f1392d5ff3972282f8b83d29e0b15a09f23a1d307d074da239f",
+    "assets/royal_animations_v258/echo/phase3/hurt/03.png": "984807f11a5cdff0778bc3dcabdc711ee53da879720360be77bcfb71e631e21e",
+    "assets/royal_animations_v258/echo/hurt/04.png": "6a2dda076a005fc39befc5650e1871f560ae51aed30ba66a4dac947c75028355",
+    "assets/royal_animations_v258/echo/phase2/hurt/04.png": "3d0ddcc7ff402d16d3092e7b4fdd3657d5267976f02b51d9db44ded22e6a0a30",
+    "assets/royal_animations_v258/echo/phase3/hurt/04.png": "b60659789dda62189956e716ea5317dba8aa2284f76e7f1c886d3381ecd8f0e5",
+    "assets/royal_animations_v258/fungal_ossuary/attack/00.png": "af88aa54a840e12606723719979092f340be7511e1dc8e93b2acbee3620956fd",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/00.png": "ff3c670119332f58d62c16b04c5b69170fb2ea2a7d9eaec96517ff457f545aaf",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/00.png": "cea6221912aaada246a221956b1972d0d2356054ec59f2abf8124f11e07cf9bf",
+    "assets/royal_animations_v258/fungal_ossuary/attack/01.png": "54d22947fda8fd2592c77700bc2512d868bafe39de52c8fa642e63e22423ca4e",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/01.png": "0c5e0c3b22b89c36994bfed465005923db287c28d2c018ce58f134a3e82d7dce",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/01.png": "1f30f1664f892e473b8dcdff084bb5f76a11aa8a2f72a838ec82b8ec4591f316",
+    "assets/royal_animations_v258/fungal_ossuary/attack/02.png": "1203a3f13350577567e78e2448483e18f67e23d8ad22e99154bd493a795b317e",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/02.png": "3e90b38982cde17515ccbc09851353172cc13162e2fd1279c413dee6317dec35",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/02.png": "b030ae1ca86c8f1acd3120469bae347665e7e2d7482dfb638289e979b0f2ab07",
+    "assets/royal_animations_v258/fungal_ossuary/attack/03.png": "f07e01972dbd2567f2bd6c95ae1f89bbb1b70f89150199482ae164d044865031",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/03.png": "5e5e3ce2b275d95b3ba66d6e497af6f8ca9449eb32b66b1394442b86ef1ace13",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/03.png": "6b4c038a68f663959ce05091e0636168ab518fd7c712ecf0db759e991cd45675",
+    "assets/royal_animations_v258/fungal_ossuary/attack/04.png": "3d2adcb4a6e2854cb9cc4bb9defee601396ba970879fd3ddb20d61a1756ddc4b",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/04.png": "67464d1b7d6da1517dd5e88f8a8bff1e0e4dbc72db3ecef2e8e9d565b351f381",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/04.png": "ecd177eea593ae14854a1104dde3513d60d611f6926ba61770680f4a77dd3474",
+    "assets/royal_animations_v258/fungal_ossuary/attack/05.png": "326b6116e57a6447b2da8a73df1afbb63520559c7665b252c415045f923b4f56",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/attack/05.png": "a5ceff2db103ba0f54caf557e4728f140f220e474003f29d63d02b995d20e835",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/attack/05.png": "ec29b573b0a0452fdd386fd9b80de593faf92331a11fe9ad43ba5b1cfdbb2c3c",
+    "assets/royal_animations_v258/fungal_ossuary/hurt/00.png": "a85074547cfa0f3944957effc69a4954382762ad02e5587e3a0d7892377b4ec2",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/00.png": "44efe9b1394c625feafb6ec34929a0a7ae62342a4302ac85596ca91e13a270ad",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/00.png": "d57d1f4209a7fabb5d077b50457c1ba93d8241aa71284b5f2d0df8e0348586e6",
+    "assets/royal_animations_v258/fungal_ossuary/hurt/01.png": "091913850d7f56e011f6112e0be3ef70063188ab35879866456bb41436d6f7e8",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/01.png": "e5f2138a64bbd73e576a2ea4f8b87df298d5462be599e919227c9384a1aa65bf",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/01.png": "7ceb25cb6559803ac807eacd56e6061a7541e1960cfc33a89f682c7423631cee",
+    "assets/royal_animations_v258/fungal_ossuary/hurt/02.png": "b4420287293ab09f368fbd9e5e7070d00bcfa8312841a671b6ddf1a7299b54d5",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/02.png": "ace481d58385927c13ecfe1c8bf7332c2f51326f0ecfd8f9c648d241b29647ac",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/02.png": "36fa0bbb8c9d0315062128849178df24b163de3d791cfbcd0def0070fb8280a8",
+    "assets/royal_animations_v258/fungal_ossuary/hurt/03.png": "3af6bf5433717eae36fb553a2fb3f78a2b8ae0d22c60cce2735e01085cbeab48",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/03.png": "6dcbd34bdac82aacb9bea8b2c8f158c7b4cdc9abee381b05bda24f8fc303f878",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/03.png": "69c1cf6acda4a3cf72e4982e06ba63efbbf6af033a28c2158c30a44eff64692b",
+    "assets/royal_animations_v258/fungal_ossuary/hurt/04.png": "326b6116e57a6447b2da8a73df1afbb63520559c7665b252c415045f923b4f56",
+    "assets/royal_animations_v258/fungal_ossuary/phase2/hurt/04.png": "fcf14949fc96aef653965ea94b09ca47b1ad677c21d567c94118496aa9d0244a",
+    "assets/royal_animations_v258/fungal_ossuary/phase3/hurt/04.png": "6f0964b066ae1a6ea20d22bd847e454c0d99bf3a39a9981bc99c63e2ed956478",
+    "assets/royal_animations_v258/gehenna/attack/00.png": "f2ba775ac57d53629f52df5ffd845e57126a08350fc3ad67d40db3aa0b257013",
+    "assets/royal_animations_v258/gehenna/phase2/attack/00.png": "64448a822b9aaa9d77ab0c4946b67296e2507bb601e9e9f22cc5a5f15aacbd8f",
+    "assets/royal_animations_v258/gehenna/phase3/attack/00.png": "364001a3a73ef5e01c45bf21dd8fb9661a58b1c571c860ab3fbc4769f5e9adb0",
+    "assets/royal_animations_v258/gehenna/attack/01.png": "fb517151eb767e1f718426e34a96200b6c78a2f48956dcb519a5d13bb90b0820",
+    "assets/royal_animations_v258/gehenna/phase2/attack/01.png": "b44f22f6f8d945de8936c91f0b3a3af75dc95f71b7ae5160ca35e4ad29c12abc",
+    "assets/royal_animations_v258/gehenna/phase3/attack/01.png": "56db6078e7456f52c756959be6442b41823a8b939cf51698a7678ec2e30a738c",
+    "assets/royal_animations_v258/gehenna/attack/02.png": "383484477e5b8b338d94d4b4bbb148c20ce5254b2c9595b370a5c24bc9224028",
+    "assets/royal_animations_v258/gehenna/phase2/attack/02.png": "3750300e4dd4afe230bbddebdb2e8e05ed5b6ae73d799d5488b8500ec4c52f4a",
+    "assets/royal_animations_v258/gehenna/phase3/attack/02.png": "0170e15ab56cd647807a16b8833210e8ae453bc9a8477dfd2a73e6de38fb3c00",
+    "assets/royal_animations_v258/gehenna/attack/03.png": "eefec73519e74a10d6c7fcb50e31ed758894232bedeccd9d26ac0c95c360cfe4",
+    "assets/royal_animations_v258/gehenna/phase2/attack/03.png": "e628301aad572c5bc795c55e16c53f2da0fc549652d406b3e7c33d22e23f3e02",
+    "assets/royal_animations_v258/gehenna/phase3/attack/03.png": "17bfcab68201d44d6fd7bbd94bdb15bd1625a629143e1e38da1c92c68e220c83",
+    "assets/royal_animations_v258/gehenna/attack/04.png": "2ab376cb27c70f09c146168a1ae9d121976df975085aaf97d4224a4ec4df6cda",
+    "assets/royal_animations_v258/gehenna/phase2/attack/04.png": "892b4f904997facce642896ea42187fe28f8ef3753773825c1451419cfc542ce",
+    "assets/royal_animations_v258/gehenna/phase3/attack/04.png": "b50e57b855d23eaecaa3b7655c306effc196a791d845b928786ff742543584dd",
+    "assets/royal_animations_v258/gehenna/attack/05.png": "b3013b0eec20ff5b344567dd18a36f83b76247bf41652b9b26e7fe01312e3145",
+    "assets/royal_animations_v258/gehenna/phase2/attack/05.png": "b19765d6be27efe1e2580663273e998cc9913c6ae684442262b831c02b5bc01f",
+    "assets/royal_animations_v258/gehenna/phase3/attack/05.png": "9cd8ba0f4850696e831879af64bc6ab63160a240cf787b12311f68cfbf6733c8",
+    "assets/royal_animations_v258/gehenna/hurt/00.png": "e5052c2a3e6ee323f21c740ffdb4b61d82ffc182851c7e1d4e72d9fa90a880aa",
+    "assets/royal_animations_v258/gehenna/phase2/hurt/00.png": "a74dd71ee11e7be9cc0fd157dced4e9b328e9455f4560a6875cd98b8e5df0950",
+    "assets/royal_animations_v258/gehenna/phase3/hurt/00.png": "25239123efc718ad836413eb0c1983b5477fb4235d9900809673fe2f7c3edc0b",
+    "assets/royal_animations_v258/gehenna/hurt/01.png": "e8bdfc2ab9013caa3bca174810393f0f2ebddc742919f93539b68ab4834d4f75",
+    "assets/royal_animations_v258/gehenna/phase2/hurt/01.png": "1f7a93e7b36711391f03beb9ce5bafb1b7663c1cb0269ab2a195027d0490aeca",
+    "assets/royal_animations_v258/gehenna/phase3/hurt/01.png": "015c65076c719193bd90cad8c10fa16758e4a236d493cfd7d331149c4586bf05",
+    "assets/royal_animations_v258/gehenna/hurt/02.png": "f931c0369cfce102be654f08e573e8c845c5c2af2c4f4451677a27d4c1100163",
+    "assets/royal_animations_v258/gehenna/phase2/hurt/02.png": "a0dfbd0295a85d4d5d8d20d6b2fe00fc675a995ca84dbfa96c567b9fb6e43bf7",
+    "assets/royal_animations_v258/gehenna/phase3/hurt/02.png": "278ac1ee8203ba577ab6d51f57b31e1f2f5730d0d5dee31eb3225b5c187aa47b",
+    "assets/royal_animations_v258/gehenna/hurt/03.png": "a993b38e8496ea2018220153463ac38c19429f12844b127e79f0d387b807836f",
+    "assets/royal_animations_v258/gehenna/phase2/hurt/03.png": "5d31d10d6aa70db6f98ffdb03ef13f4f0116f5dbbb434b39b81d98d5ff5ae13b",
+    "assets/royal_animations_v258/gehenna/phase3/hurt/03.png": "f22c522ccb6381e2229d220e71a264161d860a994c3c974afdbf6c22b595174c",
+    "assets/royal_animations_v258/gehenna/hurt/04.png": "b3013b0eec20ff5b344567dd18a36f83b76247bf41652b9b26e7fe01312e3145",
+    "assets/royal_animations_v258/gehenna/phase2/hurt/04.png": "13e42fed1209d0de09d24b9c008bd5437dbf7ec059738203400f6e144b41e915",
+    "assets/royal_animations_v258/gehenna/phase3/hurt/04.png": "fa75e0cad8efcbb40659adb46ef889439f04f8c77bb252b2167e726be978680d",
+    "assets/royal_animations_v258/geode/attack/00.png": "f7d07209b8ddf9db1c3e685ce442d9ede16123b95e6e2b62cf715fb00b942baa",
+    "assets/royal_animations_v258/geode/phase2/attack/00.png": "b59add439e465837497a47795e8095ee3aaa6ef12f4ce088289dae7c100edb3e",
+    "assets/royal_animations_v258/geode/phase3/attack/00.png": "0c1e5c2ff127675b7b3fc36195dee7afd4f9f15e1c4ac3bb94541865b4e8e3d4",
+    "assets/royal_animations_v258/geode/attack/01.png": "40f8f01a9c941bd78a0fadaa9486ca7529f11f4001bbc1b39ac6fa67cb12212c",
+    "assets/royal_animations_v258/geode/phase2/attack/01.png": "4437c5884198d929584c6a59253ea329401dc8003bc995cd39c68b992867be9a",
+    "assets/royal_animations_v258/geode/phase3/attack/01.png": "945f93a93039d26bce926ba6b20c15b9bac297b469f244c2c4ea45c3dbbbbec4",
+    "assets/royal_animations_v258/geode/attack/02.png": "cd334377517683520cdcc1311dd25717bb1cfeb539ff230192fac2d98cafadc3",
+    "assets/royal_animations_v258/geode/phase2/attack/02.png": "8ef4161e574566d5b14db19fac3ab28f3c3fa3cf399d130c8a69ba7b76947f90",
+    "assets/royal_animations_v258/geode/phase3/attack/02.png": "2917febc8369aad2c9b49dccaeab7919103bf5be3ecc164fbdfe705a8f3c921d",
+    "assets/royal_animations_v258/geode/attack/03.png": "7485d1c66dace5d8180a75930a40ebb52f395a630a62088e9afe078c85e6fdcd",
+    "assets/royal_animations_v258/geode/phase2/attack/03.png": "807821fa081a9fc258d4b32cf4dfd2dd8d882eb0828f942e9c684871b3dac39f",
+    "assets/royal_animations_v258/geode/phase3/attack/03.png": "94eb933c48681c0f0c19e833e547057635096b45d31089a8590d52bdf4566aa9",
+    "assets/royal_animations_v258/geode/attack/04.png": "b40dd5d71113513281665373f2b028d45d266c8616c60b1efcff17ec44a2b9b7",
+    "assets/royal_animations_v258/geode/phase2/attack/04.png": "68e945b7720de482958455d1beff80a6679be80b38d1ab5842a230a32fa3a0c3",
+    "assets/royal_animations_v258/geode/phase3/attack/04.png": "7db641db55ae2267d7687fbee2695c39aae27afe810968c071eee8f986afd3fb",
+    "assets/royal_animations_v258/geode/attack/05.png": "805206af675b9f63a2b789d080c5cd0f85a5439342c3b5b16098ab64bde01264",
+    "assets/royal_animations_v258/geode/phase2/attack/05.png": "7e2c2cac28fed22b4357bbed9e14b3095c16d7d97c47bdfec4012dc192743d6c",
+    "assets/royal_animations_v258/geode/phase3/attack/05.png": "be0a316db222623c1c72d580393b1e00140b206414f7b0c3a75de148a3a8e9fc",
+    "assets/royal_animations_v258/geode/hurt/00.png": "de36e9c6461eba827bd218720b3b12d4bb342427210e49c775d82c4eab09b3ac",
+    "assets/royal_animations_v258/geode/phase2/hurt/00.png": "02f36e5e20179cbcf3287ac2ffd86748f340b386bc93ef9f359402fdc9d5ef55",
+    "assets/royal_animations_v258/geode/phase3/hurt/00.png": "771240cd0c51649cddd699b05519437973b8ec1d3ff03d9c9cfadef5560be95b",
+    "assets/royal_animations_v258/geode/hurt/01.png": "74f01775b18e64555d5d0286273970b9a2ba02881b2f0db436f16c437803b24d",
+    "assets/royal_animations_v258/geode/phase2/hurt/01.png": "e24f5075e447dd10d0cdb4afd363c4b4a34835db3f9e41982d1ed2a61f655a39",
+    "assets/royal_animations_v258/geode/phase3/hurt/01.png": "c8aa1f5ea3d2d57e750485d659c73d411459758e5d871c0f10f2411ddea43257",
+    "assets/royal_animations_v258/geode/hurt/02.png": "6a8523938a7f5034ba2bed1c08007a49c3890e8a582bd6a4d55d9dd4cbe55fba",
+    "assets/royal_animations_v258/geode/phase2/hurt/02.png": "9164c9cf620c35a68e274926f181f6f4e4e9276818fa6c805fdc1f76abb6d3e2",
+    "assets/royal_animations_v258/geode/phase3/hurt/02.png": "363bb9d9ef3c623e7fea152a38dc099bee5f2c0d65fd0a9c63654e760ef1e7b8",
+    "assets/royal_animations_v258/geode/hurt/03.png": "c2b0a17a7a0a36b8206200bb5a412e97871a978a7bf95cf437f6d53187037af9",
+    "assets/royal_animations_v258/geode/phase2/hurt/03.png": "9a7eb4615b027680a5e884c5dd3a6f1b21b10095b57ee9860bea100499e0dd3d",
+    "assets/royal_animations_v258/geode/phase3/hurt/03.png": "22f35ff7589c0eaa6c602257fb8940349046dceeb5a8ba49ba090121e4821ba0",
+    "assets/royal_animations_v258/geode/hurt/04.png": "805206af675b9f63a2b789d080c5cd0f85a5439342c3b5b16098ab64bde01264",
+    "assets/royal_animations_v258/geode/phase2/hurt/04.png": "a4a11702958dab5302184eb67a7e81aaf5fd411e0d0083c05196f129ba88a256",
+    "assets/royal_animations_v258/geode/phase3/hurt/04.png": "b4bbae76c69b948a79f9ce7e4ac7bcade5bfada223e9019a80500ea6fd1793f1",
+    "assets/royal_animations_v258/little_fire/attack/00.png": "c7bf85327b14d36cfda28503743e7e2edf3813e368223fbb84c159375c89e36f",
+    "assets/royal_animations_v258/little_fire/attack/01.png": "7888fb72248361c171402c38501e7ee74f82cc060528a77323914cdc43d0fe63",
+    "assets/royal_animations_v258/little_fire/attack/02.png": "2ff17f13ab05ed98ef6d1e8335f2dab5d6610c92cfda93c1ceaaf35b771f3da4",
+    "assets/royal_animations_v258/little_fire/attack/03.png": "97ed5a776b3cc01cbc66ecbab4c4c31dd4411a0112f37c3f950d0cf1efa8034e",
+    "assets/royal_animations_v258/little_fire/attack/04.png": "382b10fb1299f811efcc86309cc414a65f99ced34e58fd6d13f9dd1169e53d49",
+    "assets/royal_animations_v258/little_fire/attack/05.png": "344245bc8101a6d9eda1136ce1af4f1259bc0bb5aacb104c302d280710ba1fb7",
+    "assets/royal_animations_v258/little_fire/hurt/00.png": "77ca93381e99a5240f4dd7cf58cf3e2d2e1b15b72b0609648ed53c15b404936c",
+    "assets/royal_animations_v258/little_fire/hurt/01.png": "bb2379d2d19d969a5c6eb040a05ef16a8ec686c7dfc4af42ed60393c3e31f7c1",
+    "assets/royal_animations_v258/little_fire/hurt/02.png": "4f7a81ffc3dd2f276aa9163bf43b3c83c5b66476a979b33e253e2b35fd53885a",
+    "assets/royal_animations_v258/little_fire/hurt/03.png": "d74ff15dfad19714ca9579f73535fe8dee812575fc4b86329966399a6e46a4ec",
+    "assets/royal_animations_v258/little_fire/hurt/04.png": "344245bc8101a6d9eda1136ce1af4f1259bc0bb5aacb104c302d280710ba1fb7",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/00.png": "d2cb0bc3ab51ce9a11da5d8b7b589d2ba7f3a083ad0a6819d6e0ffbfdc231f57",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/00.png": "6376aeef52641e383d393970a50281fd74b3b9dc49b001ac6355930f848b1d8d",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/00.png": "355c840e53ffda3b477c990eea50221b5b714a906b439ab3803dcdacb5aadd4e",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/01.png": "7da2405ff884cb833c3508b5daade80817740cf27ca498af30900b5de8058601",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/01.png": "d24a3b4a08ad564c63fb17d5f30e0d2293b49deefa376916493c9446878ecbfb",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/01.png": "fa4b05702cc1ad83fc116fb8afd408a9f64f8d6f7dcbf9f93cdf3bf3915a3025",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/02.png": "5218208c917c6d4c0b888dc81595443f889d8e5bec472fa0d34276c2c91012a1",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/02.png": "98bbefa444074f4a5c82499a2c25c084a96d0a89b637058490ed17acd0265c1b",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/02.png": "195790b3bc27a8184022e770ac6722ce15b8fc4d7ac1bbdc0bd723f2f8dbba07",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/03.png": "f570b80d185018cada97ad38c25448fe69fe3490aa19ec5a09e023713c3a4954",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/03.png": "a295014d9bedd24f109a53f3c451d71efab2c97f6ddd28ea0a2d12a2918790e6",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/03.png": "68c66f096665a27d13a2e785aaecfbd9fb15b42e320d0e13482201b51cce397e",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/04.png": "5e97cd110055aab4e2381de8a664ea472eb1e3a79792bf2cecd53666e1b01aa1",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/04.png": "8db525bb7bb0ae609e297aeb947fb38c1d33dfaa0e49785fd29a7eb14b0dac04",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/04.png": "077832599ee671b772dfdef3994a84471752f6ff76e4bfe364c813ac78075f4e",
+    "assets/royal_animations_v258/mana_bloom_canopy/attack/05.png": "99ff442e0733b04a3346708205c44733ed122c1ae52482b87fdad1e93b97dad3",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/attack/05.png": "16a3b102381eb483cf6f67afa556a01963f86f69fcb5f532e6105e767784e59c",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/05.png": "a60c10ea06fea87abd22fb80321fb635529abd9cf715bea93a81e6ff2f5c2e16",
+    "assets/royal_animations_v258/mana_bloom_canopy/hurt/00.png": "f022eaaa56f0f4e387b78e1a696775e0782f899d691dc403d09b35cd06c51220",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/00.png": "4e6d23b7279008308327ed23548df865192825c617631ca6b35f4cbfe3ff2df1",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/00.png": "86300a2033cbd0c9ebf99da67e75c02b21ffbcb9d1e138111eb5c93dcf408b14",
+    "assets/royal_animations_v258/mana_bloom_canopy/hurt/01.png": "e58c0b9bf9c3ace895f1e6a58be846b9f93d1e1b721028b9953ba40cf4a123f4",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/01.png": "dfb332712bd86fe34caee66bdaaca950326ea4da3dd14c32355472396337fedf",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/01.png": "1b5d07bd51acac2589d3ea3442981cf5964852250e9a83a189934f82c91ac599",
+    "assets/royal_animations_v258/mana_bloom_canopy/hurt/02.png": "5f426cd96114e5f7204bae5e9b84eff674121e86333e7ff975b08e6fe43e969b",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/02.png": "82f8c510632e2f87475e3430fc7919fa15b8beddc8a2ba7e1c84c70c371157d0",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/02.png": "d05ab8be6186f9b6e4088dc8f408fcf19bef363c41713fbc5eb144ab7f5d4c21",
+    "assets/royal_animations_v258/mana_bloom_canopy/hurt/03.png": "a5a62d4e2fc58feeddd0944ff1b1241632606e2b8849a8c3dd8b77da0df353ef",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/03.png": "aca9f45633e7359fe2f75d131f549760c3b3578c0941512b008945a895967d9b",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/03.png": "e6cd9e0973097f025cab054223ebb6e01b82d7be31452dfd9274b2ce0ff35322",
+    "assets/royal_animations_v258/mana_bloom_canopy/hurt/04.png": "99ff442e0733b04a3346708205c44733ed122c1ae52482b87fdad1e93b97dad3",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase2/hurt/04.png": "5ed8478f9af0b2176841e897a27c038f122762837afca584bebadf46d6c8f563",
+    "assets/royal_animations_v258/mana_bloom_canopy/phase3/hurt/04.png": "9c54ef749c8de23f1c12f5ae2a16a26ca6aea56383edaaa95e5653ea2e3cfa32",
+    "assets/royal_animations_v258/mycel/attack/00.png": "41f948409f49b9fd43a58f9f0743c0c969af73ff5990b4f826076a979cfff94c",
+    "assets/royal_animations_v258/mycel/phase2/attack/00.png": "2eb262dd80366de192387d759185567d84bf95f24855cc123df412bfae1b3eb8",
+    "assets/royal_animations_v258/mycel/phase3/attack/00.png": "26bc3480c2d7e700b0b2f569b6b0833ad0096ec4d22f13a400f628954745d0be",
+    "assets/royal_animations_v258/mycel/attack/01.png": "90b19f9e53c1be38972185db021d36ead4c27fcd097e7ffec80fc01f64539cc8",
+    "assets/royal_animations_v258/mycel/phase2/attack/01.png": "35d0788fef3b1f9a5665513cb98c7a36cb4545d3fa9132700e9464f3e63c0fd9",
+    "assets/royal_animations_v258/mycel/phase3/attack/01.png": "b8fc5c466a85feea151e6e0025de6797a42b8e5018c32d9de3e3993792d39724",
+    "assets/royal_animations_v258/mycel/attack/02.png": "ab74a9be6df91ec04a3001d545aef2a2ccbd0d20d700c9053804f2ec25aabac7",
+    "assets/royal_animations_v258/mycel/phase2/attack/02.png": "495984c0da5075b1bfea8ab2116c7fd530aa13f75b8017aef1404b0cbbb62d55",
+    "assets/royal_animations_v258/mycel/phase3/attack/02.png": "5bf59d2b5a1b88bf6da52af3a4777c66a3d7e1873e3f8297855c3091a5a8640a",
+    "assets/royal_animations_v258/mycel/attack/03.png": "a3d0fed5e129eaf1a9b8a33921244f99b2c53060b201932dabd1a4d2926c4098",
+    "assets/royal_animations_v258/mycel/phase2/attack/03.png": "10b97d086f6d71d550a13e17e6b5bf14539448fb7b16387f517e913010098c62",
+    "assets/royal_animations_v258/mycel/phase3/attack/03.png": "337692bdf22cf83ce7f23c0c2366c752004ea6a70f9c400ac63529805a8fcb13",
+    "assets/royal_animations_v258/mycel/attack/04.png": "8a9d61d2bcd79c750c65f12c85c555a09bd22c85d88d244049362e61d736ec61",
+    "assets/royal_animations_v258/mycel/phase2/attack/04.png": "f21a8d656e1135934d08eed52595dbc93693b4dad8813b4cacf514b8f75429ee",
+    "assets/royal_animations_v258/mycel/phase3/attack/04.png": "f9586cbbfeab164dde7ed95c3610c13b9925f1a58ae89d5b9c796a3c2f8aec9f",
+    "assets/royal_animations_v258/mycel/attack/05.png": "9419afb8f9a7401fc971b351126ae98ae1cdcc216f281b601938ec92df21077e",
+    "assets/royal_animations_v258/mycel/phase2/attack/05.png": "78c9234ea6ae688423936264c1f17f76b090b08c87d66b05f89112bae0ff38bb",
+    "assets/royal_animations_v258/mycel/phase3/attack/05.png": "ef2092ba0fa6c3e000d523367c1d35f4946eda261cb2339c965285fea4d48cc0",
+    "assets/royal_animations_v258/mycel/hurt/00.png": "879feaaeeff9e76cd1ecde3401e80216b17eadbeb143252671061946d7d2f060",
+    "assets/royal_animations_v258/mycel/phase2/hurt/00.png": "57690d1e45653ab92b4746aa8858210e7f1ed9b2f2554acc8fa4456fbb88f242",
+    "assets/royal_animations_v258/mycel/phase3/hurt/00.png": "25c44c6cc01139bdee8045cf7b1013fa236523dfff5da84a5026e34fc41bfc29",
+    "assets/royal_animations_v258/mycel/hurt/01.png": "c682e487fb7cc631a06aa5981878225be99b98e6f30044e3d0e79d4b498a0e8e",
+    "assets/royal_animations_v258/mycel/phase2/hurt/01.png": "afd00a011907975a5c5927061d2b921e1c166a8c651783ddbd7bd182c3a60c9f",
+    "assets/royal_animations_v258/mycel/phase3/hurt/01.png": "1100c1ff64ecbba50f7f2913027dfdba0768260454d172a366ac233795980416",
+    "assets/royal_animations_v258/mycel/hurt/02.png": "bb83100f8dbc70adf1a47658455bab6637f744b9ea5c32bd382a8fcd624501d0",
+    "assets/royal_animations_v258/mycel/phase2/hurt/02.png": "b9d4aed8a199589af96956695f9992b53b6272afc98c98565a7347998e1a5e69",
+    "assets/royal_animations_v258/mycel/phase3/hurt/02.png": "80eaef9c0c3279ba81df2c5a123aa20a62d14dca15010868794ffe01362b2aee",
+    "assets/royal_animations_v258/mycel/hurt/03.png": "6dc00f5056151e4e1427b9f9c9460a78d83e89e0ba21103f7af06f5f02444cfa",
+    "assets/royal_animations_v258/mycel/phase2/hurt/03.png": "0c7a56f54c38904b80939a632e8f316958b8c52fd4a279ec2fdc410d699e0249",
+    "assets/royal_animations_v258/mycel/phase3/hurt/03.png": "de20f551ab408ef1d6d1d4f8d6080db689c75686693fbc91d7519522ab8eeb9c",
+    "assets/royal_animations_v258/mycel/hurt/04.png": "9419afb8f9a7401fc971b351126ae98ae1cdcc216f281b601938ec92df21077e",
+    "assets/royal_animations_v258/mycel/phase2/hurt/04.png": "df8b7b86ac44164f6b8ba7173bd34f58331ba4a70cb1d9d220b16477f3883193",
+    "assets/royal_animations_v258/mycel/phase3/hurt/04.png": "e96f1453ad28043ad72f5732a44b4dce275032134b6bde323dadcf906f856518",
+    "assets/royal_animations_v258/raider/attack/00.png": "4fbea09c44dcac61edc5eee656f6da0a4c37a1ef9e71d562b0c9776ab1b1db67",
+    "assets/royal_animations_v258/raider/phase2/attack/00.png": "3bb159bcf1114cd42afbab28db2f3504c7d14e5857860c160d48e0e40c43d5c6",
+    "assets/royal_animations_v258/raider/phase3/attack/00.png": "621608ab03ed500d72c35e48c092aeeeb84f163dd2f3b770e4a82b160dc2a467",
+    "assets/royal_animations_v258/raider/attack/01.png": "713b815be29322662132b681570f9354a783c0cf7a5f2150f1ae13114f3701c6",
+    "assets/royal_animations_v258/raider/phase2/attack/01.png": "6a54072fa455cad124a3224d81bf44fbed82e278ef054c4a9a38034f07eac01b",
+    "assets/royal_animations_v258/raider/phase3/attack/01.png": "8ae84f8590e966cf62954541a3508bff696675d5a97f3bd384d851151269af39",
+    "assets/royal_animations_v258/raider/attack/02.png": "353f36fce822060869af0b8b9b85185034987aa64aef247985c1988210e58e16",
+    "assets/royal_animations_v258/raider/phase2/attack/02.png": "771b51b9572aab024a23152825f02b8e15c97e5d54db0b7e5d283d4ba7cfd306",
+    "assets/royal_animations_v258/raider/phase3/attack/02.png": "3e93f9e8b2dca288c9468cf2ec91344ba970d3b83b12cf6fb4e8a0289767d0f2",
+    "assets/royal_animations_v258/raider/attack/03.png": "e2f5c9e6747c292b3e0adabf51e09126ad52645c7865a8315898a97883673b10",
+    "assets/royal_animations_v258/raider/phase2/attack/03.png": "ba0ee93a4ef00d7836e6ad73ccddc230e6c4b87531734022d6f0dd782bdaf4fe",
+    "assets/royal_animations_v258/raider/phase3/attack/03.png": "c5f63eec065c0c2b8fced4210b6729528ad1f75afc8f39373a31efdfbb387ad5",
+    "assets/royal_animations_v258/raider/attack/04.png": "aae87d9b13bdbcd8da4d3f5e020dc9f189ea195961de689ecf045f7787740801",
+    "assets/royal_animations_v258/raider/phase2/attack/04.png": "e51ab18f4cd8bbed1e10dfb8e6f91b3382da2526249756ab4c15f3e0b55a373a",
+    "assets/royal_animations_v258/raider/phase3/attack/04.png": "2b9263ff5828baac581d2ce6fad77ded3e9f00538d156cbebd588c031b7ec26a",
+    "assets/royal_animations_v258/raider/attack/05.png": "5267d9f422434c0490aeeca3d0b66039c88fa7cf540e902549b99ac2679dafcc",
+    "assets/royal_animations_v258/raider/phase2/attack/05.png": "66beef324c03a45a2300130f24ef098d87a2eccfb838be44bf13a52c630c974b",
+    "assets/royal_animations_v258/raider/phase3/attack/05.png": "5a699290c4603e9b80f4da988d473ecac1ebe99aeff5c1a28c8cbf4a368f211d",
+    "assets/royal_animations_v258/raider/hurt/00.png": "abd078ef4bffce90b757b87185deedcd3da8a46f4626bf1568bc9f889fcc0a7c",
+    "assets/royal_animations_v258/raider/phase2/hurt/00.png": "d1c0de31c3756a8b4e6bdc4251ea4c747f706bbf5c7252c99f4cf9d4668271c5",
+    "assets/royal_animations_v258/raider/phase3/hurt/00.png": "6afa63c7b314202633a9056fae9e5459e4cc245b8481c2e60dac5932f0b0b5b5",
+    "assets/royal_animations_v258/raider/hurt/01.png": "0fa3ff72d1d7a6f17b01b4770f74072f02b80ec040ca83d5920a4221ddb53449",
+    "assets/royal_animations_v258/raider/phase2/hurt/01.png": "0a3570ea9ccdd7fd2710aa3c4388e4c36e9d323eda8d4e9ec6e3cbae7014bbd5",
+    "assets/royal_animations_v258/raider/phase3/hurt/01.png": "a988d8706448964969284749fbcc8edace04d36052139cbb27c5093092be0dc2",
+    "assets/royal_animations_v258/raider/hurt/02.png": "b8177dc6897d5b781e90462bc3984799d72ac414784abe7fd74044f49c05866d",
+    "assets/royal_animations_v258/raider/phase2/hurt/02.png": "5d8c16270991aec6bfbfb55cfb89412771bf7f67a2a3c2cc0dd172807f5fabee",
+    "assets/royal_animations_v258/raider/phase3/hurt/02.png": "4d2e37ca7c8bc01d8d9b0e6f566d9e2a9e7e519c62966fa5c68058358b2df40f",
+    "assets/royal_animations_v258/raider/hurt/03.png": "01920c80dc26045da870c61426aeb9f1d56323c56c74294cfdc652c40e2058ff",
+    "assets/royal_animations_v258/raider/phase2/hurt/03.png": "f83c1bfba2a9ea1b028f583fbce62de069076454dfacd72dab300c21ac90a71b",
+    "assets/royal_animations_v258/raider/phase3/hurt/03.png": "eb59e86a3cb17d3281852f17c7e0c77606f1168a6f2674a1160cb3858fffbdff",
+    "assets/royal_animations_v258/raider/hurt/04.png": "5267d9f422434c0490aeeca3d0b66039c88fa7cf540e902549b99ac2679dafcc",
+    "assets/royal_animations_v258/raider/phase2/hurt/04.png": "6e7ae848d7f2bc15f83344adeae14217872f2166b85948057c99fc8a8e2f6ebf",
+    "assets/royal_animations_v258/raider/phase3/hurt/04.png": "76cf75b07e39b52889c4a2be4578e76070a4cdf1a1d2eb974ee0b71d4fe6dc39",
+    "assets/royal_animations_v258/rime/attack/00.png": "2bd96515536cbf1b983ca3971a7efeeace17a4ab44c64c5dec0dbd85094a5528",
+    "assets/royal_animations_v258/rime/phase2/attack/00.png": "545f946825b09f846c7ddda687ca710aa410a7e3ba4963e87590d28bd3cc9cc4",
+    "assets/royal_animations_v258/rime/phase3/attack/00.png": "e7dfa245252bc1b01258110b2d7557d096c33863758bc4b876dc973c16602b3d",
+    "assets/royal_animations_v258/rime/attack/01.png": "21becdb9c3837d128467c3ebc47298e47f053cabd516f011913934958bae58b1",
+    "assets/royal_animations_v258/rime/phase2/attack/01.png": "7ef3e4c6a0613c3571ec52475a395330da6a06c9db71a8500a8aa89bc476e21b",
+    "assets/royal_animations_v258/rime/phase3/attack/01.png": "a282e2b0e67a456b19d7d1f85443617802fe135118710360cc0a9478cb43b0a3",
+    "assets/royal_animations_v258/rime/attack/02.png": "ce91b3efcb841fbafabbdc84d3e01ca1d84b8ac88743f23c59ac0c442c427d42",
+    "assets/royal_animations_v258/rime/phase2/attack/02.png": "ee064294978cd92cb14330276c94dbd1e9d609a555828d7ec356239682f4f167",
+    "assets/royal_animations_v258/rime/phase3/attack/02.png": "f0409265c53062cab8bf4df5cc974f0e1329ac26a908c8434ffbd722df8abb2c",
+    "assets/royal_animations_v258/rime/attack/03.png": "57a8cd9eb2a99f00b1a960b8b7ad53cbfdf57f0554f7299b1cfbb624d2f07944",
+    "assets/royal_animations_v258/rime/phase2/attack/03.png": "b7240e55720c4109f83ab5b884958ab3d0ba3c93f1c52fd716812c4f2a74e04b",
+    "assets/royal_animations_v258/rime/phase3/attack/03.png": "38bdfdc113c34b04bc439f07d419edd10266051cdeb3c1daa7d431e85c32328a",
+    "assets/royal_animations_v258/rime/attack/04.png": "3ee9413501607a94ec119a87cc775664ef1e820ba8c668e14e0de4fea7333093",
+    "assets/royal_animations_v258/rime/phase2/attack/04.png": "0b07f44424186f22845e64c140111cf86fc2d6d36ab1c3a494a542f37f176738",
+    "assets/royal_animations_v258/rime/phase3/attack/04.png": "aa56f363303e41d5c6a009c18fb5ba456f41746e8fed161c81df10322edf648d",
+    "assets/royal_animations_v258/rime/attack/05.png": "e2c3d4ae99eb7f35451c26d895fc274700db1f096c39984c7c61c98ea5a852de",
+    "assets/royal_animations_v258/rime/phase2/attack/05.png": "e8dd752e9f988204f2b52ad07f650a07c51edfa22ca98474c5af2b2908e3f797",
+    "assets/royal_animations_v258/rime/phase3/attack/05.png": "8af61111d1cf6cd03919e844f112f2bfde4c06ad98885285c396f6a88d997ffb",
+    "assets/royal_animations_v258/rime/hurt/00.png": "c71972f4cced20bd507e2177a3d7d0a91d755d426d7056b9702df3e41cacb3cf",
+    "assets/royal_animations_v258/rime/phase2/hurt/00.png": "855baf9a975dba4205ba4af6aab70d72a49473efdc1280e25bf00469179997e8",
+    "assets/royal_animations_v258/rime/phase3/hurt/00.png": "b3e5e7d62434cc94fe3f2fe0eba13d9993bacb40d97f460837846c51f8b5b70f",
+    "assets/royal_animations_v258/rime/hurt/01.png": "0d97392863c4a7b24827a855bb853cf04a22bacd50318e2f74ef293c914de64c",
+    "assets/royal_animations_v258/rime/phase2/hurt/01.png": "6a4b1d7b262f8b64e35abf1ecd71754d26401fc08ba84756111f03535f9d2c12",
+    "assets/royal_animations_v258/rime/phase3/hurt/01.png": "11a8a42b469c760f777855876c75430724e6b85817ec543d0324386567d223ed",
+    "assets/royal_animations_v258/rime/hurt/02.png": "c282ec037c216122d0801b3b73ac33201777c8a40cdf62286a8905d7281f9521",
+    "assets/royal_animations_v258/rime/phase2/hurt/02.png": "f3ef0dff8da4492b8f0329572bd3ecf7ab65ddd58032e7184e2b66c78f10fb2c",
+    "assets/royal_animations_v258/rime/phase3/hurt/02.png": "a7e4176a3f28bbaa932d240fc50272f7b48f07c5feaa8bfa35ec1d34e9d2f4a5",
+    "assets/royal_animations_v258/rime/hurt/03.png": "ee94621a60c00212e72728253a2fb83e4762dcf1a59849883b64908174532168",
+    "assets/royal_animations_v258/rime/phase2/hurt/03.png": "5f50450b880965f54c32bbd8b94a7917dee0a27319896b50d34e34ae71f04fcf",
+    "assets/royal_animations_v258/rime/phase3/hurt/03.png": "d5a24daf54478f670425dbfe8a5aa2bbae5913b31c37ba1dc723a1aaeeae8a4a",
+    "assets/royal_animations_v258/rime/hurt/04.png": "e2c3d4ae99eb7f35451c26d895fc274700db1f096c39984c7c61c98ea5a852de",
+    "assets/royal_animations_v258/rime/phase2/hurt/04.png": "704f3b253a2a7bf36d5d5fc03296374ce53c7d9cb94020a9657d435409d8f78f",
+    "assets/royal_animations_v258/rime/phase3/hurt/04.png": "f77e0c9e49bc674a9e70681160dac2467088710102244cb32adcfb1267b60de6",
+    "assets/royal_animations_v258/ruin/attack/00.png": "80f3be766c058b053e1658c8ffce56f89c9defe62bdc675141895403ec076a2b",
+    "assets/royal_animations_v258/ruin/phase2/attack/00.png": "ece56cb5fcf3b4f196f38417d544cb19e7ef20964a25678b7bace450f4adccc2",
+    "assets/royal_animations_v258/ruin/phase3/attack/00.png": "533c63d884c02ff2360350c98033115b5e0663437f17a8fda164386faae9194b",
+    "assets/royal_animations_v258/ruin/attack/01.png": "d1fcf0f95ee8b3461cfb4d01efd85432e6f3e5a0e017c7b04e48004f39883c67",
+    "assets/royal_animations_v258/ruin/phase2/attack/01.png": "92745ab3df93489e85e2af725b09c1a41ee854c43da0f67dca2a078ccc1e8b93",
+    "assets/royal_animations_v258/ruin/phase3/attack/01.png": "2c7a47d0f7c6e978fe05df48491f5d7bd13b402c935edc1287c01a2addfccecc",
+    "assets/royal_animations_v258/ruin/attack/02.png": "e09d6a42df856e4190e9286c226a298140fab8c8f94251e27b9f7a1c9b77ad8b",
+    "assets/royal_animations_v258/ruin/phase2/attack/02.png": "70a76a6e71227dccb2c3fb6214fb0a11032532ff96fe8086231beebe891fd35a",
+    "assets/royal_animations_v258/ruin/phase3/attack/02.png": "dbb417f0a9288bb1fbaf22da759058afdebf9b6fc01a3662ff83643d8ad513c6",
+    "assets/royal_animations_v258/ruin/attack/03.png": "6955623e1cc1d2713f2ce3f1c834b33c36d69ab48dfe47b92ca5bb41e714891a",
+    "assets/royal_animations_v258/ruin/phase2/attack/03.png": "06b272e8cb36888f3443d81918f287f236ac2aacffe49d6b39520180cddc21c4",
+    "assets/royal_animations_v258/ruin/phase3/attack/03.png": "e0bebec8ded3e21348ea5ee42a2d42b2af7781238d85b322468a90e3c2433941",
+    "assets/royal_animations_v258/ruin/attack/04.png": "4e550763f62a5b40a3052661ce7e5fcee0bae9b0e001e7804f5e92504677299e",
+    "assets/royal_animations_v258/ruin/phase2/attack/04.png": "655550b33848b8787d43caab1a3073f9f55df7851a0fec0ff9f050169b90151a",
+    "assets/royal_animations_v258/ruin/phase3/attack/04.png": "9cdfcc6f27f20bfc44f9a7e64c4347dafc78dd527b7e231f00eac469b19b077a",
+    "assets/royal_animations_v258/ruin/attack/05.png": "03c8e14a8fc51d299f9f8c585bcbe5243c7b6b18936eda6d27efc16aac371fef",
+    "assets/royal_animations_v258/ruin/phase2/attack/05.png": "6c418a611c9c800a8a2419f8e7dfeee5d490adb02ac45cd41073f4943f107703",
+    "assets/royal_animations_v258/ruin/phase3/attack/05.png": "98a2f2fecf3446ead6b3c1e014a7b5e55ec408a7ee9dd2b29054e6ed6b218b53",
+    "assets/royal_animations_v258/ruin/hurt/00.png": "db9e20a15c51e6e36d29f1264fccc0ea9a418f296dc86128424e761cd71d63e6",
+    "assets/royal_animations_v258/ruin/phase2/hurt/00.png": "2bea8969a9b938fa45786177111179121b9f2639bb4d131157211d614a23b3c6",
+    "assets/royal_animations_v258/ruin/phase3/hurt/00.png": "48a6d1d4bda1ffc550aaa4d15111c97516c33cd66616d8bbec4e9f6a5b589a16",
+    "assets/royal_animations_v258/ruin/hurt/01.png": "02ebcc4db27cab9e8bf705511c7d65e7e63e49384420d54ce1bf93ed135dfcc1",
+    "assets/royal_animations_v258/ruin/phase2/hurt/01.png": "20036e1dad6d893c8d4d1f9fa3aa3f68cb136c4e9ded2528039e5ccb400f7ca9",
+    "assets/royal_animations_v258/ruin/phase3/hurt/01.png": "ac9995c556c803768e10884e41be11c384bd6a2a42f8d199acf28bc9c87c7ffc",
+    "assets/royal_animations_v258/ruin/hurt/02.png": "044c9c0ff78f9f2a103b12b8549e3b0c06149306b159f80d6ba06ad90a840972",
+    "assets/royal_animations_v258/ruin/phase2/hurt/02.png": "46f5dddcd885a52ad9a42eb5a01dc0ba2f5d13d9f00d3a9e7cfff3a84389d4e5",
+    "assets/royal_animations_v258/ruin/phase3/hurt/02.png": "9af98dd826b97caca4257d884df2a62087a295202bce24ee66fd583812491d80",
+    "assets/royal_animations_v258/ruin/hurt/03.png": "9bac5fe10f36a96c74ea8a5c32b13602c2b8b0e6fffadf6890e531dc2aace497",
+    "assets/royal_animations_v258/ruin/phase2/hurt/03.png": "7c4dc84fe877599ad338504379633431174c9be5f6a189c11109bc285ecd2f5c",
+    "assets/royal_animations_v258/ruin/phase3/hurt/03.png": "b753a83bbfe1e8e19036a172f1d86d6c54af9e654e5215982344cf1cd5913f6f",
+    "assets/royal_animations_v258/ruin/hurt/04.png": "03c8e14a8fc51d299f9f8c585bcbe5243c7b6b18936eda6d27efc16aac371fef",
+    "assets/royal_animations_v258/ruin/phase2/hurt/04.png": "5951ed11fced9fbbb926227818e674832cccf76eea102433ed5101d482075ae7",
+    "assets/royal_animations_v258/ruin/phase3/hurt/04.png": "a9ef9dcc868f4eda6d62bc70999ba0fab02cd60aee9f0daa83b8048d6e53b79d",
+    "assets/royal_animations_v258/rune/attack/00.png": "d8eb9cd99ab53187d620f66ece21bba0171caca3c9f196eb839051d94ea082a8",
+    "assets/royal_animations_v258/rune/phase2/attack/00.png": "a172182462fca0beb2052b40458016c1e11518b1e81578b13e1bb9672a48197c",
+    "assets/royal_animations_v258/rune/phase3/attack/00.png": "d1738ccfd5dc7d8dc52fbf61d64de8e97c2cf78bcb06751d2a505f4d63ebc404",
+    "assets/royal_animations_v258/rune/attack/01.png": "da38117ef7163cff23222a5197d6645a8e9fd56a8cf3cc1e3e160fe221d32005",
+    "assets/royal_animations_v258/rune/phase2/attack/01.png": "cf9d1ed0b06bd101542bb9f5495fe799ffb5601a71d565e6dd744cdf91f47c00",
+    "assets/royal_animations_v258/rune/phase3/attack/01.png": "79ea7a89bf181508e17cd8cb941051d3112682a89eb07f0114a5613b2294c30b",
+    "assets/royal_animations_v258/rune/attack/02.png": "de0ec37470e5bdc715a1c60484ec6f528ebe6332ee950e2a5d71c61bb9a4d478",
+    "assets/royal_animations_v258/rune/phase2/attack/02.png": "7c2e9be9204edb8c01ec5a8c9f6db85a186fbfad5a1274a53d5a4bd36c54d033",
+    "assets/royal_animations_v258/rune/phase3/attack/02.png": "d6fe85c23d0b18e8648dfa74d6c391795405fc9fae654b29f02a619fdd6c0cbe",
+    "assets/royal_animations_v258/rune/attack/03.png": "f222fbceaa0dbab63e320d94a1f8979533d16e537a0a1f06a2f935a533f1dae0",
+    "assets/royal_animations_v258/rune/phase2/attack/03.png": "08fa367dbdafa1ec510449ee114feb14f7fe941db0ce956488c8a0bb97081de1",
+    "assets/royal_animations_v258/rune/phase3/attack/03.png": "c056558ffca05fe99ef216f868fa32362fa29975eb62f038fbdddcc90889ecfd",
+    "assets/royal_animations_v258/rune/attack/04.png": "62ce3c0fdb49b2b936db43824553e22c90fae5b8236cf6970a2529aea98aa356",
+    "assets/royal_animations_v258/rune/phase2/attack/04.png": "63af8e19c2d33a026a2a6a15ddc8230889ca6687c39f7ffa75a7392e8b0df953",
+    "assets/royal_animations_v258/rune/phase3/attack/04.png": "5e7f81bb236bd943ec418c31c45cb9295596e0a0fd67e7bdc4f4005549d4b63d",
+    "assets/royal_animations_v258/rune/attack/05.png": "a851c71629aa420a5e261d1bbbaf703eebb74398ee33877742aa403b01c4e909",
+    "assets/royal_animations_v258/rune/phase2/attack/05.png": "fdd6666a09ddd5504546b93a5fb87b72cec0e5ba99f83c34a815faba3c04598a",
+    "assets/royal_animations_v258/rune/phase3/attack/05.png": "c3e28b2b8ac7b0ec146efbe3e0c753f124dde3c0530314ab85cb8975486c2a59",
+    "assets/royal_animations_v258/rune/hurt/00.png": "3cad07b80f71fc6567fae93003ca3d573d84f097af76b23f7807a1bdf909f862",
+    "assets/royal_animations_v258/rune/phase2/hurt/00.png": "cb50af1cba5abec68eb96ae3bc5bd77b249c2579d967a0f9b90cfe376e8c5c08",
+    "assets/royal_animations_v258/rune/phase3/hurt/00.png": "ffa003c53ba2fb51c942386f9da76d46bea3ee6aa8fae585dd1e6606994bc706",
+    "assets/royal_animations_v258/rune/hurt/01.png": "48dce4bc9f881ce79061e5de1ce58a77890fce151240ae429aa635e9aae88c1a",
+    "assets/royal_animations_v258/rune/phase2/hurt/01.png": "a7d4b80636209f38d60a5ca418f93f3dc8cb86ee98a44f6e4c848137e60fea5d",
+    "assets/royal_animations_v258/rune/phase3/hurt/01.png": "7eb78660a380b8da885129ed98418c2e6e9645b0ffe004cd58c20b8172ae5f74",
+    "assets/royal_animations_v258/rune/hurt/02.png": "e8591017d6f97873bb4d84fe78f8931e0b48c879d0944b25bcd11a9e2c0dd3c6",
+    "assets/royal_animations_v258/rune/phase2/hurt/02.png": "0b698d7de4fc1e3aaf74c5519325b7b661875245d55d835a8836af93380fc5ca",
+    "assets/royal_animations_v258/rune/phase3/hurt/02.png": "3f31312dcc0868ba582410cd00eb1ea4fcc082c620fb11cdb6bbd8b130525caf",
+    "assets/royal_animations_v258/rune/hurt/03.png": "2d63eee1a842576f18f1522be1261f495260310d5f0ef0e144496f4a68d94410",
+    "assets/royal_animations_v258/rune/phase2/hurt/03.png": "01992d381b9d8694749765fe08789a0b3a0f8aed231db4a8b5f92ad6ccde8738",
+    "assets/royal_animations_v258/rune/phase3/hurt/03.png": "f59aa34bdbe3e2ac0349ea0cb268bc0b08e17e3ca0a0bff92610ca0c0c1b2ff3",
+    "assets/royal_animations_v258/rune/hurt/04.png": "a851c71629aa420a5e261d1bbbaf703eebb74398ee33877742aa403b01c4e909",
+    "assets/royal_animations_v258/rune/phase2/hurt/04.png": "5ccbda1044eeee2e66c6a18ba4dbd4b6004a3551c38977e853b9e2012979d0d1",
+    "assets/royal_animations_v258/rune/phase3/hurt/04.png": "ad3251f389c50b08f80c30d8a87d981c5ed67cf8edfe6fc76036084a1f147a58",
+    "assets/royal_animations_v258/storm/attack/00.png": "a1b0338118e2fe66910087e20983d6199c27549ae2d0bd72b27d648857180b1e",
+    "assets/royal_animations_v258/storm/phase2/attack/00.png": "38fff308dab65b158b210aad608e5d108cf86235bbce6fdbade3aec5a0f8a9b7",
+    "assets/royal_animations_v258/storm/phase3/attack/00.png": "f0fe61b40a7451ce774335b3d9e611a4459286f58e84543f5ffa650ab35a70a5",
+    "assets/royal_animations_v258/storm/attack/01.png": "29a1c8482076b8f3ef17a2f2823de7f3f94651e10fcd2535e7b0ea8fa6d62a30",
+    "assets/royal_animations_v258/storm/phase2/attack/01.png": "f93b7f007b0abe2e4c15a16e125123dc686d02096108bc260a7278d2376bde89",
+    "assets/royal_animations_v258/storm/phase3/attack/01.png": "157168182a6336bf67445984b3754d9e46b68a741e2c36b88f13945328c81127",
+    "assets/royal_animations_v258/storm/attack/02.png": "cf5410d5703972704dc05a4d38fd1c066529560c3aadf0739d19cc4a57fe9bed",
+    "assets/royal_animations_v258/storm/phase2/attack/02.png": "09acc267a44953b96b576e9b1a7a6fa3583fe455e0fa91cbf09d211b3fc03a8b",
+    "assets/royal_animations_v258/storm/phase3/attack/02.png": "7c816f611098e24b01d33799e16975a8e3ec4b3b7742089ff2e9e668010b95f5",
+    "assets/royal_animations_v258/storm/attack/03.png": "814d343c0a7bfe812a2655b5988a1952406d7a4101caaf35b2bbcbdcff540b7c",
+    "assets/royal_animations_v258/storm/phase2/attack/03.png": "2021f79ab4b4179f29f4413f25140d9069dee6dc410b32cca93762133e7fb0a3",
+    "assets/royal_animations_v258/storm/phase3/attack/03.png": "db6db7a4e73a01666625aecf0f4d4c987156710158ea1d3b9323db913c35dfad",
+    "assets/royal_animations_v258/storm/attack/04.png": "d1ee6c02e17b03edb1ae4c17c0705dc019e1cd4325185e58c8fa0e697d2d28e1",
+    "assets/royal_animations_v258/storm/phase2/attack/04.png": "9a8c9eaa0ae51ab861aef47ba9baafd2c8c4a5bf0f5ce3f6030d684695240269",
+    "assets/royal_animations_v258/storm/phase3/attack/04.png": "37f377642233dfe124992423f33997d1ea690ac78b679525724bff5c4bf9bd5e",
+    "assets/royal_animations_v258/storm/attack/05.png": "b9eaf310d29264b6e852bb6c0ba1c2bb9e851bedac5697a0def4ba5f5eaf2214",
+    "assets/royal_animations_v258/storm/phase2/attack/05.png": "fad115836e52c7b122dba174520d8b4e8c94bae92334a9055333fa269a5bf187",
+    "assets/royal_animations_v258/storm/phase3/attack/05.png": "ff74fa81d564f6f1497f9c0e9576484597415debbdc740984d42cb4bc8aae619",
+    "assets/royal_animations_v258/storm/hurt/00.png": "32a206059758f587541e9f6e204e241efacfc3e77e82556ccf16031fb6389d45",
+    "assets/royal_animations_v258/storm/phase2/hurt/00.png": "3f06cb2e698f34200581f33fdeb6d158eca17afcb721e83a17aff65c7b768530",
+    "assets/royal_animations_v258/storm/phase3/hurt/00.png": "08c8b13f5523f2f47a294041c4e4c82ec1da386ed0d073a3aef1b8a3d7366a04",
+    "assets/royal_animations_v258/storm/hurt/01.png": "f6fb21b92ea7b6f62cb10554d8e04a1e602e72a6a6e7f0d88189ad3dfe52cd21",
+    "assets/royal_animations_v258/storm/phase2/hurt/01.png": "0a6c576608bdb8d43f22f06a8af47482d05e8c4ed54b1aed14c1c99e8fa60d32",
+    "assets/royal_animations_v258/storm/phase3/hurt/01.png": "051d75c153685b1f52f02974b47f589ee230cd9490610b3b050c0fb6fb96e35f",
+    "assets/royal_animations_v258/storm/hurt/02.png": "e8e7907cfd874ddfe90a11ea738d4fe6a1b27f5b5ed24cee15478e58818aec84",
+    "assets/royal_animations_v258/storm/phase2/hurt/02.png": "26d287a9b13f91d95fff781c83102f7ccfa02b0bd1c274c886b08dbf03930aae",
+    "assets/royal_animations_v258/storm/phase3/hurt/02.png": "23861b0bbb8ec2d979aa3b06a011985a041bd26184d80bd6e2bd1da619b84fab",
+    "assets/royal_animations_v258/storm/hurt/03.png": "1c7ee75da969cee06f636aa63744d2807659352d0a43c7d8de0d7ed29a6d1371",
+    "assets/royal_animations_v258/storm/phase2/hurt/03.png": "d2cc52ef08d66131205b31349215eeeae1e223d90bc3dc8189a026b4dd064199",
+    "assets/royal_animations_v258/storm/phase3/hurt/03.png": "beb5e30da2dcb739a0d3f320a04aaaa1016cca5427bd3b641d23e2e3e8b8d8c9",
+    "assets/royal_animations_v258/storm/hurt/04.png": "b9eaf310d29264b6e852bb6c0ba1c2bb9e851bedac5697a0def4ba5f5eaf2214",
+    "assets/royal_animations_v258/storm/phase2/hurt/04.png": "e638faeba667a45751e9edd9295a670d3a6cf5356e0cc560a0f275beb039e63e",
+    "assets/royal_animations_v258/storm/phase3/hurt/04.png": "2c05c5d44d53c4b8d9c6415a81c99cae7ffe9f81fa7ef96358f33cb70de12125",
+    "assets/royal_animations_v258/tar/attack/00.png": "2b126d5ebf780a20d2cb782c62745ef840a2d1fee8935c2c404ffd204e0e17ed",
+    "assets/royal_animations_v258/tar/phase2/attack/00.png": "62bb75cf6e91e136efd4e8f498cf50df0fed702c40a6d7dcd6f64aa3e0d8f36b",
+    "assets/royal_animations_v258/tar/phase3/attack/00.png": "c6dddea8805b9d193e2bcac15215f15cf97da3f0e7e12181f98b2a9eebc7eeb1",
+    "assets/royal_animations_v258/tar/attack/01.png": "d760c9193dba1bd781e3557fafddabcd1b55568038eaa11d894a58503f5f4d68",
+    "assets/royal_animations_v258/tar/phase2/attack/01.png": "62a9206c2cf11c2c6965f47ac323a391749b1f8bea4a9ee22f2cd59fa9e6b297",
+    "assets/royal_animations_v258/tar/phase3/attack/01.png": "aac95ad5f11c84958bfc044c925d09fbb9b60e4107971de316008aeaf2d82347",
+    "assets/royal_animations_v258/tar/attack/02.png": "8cc9071ef8d157da33263dd3aa9a9fdb7026c071378aab8ddb405f80a912a70f",
+    "assets/royal_animations_v258/tar/phase2/attack/02.png": "acecfb0da35f3a1a49e32fa36e1444598f565b9689b7561a3d781c20c0623930",
+    "assets/royal_animations_v258/tar/phase3/attack/02.png": "e47d8d05630b24cd1924f7f3534447564269d95209935ea5d398129e9a44f1f9",
+    "assets/royal_animations_v258/tar/attack/03.png": "6305e23f1cadf9650baae957b40eb29c2b812e2066a99dd86ce25dff7d1da5c3",
+    "assets/royal_animations_v258/tar/phase2/attack/03.png": "3cc9e315f6440c9375a5757dcb9c9f3749fd11f1fd08ad1245843eb50c4bcbf9",
+    "assets/royal_animations_v258/tar/phase3/attack/03.png": "e0883afdb98acf96c65de9f8bc0a2670286be790eb96078e0ec511b9bc907d1c",
+    "assets/royal_animations_v258/tar/attack/04.png": "a6be776e1febe1351f232ef1c2fdb7f988f2c5a5a9ad46409447c98b5662f74a",
+    "assets/royal_animations_v258/tar/phase2/attack/04.png": "03b5ef5c3ddc5f252f42ae0ee005f8f32c28018233ccd8e0d787e59aed698b8d",
+    "assets/royal_animations_v258/tar/phase3/attack/04.png": "190d872974c2848394f0e0e70aeb01668699dbb3b24ef6555eda4bac1d3a8158",
+    "assets/royal_animations_v258/tar/attack/05.png": "7918e0c7a7d2a6c60cd9f9aa16c4daaabc9752753c9b2fa53e6e595a23707e90",
+    "assets/royal_animations_v258/tar/phase2/attack/05.png": "c97ed3f3a38aea88a95244f8731cfe98c4d390fc68263973c38cab050ce73d10",
+    "assets/royal_animations_v258/tar/phase3/attack/05.png": "a368d6d866898fc3ca33be94164577b64cc620a5fc935c2a2162056488237965",
+    "assets/royal_animations_v258/tar/hurt/00.png": "e788ff642bcfb3d2c58a2e2b65a3bd7a31987015e992daa034fbf88cee5a9483",
+    "assets/royal_animations_v258/tar/phase2/hurt/00.png": "52e2ba5886a811a22ac88c75d9a2282abe13720d57179cf3f0138ff42d34412a",
+    "assets/royal_animations_v258/tar/phase3/hurt/00.png": "bbd88c28b4b84f932042ae21c8ab8a07aab58a171b7ae4dca262227708736114",
+    "assets/royal_animations_v258/tar/hurt/01.png": "018feab8674232f41ce83dc2422b6dc2ef29fc8a703b9a62be7a48b4bcf1ee01",
+    "assets/royal_animations_v258/tar/phase2/hurt/01.png": "5a25694169b618e73806b1192be508c23da0c690286fc551db09f3949b59e282",
+    "assets/royal_animations_v258/tar/phase3/hurt/01.png": "950eee2d6082908752386392c532cd4aaded358a12b19dac0617b076060f4a7d",
+    "assets/royal_animations_v258/tar/hurt/02.png": "f6b5b83201073bfdf69d8a495fdf3f276b65fcb885b1a0871911190953c2be03",
+    "assets/royal_animations_v258/tar/phase2/hurt/02.png": "32d716c30073a3a4684371248b589f88241dcb5b7db75b21caf653ee61cd1289",
+    "assets/royal_animations_v258/tar/phase3/hurt/02.png": "ce54321a398c7be765482921bfc573a574c1949447f626dfe04dfdd0683f7274",
+    "assets/royal_animations_v258/tar/hurt/03.png": "0a67e427a3b3bc5702481f5c7045c947f3a031a938c747eb94aca1bd54b55753",
+    "assets/royal_animations_v258/tar/phase2/hurt/03.png": "6acfac504555ef2cc38c3d6f248d516a91c9d13a9d44b57ff59ddbfa3b384afa",
+    "assets/royal_animations_v258/tar/phase3/hurt/03.png": "99bf7fd4f455171f5ad2188a6cdc297dd42dcb8b1345b1f0b389ea008287e187",
+    "assets/royal_animations_v258/tar/hurt/04.png": "7918e0c7a7d2a6c60cd9f9aa16c4daaabc9752753c9b2fa53e6e595a23707e90",
+    "assets/royal_animations_v258/tar/phase2/hurt/04.png": "d3a705e8253cb583e89756a315fd235e6723c818ea57b7093f0dd3155b757fd6",
+    "assets/royal_animations_v258/tar/phase3/hurt/04.png": "c73b8dc7bb6a649c3b988f47c8fafa54b906aaa21ce3e013513f2498d67e9fc6",
+    "assets/royal_animations_v258/thorn_savanna/attack/00.png": "93f989e6cd82ff489d2ad0ad91ad4a78b98fa77d86b2170a0c3888959651d7ee",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/00.png": "f5c2372bf5d9a1917fba3002923c78d461c080acb0425edbbc444b6342d6a5c0",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/00.png": "fa2bbd0cec00a169f8576e38bb0697dfa7970efda6eb06b74265f7a179692786",
+    "assets/royal_animations_v258/thorn_savanna/attack/01.png": "7ef918d27528081f7f111df6e411f467aa7b5b1a51ac8510212c067bdbf96045",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/01.png": "d41fc4d7ae2338b2b7ac79b76bb25237ed16c636b4022fe93e43a38b35fd6e35",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/01.png": "dab6cf0732425cff7b7201709c0ef46dce885c8879ebc156d2ab60ad957ecb4f",
+    "assets/royal_animations_v258/thorn_savanna/attack/02.png": "6a3ce2458662913fa9e9c700f3a304f58b11268fc124e926a26bce26304bf1d6",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/02.png": "bfd17fa663eca5508c126da45eb39b91451bb8ce3a864ca209e8058223d0f754",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/02.png": "238ebfbad32b2b7986462667b5e91548a028df6bde7cecfd308cf276fe8423df",
+    "assets/royal_animations_v258/thorn_savanna/attack/03.png": "58565e5fc3da3bb1359d2392a0d4123bb2930f3e1bd09ca9cfc31e183191b6d1",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/03.png": "d31009c385312e470867fc766d53e6ad491612e389608a4089429db1bc319730",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/03.png": "104c289bdd8e1e06b9dfcbc8b8a328407bd301c9b583d55798fbedd1ed0bd3b6",
+    "assets/royal_animations_v258/thorn_savanna/attack/04.png": "a06d21f2b53628604ed8930c27fd753b1d20575304132c12439adc4e8e97b2b0",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/04.png": "1a8e31d0d47f0ee91c59db0e7aea92f6068d26fac7e05bff1158844cf4fab687",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/04.png": "c8324d7289faf8a0d6a6708dd4462d5a55e018a3f025664feaebd29e591ec710",
+    "assets/royal_animations_v258/thorn_savanna/attack/05.png": "ca0885b1ce3c2ead3bf7ffeacf67f6b7941363b6505283cd4c0cf0e378d4530e",
+    "assets/royal_animations_v258/thorn_savanna/phase2/attack/05.png": "725963d1acc99a7a13d973e71de3c51825bea7b1756ab890daf4773f4d9662d7",
+    "assets/royal_animations_v258/thorn_savanna/phase3/attack/05.png": "0fda0b3fad28de8ff18de6caff3a1afcb273873001bddd3a357fb548135382a3",
+    "assets/royal_animations_v258/thorn_savanna/hurt/00.png": "9d34939d52ffc6d04d33ac33a606a4f2ff077d18c8a1179215f163ee817894df",
+    "assets/royal_animations_v258/thorn_savanna/phase2/hurt/00.png": "c1a95a6285ffcf8b9e0de3a8a7f61f3687b31643e6b909e3c05dba5823bde46a",
+    "assets/royal_animations_v258/thorn_savanna/phase3/hurt/00.png": "4e0a735f2593fdaaa8fabb518fc512a614d6e33802c15d2c32569eb963e9730b",
+    "assets/royal_animations_v258/thorn_savanna/hurt/01.png": "b211175f564d877a11ae1cbb9a067964e588711fe955f0dbc8fe348e51de8622",
+    "assets/royal_animations_v258/thorn_savanna/phase2/hurt/01.png": "f7983c59afd943428d22c627696a948e9df927e3c3b2865448503ca171d85412",
+    "assets/royal_animations_v258/thorn_savanna/phase3/hurt/01.png": "4750845fb0adb99519fdbb8f3dfbc02675e4a6d918d8c81ad1c2b7a246e8f72c",
+    "assets/royal_animations_v258/thorn_savanna/hurt/02.png": "51cae5696bcfd637675adb6301f85030a8e2a6ee13d41858182394fb3020900a",
+    "assets/royal_animations_v258/thorn_savanna/phase2/hurt/02.png": "cec0606ad095cc7e0a79526767d43f3904adf1e3aa8d43cdd6ffe83423667aa4",
+    "assets/royal_animations_v258/thorn_savanna/phase3/hurt/02.png": "2327a6e67fa878b2938d46c10c796b02357ddf3bd935b3104e8e102e075ad196",
+    "assets/royal_animations_v258/thorn_savanna/hurt/03.png": "e90b2f0e9d759e72663c7df98f591652d7970f4c99b9d95ab80bc23e2aff82fa",
+    "assets/royal_animations_v258/thorn_savanna/phase2/hurt/03.png": "3271993a830e667cbf07e704aea3dc6c8a5275f9c1d9e1440cb0892b50d1d3ac",
+    "assets/royal_animations_v258/thorn_savanna/phase3/hurt/03.png": "ddf85ed46faaca4f079b31bfb0541615eee86f9b97823f54d943d49dba816759",
+    "assets/royal_animations_v258/thorn_savanna/hurt/04.png": "ca0885b1ce3c2ead3bf7ffeacf67f6b7941363b6505283cd4c0cf0e378d4530e",
+    "assets/royal_animations_v258/thorn_savanna/phase2/hurt/04.png": "35730a81c699a2af72fb920022cdc4c451abfc980c119cdd3ecba0009bfa8e90",
+    "assets/royal_animations_v258/thorn_savanna/phase3/hurt/04.png": "0b00022feeee74fdfbf8d32c90b21c3a97a8eb8626cc7cd94b80c858025c0ff5",
+    "assets/royal_animations_v258/tide/attack/00.png": "1f8e7a54f24beeba93e9ba5ecd4056ece5597d588d3dd8395607dc7ef09af498",
+    "assets/royal_animations_v258/tide/phase2/attack/00.png": "d22846a3f37ea215297fd764c19b6d9378bd085ff97066d428417fba6244386e",
+    "assets/royal_animations_v258/tide/phase3/attack/00.png": "deca62823d03830dd0eb74e1014f3d586a5a7ee3ebd0a003f7f59cf97bfa2b5e",
+    "assets/royal_animations_v258/tide/attack/01.png": "b4822aef2bb361411b082136cb06516f9f999146e03492b96b414ad7dde79e23",
+    "assets/royal_animations_v258/tide/phase2/attack/01.png": "12cc09e55ebf53a7c988325632ce231c774204f48407f26a44841624680453a7",
+    "assets/royal_animations_v258/tide/phase3/attack/01.png": "6037571375e30c68f7150462b07311dd904a9a22a96e46769c3c2f8ba5ad7133",
+    "assets/royal_animations_v258/tide/attack/02.png": "d9dc4bf53a2d126d99af63a121dc67ae5a08ae13048acc1978abe99c97e8b501",
+    "assets/royal_animations_v258/tide/phase2/attack/02.png": "1fe64510c898efe8bc0c8a00f8c9942f2f74e0fa815e7da3d1c8a382274857a9",
+    "assets/royal_animations_v258/tide/phase3/attack/02.png": "065f8f546942e8f025edbca4bd9a04693225dbec945c1f23a18e41e554873912",
+    "assets/royal_animations_v258/tide/attack/03.png": "aac3ce2b718dc9c1bfc63e1b9ca0224cab5f0e5ed8429041a09caf3e6748b25d",
+    "assets/royal_animations_v258/tide/phase2/attack/03.png": "097a1c71fa19ce49f31eb3ae6cc1f489a245d0c908c22d99eee8547359b41333",
+    "assets/royal_animations_v258/tide/phase3/attack/03.png": "5597dfd62813185b1a586eafb347c4da06f142f50b53776661559ba0b89e24ab",
+    "assets/royal_animations_v258/tide/attack/04.png": "335c05cd22dfc20b4edef80015ec6bc8b4eac451bccdead33968bb34139f8a1a",
+    "assets/royal_animations_v258/tide/phase2/attack/04.png": "a4982b91ef59c9f295095548ad3d859eb48a7c8d4ee4a62eb5b3148fb8550fb1",
+    "assets/royal_animations_v258/tide/phase3/attack/04.png": "93d1096ce25227f604b33b1377459edaefa94789059cea7f29ceb9d099ec70c6",
+    "assets/royal_animations_v258/tide/attack/05.png": "762954a66f4ee26367f50a0f29003db9436e3ce449c0e0bdd9d5cc3c2a69b90f",
+    "assets/royal_animations_v258/tide/phase2/attack/05.png": "6b0d996bea03c7c7a1d684df1d3658f29d9c16e85fc55105bc92edbf61be5a90",
+    "assets/royal_animations_v258/tide/phase3/attack/05.png": "3eee2b924d4cb24b86a2f49b9ff3256e9ed6e00564d3d3132540b93a8c96e612",
+    "assets/royal_animations_v258/tide/hurt/00.png": "70aace02fc05f5cedacda74730b515582b71190916b70002154c4db080e3dcbe",
+    "assets/royal_animations_v258/tide/phase2/hurt/00.png": "e59de338a69283f706846ee526aad83fda3a62d1fba44d573cfe92b3266ad64a",
+    "assets/royal_animations_v258/tide/phase3/hurt/00.png": "5ea96b8d0ba434b6a12945670aa2bfd7f777ddc4fa8fdee7845e76105f9cd620",
+    "assets/royal_animations_v258/tide/hurt/01.png": "dbc8bae312ed05853f55d5d131e6fc844aa0e52c7ba7466905c6ad33c2373e7a",
+    "assets/royal_animations_v258/tide/phase2/hurt/01.png": "8634f7ec9f892070c34f52079acb63c330206e5540836c12604dae8349b8d2ca",
+    "assets/royal_animations_v258/tide/phase3/hurt/01.png": "9a272405c976076a1925b90f36537469fc2902037f76f009cb6ae52945c9c006",
+    "assets/royal_animations_v258/tide/hurt/02.png": "ba3bcbdc64ae00fe383ea9a30c050f9af6c588315873bca70ea5b97a505fa892",
+    "assets/royal_animations_v258/tide/phase2/hurt/02.png": "125387fa03332dfe5ef01b3a4f0e15b0add777ad5a7dfc128b4c8ba0c7fce84e",
+    "assets/royal_animations_v258/tide/phase3/hurt/02.png": "3337f61895ba5d0447d7bc22872f514b9ed13d14d39f8891f30ffd5c893b5d34",
+    "assets/royal_animations_v258/tide/hurt/03.png": "b17e3722e73db508da3272ca8201b878f81093148f37c6eecdc580b7f9b6da6a",
+    "assets/royal_animations_v258/tide/phase2/hurt/03.png": "85e18491aa819c894b4df7fdbf3199fc88597fbf41ff7ce554e09b7b16c6d481",
+    "assets/royal_animations_v258/tide/phase3/hurt/03.png": "5efee4eb1cda218c640f5c121c6527d82935b7b4f5307b658d39b9ac0b0e286b",
+    "assets/royal_animations_v258/tide/hurt/04.png": "762954a66f4ee26367f50a0f29003db9436e3ce449c0e0bdd9d5cc3c2a69b90f",
+    "assets/royal_animations_v258/tide/phase2/hurt/04.png": "5a116e2829ab1343fd81c8c5eea6e3c3f5bbed584c4f63bf058dcd3a8e594c86",
+    "assets/royal_animations_v258/tide/phase3/hurt/04.png": "eadca5b424d77eb0747a719bf96de7f48578ca5ffe3d30e3f9493a5ebdf4c003",
+    "assets/royal_animations_v258/tideglass_littoral/attack/00.png": "ad35bbfbcbbdaeec695ad1708347d89aac40899a1a33ca66db918b4383b53069",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/00.png": "ab776ca3cb0b0cddb5585fb8dd5bb397a3712c17ba47cc56cfc92594e9201ff9",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/00.png": "128a7f58e3ec2b68f2fa68f1b68575b22fea371035686e282ad5a3a5f6d11525",
+    "assets/royal_animations_v258/tideglass_littoral/attack/01.png": "a42cbf5009b14288eec337895a198143815d5b6e59d87baba3201cafa5ddc144",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/01.png": "b45af9b2266a0732089b1494c1b5d4322249e9298fb2d9ee3be7738d5ab4f28c",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/01.png": "76aa4d20a68a56a8e9d0ac66989ba68726b7512d68f12b3d06c53b20884708c1",
+    "assets/royal_animations_v258/tideglass_littoral/attack/02.png": "25df8adaafb6ea4e253bbf597af616020059075d01566ea3f693a09080ae41ac",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/02.png": "600e0ef10f62c21b76277df849a2db65e3e23b4a36af4b2940f8b5138c8dfa3f",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/02.png": "4e7b0f5bf2ff875d302a98a34b9f3ec96e663006d979be5b6966333af9c1ecf5",
+    "assets/royal_animations_v258/tideglass_littoral/attack/03.png": "b6c50eb96f73d6f2f0e064bb446592bed8f28512b098086c508b5604d329ea47",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/03.png": "f00f678f8fa4f381666e4c76c2aa0ea66e6c5469199d29d5a3da349139220ad9",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/03.png": "4d4f29b62cd4b721249215b230f9679970c8124523c2accf3d28eb415b0dec02",
+    "assets/royal_animations_v258/tideglass_littoral/attack/04.png": "fd71f77e60672147912fb22c68a855cf9ede9625ce5f17b95fe2d2fd5a1540d7",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/04.png": "a8d7daa7978725a31aafcc164254b3802ad042313b3d66d7fbc6039484f9cc33",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/04.png": "efcf3f30cfae1ce467eaf4de32e424b33730e9ff120a71aa79f7dccdc6ffc8f3",
+    "assets/royal_animations_v258/tideglass_littoral/attack/05.png": "c23e23d26d21990c80a1eb1ac282996262e6959591565f803b9a3a222079d1e7",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/attack/05.png": "ec026380878c4c585201f2b3160b63fa863624bd1bbbb290465227ac88493902",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/attack/05.png": "b33d2f1e91064bd9eb5339a94c9c18bda6f63aebbdad12cedb046d3268e73020",
+    "assets/royal_animations_v258/tideglass_littoral/hurt/00.png": "cae7599e12377857ce01986d73b9fee1b52428aa51257b7ea09a5b4442e10623",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/00.png": "252393367f16bbcb00930e7caf434b25c8b371a6fa7d59f407eb321afa6a5a57",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/00.png": "1cfa2e3c5ad3cb82a155298a872169ef8a06f9df82ab61ad3491e97e87122854",
+    "assets/royal_animations_v258/tideglass_littoral/hurt/01.png": "216993bc964bb172710f4bdbe4c23abddb0dbb8c2ee6beeb9f189dfff40effd6",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/01.png": "ca0762e1c1fa9d134f06143befca6e808428f0962c8f16f8f084c3eae3220119",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/01.png": "16efc43845068cabfd039cca69f52ab82874fcba83f85b22625be4602d055201",
+    "assets/royal_animations_v258/tideglass_littoral/hurt/02.png": "e7345a428b81dde91aa37622fe568782c6a0c95af9be7e88e1b1e21dbd5908e9",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/02.png": "1c143e73e8418dd2cd4cb74dd21e5ea85d9b121414b41d1cf9f5a33754323ed7",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/02.png": "f9eed2fd7cfa8591095aa8abe67d3d79b003c36cacefc3b1274bec4029cc1752",
+    "assets/royal_animations_v258/tideglass_littoral/hurt/03.png": "6ab7768783da2b23f67d09d20f9a234219b59dbabe010aeef134b414c69eec21",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/03.png": "554b98be08dd9dc9f426e5cf2149a43ad355d819e954427d39896449b98f4d42",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/03.png": "1d156636e8f1b320050d423d239ab254a20b43e22e7eaea7b1a5e3edcccaf2c4",
+    "assets/royal_animations_v258/tideglass_littoral/hurt/04.png": "c23e23d26d21990c80a1eb1ac282996262e6959591565f803b9a3a222079d1e7",
+    "assets/royal_animations_v258/tideglass_littoral/phase2/hurt/04.png": "85a62befb187e8d741c7bae30d3a90448e4c94ef382c02ec6dff6b4c5dc0a1af",
+    "assets/royal_animations_v258/tideglass_littoral/phase3/hurt/04.png": "b2b3c437d40ab734d7fd37a457c072451b04f25abff07a4c60f2a20a07b5d930",
+    "assets/royal_animations_v258/venom/attack/00.png": "470b32887262f950622ba848d0fe6d167172324da1531a2ec46d2391575f7ea2",
+    "assets/royal_animations_v258/venom/phase2/attack/00.png": "b7eb81b9d98b8af862153ef11cf98e46de55be868a9e5a5a2bc41eff42e8a08e",
+    "assets/royal_animations_v258/venom/phase3/attack/00.png": "054ec2e7c9220aa0b4e7ecf7234ebe699739c9a6f08a0338c458dbdf48d2faa7",
+    "assets/royal_animations_v258/venom/attack/01.png": "0964853d74df4884851d7d45089d672cd4cc1db419ccdbbcbbbb15aa3821fb14",
+    "assets/royal_animations_v258/venom/phase2/attack/01.png": "52d680e727559625ca6e637324014d846ad3160391a64c1cc644440772481add",
+    "assets/royal_animations_v258/venom/phase3/attack/01.png": "0ded59aa0c94eaff20047e33cd51bbf0153327fea68f985d63ab8f5c9e343e0c",
+    "assets/royal_animations_v258/venom/attack/02.png": "340fc9935d224be7e1e8150b45734c553c66f81dcdb7830c5e4b2930f3ede1e5",
+    "assets/royal_animations_v258/venom/phase2/attack/02.png": "b42b8056166655a9694edd871bf05ea28d185c6b5bccc6470bbd59b577bb0a2e",
+    "assets/royal_animations_v258/venom/phase3/attack/02.png": "58af9e1e51ae67ac45fd9e66c1b81a05e41616702e749b8961b9fdeec52e4b40",
+    "assets/royal_animations_v258/venom/attack/03.png": "096bc3306f64faebac9e72d149a8d71f855350fafa28f9f0850c677a5a1b6c88",
+    "assets/royal_animations_v258/venom/phase2/attack/03.png": "813f5db037016d2b82228047640d6e0db96a973e30537553d3cc9211cefbfaa7",
+    "assets/royal_animations_v258/venom/phase3/attack/03.png": "e35245db440954bfb616182f28ea171718d6bf75cae8c5c3aff62007a7f9cc72",
+    "assets/royal_animations_v258/venom/attack/04.png": "34b3d95ba1a9f7b70e157bdf02053d18265edeaeb1cf93d66252167be45dd2a5",
+    "assets/royal_animations_v258/venom/phase2/attack/04.png": "048073fb0fef5abdf25dca6836d6afafa8858ba8c2adf1f5e4ba812c64b6d373",
+    "assets/royal_animations_v258/venom/phase3/attack/04.png": "94e6811e7631ba9b639a07a48633e74ce4a081d9ed239d0dae55239a44267bf0",
+    "assets/royal_animations_v258/venom/attack/05.png": "408ac7646c7758bafc9d06e0a879abad5574727fd93676821feb43f3a6749082",
+    "assets/royal_animations_v258/venom/phase2/attack/05.png": "88364a4f05aa536746aecf9e3edfccf0ac2ca598de387e80839a5c2ace4c7d87",
+    "assets/royal_animations_v258/venom/phase3/attack/05.png": "99a0d72635de01d6ef182c6bceed7af73589ac9cb48d10120799f6026f276ce4",
+    "assets/royal_animations_v258/venom/hurt/00.png": "3ed7204b399e73b27d2e4479cf0b02083a5d4a371d5d4eba97248ae85738f77d",
+    "assets/royal_animations_v258/venom/phase2/hurt/00.png": "dea76933184b29974a1b2a9c2ccfbab6c8458769c7b8fb26185730cd93daa32e",
+    "assets/royal_animations_v258/venom/phase3/hurt/00.png": "5ac0db652946050324908bdaaa1a2995acbf1bbf98af3f413d8b820ebd437f9a",
+    "assets/royal_animations_v258/venom/hurt/01.png": "035d3c57516fdf50fc99926569e5fe272eb818a886170b8a3d6c124c3c20e4ea",
+    "assets/royal_animations_v258/venom/phase2/hurt/01.png": "49d80cfa34f3ac876f334177f43826b844bd3d4fcb6f69d149be57ab187cc9f6",
+    "assets/royal_animations_v258/venom/phase3/hurt/01.png": "b91449049cf6bf142635c72b9c7ea38f5ba416b71d4e44646ab023befcfc3062",
+    "assets/royal_animations_v258/venom/hurt/02.png": "bd3ffadca6f173760ea6c8e92e2b32c8d19e61c7dd1b624a67cb70771f2a58b5",
+    "assets/royal_animations_v258/venom/phase2/hurt/02.png": "75a3afaddf212e91e718c3f60b9f8a12a4cc4a6582c98463ac56632ccfc394b2",
+    "assets/royal_animations_v258/venom/phase3/hurt/02.png": "73ab2aaafec3a482c69c6a175bf508e0a182fd04f78580102eaae0e535c5826c",
+    "assets/royal_animations_v258/venom/hurt/03.png": "d5616dde06c7699fa2f6291ac6aa0350fb7383c00f70a50316bf9af61bdd3f33",
+    "assets/royal_animations_v258/venom/phase2/hurt/03.png": "1cda7fc7fbb1f85414f3afeaf3a6ed54d8b80b8148b377b781e5d885e66f3d50",
+    "assets/royal_animations_v258/venom/phase3/hurt/03.png": "c907d75e363ce5b0ab6d71dc4d0f39d570e58c5381197922a0469f3a0b9ae2c1",
+    "assets/royal_animations_v258/venom/hurt/04.png": "408ac7646c7758bafc9d06e0a879abad5574727fd93676821feb43f3a6749082",
+    "assets/royal_animations_v258/venom/phase2/hurt/04.png": "ce84ad129746d912db168f7798a71fcf7f51cd67d23373a24f9bfeab8c686e71",
+    "assets/royal_animations_v258/venom/phase3/hurt/04.png": "74a899542a98c83c429c77fb3487735f1ba61659f67b1480c25ae999fafccc6d",
+    "assets/royal_animations_v258/mid_army_princess/attack/00.png": "967cd13e84681f457b4b30b4c09e14f8382e23a60dc629ed7349a56b112372c5",
+    "assets/royal_animations_v258/mid_army_princess/attack/01.png": "07e2b2cce4621ef03216a99cb6878ee8f9a3bc60f12b8299734256af2c35d3a0",
+    "assets/royal_animations_v258/mid_army_princess/attack/02.png": "8685c03f198ad524477abd05367c312fd52098dbfdeb5d9db969a110ab3c8801",
+    "assets/royal_animations_v258/mid_army_princess/attack/03.png": "e2789478ad0cca35abfb50e9176481c04bf76043db86c710068cc3e80b29b117",
+    "assets/royal_animations_v258/mid_army_princess/attack/04.png": "17210541c477095785786dd57b6b8efd75c289469a7b729b5e76f83527cc0644",
+    "assets/royal_animations_v258/mid_army_princess/attack/05.png": "5a2235d093d182a907007ed91bba16dd2cb70e51b915e32bc2f99510dc3258cd",
+    "assets/royal_animations_v258/mid_army_princess/hurt/00.png": "84c26ffb70849b8496aab936ee8cbc01770499cebd7049346957ef4584c1e111",
+    "assets/royal_animations_v258/mid_army_princess/hurt/01.png": "313d57fb6b425bc18d4e0d9870492d3cc559ac9b96679a45f014e20f948a078f",
+    "assets/royal_animations_v258/mid_army_princess/hurt/02.png": "3faae64c5f72648f5c861c4d2514a93782335dfe2495d95dd85687bda5edb859",
+    "assets/royal_animations_v258/mid_army_princess/hurt/03.png": "3f6ed6c48a731a3f083356eb0009a608c46e53dab5bd189de6fe56fa0362a224",
+    "assets/royal_animations_v258/mid_army_princess/hurt/04.png": "879fc922f60f2bc74d33220019f4fddd4bc3d62b08bd5cb5d14f68842972b545",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/00.png": "27f76bd6cde77986582ef0eefe77d35d17e5bab165f8435e3b5831b8cd5950cb",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/01.png": "4441b734df88919094aa7b76da21cc12dfb3246f83b84c15e38abc9c26911b90",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/02.png": "3d8ea5c87c721c2bead4f69ac72110a6af4333380f4361ed8f049dbd57d2ddad",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/03.png": "664c24459815111ec1a0fee410612cb1e86a864918ab3316ae14ee88efb80ec9",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/04.png": "b63bf8c41522eecb9f4a609a7f05960560f2cc7da16007946eb63dc67d9f051b",
+    "assets/royal_animations_v258/mid_army_war_captain/attack/05.png": "f8774e3b4633e9347bf8d64fed2701b0cc7ac4a38e47c5a767bbb44d8c8bb0a9",
+    "assets/royal_animations_v258/mid_army_war_captain/hurt/00.png": "9d2a63f1915ce30ad997f0deee1678b4a73b38bd899b7cf0434884d2601a0a8c",
+    "assets/royal_animations_v258/mid_army_war_captain/hurt/01.png": "a156e0ab6d15d7fce3345660f08b3d91fe526ac50dac90eecee4b668de92433e",
+    "assets/royal_animations_v258/mid_army_war_captain/hurt/02.png": "643c7e525408d0b4a865e10a268613c48f547f3bbb9e61e04d50537591ab2c99",
+    "assets/royal_animations_v258/mid_army_war_captain/hurt/03.png": "8a81a08919bc76aa34dc5b104923800374feb987fa38be91591e3c5f3a136490",
+    "assets/royal_animations_v258/mid_army_war_captain/hurt/04.png": "41c25c4640f02ff8508064d4585c4fa67409652feefe76f2c0000a61ecbe170b",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/00.png": "a352ca7cb02c349b3f2ffe6b26652ef15425b153e815d394a4fefeda5f8adeaf",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/01.png": "09ce51705d741fb8242ddf6b92168946412ba3b761cabc4fb9d1330444391d2f",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/02.png": "8d9e6b4b40b590ee30189a0d4aa29bdd6de36bf30a84e47e82cb033e1c407ba2",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/03.png": "08b42291208bfeab2ca1eeeab663523bbf3e7303222bd0b40b136ea83b79d0d4",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/04.png": "b3b1ce9f4ea89b53ca5a829ecbb60497eac033c0ca5672639f2954e1d5a29677",
+    "assets/royal_animations_v258/mid_army_winged_royal/attack/05.png": "e8a130e1928bb0088877a29fb26d5150226afa55b6aff08b2c88aa44e8020fe5",
+    "assets/royal_animations_v258/mid_army_winged_royal/hurt/00.png": "09290a59e9c53c3e123dc716b48eaf087e44da676bc83868c4b7a57d265b43f3",
+    "assets/royal_animations_v258/mid_army_winged_royal/hurt/01.png": "03bbb0e3a05a20bb1c3e510c32be2f61ae6938be9f6cc40a01729a6631147489",
+    "assets/royal_animations_v258/mid_army_winged_royal/hurt/02.png": "d30f3bd01180f8cad4a3c429fbfa229e79ae87793ca206110653534fb8f2a6f3",
+    "assets/royal_animations_v258/mid_army_winged_royal/hurt/03.png": "255bc40e52564677da2f28088d06260e6d73dde20256764b5d0ed33fe74ecf51",
+    "assets/royal_animations_v258/mid_army_winged_royal/hurt/04.png": "db43a9d94ff5c116506976493649525ac36a1c3a2825a0317ee6d99d7a4dc495",
+    "assets/royal_animations_v258/mid_fire_princess/attack/00.png": "a6e097a4c69f090e5e5214104223e57044a5c97900868e82f5a5f69af5d60409",
+    "assets/royal_animations_v258/mid_fire_princess/attack/01.png": "46ad5231fde8810cbccd1fec8ed2b0e91935815d79d05da06a479cb696d0cc49",
+    "assets/royal_animations_v258/mid_fire_princess/attack/02.png": "785485fbf4f18625714159d3f7a785321b8f5d4972a560f98b83e3285d7ebd37",
+    "assets/royal_animations_v258/mid_fire_princess/attack/03.png": "61c52242905961fdc5e8989b5aee46e739cd4063b7fb5f437a62364f351feab5",
+    "assets/royal_animations_v258/mid_fire_princess/attack/04.png": "ed2bde89f4b40489be4989e9b839379ccfe217f22d7a14015acdb3fd94cd3bc7",
+    "assets/royal_animations_v258/mid_fire_princess/attack/05.png": "947317449376b1caf8e4c1f97d066fa496ac75312b60407809a9403bfd3cb572",
+    "assets/royal_animations_v258/mid_fire_princess/hurt/00.png": "b8dbc45f6a41e718fcea7fa39894955fea0962e673a1d0b91e578ba90b53ba84",
+    "assets/royal_animations_v258/mid_fire_princess/hurt/01.png": "ae0e12984b4f35c5ce5b47bc2565b614183a74fd20b394eababadc66f5a34da3",
+    "assets/royal_animations_v258/mid_fire_princess/hurt/02.png": "dcefdafc4e882ec33e57342205ab1a560a8bcf791d96ec0a2fce03bf15797ca3",
+    "assets/royal_animations_v258/mid_fire_princess/hurt/03.png": "80d6fc231a099ca0275a0774f1f683841008a1611ab6c1b0c001a25b0168386e",
+    "assets/royal_animations_v258/mid_fire_princess/hurt/04.png": "5872fc366f6233fd290c3fcf642b560ddcee30cfee206c370fc0d94de2e1c7e6",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/00.png": "5d1f107c35ed7054b3931d47d355dcc8779e9a668ac961545aba1c77d2f09cb3",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/01.png": "59605e672a86ac420b5b607e99918e8e576e50a6a8590c9969b46fbedc20a66e",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/02.png": "c86ff3e050dac4ef677f1a41d485ae94631b1d5878d50b4233149b698c78927f",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/03.png": "3ff4be9dfa925895ca4a51ce43cd3fd9ba690ce3572707e8769964a6ecf2dad0",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/04.png": "2f049ffd819cba0448f7e3c0ab232bd8c478c747d3030e7d86e86f9f7e147107",
+    "assets/royal_animations_v258/mid_fire_war_captain/attack/05.png": "d35182549815716efe592d971658b3483438855c131bf6d53b926dd15a1890f2",
+    "assets/royal_animations_v258/mid_fire_war_captain/hurt/00.png": "c36f428898cff41c74a1dbf38f0cf23925c06f7d35b7c333d4bffbec5a0a134e",
+    "assets/royal_animations_v258/mid_fire_war_captain/hurt/01.png": "b5aac64d36bcd74847d33c664824507bd19f1831b6ab79123fea7f5cc81d325d",
+    "assets/royal_animations_v258/mid_fire_war_captain/hurt/02.png": "8db80f9f646c76462638c0049bb03ffbf7b9a78a56bbaa130568326a48e7f495",
+    "assets/royal_animations_v258/mid_fire_war_captain/hurt/03.png": "c965a6670ac9b8723144fbf3ec66ba5f293bcdcca976f5e3f096c73beb09a555",
+    "assets/royal_animations_v258/mid_fire_war_captain/hurt/04.png": "579f8a7f9577d3d1ae43918b0e134c091698e5c81cb901f91d734b3d507b3040",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/00.png": "5fbff738bcdc49fd705344d123d809a0735a799e671aa42ecd12978f8e4b4600",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/01.png": "d2da4978b9014a6ee9bc2b48c655e6bc3fc2d5bfff206769c76c314ded37bb07",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/02.png": "edb68cbd6ef0f92012303949d1c1db4f8d74baa486cd8f744ae403b023de93a7",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/03.png": "ee7bcc64d881cdc5406b8bcb62f88187240d812c96ffea44e569e3ca09ba55e7",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/04.png": "0cf3e7e1b5e1c5f452e68b73a98b408eaa53bf24c33d30eec0a6f050a4032b9e",
+    "assets/royal_animations_v258/mid_fire_winged_royal/attack/05.png": "32b66526e5d9e5072000537a237654e20ee9f3647c00fc76c8c0156fa4477837",
+    "assets/royal_animations_v258/mid_fire_winged_royal/hurt/00.png": "f421058e3a539cc9e124f91324a673e8253721c0ec4c7323d09fb0774f3cb33e",
+    "assets/royal_animations_v258/mid_fire_winged_royal/hurt/01.png": "ca2a0e50380c4244e9d3ea72c4617180d98789cb2a8f75f26692283e7ce8a885",
+    "assets/royal_animations_v258/mid_fire_winged_royal/hurt/02.png": "c25193d92ee2c8c4cccb4c51fa6f62f2feea4703868f95e2839b810af92ffa83",
+    "assets/royal_animations_v258/mid_fire_winged_royal/hurt/03.png": "353da4c725161c8c46eda6986f6de3277ae86be26545ad0cead51f3038c2c6d3",
+    "assets/royal_animations_v258/mid_fire_winged_royal/hurt/04.png": "11de5071abc703f255a7a385647a0e7bec1e5af4a8f7b0a18eb36a9a72b6f347",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/00.png": "cd4ebd4ac793338344adef60d878c4640941b33b8c5a4ae40c02370dbf156087",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/01.png": "331a0b4afa53cba7e2820062392cef585f435505fef38f9c6760071d4f281af8",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/02.png": "098dde649b4c0fc2b0a7c706b204e3dea07dcfe670cf7c8071caf137c01a5714",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/03.png": "793afede937ebb08bf6cb646809ca75d5240522fcee54719111de77af087e9e7",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/04.png": "0643d651b768b412b752cd2dd3a97176b4bccc34e33f621e1b90e1f82931e9e6",
+    "assets/royal_animations_v258/mid_jaw_princess/attack/05.png": "c72d43f23f9e754a0807c11a3141447575fcadddb92ed8267f86a30d383ed389",
+    "assets/royal_animations_v258/mid_jaw_princess/hurt/00.png": "def890ba6f6ccca54cb1662ad6f8f43e5393423710569724d012851512639096",
+    "assets/royal_animations_v258/mid_jaw_princess/hurt/01.png": "1f38cc3f556357dda80bea1a57aeb8dc1ee17d933e5072e91fb0e2cab4b7a152",
+    "assets/royal_animations_v258/mid_jaw_princess/hurt/02.png": "ccbc0a1a8d193e3498ab9b32cefaa90197a52c5b2f1345e735ce97fe7bd554c5",
+    "assets/royal_animations_v258/mid_jaw_princess/hurt/03.png": "c78ecbc36edecc1a9c75fcefd620540843f5f4e845979019e801dc58e049b49b",
+    "assets/royal_animations_v258/mid_jaw_princess/hurt/04.png": "ad0dc533ff726efd2f4af98125777ebf460dd2530887e7500ee245aa8d9b13b0",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/00.png": "06ad9344f8c606031ff867331ba7f5d0d717e52f20ddf3cc35a05c3b4753adf6",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/01.png": "c3da1bca0dfbce203a66d377cbe17a33b840acbe5d06b6085d286d63bf7d7fff",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/02.png": "8b2885a8d18456a74d76452877e33be9fb9879f6c3df8ddea96aa5005d3b5c1b",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/03.png": "adc761cc523fbb19f686f458d466bb6cf18c6382af9ba5204b40698847c1d566",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/04.png": "ebae84873cf4c81d6d54c774c8d21f0814b539b09a248c6320344acf7ff0c568",
+    "assets/royal_animations_v258/mid_jaw_war_captain/attack/05.png": "656dc86c96df5c0435593a60377202f557a1cdb4cb0bba2d903fc43c21deb8f9",
+    "assets/royal_animations_v258/mid_jaw_war_captain/hurt/00.png": "10081b29c301194e1ca2163b6b782b0dca971ecf26a417a391397799192b9bd3",
+    "assets/royal_animations_v258/mid_jaw_war_captain/hurt/01.png": "3e3d83cbb0eacfac30964773d5d41917d0d3451f2c902af3594173802ae75ec4",
+    "assets/royal_animations_v258/mid_jaw_war_captain/hurt/02.png": "661db025d89252d134d777d2d8dc1011c78ff9d2c106e3d48a68587e9085d6de",
+    "assets/royal_animations_v258/mid_jaw_war_captain/hurt/03.png": "f38862dfef09c413d3badca8f74349d840b0ce7faed5651408434bd754054127",
+    "assets/royal_animations_v258/mid_jaw_war_captain/hurt/04.png": "cd1560c7256549de3b228d1dabe2243639ff80a99f69237bc654a568c11ca875",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/00.png": "efbf6cd588185b90faa24536fe9f3bc5707ead7f80874736fc821af03afc61f1",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/01.png": "13ef26d26297951395987b149868c1340e0b7835da083295091352788b9b02a7",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/02.png": "a9c8f8adb20aba66889899ac2af033092224a41afe18a88e9bca0aad91e1a26d",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/03.png": "6c5ab0c632b1393e38a8884c44510c9c7bdba082615d4a30dcc844bb1fc6ee68",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/04.png": "3477649b35ff5be131e2e6c9fc0adf2119f33ce29875aca8edbf394ba71286d1",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/attack/05.png": "c327abe1ce01354600ca1d77b962525c0ce5f31388a60224bbdbcc2f2c408746",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/00.png": "08016c3747208cea386238f2ba33af3fa063bef63737093cecea27fb9624cbc1",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/01.png": "bea4f52e98b349ffa9cd7bfe03d5c8e8079a6c3ef14caeead53abe0b66a85b36",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/02.png": "b4342e8d9fc4b42e48c47f2f4c251e5c75c78bc4f52e0522e6966d8ebcda3ffa",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/03.png": "41854c1a0c283f8a2839fd0162aec2b1a82a74bc8132d9587981d81070194ea0",
+    "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/04.png": "768bdaaf2d06d29a2832826cc102b3a23425cd69a25d262f008dee134567a954",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/00.png": "d68d4220c73d8cee9d2a9cf256b7cf40ce238bda1a9f4b18eb069f6c5b300643",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/01.png": "bcb5a5c92c8fe6264cabcf23e84bc310fbd61a4ed794084a7231eb6f9ec78a25",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/02.png": "ed023cae60b7b6431a6f412d45c3e36b50338ebab2f8aef233262a81052f1833",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/03.png": "04b2923114714b355f1981eb336e04aa1d5bfaccabad51c40dc7013b9fb81d50",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/04.png": "5c79f6a2322b6d103edc0d2c4aec7f68ca9840e4999ea869d812e8d4c9685c68",
+    "assets/royal_animations_v258/mid_leaf_princess/attack/05.png": "11c5bd378d5b62d5bc9c78a438e1b2501b4c99835b3b31dd3d90c70d12a67fca",
+    "assets/royal_animations_v258/mid_leaf_princess/hurt/00.png": "d55eba76e5062ed89d32110e2c8d040364d2f3e279b10f1444bb6babea85fcd3",
+    "assets/royal_animations_v258/mid_leaf_princess/hurt/01.png": "51b7e9f415d532e3bb5d0d8dc35442bacf6315f00e4a850933afa2ec5ffd7a1a",
+    "assets/royal_animations_v258/mid_leaf_princess/hurt/02.png": "1df55a4181098717f8a045ccb56a57095b8d88cea64f9182af0c074b96668e76",
+    "assets/royal_animations_v258/mid_leaf_princess/hurt/03.png": "a2701ed1d163e1617d4121321906ff555a7db02d7d2243bef6c5db4b497263c0",
+    "assets/royal_animations_v258/mid_leaf_princess/hurt/04.png": "bbd10b5ab2e538741a6b379f95d873cbf0e99d5448b635ca87f34a0e7003adb8",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/00.png": "6913413fb84d4a1f0eeb0fbc477656f60e5e7f73e0431d0b93bb833947126cd6",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/01.png": "647ed4a303c9fd4bd73b82b564e916f012e985481122ddd816e7064537b4482f",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/02.png": "88adae783ea4a0e0f62fdd54b7cd9918a2f86adcf7cd901ed7e54134ee450d8e",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/03.png": "4567844944fd62452d30fbae543766839c7853028e4e2550884cc549243592fb",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/04.png": "74095dc378779d956b92b0d8ab47ff315005371bc44c289bcc1a0316729c21d7",
+    "assets/royal_animations_v258/mid_leaf_war_captain/attack/05.png": "1c705959d743b36a84266748d5eae1abadaa2a36cfc847d57e193909a4511d45",
+    "assets/royal_animations_v258/mid_leaf_war_captain/hurt/00.png": "79600b7407c84114e47f2b366143738c5c029021d824cc10532a85cf680985c4",
+    "assets/royal_animations_v258/mid_leaf_war_captain/hurt/01.png": "9305fc7d8a8ebfd5542b35374737e484743927e0f9b9a5c76341362e94640759",
+    "assets/royal_animations_v258/mid_leaf_war_captain/hurt/02.png": "002af5831c63fc19f503a2fb9e2869ccc99ffd53b7eecc0a1991fbaa2f1b4b69",
+    "assets/royal_animations_v258/mid_leaf_war_captain/hurt/03.png": "d87a6a4a2cf59f71f58b06e92eabf355bddd5d6c9dd0ebcdc46fc1d81e2069b5",
+    "assets/royal_animations_v258/mid_leaf_war_captain/hurt/04.png": "8dc2509d7f6e759c810a3f2e7e7807416a79a76ea7e5e7bf90001d12b0a3328e",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/00.png": "41bb5c5a99c0905adce2c2959c7c50c4a2c098e6945c1760a56ff1a58dd43fec",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/01.png": "0193fade83676f99cdebd01bf54e3496df6463c7865f06b9abbb15664f3513bd",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/02.png": "bcd2f932c6316cec64410748302aae6bfd4e2b894659b6253d01cf3f239746ce",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/03.png": "141d97916f7e3988edaaaede8701c99c1f7a022a3284232b8b360fa599dba10c",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/04.png": "2d015236c8281ce7523cee850f9f43fb11788d136afa3861d9ae6cc4d8f9cfa7",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/attack/05.png": "c4414e81ba8514de2405dada8dc52b64790cfcb782caa832ac3a2461b84065eb",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/00.png": "373f91835ec32bb185bc2bbbdd93fb4fb4665d38583f5ca3646a742665f31b75",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/01.png": "4f159754662c9fb27ddd08db131288d83513a48cf241f6bfaf5859e4b63abe43",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/02.png": "7ddf87fcee08f2c519d1cf7123dfc72dd54632f2062517f033408ed0a1c33f57",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/03.png": "182b4fed522609799df7169cd47c68a9cc7d9600325113de60ac3ea7f0fdd466",
+    "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/04.png": "6c253568481c9da40090ea735b90886daeae1b937b3019cdbc12d9b0af16ce38",
+    "assets/royal_animations_v258/mid_weave_princess/attack/00.png": "5278558c2f9d643f9a9e6eb7e410d52e77fb7418e33b6778123a1a3b7548f8e0",
+    "assets/royal_animations_v258/mid_weave_princess/attack/01.png": "ce518473dc39bf8dab8953450bdf0424c5434b7b7bb3bbb1972829b21a0321d7",
+    "assets/royal_animations_v258/mid_weave_princess/attack/02.png": "086915e1b2e0c2cee213499e6ff2ca724c11099a470a3ab7ec914c02f0ac8c04",
+    "assets/royal_animations_v258/mid_weave_princess/attack/03.png": "cbddd7efb41d63130e3d7e095fd200208f7f392275da0f0a4ea35605abace7f2",
+    "assets/royal_animations_v258/mid_weave_princess/attack/04.png": "a7d140955f066a3d72f2221327fd883b4a4e022cf6b4ced941c75c9a689edc54",
+    "assets/royal_animations_v258/mid_weave_princess/attack/05.png": "df13ce66b9be3b80d9fd5e6375fae81dfb01b9b960487f83b5dddf40c758ad0c",
+    "assets/royal_animations_v258/mid_weave_princess/hurt/00.png": "e61b1ef36ccae55ef042106165650d0086e0efe680e0f52ac1de41a0091a872d",
+    "assets/royal_animations_v258/mid_weave_princess/hurt/01.png": "688b684041b883ef1e6f6f829321cbf913ed54af11b5a2e78831b211cce44248",
+    "assets/royal_animations_v258/mid_weave_princess/hurt/02.png": "3b1a3414111487d81852ab8b1844faf0472eec09e05c3dd4d3d9c8e59f89f3b3",
+    "assets/royal_animations_v258/mid_weave_princess/hurt/03.png": "9c6e9d995b5cda903595d5a54aaf4f5604cc43880fde9704dabb7ad601afcd93",
+    "assets/royal_animations_v258/mid_weave_princess/hurt/04.png": "a706a65bd4d441f3ce9db1c5ef1f6f6843ea9759302e9e62070148802863c943",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/00.png": "6a9787dc442e0dc6a33234dc82d06fd74e30c00e312c3273663b001abfda1962",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/01.png": "baf811c7b5ed06ccb57a52b6621771462403d6100b50ef6626f4912d1fde5a82",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/02.png": "2b1fa310e2cd9f1e27bba0ddedf256ac5d956a57c935d6c08dc2bbf1c7fa75d5",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/03.png": "2a724363131a0fe1acb49bb9e6fba258b0cb8c272fd003a62277d8735851de7e",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/04.png": "c0992a90761c36d841915a11cf61acf63c384d6669be36b100027ae3d4836af0",
+    "assets/royal_animations_v258/mid_weave_war_captain/attack/05.png": "bfedbc5936a6407bc7ab468583494c23d711ba4fdfe1e472efa35ecb69c411c8",
+    "assets/royal_animations_v258/mid_weave_war_captain/hurt/00.png": "c2573384d14e705cfe7a9fe2a0f7928fa4602983d75e19b6622af5e9c44c8227",
+    "assets/royal_animations_v258/mid_weave_war_captain/hurt/01.png": "0389d2975a6c91000b91e41ee65c2d424e46cc2cd2ba8ed41c00b53a25bbae37",
+    "assets/royal_animations_v258/mid_weave_war_captain/hurt/02.png": "ac390bfd6b5d53416b49814ba441ff149864856a91931a2c2993126f01ff24a8",
+    "assets/royal_animations_v258/mid_weave_war_captain/hurt/03.png": "5f50ac23f625a218f0ae4f48160eb7203cdf22248f6ba92d752c7c7f7a5cfade",
+    "assets/royal_animations_v258/mid_weave_war_captain/hurt/04.png": "0d0ff6ff7b6265aa16ee5d607e08def5f3de14cdf842edf2cb3381d9bdf2ce6d",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/00.png": "dd799a6a63ccde83c3f46702817c80caee9a05377f733a59488bfa8303ec113a",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/01.png": "bb7aa37da848ad1d473ba2a334d0fbfc55d3e3c2d69f792139dac2438b53477d",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/02.png": "202104db488c02528ee9a1e04e84546240624d8d1d465648a94a658167418ef4",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/03.png": "d8087a9f737559b96b87b658757a6cf03d4ffb3991ac724149eb6ebb2a4237f3",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/04.png": "7961884c6271a1338816fbd017e0fa5fab09246dc6ddf66577d5f5aa7a7a014c",
+    "assets/royal_animations_v258/mid_weave_winged_royal/attack/05.png": "57078da204bf9f872f7e5821f4dbfe3d369d100550610d37e7e84a3deb5ed7c5",
+    "assets/royal_animations_v258/mid_weave_winged_royal/hurt/00.png": "9e0665bf03efa9dcc7e785ad090628aa1a42c33978581da0669ee9da8e221720",
+    "assets/royal_animations_v258/mid_weave_winged_royal/hurt/01.png": "6e8b0073de915302e1e84930f789bdffd406f09d2d573fd8627baf3a55c933fb",
+    "assets/royal_animations_v258/mid_weave_winged_royal/hurt/02.png": "eddec635c788ada1724256faa5c658186013244ff0d01ef394d5df8f5b0884e6",
+    "assets/royal_animations_v258/mid_weave_winged_royal/hurt/03.png": "e588e8919df1143702a6fdc2782c768f46a900da20d8399134c23e6e58cad336",
+    "assets/royal_animations_v258/mid_weave_winged_royal/hurt/04.png": "ee12bf74bb34b76e5e3838f71bfeae2fca34daf60ed95330df5459f42bebc894"
+  },
+  "quality_gates": {
+    "identity_preserved": true,
+    "pixel_resampling": "none",
+    "phase_registration": "same translation by pose keyframe",
+    "fallback": "v25.7 original files preserved",
+    "changed_frames": 537,
+    "original_edge_touch_frames": 92,
+    "edge_touch_frames_after": 0,
+    "source_preserved_png": 902,
+    "on_screen_animated_actors": 38
+  }
+}

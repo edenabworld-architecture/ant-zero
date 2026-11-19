@@ -1,0 +1,24 @@
+{
+  "release": "30.50",
+  "based_on": "30.49",
+  "focus": "Claude-plan P1 physical 3x3 colony headquarters rebuild",
+  "new_modules": ["modules/hive_3x3_rebuild_v350.js"],
+  "modified_modules": ["modules/frame_fault_budget_v277.js"],
+  "world": {"width": 1920, "height": 1080, "screens": [3, 3], "rooms": 9},
+  "physical_facilities": ["expedition", "research", "brood", "archive"],
+  "movement": "continuous tunnels without teleport",
+  "features": ["camera tracking", "discovery minimap", "facility route guide", "sealed locked tunnels", "legacy safe-position migration", "position/discovery save"],
+  "original_assets_locked": true,
+  "original_png_files": 8157,
+  "source_asset_files": 8291,
+  "source_asset_bytes": 93596937,
+  "asset_digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "new_pixel_replacements": 0,
+  "generated_art": 0,
+  "qa": {
+    "static": {"passed": true, "modules": 184, "rooms": 9, "facilities": 4, "assetHashLocked": true},
+    "browser": {"passed": true, "queenRoomEntry": true, "continuousMovement": true, "cameraTracking": true, "discoveryMap": true},
+    "mapSeeds": 1000,
+    "nativeRoutes": {"rooms": 276, "mouths": 530, "fallbacks": 0}
+  }
+}

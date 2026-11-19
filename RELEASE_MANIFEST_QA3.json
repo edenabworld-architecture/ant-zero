@@ -1,0 +1,40 @@
+{
+  "schema": "antzero-qa3-art-revision-release-contract-v1",
+  "gameVersion": "30.61",
+  "packageIteration": "B1_QA3_STATIC_ART_REVISION",
+  "baselinePackage": "ANT_ZERO_v30_61_QA2_STABILITY_PLAYABLE.zip",
+  "scope": "B1 queen-room static code-authored art replacement; game runtime unchanged",
+  "approvedOption": "ADR-001 A recorded",
+  "userArtApproved": false,
+  "b1Gate": "PENDING",
+  "runtimeArtIntegrated": false,
+  "gameplayChanged": false,
+  "sourceAssetsUnchanged": true,
+  "windowsManualTest": "NOT_RUN",
+  "automated": {
+    "autoGate": "PASS",
+    "passed": 18,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 19,
+    "releaseReady": false
+  },
+  "entrypointWindows": "RUN_WINDOWS_STABLE.bat",
+  "verificationWindows": "VERIFY_ALL_LATEST.bat",
+  "nativeKeyart": "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+  "conceptKeyart": "docs/studio/evidence/B1_queen_room_keyart.png",
+  "comparison": "docs/studio/evidence/B1_vs_expedition.png",
+  "governance": [
+    "AGENTS.md",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf"
+  ],
+  "independentGates": {
+    "DESIGN": "ADR-001 A",
+    "ART": "NOT_APPROVED",
+    "GAMEPLAY": "OLD_GAME_AUTOMATED_ONLY",
+    "SAVE": "SYNTHETIC_ONLY",
+    "PERFORMANCE": "SHORT_HEADLESS_ONLY",
+    "RELEASE": "BLOCKED_BY_B1"
+  }
+}

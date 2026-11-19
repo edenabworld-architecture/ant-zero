@@ -1,0 +1,33 @@
+{
+  "schema": "antzero-qa1-release-validation-v1",
+  "build": "30.61",
+  "axis": "P0 unified verification entrypoint",
+  "automated": {
+    "status": "PASS",
+    "passed": 17,
+    "expected_blocks": 1,
+    "failed": 0,
+    "report": "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json"
+  },
+  "runtime_smoke": {
+    "server": "tools/run_local.cjs --no-open",
+    "build_version": "30.61",
+    "game_http_status": 200,
+    "game_html_bytes": 1199380,
+    "result": "PASS"
+  },
+  "source_integrity": {
+    "runtime_modules_modified_by_qa1": 0,
+    "shipping_assets_modified_by_qa1": 0,
+    "stable_launcher_modified_by_qa1": false,
+    "approval_registry_modified_by_qa1": false,
+    "result": "PASS"
+  },
+  "manual": {
+    "art": "NOT_APPROVED",
+    "windows_long_play": "NOT_RUN",
+    "three_real_save_generations": "NOT_RUN",
+    "long_duration_memory": "NOT_RUN",
+    "release": "BLOCKED_BY_B1"
+  }
+}

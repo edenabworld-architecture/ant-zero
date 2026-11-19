@@ -1,0 +1,82 @@
+{
+  "schema": "antzero-b1-qa12-runtime-capture-v1",
+  "status": "SOURCE_RUNTIME_CAPTURED",
+  "errors": [],
+  "pageErrors": [],
+  "gameApplied": false,
+  "B1Approved": false,
+  "capture": {
+    "room": {
+      "id": "queen",
+      "x": 960,
+      "y": 540
+    },
+    "player": {
+      "x": 960,
+      "y": 652
+    },
+    "native": {
+      "version": "30.61-shared-expedition-native-biome",
+      "sourcePainter": "genRoom(combat)",
+      "pixelArtAuthority": "__AZ_PIXEL_ECO340.sprite",
+      "newPng": 0,
+      "topology": "waste|exit|expedition|depot|queen|research|brood|nursery|archive",
+      "cacheSize": 1,
+      "maxCached": 9,
+      "cacheBytes": 921600,
+      "sourceBiomeCount": 1,
+      "visualGate": "MANUAL_REVIEW_REQUIRED",
+      "performance": {
+        "avgBuildMs": 47.5,
+        "worstBuildMs": 47.5
+      }
+    },
+    "claude": {
+      "version": "30.59-claude-h1-asymmetric-cave",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 0,
+      "cacheHits": 0,
+      "lastBuildMs": 0,
+      "frames": 0,
+      "gradedTiles": 0,
+      "gradedPixels": 0,
+      "palettePassMs": 0,
+      "organicClusters": 0,
+      "organicChambers": 0,
+      "legacyRingsRemoved": 2,
+      "continuousRings": 0,
+      "asymmetricVertices": 0,
+      "soilFringePixels": 0,
+      "lightingPreActors": false,
+      "sourceCacheInvalidations": 0,
+      "queenFrameBuilds": 0,
+      "queenFramesDrawn": 0,
+      "tileDraws": 0,
+      "tileCulls": 0,
+      "transparentTileBytes": 1179648,
+      "fullWorldCopies": 0,
+      "sharedExpeditionGlowCalls": 0
+    },
+    "opaque": 230400,
+    "coarseColors": 668,
+    "modules": 188,
+    "nativeSha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+    "dimensions": [
+      640,
+      360
+    ]
+  },
+  "sourceHashes": {
+    "modules/hub_nest_v260.js": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456",
+    "modules/hive_claude_slice_v359.js": "a8fd9706f0f76eff4a5b9b7aa472021318bd9c6bc2a3690056091502f7422f42",
+    "modules/source_pixel_ecology_master_v347.js": "034c3a72253705410be9a9c531d75bc1c7932f81a9dd1b9108448bc427dc5953",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c"
+  }
+}

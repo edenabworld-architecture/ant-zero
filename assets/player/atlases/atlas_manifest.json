@@ -1,0 +1,55 @@
+{
+  "version": "v5.1-atlas-runtime",
+  "atlasLayout": {
+    "columns": 16,
+    "rows": 12,
+    "tileSize": 88,
+    "width": 1408,
+    "height": 1056,
+    "rowOrder": "walk frames 0-3; attack 0-3; hurt 0-3"
+  },
+  "originalAssets": 960,
+  "atlasFiles": 5,
+  "forms": {
+    "player": {
+      "frames": 192,
+      "bytes": 124251,
+      "sha256": "2c6b0f3d6c36b32c2c741e0781f83a71216c4a0a5ae20de432dc0dd0c776112c"
+    },
+    "player_war": {
+      "frames": 192,
+      "bytes": 141388,
+      "sha256": "ecea9a03f4e175431a483a1f2ffcfaedae6dca23f1865594ef567139fe151ae7"
+    },
+    "player_acid": {
+      "frames": 192,
+      "bytes": 125288,
+      "sha256": "d4dd73f48d58fe3a0845d3dc5b7b7dcf034b13749c04f4bcbc6a872c041e0038"
+    },
+    "player_shell": {
+      "frames": 192,
+      "bytes": 136343,
+      "sha256": "1223278cbfa0fae9ef22d6611c04bf97a72bd35ef87595faa9349824126770b4"
+    },
+    "player_neural": {
+      "frames": 192,
+      "bytes": 128553,
+      "sha256": "4d69bb250e30f2859a91af9c256e6abb4820f9794a484e00124a1501039b0ecf"
+    }
+  },
+  "sourceBytes": 1009545,
+  "atlasBytes": 655823,
+  "losslessFrames": 960,
+  "hashMismatches": 0,
+  "sourceHashCorrections": 960,
+  "sourceHashCorrectionsExample": {
+    "player/d00_walk_f0.png": [
+      "36ac2cd737995b9145c3284362258912023d9df41b07316184cf9f9993e1acd3",
+      "c8fa986174797d2964e64d6160f6716919e9f6d2d777fa6998a9503c586a4265"
+    ],
+    "player/d00_walk_f1.png": [
+      "f294267955ef4ef53c207a5cface692886c175260477dc6ea33912521e663b2b",
+      "3110dc8fc1889cfb17cd168828d7df60d22424102251d50fd517125ee6fb4009"
+    ]
+  }
+}

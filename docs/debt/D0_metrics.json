@@ -1,0 +1,52 @@
+{
+  "input_zip": "ANT_ZERO_v30_61_B1_QA7_ORGANIC_ENVIRONMENT_PLAYABLE.zip",
+  "input_sha256": "ca19117ac890d17bc61247b980752963a9ab0d8573a8e0bb56c041994ca67564",
+  "zip_entries": 9048,
+  "source_entrypoint": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "module_files_total": 196,
+  "module_script_references": 188,
+  "modules_loaded_unique": 188,
+  "modules_not_directly_referenced": 8,
+  "loaded_missing_files": [],
+  "inline_script_blocks": 3,
+  "prototype_assignment_count_all_loaded": 830,
+  "prototype_assignment_count_modules_loaded": 640,
+  "prototype_assignment_count_html_inline": 190,
+  "prototype_assignment_count_all_modules_including_unloaded": 657,
+  "distinct_prototype_method_targets_loaded": 120,
+  "targets_reassigned_more_than_once": 51,
+  "assignments_beyond_first_per_target": 710,
+  "window_global_write_occurrences": 264,
+  "window_global_unique_names": 253,
+  "asset_directory_file_count": 8291,
+  "asset_directory_uncompressed_bytes": 93596937,
+  "asset_directory_compressed_bytes": 92390623,
+  "spotlight": {
+    "RunScene.update": {
+      "all_loaded": 74,
+      "inline": 10,
+      "loaded_modules": 64
+    },
+    "Enemy.hurt": {
+      "all_loaded": 59,
+      "inline": 14,
+      "loaded_modules": 45
+    },
+    "Enemy.draw": {
+      "all_loaded": 48,
+      "inline": 10,
+      "loaded_modules": 38
+    },
+    "RunScene.enterNode": {
+      "all_loaded": 60,
+      "inline": 5,
+      "loaded_modules": 55
+    },
+    "HubScene.update": {
+      "all_loaded": 26,
+      "inline": 2,
+      "loaded_modules": 24
+    }
+  },
+  "definition": "A static regex scan after masking strings/comments. Counts are assignments, not proven runtime call-stack depth; loaded means static <script src> in the main HTML, not confirmed module side effects."
+}

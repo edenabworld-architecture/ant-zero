@@ -1,0 +1,48 @@
+{
+  "schema": "antzero-d2-2-runtime-parity-v1",
+  "source": "D2.1 compatibility-safe ZIP",
+  "status": "AUTOTEST_PASS",
+  "checks": {
+    "exactly_188_runtime_scripts": true,
+    "exactly_eight_archived": true,
+    "no_archived_module_in_html": true,
+    "no_restored_modules_before": true,
+    "archive_hashes_match_manifest": true,
+    "normal_browser_regression_exit_pass": true,
+    "normal_58_plus_23_observations": true,
+    "normal_no_uncaught_browser_exceptions": true,
+    "temporary_legacy_browser_regression_exit_pass": true,
+    "restored_58_plus_23_observations": true,
+    "restored_no_uncaught_browser_exceptions": true,
+    "same_pass_fail_map": true,
+    "same_23_golden_fields": true,
+    "same_exact_hp_checkpoint": true,
+    "same_script_count_188": true,
+    "no_restored_modules_after": true,
+    "no_legacy_lock_after": true,
+    "archive_original_hashes_intact": true,
+    "html_byte_identity": true,
+    "188_runtime_source_hashes_intact": true,
+    "b1_gate_state_valid": true
+  },
+  "regression": {
+    "normal": {
+      "ms": 2294,
+      "assertions": 58
+    },
+    "temporaryRestored": {
+      "ms": 2527,
+      "assertions": 58
+    }
+  },
+  "scriptCount": 188,
+  "archiveCount": 8,
+  "gameHTMLSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "knownLimitations": [
+    "Chromium uses inline game scripts with isolated in-memory storage; not a true HTTP network request trace",
+    "No historical 3-generation save files were supplied",
+    "No Windows human manual play",
+    "B1 art review and D2 permanent deletion require human signoff"
+  ],
+  "issues": []
+}

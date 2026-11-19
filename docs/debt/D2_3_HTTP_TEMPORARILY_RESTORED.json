@@ -1,0 +1,1617 @@
+{
+  "schema": "antzero-d2-3-http-transport-audit-v1",
+  "mode": "temporarily_restored",
+  "transport": "Node.js HTTP fetch through tools/run_local.cjs (NOT browser network requests)",
+  "sourceHTMLSHA256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "expectedScripts": 188,
+  "checks": {
+    "expected_188_loaded_modules": true,
+    "all_loaded_modules_exist": true,
+    "archive_manifest_exact_eight": true,
+    "all_legacy_archive_hashes_match": true,
+    "legacy_restoration_state_matches": true,
+    "no_literal_legacy_js_reference_in_runtime": true,
+    "production_http_health": true,
+    "production_html_200_exact_hash": true,
+    "exactly_188_http_module_responses": true,
+    "all_module_responses_http_200": true,
+    "all_module_bytes_identical_to_on_disk_source": true,
+    "all_module_responses_javascript_mime": true,
+    "http_modules_were_loaded_in_expected_manifest_order": true,
+    "archived_routes_expected_http_status": true,
+    "restored_legacy_http_payload_matches_sha256": true,
+    "legacy_routes_not_part_of_active_manifest": true,
+    "approved_art_gate_valid": true
+  },
+  "issues": [],
+  "samples": [
+    {
+      "rel": "modules/approved_art_registry.js",
+      "status": 200,
+      "bytes": 126,
+      "hash": "4c5c6ee3b53b84bcd96ba7f4c20177060c070f0c34c2fb63ec124fe2ba9bd755",
+      "ms": 18.71,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/player_directional.js",
+      "status": 200,
+      "bytes": 5679,
+      "hash": "d30d005df813ef5adb85744112ba047bf26dd5ca5b8477ecba6a4459c5741e00",
+      "ms": 18.42,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_room_encounters.js",
+      "status": 200,
+      "bytes": 5896,
+      "hash": "d6a871c0b7aa03659b7c015c078f7d09595ddae061b7126845b8c3f14c55d8a8",
+      "ms": 18.85,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/midboss_archetypes.js",
+      "status": 200,
+      "bytes": 10434,
+      "hash": "3175a2d39bfa2ee46a6e78400ee551ca8f59d624b37b998816b961c8882dbe3c",
+      "ms": 17.9,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/midboss_directional_art.js",
+      "status": 200,
+      "bytes": 9251,
+      "hash": "0bcea1d179ac5f062f897e7e8a6ef6da4ba4647ed74574a8f9ee7ae2f863dafc",
+      "ms": 13.3,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/brood_cycle.js",
+      "status": 200,
+      "bytes": 20416,
+      "hash": "9cbad1c2da8838bf8fcb64f259c32a08baa37ff89aaaee4a09748c010aa48922",
+      "ms": 13.65,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/brood_native_art.js",
+      "status": 200,
+      "bytes": 5578,
+      "hash": "0d85c0f048e1b4d91d73a7d7f02a8185d1e58fb0cdcff08fd47153730de30ff2",
+      "ms": 9.77,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/golden_chamber.js",
+      "status": 200,
+      "bytes": 11963,
+      "hash": "d84154833ac52cbc7bd54e0fe6d19139287a0015ad7bd1a33f50ad94345c6f0b",
+      "ms": 10.11,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/danger_ecology.js",
+      "status": 200,
+      "bytes": 20537,
+      "hash": "8b4049e04b6716e54a380ef2bd0c87b2e49ba65792502a88503d43c6e9420ad5",
+      "ms": 10.92,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/danger_native_fx.js",
+      "status": 200,
+      "bytes": 4449,
+      "hash": "1f276b195a1f52b87c423c47a165e8d5c8520413b1b87bd189ce657cea93cd4e",
+      "ms": 13.54,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/frame_pacer.js",
+      "status": 200,
+      "bytes": 4048,
+      "hash": "77e70f0c770ad5f45134c67e00a36697db973ab4f372e223c5c1311d37b5182b",
+      "ms": 14.13,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/combat_sprite_prewarm_v86.js",
+      "status": 200,
+      "bytes": 5581,
+      "hash": "b6c1e2eadb3e8739f344a4e7937d3ed83e6810b80c96c34f5fdf15c363a49637",
+      "ms": 14.68,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/visual_recovery.js",
+      "status": 200,
+      "bytes": 2759,
+      "hash": "6544e4b983a3329ee028fcf77e7febc802730eda408edc9858e7fa17dbcdc693",
+      "ms": 9.16,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/art_lock_v68.js",
+      "status": 200,
+      "bytes": 7560,
+      "hash": "ee2efe0db746e9aa86ff03d849d65f0278251595b478a93cdd25e0a5862e4af1",
+      "ms": 14.04,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/art_review_v69.js",
+      "status": 200,
+      "bytes": 5519,
+      "hash": "5c848b789b3eb89cbb78b619801f61f058bd0bce8e650537e32cd745d9d6d812",
+      "ms": 11.8,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_cutaway_v70.js",
+      "status": 200,
+      "bytes": 8952,
+      "hash": "90bfc676c8a64613d0a9d18571d9d7d8bdc2769e54d9fbc987d3c0e70cb69e28",
+      "ms": 10.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hub_native_layers_v71.js",
+      "status": 200,
+      "bytes": 4677,
+      "hash": "0786d21856fee981309cfe142623324f89e0f4cc5d156d88aa1c2725ac57955f",
+      "ms": 8.59,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hub_stations_v72.js",
+      "status": 200,
+      "bytes": 6915,
+      "hash": "5410fa2c10bcab5fa606c2b75d9bc4b060a0cfba5ff3ae04184d5cfaa7627c3f",
+      "ms": 8.03,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/midboss_candidate_v74.js",
+      "status": 200,
+      "bytes": 2046,
+      "hash": "7924263c894679ca5dc1ffb60f336989acc3b6ca5c1ecb02f5f232c0629de990",
+      "ms": 7.73,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_super_elites_v77.js",
+      "status": 200,
+      "bytes": 12913,
+      "hash": "f1779c9e00e50d4c693a68d1958f4a5e3ee23261218c18d2ddac078d13972ba3",
+      "ms": 8.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_royal_court_v78.js",
+      "status": 200,
+      "bytes": 16322,
+      "hash": "4de6958f17552ebb8d860ef646f7333e2839a87902171dbb744d2b74696c95a4",
+      "ms": 8.78,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_combat_feedback_v79.js",
+      "status": 200,
+      "bytes": 4179,
+      "hash": "8918cd475cd7fef1f1e816fd3b2a1776e9457d4649431fc7faa1d5147ff32957",
+      "ms": 8.89,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_home_command_v75.js",
+      "status": 200,
+      "bytes": 21166,
+      "hash": "3c4c2b25c427c285cdc4f32f441e3cbcaed62495721c7f23dc5431480c5940a5",
+      "ms": 9.1,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_species_tactics_v76.js",
+      "status": 200,
+      "bytes": 11869,
+      "hash": "1bc4f35da4a0aa8b2d7eebc268b777f8390c5f48910532e046511d75eeae6277",
+      "ms": 8.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/run_settlement_safety_v81.js",
+      "status": 200,
+      "bytes": 2514,
+      "hash": "165aee7e3baa9f6320ebb430ecab6fc3b4c31a85241972d74689cf9dbe6b25e9",
+      "ms": 7.69,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/combat_entity_render_v84.js",
+      "status": 200,
+      "bytes": 6075,
+      "hash": "c221c97ce92113b4c44b0c9a3a315feefadd809b786df9cadc95ae543c8a2fee",
+      "ms": 5.91,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/rotation_compositor_v85.js",
+      "status": 200,
+      "bytes": 14253,
+      "hash": "a1c22c551a9932517f702e91f1897431f78b159a29f92a3c3d4d20156f91c6d5",
+      "ms": 5.61,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_checkpoint_v88.js",
+      "status": 200,
+      "bytes": 4061,
+      "hash": "d4f2c3950de37f2371d51359c6794a176fc0f8f46fee5327d632e3474c8091ff",
+      "ms": 5.6,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_victory_recovery_v88.js",
+      "status": 200,
+      "bytes": 2620,
+      "hash": "10c35c5cde989a05364b1e5ba627066a80a5403fcf26829d03e2045af3c146dc",
+      "ms": 5.76,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/enemy_navigation_v89.js",
+      "status": 200,
+      "bytes": 3910,
+      "hash": "e216fb7d756c2bf4209de317d0a7d24910b133ea8a36285662de26560f770343",
+      "ms": 6.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/ant_native_art_v90.js",
+      "status": 200,
+      "bytes": 6523,
+      "hash": "d96740efa85523f31629c8e3f43c88d9feeaf4403def9e929d726c04af5c96bd",
+      "ms": 9.22,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/warfront_overhaul_v100.js",
+      "status": 200,
+      "bytes": 17379,
+      "hash": "8788eadee7ac354072d34fa96c6e7742ccc925571073802e521a3b0fde5419f6",
+      "ms": 8.09,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/fallen_expeditioner_v100.js",
+      "status": 200,
+      "bytes": 18642,
+      "hash": "eb8eaaaef6724110d6136c1ef1ef6abbfca5d58e456d5d6b535472883341c4d9",
+      "ms": 7.25,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/sovereign_warfront_v110.js",
+      "status": 200,
+      "bytes": 5992,
+      "hash": "ca5d882193485d086b697f243129a4d826f0d5594c3a39169a166df48bbc09b6",
+      "ms": 8.61,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/rank_loot_v110.js",
+      "status": 200,
+      "bytes": 4008,
+      "hash": "d1e8ffe680ce85a3ac77ffc6cad8a9c6fbdb38199b9be68ed9802565837cb614",
+      "ms": 7.11,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_life_v110.js",
+      "status": 200,
+      "bytes": 3572,
+      "hash": "89c474bd7b1381c8eeeaf1861a86e53b0245bb522c36124f1cd6a9ce1dcd3c48",
+      "ms": 8.62,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_lineages_v110.js",
+      "status": 200,
+      "bytes": 12348,
+      "hash": "55c9f05cf5e5b6f5fc2e36dadfffc68d2d503c6cb8289f2a20bfeb88dd68248b",
+      "ms": 7.73,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/lineage_mutations_v120.js",
+      "status": 200,
+      "bytes": 12036,
+      "hash": "8e0599df559c7e0816eec40354149202f822eb742214036d6aac569a8f1a30ae",
+      "ms": 7.84,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/lineage_doctrines_v130.js",
+      "status": 200,
+      "bytes": 12626,
+      "hash": "3e94c3bb2be5a9bcc999df1a9db50ade554bf4e90c0a8a43e20fb4d3264d51c7",
+      "ms": 8.14,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_command_v140.js",
+      "status": 200,
+      "bytes": 14868,
+      "hash": "09162e3be4ff6d0c8f66fdf3570e7d8e641a3d9212ee6bed2d914451c81cbda9",
+      "ms": 7.99,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_arsenal_v150.js",
+      "status": 200,
+      "bytes": 23413,
+      "hash": "a98513a0e993316a2b5dea5663adfe134aa28f61d40fcdbca0c6e436cb2a6487",
+      "ms": 6.88,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_forge_v160.js",
+      "status": 200,
+      "bytes": 14060,
+      "hash": "3e70962e9083f0c5aeb8a863e229ac34b8860e9972347aea92b101c48fa12538",
+      "ms": 6.56,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/caste_silhouettes_v170.js",
+      "status": 200,
+      "bytes": 1447,
+      "hash": "0df191648cb742b8fa15b6adb74755ce0b67c36cda2ea052367715c25a794590",
+      "ms": 4.85,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hierarchy_dominion_v180.js",
+      "status": 200,
+      "bytes": 8859,
+      "hash": "1de5cb8133981c793af2ef6aa1effc42b815345ea78ebc0f7ce860036129478c",
+      "ms": 5,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_director_v190.js",
+      "status": 200,
+      "bytes": 17377,
+      "hash": "b80ed73ec6b1516b0c2a8946fb8c9199ff4872a6a2f7253fb2ee084f8e75da23",
+      "ms": 4.5,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_targets_v201.js",
+      "status": 200,
+      "bytes": 25866,
+      "hash": "062da92eb228106f4ad681efb580e8d4b052424007d3995c7a1cd215e921f9ae",
+      "ms": 5.34,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/target_colony_doctrines_v203.js",
+      "status": 200,
+      "bytes": 8729,
+      "hash": "d44a8ca35c521ccb040c5246415e18f6c66c4b61eccf1856cfb97a688d22fea2",
+      "ms": 5.76,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/target_native_art_v201.js",
+      "status": 200,
+      "bytes": 4350,
+      "hash": "585236a64539ec7be537ce35edc0df7503999c0cecc4d1339cd0bc0489d103ee",
+      "ms": 4.87,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_data.js",
+      "status": 200,
+      "bytes": 52694,
+      "hash": "1bfd288de5958faf87b4cb02921afbae7f8b0e22355a12c4cb8c21b629ddabf5",
+      "ms": 5.36,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_species.js",
+      "status": 200,
+      "bytes": 39577,
+      "hash": "0f4acefd5826b53eb8f3f1bf929536f15be65ead71b630ff4ba09774fadbdeaf",
+      "ms": 5.41,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_ex1_integration_v210.js",
+      "status": 200,
+      "bytes": 7186,
+      "hash": "257fa68f863a722d948666e5de31ea4532aae29added27bc2cbde2169fd14258",
+      "ms": 5.36,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/pheromone_evolution_v211.js",
+      "status": 200,
+      "bytes": 15486,
+      "hash": "37d418de1ea78730a0ec81cfb89b787d4c85f92f9987a96972ca41c262c1df32",
+      "ms": 5.59,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_diplomacy_v212.js",
+      "status": 200,
+      "bytes": 13892,
+      "hash": "ce2733fde6aebef603fd82ff15d90003ec0a2e9e6e9ee7c0ffd623a6684e4ed5",
+      "ms": 4.99,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_ex1_squad_warfare_v205.js",
+      "status": 200,
+      "bytes": 8970,
+      "hash": "155ee04f5b9e51394d8e8b810f3bd771455e027256393c231dce189f077a8610",
+      "ms": 5.33,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_operations_v215.js",
+      "status": 200,
+      "bytes": 21335,
+      "hash": "6d76121245787fdfb0f6199737a7cb358b3f2c4b055aad258482405bc2471a9f",
+      "ms": 5.39,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_boss_theatre_v216.js",
+      "status": 200,
+      "bytes": 13456,
+      "hash": "9a6602f2bbcd1d01231077345b51eae41382fb483ec87cc901e505b30af205ee",
+      "ms": 5.38,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_boss_arena_v217.js",
+      "status": 200,
+      "bytes": 12132,
+      "hash": "649d6bfce9c48307870208ba00453a0c36362aed8d7e2e9c6cb87e65347cf326",
+      "ms": 5.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_boss_counterplay_v218.js",
+      "status": 200,
+      "bytes": 9227,
+      "hash": "28d8b9a979e5620ac92e12b629a3d484a51a2d80132f09e741c392624feb04af",
+      "ms": 4.84,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_boss_feedback_v219.js",
+      "status": 200,
+      "bytes": 7138,
+      "hash": "649c2235bc43cf92f1c220f01971e8ed94201c3b513dda6149214e894c6f8c56",
+      "ms": 5.33,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_queen_metamorphosis_v220.js",
+      "status": 200,
+      "bytes": 18299,
+      "hash": "b606df94501d3ac96629bf41f630e4e0544f21035f14e93818ed859b1b1e6565",
+      "ms": 4.35,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_queen_phase_assets_v221.js",
+      "status": 200,
+      "bytes": 4434,
+      "hash": "44d4433907c89c36d263e15c2fe112e3f28b9ba29389132c1af9dbde019ec6c9",
+      "ms": 4.82,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/evolution_ascendancy_v222.js",
+      "status": 200,
+      "bytes": 16169,
+      "hash": "203f08fd5362b9cf8804f42d6ccc521aa1f3f3a73c4189cd1bf2447d01b848a0",
+      "ms": 4.73,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/diplomacy_endgame_v223.js",
+      "status": 200,
+      "bytes": 15336,
+      "hash": "042d218ca95be477750ec865d8bbdcf9d7fe9b6729257f177a167afa8fb0d1fa",
+      "ms": 4.78,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_nexus_v224.js",
+      "status": 200,
+      "bytes": 12666,
+      "hash": "739c339e27671bc5fe4c30db4465fa2ef394944a7bf303b1096fa16c69d05837",
+      "ms": 5.21,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hud_clarity_v225.js",
+      "status": 200,
+      "bytes": 1530,
+      "hash": "123f1644ecf1c38a8a884abb3a265a0974a7e103900306ed98f0696bf55b9551",
+      "ms": 5.43,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_pacing_v228.js",
+      "status": 200,
+      "bytes": 3519,
+      "hash": "c264660111ac5310b777f5014c417cc139eaf590555022eb7feaed52d5758229",
+      "ms": 5.64,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/result_readability_v229.js",
+      "status": 200,
+      "bytes": 3201,
+      "hash": "f8b779bb1af75cf1a7db7e37bb9fb021d594a8a324a9202db5ca4eb5fa53b2e8",
+      "ms": 5.68,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/card_layout_v230.js",
+      "status": 200,
+      "bytes": 3637,
+      "hash": "9caae568b875c84d59e8bc0ead47175841c9c6ec4121bab9942b3b9a24a57162",
+      "ms": 5.68,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_flow_v231.js",
+      "status": 200,
+      "bytes": 5889,
+      "hash": "08df85fab0c9155742cddb5b0f875465b5c49b77b45c016054a531142ad22afc",
+      "ms": 6.15,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/little_fire_swarm_v232.js",
+      "status": 200,
+      "bytes": 6996,
+      "hash": "b726f0cfe2ea2ed42704f97bccf9dd7d6546c6abf7a1af21caad02a954ce05c6",
+      "ms": 5.5,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/blast_queen_relay_v233.js",
+      "status": 200,
+      "bytes": 6277,
+      "hash": "331f28162e70555ea36d13876b9d2539e66ebd960b6781e209944e1ec14d6c63",
+      "ms": 5.81,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/shieldhead_bastion_v234.js",
+      "status": 200,
+      "bytes": 2917,
+      "hash": "ad6843a74aacf8c1e93132110b499bb5d065d4d5aedaa12f78902dfb6531d09f",
+      "ms": 5.6,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/little_fire_colony_v235.js",
+      "status": 200,
+      "bytes": 7093,
+      "hash": "555a6894c597def814a7e658c5269efb1d0d5ea8f79f30f9150aadacf1a17ee1",
+      "ms": 5.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/little_fire_caste_combat_v236.js",
+      "status": 200,
+      "bytes": 5073,
+      "hash": "2c7088c478d39055b4f3f76dba5890b53ac2fdaf66fefa21798cb67a4a5f2628",
+      "ms": 5.87,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/trapjaw_hunt_v237.js",
+      "status": 200,
+      "bytes": 5366,
+      "hash": "8eb2749f0571a6f3327992b3b497e78f7b629caca91c56fb3ecf0a5d49130634",
+      "ms": 5.1,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/trapjaw_hunt_v238.js",
+      "status": 200,
+      "bytes": 6966,
+      "hash": "3493f2a09eef106cb1a10b60009f8cf06ca8ce48a560045c4a74c3831bdfa591",
+      "ms": 5.16,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/ghost_ant_ambush_v240.js",
+      "status": 200,
+      "bytes": 8536,
+      "hash": "4eaac077486fa3a3368b5470c59e40b645c5184bd045909fc0e7c7c614731453",
+      "ms": 5.57,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/honeypot_supply_v241.js",
+      "status": 200,
+      "bytes": 7812,
+      "hash": "1c1fc0384740f8fb33f7d762b3d21accdd4cea888a111c9176bbcf3ba04192c7",
+      "ms": 4.64,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/bulldog_duel_v242.js",
+      "status": 200,
+      "bytes": 9221,
+      "hash": "76429fc8b66c5d357e1819f12954481fb3feb79d27d80d70cd0a451f18883066",
+      "ms": 4.96,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/dracula_blood_pact_v243.js",
+      "status": 200,
+      "bytes": 10352,
+      "hash": "d12ef3fac92d8fe36d5ffc432cb64911d9e1e76a74de3cba7045a6bd1255e8d5",
+      "ms": 5.41,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/bullet_ant_magnum_v244.js",
+      "status": 200,
+      "bytes": 9382,
+      "hash": "a161c83f95da5a73eb65da9066586c8bb1a9efcc2d95ae8eb2b0432636189eb2",
+      "ms": 5.01,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/pharaoh_incense_network_v245.js",
+      "status": 200,
+      "bytes": 12888,
+      "hash": "3235a1bb63fa58e1a1d8e70f99e82efbfbd879097f84150b0207bfb569b44659",
+      "ms": 4.95,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/acacia_thorn_fortification_v246.js",
+      "status": 200,
+      "bytes": 13713,
+      "hash": "6c7e05efe74f0bedb1bcc1ec55700974fc53b353cc350d0ddb5e3b05b51e2236",
+      "ms": 5.01,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_midboss_duel_v247.js",
+      "status": 200,
+      "bytes": 7187,
+      "hash": "c8fe904136444545c1f8ca0010c3a389a49e9200861ae625ff81c39a5bf48469",
+      "ms": 4.98,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_combat_choreography_v248.js",
+      "status": 200,
+      "bytes": 8624,
+      "hash": "4987d3c7b2743ce070a7754522e1bfafa0cb81d5a2f3696ad143157ec038f62d",
+      "ms": 4.98,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/rebellion_warfront_v249.js",
+      "status": 200,
+      "bytes": 14239,
+      "hash": "b06cea01114b56ce397685e11330814ed120f593a134f2e5a37806af1f3aa418",
+      "ms": 4.94,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/territory_fronts_v250.js",
+      "status": 200,
+      "bytes": 14391,
+      "hash": "b92577e5007e773510579c51a1fc5e95b447fd5b98c8528969dde3b735326da3",
+      "ms": 4.97,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/legion_dispatch_v251.js",
+      "status": 200,
+      "bytes": 17241,
+      "hash": "0eb3ebf9b5902ef6171a9f3988c882dc5bdeaf8f72e4a73935b70adeba0997de",
+      "ms": 4.93,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/front_defense_v252.js",
+      "status": 200,
+      "bytes": 21411,
+      "hash": "32b5ccb3f06ff005d688941f49632ec9693b687ee4ed1d51b23bb098ec4caa00",
+      "ms": 4.68,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/enemy_high_command_v253.js",
+      "status": 200,
+      "bytes": 20033,
+      "hash": "6753a293682f1cb980189c06acce7bf149c4cc34f535f9889b9b950cee55e30e",
+      "ms": 4.63,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/territory_economy_v254.js",
+      "status": 200,
+      "bytes": 17911,
+      "hash": "899a6aeb83fcd6c6b82280426d5f5f151457ad75fc072238443ec1cdd114ed20",
+      "ms": 4.58,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/campaign_balance_v255.js",
+      "status": 200,
+      "bytes": 14905,
+      "hash": "6dbb8b6ba6ac5a07796b8f8937f8ca747efc5f031f9d601096ab0e8e435fce03",
+      "ms": 4.42,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/battlefield_tactics_v256.js",
+      "status": 200,
+      "bytes": 12482,
+      "hash": "0a7bbcc42573e9a1f2aabaa302af92e4bf9763931c46dd886fe5214251f541df",
+      "ms": 4.33,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_native_animation_v258.js",
+      "status": 200,
+      "bytes": 8198,
+      "hash": "d6a187e2f7f502dd45dac329f010ed65508766deceeba91bfe461a1a7d818cee",
+      "ms": 4.36,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hub_unify_v250.js",
+      "status": 200,
+      "bytes": 10995,
+      "hash": "a42fab4e8c598eebd5ab69df85139358a8a74a8ea14ebad3ff60c1a47c42b9e8",
+      "ms": 4.6,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hub_nest_v260.js",
+      "status": 200,
+      "bytes": 53111,
+      "hash": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456",
+      "ms": 4.67,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/queen_nest_v261.js",
+      "status": 200,
+      "bytes": 11249,
+      "hash": "185b7e4fa2595c5b862ffac5993159339c64c862716b936000b8f412402bf8db",
+      "ms": 3.76,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/queen_faction_genetics_v262.js",
+      "status": 200,
+      "bytes": 12703,
+      "hash": "c4bc549a1e9be0aae9806ec8db6b66a05893308dcd216cd04c3926961959cd22",
+      "ms": 4.31,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_progression_v263.js",
+      "status": 200,
+      "bytes": 7805,
+      "hash": "ec233cf50a22ea4b8a92d6deced007949ad4bc2878a0842743507bdce31ef3f2",
+      "ms": 4.22,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_living_v264.js",
+      "status": 200,
+      "bytes": 11124,
+      "hash": "095d77bcf6a18965f185cc3aefacbdda7cc82652f9092eee0390bd2b45d803a2",
+      "ms": 4.16,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_facility_growth_v292.js",
+      "status": 200,
+      "bytes": 10075,
+      "hash": "3ac5dfbe531745ef89b6f761c84de7d02e26ee0e5d56091d2150e19be58ec648",
+      "ms": 4.1,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_visual_finish_v293.js",
+      "status": 200,
+      "bytes": 9494,
+      "hash": "4833132993ccb93bdf7860c9685f8b71798c93cb4f49902b9aa8a72037337d5f",
+      "ms": 4.35,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stability_runtime_v266.js",
+      "status": 200,
+      "bytes": 5132,
+      "hash": "7352686f43b94393dea75fe3acaa0205cfe57986f6230a61ea19713294adf591",
+      "ms": 3.73,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stability_continuity_v267.js",
+      "status": 200,
+      "bytes": 9069,
+      "hash": "4db44cdd5c2c7209676d475e828b1730ce1d2adf1f6e659f40145977ded45c21",
+      "ms": 3.98,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stability_combat_v268.js",
+      "status": 200,
+      "bytes": 4824,
+      "hash": "827bfbc78f6185d240b62bb1bd27ac9d2fdc8f7297139838ccaad973d525efd4",
+      "ms": 4.19,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stability_stageflow_v269.js",
+      "status": 200,
+      "bytes": 1640,
+      "hash": "1b5b50926c79bad39c73cb921ba1414254db5500277c601c84bb52ae538f3b05",
+      "ms": 3.65,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stability_roomflow_v270.js",
+      "status": 200,
+      "bytes": 3034,
+      "hash": "f7f7e988fe61867c21384a52cb2d254dc974782fee5b867f8ca494062beb6a27",
+      "ms": 3.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stage_failure_recovery_v271.js",
+      "status": 200,
+      "bytes": 10262,
+      "hash": "fdb425bffc30135730920c5d82da24f6e2a4b5f63695ad7c0fc433642ed84ddb",
+      "ms": 3.97,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/stage_rescue_v272.js",
+      "status": 200,
+      "bytes": 2689,
+      "hash": "072f2c45b9bdb4431c8bed929a067b065e5c24b4bbe9b9750f566c1147045b88",
+      "ms": 3.35,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/error_journal_v272.js",
+      "status": 200,
+      "bytes": 3562,
+      "hash": "21eb5b0539bb7385a1763bdb9bc12c968cfe9aae4c8cdcf67ff2d3f844cec6e6",
+      "ms": 5.48,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/render_safety_v273.js",
+      "status": 200,
+      "bytes": 6445,
+      "hash": "d395610a7e9cd9f27825fc6b0e0b0f846f1df2c52f636aa7b911e3d775264e25",
+      "ms": 6.52,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/telegraph_entity_guard_v274.js",
+      "status": 200,
+      "bytes": 4217,
+      "hash": "aac0f117f620d98c8c1d469454eced545fd2213069f9c1348f3e2727af057296",
+      "ms": 5.88,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/visual_continuity_v276.js",
+      "status": 200,
+      "bytes": 1932,
+      "hash": "14577d787299d0e51adc3edb3c6be24302457913a680b0d85df4b0a5dace3f62",
+      "ms": 6.29,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/frame_fault_budget_v277.js",
+      "status": 200,
+      "bytes": 1855,
+      "hash": "ae4dcffee9d53785c54c0107c655f07732123337038d6308806a79d5c148f219",
+      "ms": 6.35,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/runtime_fault_guard_v296.js",
+      "status": 200,
+      "bytes": 4857,
+      "hash": "3ab0a1243e8e3f0fef98175d15fe0f9a81c3731be2e5750da9e1eab5868232d1",
+      "ms": 6.33,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/longrun_observer_v299.js",
+      "status": 200,
+      "bytes": 7182,
+      "hash": "a1fac85e533ea4fe046575e914a86f7988b2b00cf7937037d6addb725bcbadb3",
+      "ms": 6.52,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/paused_world_paint_v298.js",
+      "status": 200,
+      "bytes": 2275,
+      "hash": "cb0bbbc5ef77e5c7fe4f52a205153dc4e697ea3da807264bdc1a19898786eb0c",
+      "ms": 6.6,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hero_growth_resonance_v278.js",
+      "status": 200,
+      "bytes": 8942,
+      "hash": "22625aedd05d82048a05f9d354ca2f86b5d4e91655024fa7046248cb9b6f3fe1",
+      "ms": 6.97,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/player_field_command_v279.js",
+      "status": 200,
+      "bytes": 12227,
+      "hash": "21cb9271e84209d66b74b4d1bf594c6068d444b2c56fb1e222839fadca5baaee",
+      "ms": 6.5,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/squad_combo_tactics_v280.js",
+      "status": 200,
+      "bytes": 10988,
+      "hash": "46a0c0d4d3ef4136f848f2c910a1730e7f1c6d8ded21d2fea231214f14453f0f",
+      "ms": 7.17,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/faction_squad_doctrine_v281.js",
+      "status": 200,
+      "bytes": 14658,
+      "hash": "c08bf075c332708cd016d155602054552f26e52f111b4431a853742915b4814f",
+      "ms": 6.54,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/faction_ecology_encounters_v282.js",
+      "status": 200,
+      "bytes": 18462,
+      "hash": "5638d1bcca84d1dec7a58cb03c10c53355c2147c7da6e6b75726b1630c1f6ca4",
+      "ms": 5.45,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/queen_rare_genetics_v283.js",
+      "status": 200,
+      "bytes": 24225,
+      "hash": "02ab772e492f2662cead26a05ba6c6db8b19d641ef89c8ed40c644483dd00d1c",
+      "ms": 4.89,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/companion_species_identity_v284.js",
+      "status": 200,
+      "bytes": 15350,
+      "hash": "ccc17652ef7caff79cb36028f0c02ae3cbdd543e5ab8dc6c47815e0b64d4cb13",
+      "ms": 3.79,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/queen_caste_fusion_v285.js",
+      "status": 200,
+      "bytes": 19463,
+      "hash": "5c2ea100ba3c6881434869fbe6620e9fac6d5219747d7141172c42b711f89944",
+      "ms": 5.03,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_supply_collapse_v286.js",
+      "status": 200,
+      "bytes": 9565,
+      "hash": "012dd6f4a0d4e49f14300c04d67fdf670265221c88702eb0852a8a63ece1bb6e",
+      "ms": 4.19,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_ecology_campaign_v287.js",
+      "status": 200,
+      "bytes": 18213,
+      "hash": "647ee85c13d2490949c9437e31331d0d07a5932f67e092bcf5798f65785955f4",
+      "ms": 4.17,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_roster_v288.js",
+      "status": 200,
+      "bytes": 17752,
+      "hash": "dc4b8b2c44e8591f1bc3f4f6f6718c8a0a84593d2457c36e4407ea2fad2ef129",
+      "ms": 4.22,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/combat_fairness_director_v289.js",
+      "status": 200,
+      "bytes": 11709,
+      "hash": "50eeaeceee79450d2570b4d911e323f82365310883724d00bb5e8b916e101126",
+      "ms": 4.14,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_chronicles_v290.js",
+      "status": 200,
+      "bytes": 21282,
+      "hash": "8c66ca05e35bcc248602646604ff3faa0bda24bcd080c2c53c277573169778ae",
+      "ms": 4.39,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_war_council_v291.js",
+      "status": 200,
+      "bytes": 18436,
+      "hash": "ba627feec17f8f6dc9505685dd16c0f963493739559fbad6790a7c90a6dff084",
+      "ms": 3.85,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/combat_visual_harmony_v294.js",
+      "status": 200,
+      "bytes": 6098,
+      "hash": "41b56669c551c6d91368879ee15090e51151d6425646f72816dc70f475078495",
+      "ms": 4.16,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/art_direction_v295.js",
+      "status": 200,
+      "bytes": 12285,
+      "hash": "43ce4cb73ef08eb187d3c6b59b9c73b00a2c14b7728c619899961915c05a2928",
+      "ms": 4.07,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_independent_bosses_v300.js",
+      "status": 200,
+      "bytes": 12600,
+      "hash": "a754ed5980fe36c78ded87ba7fa6fcc05630837e54c6aeda632d72c0d7100c3b",
+      "ms": 4.18,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_direction_system_v2811.js",
+      "status": 200,
+      "bytes": 11452,
+      "hash": "b48e750421110cf1537d2ecea0ecb5f1dd547a1622e3336bc5ccfac463beea02",
+      "ms": 3.57,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_tactic_profiles_v302.js",
+      "status": 200,
+      "bytes": 3949,
+      "hash": "115283cdbfb9cde512165d8eb9efec03fcd39dd2c6ed24284945ccd579b61c2b",
+      "ms": 4.2,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_tactics_runtime_v302.js",
+      "status": 200,
+      "bytes": 11754,
+      "hash": "45b063d83496040bbfbc5a6f0598a88eca45020c1b8cec4df3bc90e3f97e02f2",
+      "ms": 3.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_tactics_codex_v302.js",
+      "status": 200,
+      "bytes": 3701,
+      "hash": "780aca11606a440f49f9115282995ae3658602b522e8d2780651b84ebe3047f4",
+      "ms": 3.49,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_f10_animations_v303.js",
+      "status": 200,
+      "bytes": 9513,
+      "hash": "508c35c696e3599c222fac340d5e21110f900ceee279721bee1e468897b4eb3b",
+      "ms": 3.6,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_ecology_director_v304.js",
+      "status": 200,
+      "bytes": 17087,
+      "hash": "a53fed97afea46835ef92bad7cbd11140e230821bccb3be26bef3a046a26d91e",
+      "ms": 3.66,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_seal_encounters_v305.js",
+      "status": 200,
+      "bytes": 17314,
+      "hash": "de238253ea541ed6f7b81f6e4ffc328a44c30038854c09a0e2bb5e6ef2e2eb71",
+      "ms": 4.26,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/companion_combat_rule_v306.js",
+      "status": 200,
+      "bytes": 2840,
+      "hash": "0f2c8cca110285ff6961e9c248fe85750caf2caf7523c0cd6635678dfae04ef0",
+      "ms": 3.67,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_command_board_v306.js",
+      "status": 200,
+      "bytes": 15061,
+      "hash": "75142e4953d6ab56cf904465965d928400f44c885a4eaa2184c65963324cb964",
+      "ms": 3.09,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/growth_morphology_v307.js",
+      "status": 200,
+      "bytes": 15327,
+      "hash": "2b8c0d864ea6acaa0a6ebe1ac166cdc9182e61f0708828e9881b324310265cac",
+      "ms": 3.59,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/three_colony_vertical_slice_v308.js",
+      "status": 200,
+      "bytes": 19252,
+      "hash": "4c82a635ab45d502dcecfdf5c6b998a8cad98a69c82e6fef7fa2d3e200ffba7f",
+      "ms": 3.56,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/seeded_chamber_blueprints_v310.js",
+      "status": 200,
+      "bytes": 14415,
+      "hash": "24ba7817b6787f355f2badce775d2e459e6c968d427bc6c2a049fe6a8efe13ef",
+      "ms": 3.64,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/native_projectile_ballistics_v311.js",
+      "status": 200,
+      "bytes": 12890,
+      "hash": "4f44991f8bc55dc1b7902ec785435a9f8f5cbd4ce70e630a263c1f0c249cba49",
+      "ms": 3.64,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/ecological_chain_reactions_v312.js",
+      "status": 200,
+      "bytes": 13814,
+      "hash": "da75aa8b70b8e48000824cb84b11203a8c4f6c251d988355320dd95842b28c82",
+      "ms": 3.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/grapple_hang_state_v313.js",
+      "status": 200,
+      "bytes": 12149,
+      "hash": "e81450fd8a4cab92dd07bef5976d46f5865b6eb5aceae60d5283ed2a2ea6aba7",
+      "ms": 3.91,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_native_fullbody_motion_v314.js",
+      "status": 200,
+      "bytes": 7342,
+      "hash": "8c67179d6ca54c286c2f8cf3c429c9010f1c70462afe1510e89d4d490d52c8e9",
+      "ms": 3.41,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_encounter_flow_v316.js",
+      "status": 200,
+      "bytes": 7731,
+      "hash": "555589304d34005a67c98bca4d4878a1adc8afdfc86e2b823240befa6780189d",
+      "ms": 3.75,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_species_presence_v317.js",
+      "status": 200,
+      "bytes": 12229,
+      "hash": "2e99c69e7c5556a2aadd35fb4715ba9e39cd1fa248c390181bfb222827107ccf",
+      "ms": 4.1,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_impact_feedback_v319.js",
+      "status": 200,
+      "bytes": 10232,
+      "hash": "4e9999cda177291650936e29b89cc7cee78aed4f85611f55d902cdcecf1084af",
+      "ms": 4.14,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_adapted_presence_v320.js",
+      "status": 200,
+      "bytes": 12152,
+      "hash": "2a35c0b4e3290add095ae2213ad886ce32f07a9ff24dd122c8a95d5b673c7312",
+      "ms": 4.13,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_adapted_source_art_v321.js",
+      "status": 200,
+      "bytes": 5701,
+      "hash": "0e5a9ffacbf5ac9f08e7b7cd9d101d8677b530baf4fdaf23bb2895fa72bed68b",
+      "ms": 4.52,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/royal_adapted_motion_v322.js",
+      "status": 200,
+      "bytes": 7613,
+      "hash": "3a83487649209df1bc3a90a1a573dbb8f59851e6b38b0e8f5d675bc95c356786",
+      "ms": 3.8,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/isaac_map_and_colony_picker_v323.js",
+      "status": 200,
+      "bytes": 13448,
+      "hash": "dc707f726a765642a2d72b63b64467d352946fb12c2574fd4b10fbf687353062",
+      "ms": 3.81,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/isaac_room_backtrack_v325.js",
+      "status": 200,
+      "bytes": 3113,
+      "hash": "1c65f62884e29d3de9359c4b9b0737e79235e32e8fb7310399c9befaed9094c5",
+      "ms": 4.84,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/native_cave_connections_v330.js",
+      "status": 200,
+      "bytes": 3286,
+      "hash": "a289ab39f84cc2b091daf21c73bd2d50e115f2304a43058f64b7c4711099eb08",
+      "ms": 5.32,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/isaac_grid_dungeon_v326.js",
+      "status": 200,
+      "bytes": 19701,
+      "hash": "41efb2dff1adc953c0294615a4668cd026da726f23ca2fb710147d89122322d3",
+      "ms": 5.71,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_picker_quality_v326.js",
+      "status": 200,
+      "bytes": 8877,
+      "hash": "aed4fca029afa18a01bc5ed021b5a355632afd32f0e3ea728c3c32b77986a70d",
+      "ms": 5.92,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/isaac_expedition_variety_v327.js",
+      "status": 200,
+      "bytes": 8934,
+      "hash": "fa1e5d3d67b45f88829fa1227733cda57b19f8abd36d744dcfdc89804127f889",
+      "ms": 5.92,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/destructible_room_ecology_v328.js",
+      "status": 200,
+      "bytes": 18328,
+      "hash": "324a4727150b54ed352152371d4d5711e11846e6a0c647d976ebc7e56125305d",
+      "ms": 5.97,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/entity_visual_integrity_v331.js",
+      "status": 200,
+      "bytes": 15863,
+      "hash": "a141eed93c36b71488d8c39d18fc9ec7661c07908609261c3d2737b960a7ec3c",
+      "ms": 5.69,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hit_render_guard_v334.js",
+      "status": 200,
+      "bytes": 7866,
+      "hash": "a97c34fd0df0ba31109ece91fa6923039f71fd61bca6c2b022b049f918115ec9",
+      "ms": 5.84,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/player_anatomy_damage_v335.js",
+      "status": 200,
+      "bytes": 13060,
+      "hash": "714f874711ba667a6d579f97f9e954c668643ebd5a2322d1f599ba74add6c3e4",
+      "ms": 5.33,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/code_ecology_art_v336.js",
+      "status": 200,
+      "bytes": 13083,
+      "hash": "29588ade74ba387ceb5cf105abbc7ec85377fb9daaa28cb0c93d8aba9059c70a",
+      "ms": 5.62,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/damage_render_pipeline_v336.js",
+      "status": 200,
+      "bytes": 6519,
+      "hash": "52c99d329c9a797d9425fd55595769ac0c71ecdb832867d35c559de11121e37f",
+      "ms": 6.36,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/biological_arsenal_morphology_v337.js",
+      "status": 200,
+      "bytes": 13354,
+      "hash": "e76da783cc12bad9340c6b216528d6e8f5c8d1a7b2d58262900f1512fe7f7a50",
+      "ms": 6.41,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/dynamic_destructible_ecology_v338.js",
+      "status": 200,
+      "bytes": 10975,
+      "hash": "5caff846543f127037153222f95b9f113a618e043b1693cf616b91dde048c06b",
+      "ms": 5.32,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/colony_ecology_layout_v339.js",
+      "status": 200,
+      "bytes": 6128,
+      "hash": "45bfdf5a304194c99c8af0e9ff8b6473c0209042b79f923964d3b1df3a38aa90",
+      "ms": 6.8,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/ecology_reaction_network_v339.js",
+      "status": 200,
+      "bytes": 11111,
+      "hash": "2f65f583d507a7ae4d3521a1ed98c5fa56fc71c763705ba1b91bea546486e6ed",
+      "ms": 6.39,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/pixel_ecology_atlas_v340.js",
+      "status": 200,
+      "bytes": 14980,
+      "hash": "dd9019cb79f4bf9924ed3742eca5c9a85803fbc4134327682f2e46833cc1920c",
+      "ms": 4.48,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/native_hurt_integrity_v340.js",
+      "status": 200,
+      "bytes": 7425,
+      "hash": "ffd1f6c53e53824b294d1b46e10e0830f2cf8472945aeb6d1eb9242899ca97c7",
+      "ms": 5.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/claude_source_ecology_v341.js",
+      "status": 200,
+      "bytes": 13397,
+      "hash": "4f2e66b4e8a423d3da8b39a02dc7cb467321fdbe2e107e8ddb1926c0f5e675d7",
+      "ms": 4.09,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/source_pixel_ecology_master_v347.js",
+      "status": 200,
+      "bytes": 14236,
+      "hash": "034c3a72253705410be9a9c531d75bc1c7932f81a9dd1b9108448bc427dc5953",
+      "ms": 3.78,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/authoritative_hurt_sprite_v341.js",
+      "status": 200,
+      "bytes": 9164,
+      "hash": "fa0ce7c0efeadfd467c8ba4778749b508144c6e06abc060fe5474f111e46598a",
+      "ms": 4,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/native_cave_route_integrity_v342.js",
+      "status": 200,
+      "bytes": 8598,
+      "hash": "f04cc0bfc3b340ec7e0f8380422d7f6548bcba62e9e6b59c0678218d54d9146b",
+      "ms": 3.53,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/player_anatomy_rehabilitation_v343.js",
+      "status": 200,
+      "bytes": 11200,
+      "hash": "1095c0d23d2194c59c3baba3e171dbeb803f74be534f94d650b55c0a7caf5ab8",
+      "ms": 4.51,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/expedition_quick_command_v344.js",
+      "status": 200,
+      "bytes": 12713,
+      "hash": "0866278107d626299bf04ce2ff23eb0836c027a8700d4ae08f13d78890be935a",
+      "ms": 3.71,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_four_facilities_v346.js",
+      "status": 200,
+      "bytes": 12305,
+      "hash": "14508f33e473d8e88414a4f91be06d8b467ec29fb85df59e511fb7b9b7fc0c87",
+      "ms": 3.69,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_spatial_wayfinding_v348.js",
+      "status": 200,
+      "bytes": 9369,
+      "hash": "608a0421d0a9f918e7798787f62afeac2089283e37086b4e63f375e808ca9197",
+      "ms": 3.31,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/source_visual_authority_v349.js",
+      "status": 200,
+      "bytes": 2878,
+      "hash": "7e6b0b24f920da3ea2e75574bd64dbf6fe102d4e7981864252bcab0f041b4a43",
+      "ms": 2.54,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_3x3_rebuild_v350.js",
+      "status": 200,
+      "bytes": 25076,
+      "hash": "03b99bb88549c90ca1a2558787a7c4142638eed1aff6b66031a4cab65c06cbe6",
+      "ms": 2.55,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_save_route_gate_v351.js",
+      "status": 200,
+      "bytes": 5878,
+      "hash": "fcc8fdc121fc79fb49e5fc1979151ac2528b1a11c385d232b213ff9d1e4a2059",
+      "ms": 2.38,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v359.js",
+      "status": 200,
+      "bytes": 23839,
+      "hash": "aed6ba9874fee1bc86f7de6c654f4df8a5cb146c221738111465a90fb736425a",
+      "ms": 2.49,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_large_h2_v360.js",
+      "status": 200,
+      "bytes": 6559,
+      "hash": "d378537e61246fd03a2959dd99b1e8a894e6ad6399aa8dd7c6c7d0ec0bf65f47",
+      "ms": 2.02,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_native_parity_v361.js",
+      "status": 200,
+      "bytes": 12005,
+      "hash": "1a0624307c6aca24eb439ce591d344466c21585699d24618fa1071ecc3a45840",
+      "ms": 2.22,
+      "mime": "text/javascript; charset=utf-8"
+    }
+  ],
+  "legacyRoutes": [
+    {
+      "rel": "modules/entity_visual_integrity_v329.js",
+      "status": 200,
+      "bytes": 13928,
+      "hash": "84e0285519f7d9a580bbc79a7dcc22b809c6e8ee591ed3959be5b13b92e8edc7",
+      "ms": 3.64,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v352.js",
+      "status": 200,
+      "bytes": 12240,
+      "hash": "93857de6eef2b0460a4ee8b69fd52375f343a3543e3829e1fb2e8dad2ef2a8ec",
+      "ms": 2.96,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v354.js",
+      "status": 200,
+      "bytes": 14323,
+      "hash": "dcb8edaa10d55129ae5a632e0679a6ca4f1b94fb9c502b7cd67bf1e715e72e8e",
+      "ms": 4.45,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v355.js",
+      "status": 200,
+      "bytes": 15885,
+      "hash": "f2fb70f12d8ebaca83dc9d84b0c6327bcd782bc78c4cdb0f72ebfc597985bb14",
+      "ms": 3.99,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v356.js",
+      "status": 200,
+      "bytes": 17763,
+      "hash": "095f6d2fe029cb027f7c42d2a73da660921b7be3d935c8505fc4516d005ff76c",
+      "ms": 3.77,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v357.js",
+      "status": 200,
+      "bytes": 19719,
+      "hash": "51a33c3cf7091df0595708ab491cca353963e5474b222acbafeb6fd45e47084c",
+      "ms": 4.34,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_claude_slice_v358.js",
+      "status": 200,
+      "bytes": 21288,
+      "hash": "b57b8cf66be5cc14a78ece735f6bb65ed88547be09eb59c69a88c341ad1fdb3f",
+      "ms": 3.87,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "rel": "modules/hive_four_facilities_v345.js",
+      "status": 200,
+      "bytes": 9772,
+      "hash": "cfdb8c02e94d072150231ec957310325724ff1ff0decf421245fa30e938b1acc",
+      "ms": 3.23,
+      "mime": "text/javascript; charset=utf-8"
+    }
+  ],
+  "performance": {
+    "moduleFetchBatchMs": 95.86,
+    "moduleHTTP": {
+      "count": 188,
+      "bytes": 2063922,
+      "meanMs": 5.91,
+      "p95Ms": 11.8,
+      "maxMs": 18.85,
+      "concurrency": 12
+    }
+  },
+  "caveats": [
+    "This verifies the real shipping HTTP server, not a Chromium network trace",
+    "Chromium HTTP navigation blocked by administrator in analysis environment",
+    "Existing D1.2 regression is independent isolated Chromium with inline modules",
+    "Windows manual gameplay and real historical saves remain untested"
+  ],
+  "passed": true
+}

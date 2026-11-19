@@ -1,0 +1,17 @@
+{
+  "source_version": "v30.61 unchanged",
+  "workstream": "B0-approved B1-projection-study",
+  "art_approved": false,
+  "user_B0_approved": true,
+  "checked_files_sha256": {
+    "AGENTS.md": "8f8bca12b8dfcda644de3f236cea9df8913410223aedff2395fb90a3db27840e",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx": "e24ecc73415ffaa40c4a9b7d2f28bd59fa9506984ac77374ce14b139f5ed1609",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf": "ddf66597b11ceb5c15ed15acf987ebb7c67a3e72b5cc561a2e89066d3873cb87",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+    "RUN_WINDOWS_STABLE.bat": "50671b0eefed0605f7adf68e39fc97e690ecd41c503ba88a8858be2981b92c81",
+    "docs/studio/evidence/ADR001_SIDE_BY_SIDE.png": "7cdd4247d6d610b5fc70970f5406beb6e9d63a6e6f59acb58f759d47d68ab2a3",
+    "docs/studio/evidence/ADR001_LAYOUT_VALIDATION.json": "c502061d17667a615738cb0b634108736264b3de68e63583861f55a2df70f4cb",
+    "production/gates/approvals.json": "64c7d296954c0a7f2365ac09a472250c36cb9c3c853aca1b60031e50bab5bb1d",
+    "production/gates/adr_status.json": "e77b468a95b35a4419b16da1b9b75c6062add6c2790e1bb2e429ad0f7a2bae98"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "30.52",
+  "passed": true,
+  "images": [
+    "docs/hub/H1_queen.png",
+    "docs/hub/H1_sortie.png",
+    "docs/hub/H1_expedition.png",
+    "docs/hub/H1_compare.png"
+  ],
+  "javascriptErrors": [],
+  "notes": "3x 1280x720 raw Chromium canvas snapshots; left queen, center sortie, right actual expedition. Pixel-art visual equality needs human approval."
+}

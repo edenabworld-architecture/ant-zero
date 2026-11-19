@@ -1,0 +1,34 @@
+{
+  "version": "30.39",
+  "title": "colony-ecology-resonance-network",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V339.bat",
+  "new_modules": [
+    "modules/colony_ecology_layout_v339.js",
+    "modules/ecology_reaction_network_v339.js"
+  ],
+  "colonies": [
+    "thorn_savanna",
+    "tideglass_littoral",
+    "fungal_ossuary"
+  ],
+  "new_resonance_types": 13,
+  "legacy_ecology_resonances": 11,
+  "total_ecology_types": 24,
+  "generated_art": false,
+  "existing_claude_code_art_preserved": true,
+  "browser_report": "tools/VERIFY_V339_BROWSER_REPORT.json",
+  "manual_windows_full_expedition": "pending",
+  "qa": {
+    "full_production_browser_checks": 31,
+    "reactor_kind_cases": 13,
+    "faction_seed_cases": 72,
+    "native_code_art_states": 120,
+    "code_art_failed": 0,
+    "map_seed_tests": 1000,
+    "rectangular_rooms": 2048,
+    "actual_chromium": "full production JS inlined due sandbox localhost block",
+    "windows_manual_full_run": "pending"
+  }
+}

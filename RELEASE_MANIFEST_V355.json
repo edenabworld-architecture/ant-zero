@@ -1,0 +1,75 @@
+{
+  "version": "30.55",
+  "status": "Implemented+automated verification; manual visual/play pending",
+  "scope": [
+    "H1 queen chamber",
+    "H1 exit unchanged"
+  ],
+  "changedFiles": [
+    {
+      "path": "modules/hive_claude_slice_v355.js",
+      "sha256": "f2fb70f12d8ebaca83dc9d84b0c6327bcd782bc78c4cdb0f72ebfc597985bb14"
+    },
+    {
+      "path": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+      "sha256": "60589caa9a4fa18715c1fe00a4a62ae57dd0f4765a99be940f9282fca8c229d0"
+    },
+    {
+      "path": "modules/frame_fault_budget_v277.js",
+      "sha256": "8effb8f8406711699e2696a8b981462403b7b2e96f7819d8ded977857ced96ef"
+    },
+    {
+      "path": "tools/run_local.cjs",
+      "sha256": "8fd03fc288b9beb4a5dff2d6abea915e0f33de229071d119874e552591e8aaf0"
+    },
+    {
+      "path": "tools/run_local.py",
+      "sha256": "b61298d8950722aee6025820f9c00c50fa98391090d5fba872b0dac6b5422729"
+    },
+    {
+      "path": "RUN_WINDOWS_STABLE.bat",
+      "sha256": "35bc389e0b6df034d38822585e94af25b8d6b1f536f3b7515871aaf3d4c2fcd3"
+    },
+    {
+      "path": "VERIFY_ALL_V355.bat",
+      "sha256": "1b0c7e9546fb12a3cea979cc377829b6ebc7cb57a495f2bca4d91ecd66b80289"
+    },
+    {
+      "path": "tools/verify_v355_living_queen.py",
+      "sha256": "307cac6e17baaa2a0f9f510afb7ede50538eef5eb825271171ac3929c59b6776"
+    }
+  ],
+  "qa": {
+    "VERIFY_V355_STATIC.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_H1_BROWSER.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_LIVING_QUEEN.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_VISUAL.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_ECOLOGY_REGRESSION_REPORT.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_HIT_REGRESSION_REPORT.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V355_SERVER_SMOKE.json": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "preservedAssets": 8291,
+  "newGamePng": 0,
+  "humanApproval": false
+}

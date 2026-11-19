@@ -1,0 +1,205 @@
+{
+  "schema": "antzero-b2-qa13-runtime-art-v1",
+  "status": "AUTOTEST_PASS_MANUAL_PENDING",
+  "axis": "B2 queen chamber actual-game art application",
+  "method": "REAL_CLAUDE_SOURCE_RENDERER_RUNTIME_CAPTURE",
+  "errors": [],
+  "pageErrors": [],
+  "gameApplied": true,
+  "B1Approved": true,
+  "B2Approved": false,
+  "capture": {
+    "room": {
+      "id": "queen",
+      "x": 960,
+      "y": 540
+    },
+    "player": {
+      "x": 960,
+      "y": 652
+    },
+    "crop": {
+      "x": 242,
+      "y": 158,
+      "w": 176,
+      "h": 92
+    },
+    "frames": [
+      {
+        "frame": 0,
+        "time": 0,
+        "pixelHash": "296bed33",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 1,
+        "time": 0.16666666666666666,
+        "pixelHash": "4966c450",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 2,
+        "time": 0.3333333333333333,
+        "pixelHash": "9eef0b9c",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 3,
+        "time": 0.5,
+        "pixelHash": "71ec2b06",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 4,
+        "time": 0.6666666666666666,
+        "pixelHash": "dfb3b6f2",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 5,
+        "time": 0.8333333333333334,
+        "pixelHash": "bc3f4b26",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 6,
+        "time": 1,
+        "pixelHash": "600aab12",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 7,
+        "time": 1.1666666666666667,
+        "pixelHash": "dd6c0c39",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 8,
+        "time": 1.3333333333333333,
+        "pixelHash": "48316328",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 9,
+        "time": 1.5,
+        "pixelHash": "e09fe980",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 10,
+        "time": 1.6666666666666667,
+        "pixelHash": "6093ece7",
+        "opaquePixels": 16192
+      },
+      {
+        "frame": 11,
+        "time": 1.8333333333333333,
+        "pixelHash": "dde66c76",
+        "opaquePixels": 16192
+      }
+    ],
+    "uniqueFrameHashes": 12,
+    "animationRenderMs": 23.5,
+    "interaction": {
+      "active": true,
+      "type": "list",
+      "title": "여왕 산실 · 희귀·왕실 유전계승",
+      "rowCount": 12,
+      "returned": "undefined"
+    },
+    "native": {
+      "version": "30.61-shared-expedition-native-biome",
+      "sourcePainter": "genRoom(combat)",
+      "pixelArtAuthority": "__AZ_PIXEL_ECO340.sprite",
+      "queenPixelAuthority": "Spr.ant(broodmother):4-source-poses/12-runtime-steps",
+      "queenFrameCount": 12,
+      "queenSourcePoseCount": 4,
+      "newPng": 0,
+      "topology": "waste|exit|expedition|depot|queen|research|brood|nursery|archive",
+      "cacheSize": 1,
+      "maxCached": 9,
+      "cacheBytes": 921600,
+      "sourceBiomeCount": 1,
+      "visualGate": "MANUAL_REVIEW_REQUIRED",
+      "performance": {
+        "avgBuildMs": 47.30000001192093,
+        "worstBuildMs": 47.30000001192093
+      }
+    },
+    "claude": {
+      "version": "30.59-claude-h1-asymmetric-cave",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 0,
+      "cacheHits": 0,
+      "lastBuildMs": 0,
+      "frames": 0,
+      "gradedTiles": 0,
+      "gradedPixels": 0,
+      "palettePassMs": 0,
+      "organicClusters": 0,
+      "organicChambers": 0,
+      "legacyRingsRemoved": 2,
+      "continuousRings": 0,
+      "asymmetricVertices": 0,
+      "soilFringePixels": 0,
+      "lightingPreActors": false,
+      "sourceCacheInvalidations": 0,
+      "queenFrameBuilds": 0,
+      "queenFramesDrawn": 0,
+      "tileDraws": 0,
+      "tileCulls": 0,
+      "transparentTileBytes": 1179648,
+      "fullWorldCopies": 0,
+      "sharedExpeditionGlowCalls": 0
+    },
+    "opaque": 230400,
+    "coarseColors": 668,
+    "modules": 188
+  },
+  "outputs": {
+    "world": {
+      "relative": "docs/studio/evidence/qa13/B2_RUNTIME_WORLD_640x360.png",
+      "sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+      "bytes": 129974
+    },
+    "runtime": {
+      "relative": "docs/studio/evidence/qa13/B2_RUNTIME_QUEEN_640x360.png",
+      "sha256": "2bc87a3f5a80197d0d5934a13a6324cb4310c7eea458322c4e57d42f94b54a42",
+      "bytes": 144376
+    },
+    "runtime2x": {
+      "relative": "docs/studio/evidence/qa13/B2_RUNTIME_QUEEN_1280x720.png",
+      "sha256": "878ed1e4e1bc89d4c49697b507d8e8ee9dd6a51b709eceff2b21942abc3d8ce7",
+      "bytes": 239367
+    },
+    "sheet": {
+      "relative": "docs/studio/evidence/qa13/B2_QUEEN_ANIMATION_SHEET_12F.png",
+      "sha256": "9a5f37f651453d4188245d50baa2fdf9e5d999762eaf7819bc764752f2f31348",
+      "bytes": 62446
+    },
+    "interaction": {
+      "relative": "docs/studio/evidence/qa13/B2_QUEEN_INTERACTION_640x360.png",
+      "sha256": "e9874792754ea98ed6c388b0ebe87872725595cf73724f256fa0b79af9b19748",
+      "bytes": 80172
+    },
+    "gate": {
+      "relative": "docs/studio/evidence/B2_runtime_queen.png",
+      "sha256": "878ed1e4e1bc89d4c49697b507d8e8ee9dd6a51b709eceff2b21942abc3d8ce7",
+      "bytes": 239367
+    }
+  },
+  "sourceHashes": {
+    "modules/hub_nest_v260.js": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456",
+    "modules/hive_claude_slice_v359.js": "aed6ba9874fee1bc86f7de6c654f4df8a5cb146c221738111465a90fb736425a",
+    "modules/hive_native_parity_v361.js": "1a0624307c6aca24eb439ce591d344466c21585699d24618fa1071ecc3a45840",
+    "modules/source_pixel_ecology_master_v347.js": "034c3a72253705410be9a9c531d75bc1c7932f81a9dd1b9108448bc427dc5953",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c"
+  }
+}

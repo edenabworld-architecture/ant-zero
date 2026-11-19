@@ -1,0 +1,19 @@
+{
+  "schema": "antzero-qa6-runtime-preservation-v1",
+  "source_zip": "ANT_ZERO_v30_61_B1_QA5_ORDERED_CHAMBER_PLAYABLE.zip",
+  "source_zip_sha256": "255a3a562718933b58edecd6af84ca354ee749ca18358d7bf6669f95e9a1bd8a",
+  "checked_files": 8492,
+  "protected_scope": [
+    "assets/**",
+    "modules/**",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "RUN_WINDOWS_STABLE.bat",
+    "AGENTS.md",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf"
+  ],
+  "missing": 0,
+  "changed": 0,
+  "status": "PASS",
+  "game_runtime_files_modified": false
+}

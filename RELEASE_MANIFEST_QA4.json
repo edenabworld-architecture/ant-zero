@@ -1,0 +1,48 @@
+{
+  "package": "ANT_ZERO_v30_61_B1_QA4_ROYAL_CHAMBER_PLAYABLE",
+  "runtimeGameVersion": "v30.61_UNMODIFIED",
+  "artConceptRevision": "QA4_STATIC_CONCEPT_ONLY",
+  "basedOnZip": "ANT_ZERO_v30_61_B1_QA3_ART_REVISION_PLAYABLE.zip",
+  "basedOnZipSha256": "559987725603a54d38a700df0b2832e295c63191540dde3becdd8dd0bd7560c4",
+  "gate": {
+    "B0": "APPROVED_REC03",
+    "B1": "PENDING",
+    "B2_to_B8": "BLOCKED"
+  },
+  "approvalNotice": "The user has NOT approved current hub artwork; an automated tool cannot approve it.",
+  "launchOnWindows": "RUN_WINDOWS_STABLE.bat (unchanged game art; QA4 concept not integrated)",
+  "testCommand": "node tools/verify_latest.cjs",
+  "fullAutoTest": {
+    "autoGate": "PASS",
+    "passed": 18,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 19,
+    "releaseReady": false
+  },
+  "independentClassification": {
+    "art": "NOT_APPROVED",
+    "gameplay": "AUTOMATED_ONLY",
+    "save": "SYNTHETIC_FIXTURES_ONLY; THREE_REAL_GENERATIONS_NOT_RUN",
+    "performance": "HEADLESS_SHORT_AND_ACCELERATED_ONLY; LONG_PLAY_NOT_RUN",
+    "windowsManualPlay": "NOT_RUN",
+    "release": "BLOCKED_BY_B1"
+  },
+  "qa4ArtManifest": "production/art/B1_ART_MANIFEST.json",
+  "qa4ArtSourceSHA256": "488e8e87d4e7b839adfb3a0c83db6fa16ecabbe3f56cb18b513a4e6fa51914fd",
+  "documentsSHA256": {
+    "AGENTS.md": "8f8bca12b8dfcda644de3f236cea9df8913410223aedff2395fb90a3db27840e",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx": "e24ecc73415ffaa40c4a9b7d2f28bd59fa9506984ac77374ce14b139f5ed1609",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf": "ddf66597b11ceb5c15ed15acf987ebb7c67a3e72b5cc561a2e89066d3873cb87"
+  },
+  "supportingReports": [
+    "docs/studio/QA4_B1_ROYAL_CHAMBER_REPORT.md",
+    "docs/studio/evidence/qa4/QA4_RUNTIME_PRESERVATION.json",
+    "docs/studio/evidence/qa4/QA4_VISUAL_DELTA.json",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json"
+  ],
+  "verificationPlatform": "linux",
+  "windowsManualPlay": "NOT_RUN",
+  "actualHistoricSave3Generations": "NOT_PROVIDED_NOT_RUN",
+  "releaseClassification": "INTERNAL UNAPPROVED CONCEPT QA"
+}

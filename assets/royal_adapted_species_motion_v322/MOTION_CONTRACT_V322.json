@@ -1,0 +1,702 @@
+{
+  "version": "30.22",
+  "roster": 38,
+  "phases": 3,
+  "poses": {
+    "idle": 4,
+    "windup": 4,
+    "attack": 6,
+    "hurt": 4,
+    "phase": 4
+  },
+  "framesPerPhase": 22,
+  "individual_png": 2508,
+  "source": "assets/royal_adapted_species_v321",
+  "boundary": "Pre-rendered presentation frames only; gameplay state and source sprites are unchanged.",
+  "checks": [
+    {
+      "slot": "Q-001",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-001",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-001",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-002",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-002",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-002",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-003",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-003",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-003",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-004",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-004",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-004",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-005",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-005",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-005",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-006",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-006",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-006",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-007",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-007",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-007",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-008",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-008",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-008",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-009",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-009",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-009",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-010",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-010",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-010",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-011",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-011",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-011",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-012",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-012",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-012",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-013",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-013",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-013",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-014",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-014",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-014",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-015",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-015",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-015",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-016",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-016",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-016",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-017",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-017",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-017",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-018",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-018",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-018",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-019",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-019",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-019",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-020",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-020",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-020",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-021",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-021",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-021",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-022",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-022",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-022",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-023",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-023",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-023",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-024",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-024",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-024",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-025",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-025",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-025",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-026",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-026",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-026",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-027",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-027",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-027",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-028",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-028",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-028",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-029",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-029",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-029",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-030",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-030",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-030",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-032",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-032",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-032",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-033",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-033",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-033",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-035",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-035",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-035",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-043",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-043",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-043",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-048",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-048",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-048",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-058",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-058",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-058",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-063",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-063",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-063",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-068",
+      "phase": 1,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-068",
+      "phase": 2,
+      "frames": 22,
+      "distinct": 22
+    },
+    {
+      "slot": "Q-068",
+      "phase": 3,
+      "frames": 22,
+      "distinct": 22
+    }
+  ]
+}

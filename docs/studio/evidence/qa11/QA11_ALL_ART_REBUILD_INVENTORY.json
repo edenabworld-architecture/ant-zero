@@ -1,0 +1,106 @@
+{
+  "schema": "antzero-qa11-all-art-rebuild-inventory-v1",
+  "status": "INVENTORIED_GATE_ORDERED_NOT_ALL_REBUILT",
+  "asset_png_count": 8157,
+  "asset_top_level_groups": {
+    "ant_art_v90": 92,
+    "caves": 5,
+    "danger": 3,
+    "expedition": 64,
+    "golden": 2,
+    "hive": 22,
+    "midboss": 15,
+    "midboss_candidate_v74": 3,
+    "midboss_view67": 15,
+    "player": 965,
+    "queen_phase_v221": 176,
+    "royal_38_complete_motion_v314": 760,
+    "royal_adapted_species_motion_v322": 2508,
+    "royal_adapted_species_v321": 115,
+    "royal_animations_v258": 902,
+    "royal_f10_species_motion_v315": 2310,
+    "royal_f10_species_v315": 105,
+    "species_v284": 23,
+    "targets_v201": 72
+  },
+  "aggregate_sha256": "6ddd498ac4601986be7b892658ec4b6035f8efb0ca68ca0c3edaa78371a00a0c",
+  "historic_code_native_sources": [
+    "modules/claude_ex1_squad_warfare_v205.js",
+    "modules/claude_home_command_v75.js",
+    "modules/claude_royal_court_v78.js",
+    "modules/claude_source_ecology_v341.js",
+    "modules/claude_species_tactics_v76.js",
+    "modules/claude_super_elites_v77.js",
+    "modules/code_ecology_art_v336.js",
+    "modules/colony_ecology_campaign_v287.js",
+    "modules/colony_ecology_layout_v339.js",
+    "modules/danger_ecology.js",
+    "modules/destructible_room_ecology_v328.js",
+    "modules/dynamic_destructible_ecology_v338.js",
+    "modules/ecology_reaction_network_v339.js",
+    "modules/faction_ecology_encounters_v282.js",
+    "modules/hive_3x3_rebuild_v350.js",
+    "modules/hive_claude_slice_v359.js",
+    "modules/hive_command_v140.js",
+    "modules/hive_cutaway_v70.js",
+    "modules/hive_facility_growth_v292.js",
+    "modules/hive_four_facilities_v346.js",
+    "modules/hive_large_h2_v360.js",
+    "modules/hive_life_v110.js",
+    "modules/hive_living_v264.js",
+    "modules/hive_native_parity_v361.js",
+    "modules/hive_nexus_v224.js",
+    "modules/hive_progression_v263.js",
+    "modules/hive_save_route_gate_v351.js",
+    "modules/hive_spatial_wayfinding_v348.js",
+    "modules/hive_visual_finish_v293.js",
+    "modules/pixel_ecology_atlas_v340.js",
+    "modules/royal_ecology_director_v304.js",
+    "modules/source_pixel_ecology_master_v347.js"
+  ],
+  "mandatory_method": "EMPTY_CANVAS_OR_AUTHORITATIVE_SOURCE_SPRITE_CODE_NATIVE_PIXEL_PREBAKE",
+  "forbidden": [
+    "IMAGE_GENERATION",
+    "PREVIOUS_PNG_PAINT_BASE",
+    "RUNTIME_PLACEHOLDER_PRIMITIVES",
+    "UNMASKED_RANDOM_SCATTER"
+  ],
+  "gate_order": [
+    {
+      "gate": "B1",
+      "scope": "queen chamber static art",
+      "status": "QA11_CANDIDATE_MANUAL_PENDING"
+    },
+    {
+      "gate": "B2",
+      "scope": "queen chamber runtime actors animation interaction lighting",
+      "status": "BLOCKED_BY_B1"
+    },
+    {
+      "gate": "B3",
+      "scope": "hub topology room tiles roots props navigation art",
+      "status": "BLOCKED_BY_B1_B2"
+    },
+    {
+      "gate": "B5",
+      "scope": "three facilities and three visual stages",
+      "status": "BLOCKED_BY_PRIOR_GATES"
+    },
+    {
+      "gate": "B6",
+      "scope": "expedition selection colony ecology map presentation",
+      "status": "BLOCKED_BY_PRIOR_GATES"
+    },
+    {
+      "gate": "B7",
+      "scope": "NPC prisoners expansion and remaining hub art",
+      "status": "BLOCKED_BY_PRIOR_GATES"
+    },
+    {
+      "gate": "POST_B2_ART_TRACK",
+      "scope": "player enemies bosses projectiles items HUD and effects",
+      "status": "INVENTORIED_NOT_STARTED"
+    }
+  ],
+  "note": "The user authorized a total art rebuild, but AGENTS requires one gate and one large axis at a time. QA11 rebuilds B1 only and inventories the rest without bypassing approval."
+}

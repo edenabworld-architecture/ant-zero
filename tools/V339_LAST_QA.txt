@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "checks": 31,
+  "total": 31,
+  "failed": [],
+  "pageErrors": [],
+  "factions": {
+    "thorn_savanna": {
+      "count": 23,
+      "native": [
+        "sap_pillar",
+        "thorn_root",
+        "sap_pillar"
+      ],
+      "theme": "thorn_savanna"
+    },
+    "tideglass_littoral": {
+      "count": 23,
+      "native": [
+        "crystal_vein",
+        "sap_pillar",
+        "sap_pillar"
+      ],
+      "theme": "tideglass_littoral"
+    },
+    "fungal_ossuary": {
+      "count": 23,
+      "native": [
+        "mushroom",
+        "cocoon",
+        "mushroom"
+      ],
+      "theme": "fungal_ossuary"
+    }
+  },
+  "react": {
+    "queued": 2,
+    "bursts": 2,
+    "chainHits": 1,
+    "chainBreaks": 1,
+    "depthStopped": 0,
+    "budgetStopped": 0,
+    "playerHits": 0,
+    "enemyHits": 7,
+    "enemySlows": 7,
+    "healing": 0,
+    "fieldTicks": 2,
+    "telegraphs": 0,
+    "rooms": 0,
+    "saved": 0,
+    "restored": 1,
+    "errors": 0,
+    "layout": {
+      "rooms": 7,
+      "targetRooms": 7,
+      "inserted": 19,
+      "revisited": 1,
+      "revisitLootPrevented": 5,
+      "restored": 1,
+      "skipped": 0,
+      "distribution": {
+        "sap_pillar": 8,
+        "thorn_root": 3,
+        "crystal_vein": 2,
+        "mushroom": 4,
+        "cocoon": 2
+      },
+      "failed": 0
+    }
+  },
+  "art": {
+    "version": "30.38-dynamic-destructible-ecology",
+    "cases": 120,
+    "failed": 0,
+    "unique": 120,
+    "sample": []
+  },
+  "matrixFail": [],
+  "seedOverflow": [],
+  "seedMissing": [],
+  "seeds": 72,
+  "effectKinds": 13
+}

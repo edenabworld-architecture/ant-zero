@@ -1,0 +1,22 @@
+{
+  "version": "30.36",
+  "validation": "real Chromium local HTTP",
+  "bootErrors": [],
+  "serverVersionWarning": false,
+  "damageRender": {
+    "version": "30.36-species-preserving-damage",
+    "cases": 1796,
+    "failed": 0,
+    "whiteOrEmptyFaults": 0,
+    "directionsPerEnemy": 4
+  },
+  "codeEcology": {
+    "version": "30.36-code-native-ecology",
+    "types": 24,
+    "damageStages": 3,
+    "cases": 72,
+    "failed": 0,
+    "uniqueFrameHashes": 72
+  },
+  "visualGalleryReviewed": true
+}

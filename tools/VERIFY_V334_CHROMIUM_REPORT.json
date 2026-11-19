@@ -1,0 +1,66 @@
+{
+  "version": "30.34",
+  "validation": "real Chromium local HTTP",
+  "boot": {
+    "scene": "TitleScene",
+    "version": "30.34-native-hurt-ecology-rebuild",
+    "ready": 72,
+    "whiteResult": "opaque-card",
+    "antResult": "ok",
+    "artFrames": 72,
+    "actualPropFrames": 72,
+    "liveProps": [],
+    "problems": [],
+    "spriteErrors": [],
+    "enemyTypes": 449,
+    "tested": 449,
+    "injection": {
+      "badRendered": true,
+      "badError": "",
+      "quarantined": 0,
+      "nativeFallback": 1,
+      "legacyDetected": 0
+    },
+    "hit": {
+      "version": "30.34",
+      "healthy": 0,
+      "hurt": 450,
+      "originalHurtPoses": 450,
+      "draws": 411,
+      "quarantined": 39,
+      "cleaned": 0,
+      "approvedArt": 39,
+      "legacyArt": 0,
+      "empty": 39,
+      "errors": 0,
+      "readback": 450,
+      "maxCanvas": 320
+    },
+    "ecology": {
+      "version": "30.34",
+      "types": 24,
+      "variants": 72,
+      "loaded": 72,
+      "failed": 0,
+      "renders": 80,
+      "damaged": 48,
+      "bodyPulses": 21,
+      "impacts": 0,
+      "particles": 0,
+      "missing": 4,
+      "sourceFrames": 0
+    },
+    "bootErrors": []
+  },
+  "run": {
+    "scene": "RunScene",
+    "enemies": 10,
+    "props": 8,
+    "damaged": 450,
+    "ecology": 604,
+    "retainedHurt": 450,
+    "errors": []
+  },
+  "pageErrors": [],
+  "pass": true
+}

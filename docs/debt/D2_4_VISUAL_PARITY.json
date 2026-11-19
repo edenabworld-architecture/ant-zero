@@ -1,0 +1,76 @@
+{
+  "schema": "antzero-debt-d2-4-visual-parity-v1",
+  "status": "AUTOTEST_PASS",
+  "sourceHtmlSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "checks": {
+    "exactly_188_active_modules": true,
+    "eight_verified_archived_modules": true,
+    "no_archived_files_in_live_modules": true,
+    "quarantined_isolated_chromium_probe_pass": true,
+    "temporarily_restored_isolated_chromium_probe_pass": true,
+    "both_probes_passed_their_fourteen_checks": true,
+    "same_active_html_source": true,
+    "same_script_count_188": true,
+    "hub_pixel_hash_identical": true,
+    "hub_png_sha256_identical": true,
+    "hub_screenshot_files_match_reports": true,
+    "hub_different_real_scene_images": true,
+    "run_pixel_hash_identical": true,
+    "run_png_sha256_identical": true,
+    "run_screenshot_files_match_reports": true,
+    "run_different_real_scene_images": true,
+    "all_active_runtime_modules_unchanged": true,
+    "original_html_unchanged": true,
+    "archive_originals_still_intact": true,
+    "no_legacy_restored_after_test": true,
+    "no_restore_lock_after_test": true,
+    "B1_gate_state_valid": true
+  },
+  "errors": [],
+  "runs": {
+    "quarantined": {
+      "status": 0,
+      "passed": true,
+      "durationMs": 1910,
+      "stdout": "D2_4_VISUAL quarantined AUTOTEST_PASS 14/14 5aec7050 349a4a3b\n",
+      "stderr": ""
+    },
+    "temporarily_restored": {
+      "status": 0,
+      "passed": true,
+      "durationMs": 2102,
+      "stdout": "D2_4_VISUAL temporarily_restored AUTOTEST_PASS 14/14 5aec7050 349a4a3b\nD2.1_TRANSIENT_RESTORE_CLEAN_PASS: 8 restored modules removed, original archives preserved.\n",
+      "stderr": ""
+    }
+  },
+  "comparison": {
+    "hub": {
+      "quarantinedPixelFnv32": "5aec7050",
+      "restoredPixelFnv32": "5aec7050",
+      "quarantinedPNGsha256": "c730356da46a7b5eb28a86743dad7c4c947b32676a37f7d3a427f5365c6b11e2",
+      "restoredPNGsha256": "c730356da46a7b5eb28a86743dad7c4c947b32676a37f7d3a427f5365c6b11e2",
+      "pixelBufferSize": 921600,
+      "sourceImages": [
+        "docs/debt/evidence/D2_4_QUARANTINED_HUB.png",
+        "docs/debt/evidence/D2_4_TEMPORARILY_RESTORED_HUB.png"
+      ]
+    },
+    "run": {
+      "quarantinedPixelFnv32": "349a4a3b",
+      "restoredPixelFnv32": "349a4a3b",
+      "quarantinedPNGsha256": "f392aee25f17f7f9b8d764dc6a6826de7f2fb0d8a1e811cdc6c7b94461b9a1ab",
+      "restoredPNGsha256": "f392aee25f17f7f9b8d764dc6a6826de7f2fb0d8a1e811cdc6c7b94461b9a1ab",
+      "pixelBufferSize": 921600,
+      "sourceImages": [
+        "docs/debt/evidence/D2_4_QUARANTINED_RUN.png",
+        "docs/debt/evidence/D2_4_TEMPORARILY_RESTORED_RUN.png"
+      ]
+    }
+  },
+  "constraints": [
+    "Narrow isolated browser scene-render parity only: NOT Chrome HTTP navigation, Windows manual play, art approval, or FPS optimization",
+    "Game runtime source and all assets are protected and unchanged",
+    "The eight quarantined modules remain preserved; permanent deletion requires human acceptance",
+    "The reference screenshots are QA artifacts from the current game renderer, not new B1 art or approved golden images"
+  ]
+}

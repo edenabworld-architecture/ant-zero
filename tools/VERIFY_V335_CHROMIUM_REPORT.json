@@ -1,0 +1,87 @@
+{
+  "version": "30.35",
+  "pass": true,
+  "tests": {
+    "game": "30.35-anatomy-combat-restoration",
+    "parts": [
+      "head",
+      "jaw",
+      "antenna",
+      "thorax",
+      "abdomen",
+      "legL",
+      "legR"
+    ],
+    "attributes": {
+      "move": 0.765,
+      "atk": 0.89,
+      "damage": 0.784,
+      "range": -5,
+      "crit": 0,
+      "dash": 1.2,
+      "defense": 1.1280000000000001,
+      "healing": 0.81
+    },
+    "checks": {
+      "scene": true,
+      "all_parts": true,
+      "damage_connected": true,
+      "injury_connected": true,
+      "combat_debuffs": true,
+      "stats_restore_after_update": true,
+      "stats_restore_after_attack": true,
+      "save_restore": true,
+      "corrupt_save_safe": true,
+      "live_capture": true,
+      "wound_treatment": true,
+      "live_restore": true,
+      "bleed_tick": true,
+      "rest_screen": true,
+      "rest_treatment": true,
+      "anatomy_modal": true,
+      "panel_draw": true,
+      "hud_draw": true,
+      "menu_item": true,
+      "menu_opens_panel": true
+    },
+    "failed": [],
+    "stats": {
+      "injuryHits": 1,
+      "prevented": 0,
+      "bleedTicks": 1,
+      "repairs": 2,
+      "restRepairs": 2,
+      "evolutionRepairs": 0,
+      "revivalRepairs": 0,
+      "saveCaptures": 1,
+      "saveRestores": 3,
+      "corruptRejected": 1,
+      "panels": 2,
+      "draws": 1
+    },
+    "errors": []
+  },
+  "saveIntegration": {
+    "checks": {
+      "real_snapshot_succeeds": true,
+      "save_contains_parts": true,
+      "save_contains_live": true,
+      "save_validRun": true,
+      "persisted_storage": true,
+      "resume_player_created": true,
+      "restores_body_from_live": true,
+      "restores_existing_hp": true,
+      "legacy_checkpoint_still_valid": true,
+      "legacy_fresh_parts": true
+    },
+    "failed": [],
+    "recordVersion": "live",
+    "storageKeys": [
+      "antzero_save_v2",
+      "antzero_save_v1",
+      "antzero_save_v2_backup"
+    ],
+    "error": []
+  },
+  "pageErrors": []
+}

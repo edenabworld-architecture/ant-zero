@@ -1,0 +1,21 @@
+{
+  "version": "30.55",
+  "passed": true,
+  "checks": {
+    "build": {
+      "ok": true,
+      "bytes": 49,
+      "status": 200
+    },
+    "game": {
+      "ok": true,
+      "bytes": 1199421,
+      "status": 200
+    },
+    "code": {
+      "ok": true,
+      "bytes": 15885,
+      "status": 200
+    }
+  }
+}

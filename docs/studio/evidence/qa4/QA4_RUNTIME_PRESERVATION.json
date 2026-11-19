@@ -1,0 +1,35 @@
+{
+  "baselineZip": "ANT_ZERO_v30_61_B1_QA3_ART_REVISION_PLAYABLE.zip",
+  "baselineZipSha256": "559987725603a54d38a700df0b2832e295c63191540dde3becdd8dd0bd7560c4",
+  "originalFiles": 9004,
+  "currentFiles": 9006,
+  "baselineRuntimeProtectedFiles": 8516,
+  "runtimeModified": [],
+  "runtimeRemoved": [],
+  "runtimeAdded": [],
+  "changedFilesBeforeReport": [
+    "docs/studio/evidence/B1_queen_room_keyart.png",
+    "docs/studio/evidence/B1_vs_expedition.png",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+    "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+    "production/art/B1_ART_MANIFEST.json",
+    "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "production/art/b1_queen_room_a/architecture_640x360.png",
+    "production/art/b1_queen_room_a/background_640x360.png",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "tools/render_b1_queen_keyart_a.py",
+    "tools/test_b1_keyart_repro.py"
+  ],
+  "addedFilesBeforeReport": [
+    "docs/studio/evidence/qa4/B1_QA4_BEFORE_AFTER.png",
+    "docs/studio/evidence/qa4/QA4_VISUAL_DELTA.json"
+  ],
+  "removedFilesBeforeReport": [],
+  "protectedImmutable": "PASS",
+  "note": "QA1 browser screenshots and QA2 JSON regenerate during verification; not protected reference or runtime game code."
+}

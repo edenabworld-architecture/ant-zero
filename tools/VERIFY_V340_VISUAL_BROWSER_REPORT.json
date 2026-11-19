@@ -1,0 +1,188 @@
+{
+  "version": "30.40",
+  "passed": true,
+  "data": {
+    "art": {
+      "version": "30.40-source-pixel-ecology",
+      "cases": 72,
+      "unique": 72,
+      "failed": 0,
+      "sample": [],
+      "sprites": 72
+    },
+    "damaged": [],
+    "count": 1347,
+    "types": 449,
+    "boxTests": [
+      {
+        "name": "solid-white-rectangle",
+        "ok": false,
+        "kind": "opaque-card",
+        "count": 5184,
+        "density": 1,
+        "bw": 72,
+        "bh": 72
+      },
+      {
+        "name": "opaque-grey-rectangle",
+        "ok": false,
+        "kind": "opaque-card",
+        "count": 5184,
+        "density": 1,
+        "bw": 72,
+        "bh": 72
+      },
+      {
+        "name": "white-soft-card",
+        "ok": false,
+        "kind": "opaque-card",
+        "count": 7040,
+        "density": 1,
+        "bw": 88,
+        "bh": 80
+      },
+      {
+        "name": "empty-frame",
+        "ok": false,
+        "kind": "transparent",
+        "count": 0
+      },
+      {
+        "name": "legged-ant",
+        "ok": true,
+        "kind": "ant",
+        "count": 1243,
+        "density": 0.5397307859313938,
+        "bw": 49,
+        "bh": 47
+      }
+    ],
+    "health": [
+      {
+        "id": "worker",
+        "mode": "flash",
+        "kind": "ant",
+        "alpha": 195
+      },
+      {
+        "id": "worker",
+        "mode": "invulnerable",
+        "kind": "ant",
+        "alpha": 195
+      },
+      {
+        "id": "worker",
+        "mode": "hurt-pose",
+        "kind": "ant",
+        "alpha": 199
+      },
+      {
+        "id": "soldier",
+        "mode": "flash",
+        "kind": "ant",
+        "alpha": 262
+      },
+      {
+        "id": "soldier",
+        "mode": "invulnerable",
+        "kind": "ant",
+        "alpha": 262
+      },
+      {
+        "id": "soldier",
+        "mode": "hurt-pose",
+        "kind": "ant",
+        "alpha": 263
+      },
+      {
+        "id": "spitter",
+        "mode": "flash",
+        "kind": "ant",
+        "alpha": 244
+      },
+      {
+        "id": "spitter",
+        "mode": "invulnerable",
+        "kind": "ant",
+        "alpha": 244
+      },
+      {
+        "id": "spitter",
+        "mode": "hurt-pose",
+        "kind": "ant",
+        "alpha": 244
+      },
+      {
+        "id": "bomber",
+        "mode": "flash",
+        "kind": "ant",
+        "alpha": 164
+      },
+      {
+        "id": "bomber",
+        "mode": "invulnerable",
+        "kind": "ant",
+        "alpha": 162
+      },
+      {
+        "id": "bomber",
+        "mode": "hurt-pose",
+        "kind": "ant",
+        "alpha": 164
+      },
+      {
+        "id": "beetle",
+        "mode": "flash",
+        "kind": "ant",
+        "alpha": 444
+      },
+      {
+        "id": "beetle",
+        "mode": "invulnerable",
+        "kind": "ant",
+        "alpha": 444
+      },
+      {
+        "id": "beetle",
+        "mode": "hurt-pose",
+        "kind": "ant",
+        "alpha": 456
+      }
+    ],
+    "seconds": 2.89,
+    "hitStats": {
+      "version": "30.40-native-shape-locked-hurt",
+      "hitFrames": 1347,
+      "goodNative": 1347,
+      "corruptRejected": 0,
+      "recoveredNative": 0,
+      "approvedRecovered": 0,
+      "blankRejected": 0,
+      "whiteRejected": 0,
+      "shapeTint": 449,
+      "drawErrors": 0,
+      "reused": 0,
+      "poolPixels": 807936,
+      "auditCases": 0,
+      "auditFailed": 0
+    },
+    "artStats": {
+      "version": "30.40-source-pixel-ecology",
+      "types": 24,
+      "cached": 72,
+      "draws": 136,
+      "hurtDraws": 0,
+      "breathing": 34,
+      "deterministic": 0,
+      "auditCases": 72,
+      "auditFailed": 0,
+      "auditUnique": 72
+    },
+    "runtime": {
+      "az": "30.40-native-shape-locked-hurt",
+      "art": "30.40-source-pixel-ecology",
+      "bootErrors": []
+    }
+  },
+  "pageErrors": []
+}

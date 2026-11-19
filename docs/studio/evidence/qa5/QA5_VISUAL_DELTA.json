@@ -1,0 +1,16 @@
+{
+  "schema": "antzero-qa5-visual-delta-v1",
+  "baseline": {
+    "build": "QA4",
+    "native_sha256": "aaa967e09d94d2684ddbfd8650dea92b5ccef39cb1a25c713b46ec7161ff129a"
+  },
+  "candidate": {
+    "build": "QA5",
+    "native_sha256": "45ea958767457aa62a839a1f2f89c8a9214f74e8691b980fcef060da4b05c0d3"
+  },
+  "changed_native_pixels": 9867,
+  "changed_percent": 4.283,
+  "scope": "static B1 royal-chamber concept only",
+  "runtime_integrated": false,
+  "approval": "B1_PENDING"
+}

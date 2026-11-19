@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "visualCases": 1347,
+  "spriteKinds": {
+    "version": "30.40-source-pixel-ecology",
+    "cases": 72,
+    "unique": 72,
+    "failed": 0,
+    "sample": [],
+    "sprites": 72
+  },
+  "damaged": [],
+  "syntheticAntiCard": [
+    [
+      "solid-white-rectangle",
+      "opaque-card",
+      false
+    ],
+    [
+      "opaque-grey-rectangle",
+      "opaque-card",
+      false
+    ],
+    [
+      "white-soft-card",
+      "opaque-card",
+      false
+    ],
+    [
+      "empty-frame",
+      "transparent",
+      false
+    ],
+    [
+      "legged-ant",
+      "ant",
+      true
+    ]
+  ],
+  "seconds": 3,
+  "hurtStats": {
+    "version": "30.40-native-shape-locked-hurt",
+    "hitFrames": 1347,
+    "goodNative": 1347,
+    "corruptRejected": 0,
+    "recoveredNative": 0,
+    "approvedRecovered": 0,
+    "blankRejected": 0,
+    "whiteRejected": 0,
+    "shapeTint": 449,
+    "drawErrors": 0,
+    "reused": 0,
+    "poolPixels": 807936,
+    "auditCases": 0,
+    "auditFailed": 0
+  },
+  "pageErrors": []
+}

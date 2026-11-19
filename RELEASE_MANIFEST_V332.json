@@ -1,0 +1,13 @@
+{
+  "release": "30.32",
+  "source": "ANT_ZERO_v30_31_ISAAC_RECT_CLAUDE_NATIVE_PLAYABLE.zip",
+  "primary_updates": [
+    "hit-flash isolated on sprite, not world",
+    "24 unique 64x64 PNG ecology kinds with three damage stages",
+    "damage-frame visual audit enabled"
+  ],
+  "automated_checks": "passed",
+  "windows_full_expedition_manual_qa": "not performed",
+  "launcher": "RUN_WINDOWS_STABLE.bat",
+  "test_launcher": "VERIFY_ALL_V332.bat"
+}

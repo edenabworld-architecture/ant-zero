@@ -1,0 +1,204 @@
+{
+  "version": "30.41",
+  "passed": true,
+  "data": {
+    "art": {
+      "version": "30.41-24-source-pixel-biology",
+      "cases": 72,
+      "unique": 72,
+      "failed": 0,
+      "sample": [],
+      "milliseconds": 144.9
+    },
+    "damaged": [],
+    "count": 1347,
+    "types": 449,
+    "boxTests": [
+      {
+        "name": "solid-white-rectangle",
+        "ok": false,
+        "kind": "inner-white-card",
+        "alpha": 5184,
+        "white": 5184,
+        "size": 14,
+        "x": 55,
+        "y": 55
+      },
+      {
+        "name": "opaque-grey-rectangle",
+        "ok": false,
+        "kind": "solid-card",
+        "alpha": 5184,
+        "white": 0
+      },
+      {
+        "name": "white-soft-card",
+        "ok": false,
+        "kind": "inner-white-card",
+        "alpha": 7040,
+        "white": 7040,
+        "size": 14,
+        "x": 50,
+        "y": 49
+      },
+      {
+        "name": "empty-frame",
+        "ok": false,
+        "kind": "blank",
+        "alpha": 0,
+        "white": 0
+      },
+      {
+        "name": "legged-ant",
+        "ok": true,
+        "kind": "source-art",
+        "alpha": 1248,
+        "white": 0,
+        "minX": 66,
+        "minY": 83,
+        "maxX": 114,
+        "maxY": 129,
+        "width": 49,
+        "height": 47
+      }
+    ],
+    "health": [
+      {
+        "id": "worker",
+        "mode": "flash",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "worker",
+        "mode": "invulnerable",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "worker",
+        "mode": "hurt-pose",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "soldier",
+        "mode": "flash",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "soldier",
+        "mode": "invulnerable",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "soldier",
+        "mode": "hurt-pose",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "spitter",
+        "mode": "flash",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "spitter",
+        "mode": "invulnerable",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "spitter",
+        "mode": "hurt-pose",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "bomber",
+        "mode": "flash",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "bomber",
+        "mode": "invulnerable",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "bomber",
+        "mode": "hurt-pose",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "beetle",
+        "mode": "flash",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "beetle",
+        "mode": "invulnerable",
+        "kind": "source-art",
+        "alpha": null
+      },
+      {
+        "id": "beetle",
+        "mode": "hurt-pose",
+        "kind": "source-art",
+        "alpha": null
+      }
+    ],
+    "seconds": 3.17,
+    "hitStats": {
+      "version": "30.41-approved-original-frame-lock",
+      "actors": 1347,
+      "hitDraws": 1347,
+      "sourceCaptures": 1347,
+      "sourceCacheHits": 0,
+      "readbackPixels": 85370880,
+      "sourceErrors": 0,
+      "rejectedCards": 0,
+      "embeddedWhiteCards": 0,
+      "clearFrames": 0,
+      "externalFallbacks": 0,
+      "sourceFallbacks": 0,
+      "noSafeFrame": 0,
+      "drawCalls": 1347,
+      "realSizeChecks": 0,
+      "accepted": 1347,
+      "bytesBound": 262016,
+      "highestCanvas": 448,
+      "forbiddenCards": 0
+    },
+    "artStats": {
+      "version": "30.41-24-source-pixel-biology",
+      "sourceCount": 24,
+      "variants": 3,
+      "images": 72,
+      "draws": 140,
+      "hitDraws": 0,
+      "deathDraws": 0,
+      "shadePixels": 16414,
+      "detailPixels": 17131,
+      "fragments": 0,
+      "residueDraws": 0,
+      "shapeFailures": 0,
+      "unique": 72,
+      "auditCases": 72,
+      "auditFailed": 0,
+      "wallMs": 144.9
+    },
+    "runtime": {
+      "az": "30.41-approved-original-frame-lock",
+      "art": "30.41-24-source-pixel-biology",
+      "bootErrors": []
+    }
+  },
+  "pageErrors": []
+}

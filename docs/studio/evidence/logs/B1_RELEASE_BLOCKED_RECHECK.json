@@ -1,0 +1,69 @@
+{
+  "status": "BLOCKED",
+  "note": "Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.",
+  "checks": [
+    {
+      "stage": "B0",
+      "result": [
+        "RECORDED_APPROVAL",
+        "B0: verified evidence presence, NOT human identity or subjective art quality"
+      ]
+    },
+    {
+      "stage": "B1",
+      "result": [
+        "BLOCKED",
+        "B1 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B2",
+      "result": [
+        "BLOCKED",
+        "B2 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B3",
+      "result": [
+        "BLOCKED",
+        "B3 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B4",
+      "result": [
+        "BLOCKED",
+        "B4 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B5",
+      "result": [
+        "BLOCKED",
+        "B5 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B6",
+      "result": [
+        "BLOCKED",
+        "B6 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B7",
+      "result": [
+        "BLOCKED",
+        "B7 approval is PENDING; user sign-off required"
+      ]
+    },
+    {
+      "stage": "B8",
+      "result": [
+        "BLOCKED",
+        "B8 approval is PENDING; user sign-off required"
+      ]
+    }
+  ]
+}

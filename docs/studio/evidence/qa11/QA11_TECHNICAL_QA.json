@@ -1,0 +1,17 @@
+{
+  "schema": "antzero-b1-qa11-code-native-technical-v1",
+  "status": "AUTOTEST_PASS_ART_CONCEPT_ONLY",
+  "checks": 38,
+  "full_build_ms": [
+    5537.205,
+    4057.058
+  ],
+  "cache_build_ms": 1081.811,
+  "native_sha256": "b1f258a0e9ddf18a0fd076411c6e39b7da0815cef5ac88868d45639a3b835f4b",
+  "unique_rgb_colors": 328,
+  "B1": "PENDING",
+  "game_applied": false,
+  "art_quality_approved": false,
+  "windows_manual": "NOT_RUN",
+  "game_fps": "NOT_MEASURED_NO_RUNTIME_CHANGE"
+}

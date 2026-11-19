@@ -1,0 +1,1079 @@
+{
+  "version": "30.14",
+  "source": "unmodified native royal v25.8 sprites",
+  "roster": 38,
+  "poses": {
+    "idle": 4,
+    "walk": 6,
+    "phase": 4,
+    "death": 6
+  },
+  "expected": 760,
+  "quality": "native-pixel derivative animation; NOT original commissioned hand art",
+  "checks": [
+    {
+      "id": "abyss",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/abyss/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "abyss",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/abyss/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "abyss",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/abyss/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "abyss",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/abyss/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "abyssal_gravecurrent",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/abyssal_gravecurrent/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "abyssal_gravecurrent",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/abyssal_gravecurrent/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "abyssal_gravecurrent",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/abyssal_gravecurrent/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "abyssal_gravecurrent",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/abyssal_gravecurrent/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "ashen_hellforge",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/ashen_hellforge/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "ashen_hellforge",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/ashen_hellforge/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "ashen_hellforge",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/ashen_hellforge/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "ashen_hellforge",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/ashen_hellforge/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "blast",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/blast/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "blast",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/blast/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "blast",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/blast/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "blast",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/blast/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "bloom",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/bloom/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "bloom",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/bloom/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "bloom",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/bloom/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "bloom",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/bloom/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "dune",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/dune/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "dune",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/dune/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "dune",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/dune/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "dune",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/dune/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "echo",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/echo/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "echo",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/echo/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "echo",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/echo/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "echo",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/echo/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "fungal_ossuary",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/fungal_ossuary/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "fungal_ossuary",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/fungal_ossuary/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "fungal_ossuary",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/fungal_ossuary/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "fungal_ossuary",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/fungal_ossuary/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "gehenna",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/gehenna/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "gehenna",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/gehenna/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "gehenna",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/gehenna/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "gehenna",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/gehenna/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "geode",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/geode/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "geode",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/geode/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "geode",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/geode/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "geode",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/geode/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "little_fire",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/little_fire/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "little_fire",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/little_fire/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "little_fire",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/little_fire/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "little_fire",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/little_fire/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mana_bloom_canopy",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mana_bloom_canopy/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mana_bloom_canopy",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mana_bloom_canopy/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mana_bloom_canopy",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mana_bloom_canopy/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mana_bloom_canopy",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mana_bloom_canopy/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_princess",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_princess/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_princess",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_princess/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_princess",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_princess/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_princess",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_princess/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_war_captain",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_war_captain/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_war_captain",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_war_captain/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_war_captain",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_war_captain/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_war_captain",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_war_captain/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_winged_royal",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_winged_royal/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_winged_royal",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_winged_royal/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_army_winged_royal",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_army_winged_royal/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_army_winged_royal",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_army_winged_royal/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_princess",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_princess/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_princess",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_princess/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_princess",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_princess/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_princess",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_princess/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_war_captain",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_war_captain/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_war_captain",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_war_captain/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_war_captain",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_war_captain/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_war_captain",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_war_captain/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_winged_royal",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_winged_royal/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_winged_royal",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_winged_royal/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_fire_winged_royal",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_fire_winged_royal/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_fire_winged_royal",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_fire_winged_royal/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_princess",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_princess/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_princess",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_princess/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_princess",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_princess/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_princess",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_princess/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_war_captain",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_war_captain/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_war_captain",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_war_captain/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_war_captain",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_war_captain/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_war_captain",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_war_captain/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_winged_royal",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_winged_royal/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_winged_royal",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_winged_royal/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_jaw_winged_royal",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_jaw_winged_royal/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_jaw_winged_royal",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_jaw_winged_royal/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_princess",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_princess/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_princess",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_princess/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_princess",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_princess/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_princess",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_princess/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_war_captain",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_war_captain/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_war_captain",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_war_captain/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_war_captain",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_war_captain/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_war_captain",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_war_captain/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_winged_royal",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_winged_royal/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_winged_royal",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_winged_royal/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_leaf_winged_royal",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_leaf_winged_royal/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_leaf_winged_royal",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_leaf_winged_royal/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_princess",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_princess/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_princess",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_princess/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_princess",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_princess/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_princess",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_princess/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_war_captain",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_war_captain/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_war_captain",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_war_captain/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_war_captain",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_war_captain/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_war_captain",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_war_captain/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_winged_royal",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_winged_royal/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_winged_royal",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_winged_royal/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mid_weave_winged_royal",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mid_weave_winged_royal/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mid_weave_winged_royal",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mid_weave_winged_royal/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "mycel",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mycel/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "mycel",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mycel/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "mycel",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/mycel/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "mycel",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/mycel/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "raider",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/raider/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "raider",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/raider/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "raider",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/raider/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "raider",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/raider/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "rime",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/rime/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "rime",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/rime/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "rime",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/rime/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "rime",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/rime/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "ruin",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/ruin/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "ruin",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/ruin/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "ruin",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/ruin/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "ruin",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/ruin/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "rune",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/rune/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "rune",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/rune/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "rune",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/rune/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "rune",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/rune/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "storm",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/storm/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "storm",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/storm/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "storm",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/storm/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "storm",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/storm/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "tar",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tar/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "tar",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tar/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "tar",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tar/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "tar",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tar/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "thorn_savanna",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/thorn_savanna/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "thorn_savanna",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/thorn_savanna/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "thorn_savanna",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/thorn_savanna/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "thorn_savanna",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/thorn_savanna/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "tide",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tide/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "tide",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tide/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "tide",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tide/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "tide",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tide/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "tideglass_littoral",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tideglass_littoral/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "tideglass_littoral",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tideglass_littoral/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "tideglass_littoral",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/tideglass_littoral/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "tideglass_littoral",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/tideglass_littoral/hurt/04.png",
+      "distinct": 6
+    },
+    {
+      "id": "venom",
+      "pose": "idle",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/venom/attack/00.png",
+      "distinct": 4
+    },
+    {
+      "id": "venom",
+      "pose": "walk",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/venom/attack/00.png",
+      "distinct": 6
+    },
+    {
+      "id": "venom",
+      "pose": "phase",
+      "frames": 4,
+      "source": "assets/royal_animations_v258/venom/phase3/attack/02.png",
+      "distinct": 4
+    },
+    {
+      "id": "venom",
+      "pose": "death",
+      "frames": 6,
+      "source": "assets/royal_animations_v258/venom/hurt/04.png",
+      "distinct": 6
+    }
+  ]
+}

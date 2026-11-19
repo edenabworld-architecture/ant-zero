@@ -1,0 +1,74 @@
+{
+  "environment": "Linux headless Chromium, 1280x720, 108 accelerated render frames/run, 2 sequential captures per build",
+  "samples": [
+    {
+      "build": "baseline",
+      "exit": 0,
+      "passed": true,
+      "avgMs": 0.5064814814659594,
+      "p95Ms": 2.300000000745058,
+      "worstMs": 6.2999999998137355,
+      "wallSeconds": 3.767
+    },
+    {
+      "build": "patched",
+      "exit": 0,
+      "passed": true,
+      "avgMs": 0.47870370369680504,
+      "p95Ms": 2.2000000001862645,
+      "worstMs": 6.3999999994412065,
+      "wallSeconds": 2.674
+    },
+    {
+      "build": "baseline",
+      "exit": 0,
+      "passed": true,
+      "avgMs": 0.9148148148303369,
+      "p95Ms": 2.8999999994412065,
+      "worstMs": 11.5,
+      "wallSeconds": 3.351
+    },
+    {
+      "build": "patched",
+      "exit": 0,
+      "passed": true,
+      "avgMs": 0.6972222222204976,
+      "p95Ms": 2.099999999627471,
+      "worstMs": 6.7000000001862645,
+      "wallSeconds": 3.291
+    }
+  ],
+  "comparison": {
+    "baseline": {
+      "avgMsSamples": [
+        0.5064814814659594,
+        0.9148148148303369
+      ],
+      "medianAvgMs": 0.7106481481481481,
+      "p95MsSamples": [
+        2.300000000745058,
+        2.8999999994412065
+      ],
+      "maxFrameMsSamples": [
+        6.2999999998137355,
+        11.5
+      ]
+    },
+    "patched": {
+      "avgMsSamples": [
+        0.47870370369680504,
+        0.6972222222204976
+      ],
+      "medianAvgMs": 0.5879629629586514,
+      "p95MsSamples": [
+        2.2000000001862645,
+        2.099999999627471
+      ],
+      "maxFrameMsSamples": [
+        6.3999999994412065,
+        6.7000000001862645
+      ]
+    }
+  },
+  "classification": "No robust FPS uplift claim. Save path is O(1) and runs only on resume; long-duration real Windows test not performed"
+}

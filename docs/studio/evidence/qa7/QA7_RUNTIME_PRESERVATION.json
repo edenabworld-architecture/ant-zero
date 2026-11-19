@@ -1,0 +1,19 @@
+{
+  "schema": "antzero-qa7-runtime-preservation-v1",
+  "source_zip": "ANT_ZERO_v30_61_B1_QA6_QUEEN_ANATOMY_PLAYABLE.zip",
+  "source_zip_sha256": "da260ded5d2cf2a48463dbb2be54359b9f05e8a5dd95241e0478eb3cba981dfa",
+  "checked_files": 8492,
+  "protected_scope": [
+    "assets/**",
+    "modules/**",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "RUN_WINDOWS_STABLE.bat",
+    "AGENTS.md",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf"
+  ],
+  "missing": 0,
+  "changed": 0,
+  "status": "PASS",
+  "game_runtime_files_modified": false
+}

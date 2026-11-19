@@ -1,0 +1,29 @@
+{
+  "schema": "antzero-d2-3-source-diff-v1",
+  "baselineZipName": "ANT_ZERO_v30_61_QA7_D2_2_PARITY_GUARD_PLAYABLE.zip",
+  "baselineZipSHA256": "105d7d0d104c4889ee8dd39d11a78c22f650b88268424739416ba41108ac8542",
+  "baselineFileCount": 9120,
+  "missing": [],
+  "modifiedOriginals": [
+    "VERIFY_DEBT_D2.bat",
+    "tools/verify_latest.cjs"
+  ],
+  "unexpectedModifiedOriginals": [],
+  "newFilesExcludingSelf": [
+    "README_D2_3_SHIPPING_HTTP_TRANSPORT.md",
+    "UPDATE_LIST_D2_3.md",
+    "docs/debt/D2_3_FULL_VERIFICATION.exit",
+    "docs/debt/D2_3_FULL_VERIFICATION.log",
+    "docs/debt/D2_3_FULL_VERIFICATION_RESULT.json",
+    "docs/debt/D2_3_HTTP_PARITY_SUMMARY.json",
+    "docs/debt/D2_3_HTTP_QUARANTINED.json",
+    "docs/debt/D2_3_HTTP_TEMPORARILY_RESTORED.json",
+    "tools/debt_d2_http_parity.cjs",
+    "tools/debt_d2_http_probe.cjs"
+  ],
+  "runtimeModulesChanged": 0,
+  "runtimeGameHtmlChanged": false,
+  "artAndAssetsChanged": 0,
+  "approvalFilesChanged": false,
+  "status": "PASS"
+}

@@ -1,0 +1,124 @@
+{
+  "format": "ANT_ZERO_MIDBOSS_NATIVE_V1",
+  "tile": 96,
+  "directions": 16,
+  "states": [
+    "idle",
+    "wind",
+    "attack",
+    "hurt"
+  ],
+  "frames": 3,
+  "columns": 16,
+  "rows": 12,
+  "sprites": {
+    "mid_leaf_princess": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_leaf_winged_royal": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_leaf_war_captain": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_jaw_princess": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_jaw_winged_royal": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_jaw_war_captain": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_weave_princess": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_weave_winged_royal": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_weave_war_captain": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_fire_princess": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_fire_winged_royal": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_fire_war_captain": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_army_princess": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_army_winged_royal": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    },
+    "mid_army_war_captain": {
+      "tiles": 192,
+      "nonempty": 192,
+      "outside": 0,
+      "unique": 192
+    }
+  },
+  "hashes": {
+    "mid_leaf_princess": "e7074e921319ad16f234e2b5389180ca98f7ad82e3d30b22f5bbef32ae89a218",
+    "mid_leaf_winged_royal": "10ad2336c60d8b1cf6c8cb581f69ec26f488d56733f15a3a33498dbfecf85fe0",
+    "mid_leaf_war_captain": "ed00cc057c39489e6b02db890b9a168e2d36e2631b1ce47c99418dfab0aba3cb",
+    "mid_jaw_princess": "6b8f89372af73f203b22d743ec86c3c21a0ef7fc864328460cf0ffb501b49614",
+    "mid_jaw_winged_royal": "807a5911c2d90f980e865bcaa1a29bff81063d441e80b363eab3f476617482ed",
+    "mid_jaw_war_captain": "dcca716e480df12b74e959eda1538296d9f894055df4192d1078682283ae1cf6",
+    "mid_weave_princess": "3be006345b0b65a54c7f23d40cefe7bbdc863b15f6e81a0710739c4565b72985",
+    "mid_weave_winged_royal": "02abbec2583b419464e569d949716e5ab5aa0f7e4e1c8041bf3762bf81035b38",
+    "mid_weave_war_captain": "a8737de8b86a4a917242f47d9117470f1a8ba8e90e164cb343a2cbb623d11a11",
+    "mid_fire_princess": "e033d3e416f3f8aa83a061435edf581a09bee83234a4b43229f6ef1939203080",
+    "mid_fire_winged_royal": "a5b23fd4144a4727d9a63ddc1c165ef10fa3641353cc9e7314d6b058bf7a866c",
+    "mid_fire_war_captain": "13889b4642e50ab07f0a60a2f83ced362e8bfa946da2dfe528abd26882a7d451",
+    "mid_army_princess": "77116567119e090291b8bf2cd18ad7d2c516d0cd25e0c833141ad7efc01f9369",
+    "mid_army_winged_royal": "d339ba3b999a2502722322a067d76691dd78226a8400e239418b7f28c295cdb3",
+    "mid_army_war_captain": "173a637fb75d8cde97b6396e6c6ba932a0ab74b8d69137095bd2336bfe73c22e"
+  },
+  "authoring": "top-down directional geometry, independently sampled 16 headings"
+}

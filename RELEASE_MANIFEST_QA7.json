@@ -1,0 +1,34 @@
+{
+  "schema": "antzero-release-manifest-qa7-v1",
+  "build": "v30.61 B1 QA7 organic environment rebuild",
+  "source": {
+    "zip": "ANT_ZERO_v30_61_B1_QA6_QUEEN_ANATOMY_PLAYABLE.zip",
+    "size_bytes": 102975986,
+    "sha256": "da260ded5d2cf2a48463dbb2be54359b9f05e8a5dd95241e0478eb3cba981dfa"
+  },
+  "scope": "static code-authored nursery and wall morphology rebuild",
+  "runtime": {
+    "modified": false,
+    "playable_launcher": "RUN_WINDOWS_STABLE.bat",
+    "protected_files_crc_checked": 8492,
+    "protected_files_changed": 0
+  },
+  "art": {
+    "method": "deterministic offline code-authored pixel art",
+    "runtime_integrated": false,
+    "approval": "NOT_APPROVED",
+    "gate": "B1_PENDING"
+  },
+  "verification": {
+    "automated_passed": 21,
+    "expected_blocked": 1,
+    "failed": 0,
+    "environment_morphology_contract": "PASS",
+    "deterministic_art_outputs": 14,
+    "local_server_http": "200",
+    "served_html_bytes": 1199380,
+    "windows_long_play": "OUT_OF_SCOPE_BY_DIRECTOR",
+    "real_save_three_generations": "NOT_RUN"
+  },
+  "release": "BLOCKED_BY_B1"
+}

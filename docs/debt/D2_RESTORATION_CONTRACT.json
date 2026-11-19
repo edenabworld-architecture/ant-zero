@@ -1,0 +1,12 @@
+{
+  "schema": "antzero-d2-restoration-v1",
+  "count": 8,
+  "originalModuleCount": 196,
+  "quarantineActiveCount": 188,
+  "retainedBytes": 124918,
+  "restorationCommand": "node tools/debt_d2_restore.cjs",
+  "archiveRetainedAfterRestore": true,
+  "currentGameScriptTags": 188,
+  "historicalTestsMayRequireRestore": true,
+  "sourceApproval": "MANUAL_PENDING"
+}

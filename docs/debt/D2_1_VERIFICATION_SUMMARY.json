@@ -1,0 +1,170 @@
+{
+  "schema": "antzero-d2-1-evidence-v1",
+  "status": "AUTOTEST_PASS; MANUAL_PENDING",
+  "baseSource": "ANT_ZERO_v30_61_QA7_D2_REVERSIBLE_LEGACY_CLEANUP_PLAYABLE.zip",
+  "nodeVersion": "v22.16.0",
+  "host": {
+    "os": "Linux",
+    "machine": "x86_64",
+    "cpu": "unknown"
+  },
+  "fullVerification": {
+    "checks": [
+      {
+        "id": "standards_integrity",
+        "result": "PASS",
+        "durationMs": 66.1
+      },
+      {
+        "id": "baseline_source_lock",
+        "result": "PASS",
+        "durationMs": 44.9
+      },
+      {
+        "id": "source_inventory",
+        "result": "PASS",
+        "durationMs": 54.5
+      },
+      {
+        "id": "b0_recorded_approval",
+        "result": "PASS",
+        "durationMs": 40.4
+      },
+      {
+        "id": "b1_expected_block",
+        "result": "EXPECTED_BLOCK",
+        "durationMs": 53.1
+      },
+      {
+        "id": "master_standard_tamper_test",
+        "result": "PASS",
+        "durationMs": 164.9
+      },
+      {
+        "id": "b1_gate_bypass_test",
+        "result": "PASS",
+        "durationMs": 2171.8
+      },
+      {
+        "id": "current_source_static",
+        "result": "PASS",
+        "durationMs": 589.7
+      },
+      {
+        "id": "current_windows_browser",
+        "result": "PASS",
+        "durationMs": 3305.6
+      },
+      {
+        "id": "production_map_1000_seeds",
+        "result": "PASS",
+        "durationMs": 3676.0
+      },
+      {
+        "id": "native_route_1000_seeds",
+        "result": "PASS",
+        "durationMs": 19575.6
+      },
+      {
+        "id": "rect_room_2048_seeds",
+        "result": "PASS",
+        "durationMs": 6040.1
+      },
+      {
+        "id": "white_matte_runtime",
+        "result": "PASS",
+        "durationMs": 73.6
+      },
+      {
+        "id": "qa2_isolated_save_and_memory",
+        "result": "PASS",
+        "durationMs": 7943.0
+      },
+      {
+        "id": "d1_regression_behavior_lock",
+        "result": "PASS",
+        "durationMs": 3573.4
+      },
+      {
+        "id": "a0_reference_lock",
+        "result": "PASS",
+        "durationMs": 995.7
+      },
+      {
+        "id": "a0_reference_lock_tests",
+        "result": "PASS",
+        "durationMs": 3760.4
+      },
+      {
+        "id": "b1_preflight",
+        "result": "PASS",
+        "durationMs": 6991.1
+      },
+      {
+        "id": "b1_preflight_tests",
+        "result": "PASS",
+        "durationMs": 1466.8
+      },
+      {
+        "id": "b1_keyart_reproducibility",
+        "result": "PASS",
+        "durationMs": 7739.1
+      },
+      {
+        "id": "b1_ordered_layout_contract",
+        "result": "PASS",
+        "durationMs": 997.6
+      },
+      {
+        "id": "b1_queen_anatomy_contract",
+        "result": "PASS",
+        "durationMs": 1050.7
+      },
+      {
+        "id": "b1_environment_morphology_contract",
+        "result": "PASS",
+        "durationMs": 1108.0
+      }
+    ],
+    "pass": 22,
+    "expectedBlock": 1,
+    "fail": 0,
+    "releaseReady": false
+  },
+  "compatibilityChecks": 17,
+  "compatibilityRepeated": [
+    {
+      "iteration": 1,
+      "elapsedMs": 410.15,
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "iteration": 2,
+      "elapsedMs": 350.97,
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "iteration": 3,
+      "elapsedMs": 303.99,
+      "exitCode": 0,
+      "passed": true
+    }
+  ],
+  "compatibilityRuntimeMsMedian": 350.97,
+  "runtime": {
+    "loadedModuleCount": 188,
+    "activeModuleCount": 188,
+    "unchangedLoadedModuleCount": 188,
+    "archivedModuleCount": 8,
+    "archivedBytes": 124918,
+    "gameplayPerformanceImprovementClaim": false
+  },
+  "manual": {
+    "artApproval": "B1 PENDING / unapproved",
+    "windows30MinPlay": "NOT_RUN",
+    "realSave3Generations": "NOT_AVAILABLE",
+    "D2FinalApproval": "PENDING"
+  }
+}

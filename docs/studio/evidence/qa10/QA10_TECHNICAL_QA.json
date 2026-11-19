@@ -1,0 +1,25 @@
+{
+  "schema": "antzero-b1-qa10-technical-v1",
+  "status": "AUTOTEST_PASS_ART_CONCEPT_ONLY",
+  "checks": 30,
+  "full_build_ms": [
+    2794.147,
+    2661.527
+  ],
+  "cache_build_ms": 1483.611,
+  "native_sha256": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+  "qa9_sha256": "026d93447a9ef8e6de614aaa2044d98ae9c749d3fd8e93a27c3f8a48bf68c7a4",
+  "reference_sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+  "changed_pixels": 15537,
+  "changed_bbox": [
+    263,
+    24,
+    379,
+    177
+  ],
+  "B1": "PENDING",
+  "game_applied": false,
+  "art_quality_approved": false,
+  "windows_manual": "NOT_RUN",
+  "game_fps": "NOT_MEASURED_NO_RUNTIME_CHANGE"
+}

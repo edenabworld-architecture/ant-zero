@@ -1,0 +1,261 @@
+{
+  "schema": "antzero-debt-d1-behavior-lock-v1",
+  "baseline": "QA7+D0",
+  "testMode": "isolated headless Chromium, game modules unchanged",
+  "platform": "win32",
+  "node": "v24.22.3",
+  "checks": {
+    "boot.game_classes_present": true,
+    "fresh_hub.scene": true,
+    "fresh_hub.player": true,
+    "fresh_hub.rooms": true,
+    "fresh_hub.storageIsolated": true,
+    "fresh_hub.loadout": true,
+    "fresh_hub.noExistingRun": true,
+    "expedition_enter.runScene": true,
+    "expedition_enter.player": true,
+    "expedition_enter.world": true,
+    "expedition_enter.sevenLayers": true,
+    "expedition_enter.checkpointPresent": true,
+    "expedition_enter.checkpointValid": true,
+    "expedition_enter.activeState": true,
+    "expedition_enter.noRewardPrepayment": true,
+    "simulation_and_damage.eightUpdates": true,
+    "simulation_and_damage.elapsedAdvanced": true,
+    "simulation_and_damage.playerHurt": true,
+    "simulation_and_damage.enemyHurt": true,
+    "simulation_and_damage.playerHpFinite": true,
+    "simulation_and_damage.enemyHpFinite": true,
+    "checkpoint_resume.saved": true,
+    "checkpoint_resume.valid": true,
+    "checkpoint_resume.sceneResumed": true,
+    "checkpoint_resume.weaponResumed": true,
+    "checkpoint_resume.hpRestoredExactly": true,
+    "checkpoint_resume.roomResumed": true,
+    "checkpoint_resume.checkpointStillPresent": true,
+    "checkpoint_hp_boundaries.boundaryExactRestore": true,
+    "checkpoint_hp_boundaries.threeFixtures": true,
+    "checkpoint_hp_boundaries.noZeroOrOverheal": true,
+    "quit_settlement_return.runCompleted": true,
+    "quit_settlement_return.resultModal": true,
+    "quit_settlement_return.checkpointCleared": true,
+    "quit_settlement_return.oneRunRecorded": true,
+    "quit_settlement_return.quitReward": true,
+    "quit_settlement_return.hubReturnScheduled": true,
+    "quit_settlement_return.persistent": true,
+    "training_no_meta_reward.trainingStarted": true,
+    "training_no_meta_reward.trainingModal": true,
+    "training_no_meta_reward.trainingHubReturnScheduled": true,
+    "training_no_meta_reward.trainingNoRunIncrement": true,
+    "training_no_meta_reward.trainingNoResin": true,
+    "training_no_meta_reward.trainingNoShards": true,
+    "enemy_kill_and_rewards.enemyDies": true,
+    "enemy_kill_and_rewards.killCountIncreased": true,
+    "enemy_kill_and_rewards.rewardPickupsSpawned": true,
+    "enemy_kill_and_rewards.combatContinues": true,
+    "deterministic_map.sameSeedSameGraph": true,
+    "deterministic_map.newSeedDifferentGraph": true,
+    "deterministic_map.sevenLayers": true,
+    "deterministic_map.nodeRefsValid": true,
+    "synthetic_legacy_and_corrupt.legacySyntheticRead": true,
+    "synthetic_legacy_and_corrupt.corruptRecovery": true,
+    "synthetic_legacy_and_corrupt.legacyV1KeyRetained": true,
+    "synthetic_legacy_and_corrupt.backupReadable": true,
+    "synthetic_legacy_and_corrupt.noPersonalStorage": true,
+    "browser.no_uncaught_js_exceptions": true
+  },
+  "observations": {
+    "fresh_hub": {
+      "checks": {
+        "scene": true,
+        "player": true,
+        "rooms": true,
+        "storageIsolated": true,
+        "loadout": true,
+        "noExistingRun": true
+      },
+      "observed": {
+        "roomCount": 9,
+        "npcCount": 4,
+        "storageKeys": 0
+      }
+    },
+    "expedition_enter": {
+      "checks": {
+        "runScene": true,
+        "player": true,
+        "world": true,
+        "sevenLayers": true,
+        "checkpointPresent": true,
+        "checkpointValid": true,
+        "activeState": true,
+        "noRewardPrepayment": true
+      },
+      "observed": {
+        "nodeType": "combat",
+        "worldKind": "combat",
+        "rooms": 1,
+        "enemyCount": 10,
+        "checkpointStage": "entry",
+        "layerCount": 7
+      }
+    },
+    "simulation_and_damage": {
+      "checks": {
+        "eightUpdates": true,
+        "elapsedAdvanced": true,
+        "playerHurt": true,
+        "enemyHurt": true,
+        "playerHpFinite": true,
+        "enemyHpFinite": true
+      },
+      "observed": {
+        "updates": 8,
+        "elapsedMs": 16.1,
+        "playerHpBefore": 126,
+        "playerHpAfter": 123,
+        "enemyHpBefore": 15,
+        "enemyHpAfter": 12,
+        "scene": "RunScene"
+      }
+    },
+    "checkpoint_resume": {
+      "checks": {
+        "saved": true,
+        "valid": true,
+        "sceneResumed": true,
+        "weaponResumed": true,
+        "hpRestoredExactly": true,
+        "roomResumed": true,
+        "checkpointStillPresent": true
+      },
+      "observed": {
+        "expectedHp": 73,
+        "resumeHp": 73,
+        "deltaHp": 0,
+        "acceptedDifferenceHp": 0,
+        "nodeId": 0,
+        "resumeNodeId": 0,
+        "stage": "live"
+      }
+    },
+    "checkpoint_hp_boundaries": {
+      "checks": {
+        "boundaryExactRestore": true,
+        "threeFixtures": true,
+        "noZeroOrOverheal": true
+      },
+      "observed": {
+        "cases": [
+          {
+            "expectedHp": 1,
+            "restoredHp": 1,
+            "maxHp": 126
+          },
+          {
+            "expectedHp": 17.25,
+            "restoredHp": 17.25,
+            "maxHp": 126
+          },
+          {
+            "expectedHp": 126,
+            "restoredHp": 126,
+            "maxHp": 126
+          }
+        ]
+      }
+    },
+    "quit_settlement_return": {
+      "checks": {
+        "runCompleted": true,
+        "resultModal": true,
+        "checkpointCleared": true,
+        "oneRunRecorded": true,
+        "quitReward": true,
+        "hubReturnScheduled": true,
+        "persistent": true
+      },
+      "observed": {
+        "reward": 60,
+        "runIncrement": 1,
+        "scene": "RunScene"
+      }
+    },
+    "training_no_meta_reward": {
+      "checks": {
+        "trainingStarted": true,
+        "trainingModal": true,
+        "trainingHubReturnScheduled": true,
+        "trainingNoRunIncrement": true,
+        "trainingNoResin": true,
+        "trainingNoShards": true
+      },
+      "observed": {
+        "runsBefore": 1,
+        "runsAfter": 1,
+        "resinBefore": 60,
+        "resinAfter": 60
+      }
+    },
+    "enemy_kill_and_rewards": {
+      "checks": {
+        "enemyDies": true,
+        "killCountIncreased": true,
+        "rewardPickupsSpawned": true,
+        "combatContinues": true
+      },
+      "observed": {
+        "killsBefore": 0,
+        "killsAfter": 1,
+        "newPickups": 4
+      }
+    },
+    "deterministic_map": {
+      "checks": {
+        "sameSeedSameGraph": true,
+        "newSeedDifferentGraph": true,
+        "sevenLayers": true,
+        "nodeRefsValid": true
+      },
+      "observed": {
+        "nodes": 28,
+        "firstGraphPrefix": "[[[0,\"combat\",286785334,0,[1]]],[[1,\"combat\",979931676,1,[3,2]],[2,\"combat\",945500738,1,[14]],[14,\"combat\",10028786,1,[1"
+      }
+    },
+    "synthetic_legacy_and_corrupt": {
+      "checks": {
+        "legacySyntheticRead": true,
+        "corruptRecovery": true,
+        "legacyV1KeyRetained": true,
+        "backupReadable": true,
+        "noPersonalStorage": true
+      },
+      "observed": {
+        "recoveredFrom": "자동 백업",
+        "legacyKey": "antzero_save_v1",
+        "activeSaveKey": "antzero_save_v2"
+      }
+    }
+  },
+  "scriptLoadedCount": 188,
+  "exceptions": [],
+  "failures": [],
+  "performance": {
+    "Documents": 2,
+    "Nodes": 1111,
+    "JSHeapUsedSize": 29262820,
+    "JSHeapTotalSize": 45142016
+  },
+  "caveats": [
+    "Synthetic in-memory save fixtures only; not three real historical generations",
+    "Automated Chromium checks do not replace Windows manual play",
+    "No visual or B1 art approval",
+    "Run outcome tests are narrow: not full game coverage",
+    "Checkpoint HP requires exact restoration in this D1.2 build; legacy fixtures remain synthetic"
+  ],
+  "sourceSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "browserBinary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "totalChecks": 58,
+  "passedChecks": 58,
+  "passed": true
+}

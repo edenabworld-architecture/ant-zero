@@ -1,0 +1,36 @@
+{
+  "schema": "antzero-b2-qa13-release-manifest-v1",
+  "version": "v30.61+B2-QA13",
+  "axis": "B2 queen chamber actual-game art application",
+  "status": "AUTOTEST_PASS_MANUAL_PENDING",
+  "method": "Claude source renderer sprites masks and palette only",
+  "approvals": {
+    "B0": "APPROVED_RECORDED",
+    "B1": "APPROVED_RECORDED",
+    "B2": "PENDING"
+  },
+  "runtime_changes": [
+    "modules/hive_claude_slice_v359.js",
+    "modules/hive_native_parity_v361.js"
+  ],
+  "art_assets_changed": 0,
+  "protected_files_verified": 8504,
+  "verification": {
+    "unified": "28 PASS / 1 EXPECTED_BLOCK / 0 FAIL",
+    "windows_browser": "12/12 PASS",
+    "b2_technical": "43 checks PASS",
+    "source_preservation": "PASS",
+    "long_manual_play": "OUT_OF_SCOPE_BY_DIRECTOR"
+  },
+  "evidence": {
+    "approved_runtime_world_sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+    "runtime_review_1280_sha256": "878ed1e4e1bc89d4c49697b507d8e8ee9dd6a51b709eceff2b21942abc3d8ce7",
+    "animation_sheet_sha256": "9a5f37f651453d4188245d50baa2fdf9e5d999762eaf7819bc764752f2f31348",
+    "interaction_sha256": "e9874792754ea98ed6c388b0ebe87872725595cf73724f256fa0b79af9b19748"
+  },
+  "source": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+    "modules/hive_claude_slice_v359.js": "aed6ba9874fee1bc86f7de6c654f4df8a5cb146c221738111465a90fb736425a",
+    "modules/hive_native_parity_v361.js": "1a0624307c6aca24eb439ce591d344466c21585699d24618fa1071ecc3a45840"
+  }
+}

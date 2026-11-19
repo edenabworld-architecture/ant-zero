@@ -1,0 +1,14 @@
+{
+  "AGENTS.md": {
+    "sha256": "8f8bca12b8dfcda644de3f236cea9df8913410223aedff2395fb90a3db27840e",
+    "bytes": 29590
+  },
+  "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx": {
+    "sha256": "e24ecc73415ffaa40c4a9b7d2f28bd59fa9506984ac77374ce14b139f5ed1609",
+    "bytes": 29699
+  },
+  "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf": {
+    "sha256": "ddf66597b11ceb5c15ed15acf987ebb7c67a3e72b5cc561a2e89066d3873cb87",
+    "bytes": 654257
+  }
+}

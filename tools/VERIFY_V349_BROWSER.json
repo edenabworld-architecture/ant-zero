@@ -1,0 +1,18 @@
+{
+  "version": "30.49",
+  "passed": true,
+  "browser": "Google Chrome",
+  "sourceOnly": true,
+  "newArtwork": 0,
+  "protectedActors": ["enemy", "queen"],
+  "ecology": {
+    "cases": 288,
+    "unique": 216,
+    "failed": 0
+  },
+  "creatures": {
+    "cases": 68,
+    "failed": 0
+  },
+  "bootErrors": []
+}

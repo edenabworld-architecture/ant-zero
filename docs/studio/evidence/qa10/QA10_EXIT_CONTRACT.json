@@ -1,0 +1,17 @@
+{
+  "allowed_bbox": [
+    258,
+    24,
+    384,
+    177
+  ],
+  "passage_open_top": true,
+  "passage_open_bottom": true,
+  "complete_portal_ring": false,
+  "ladder_rungs": 0,
+  "left_strata": 6,
+  "right_strata": 6,
+  "excavation_scallops": 6,
+  "structural_roots": 4,
+  "random_calls": 0
+}

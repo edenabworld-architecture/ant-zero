@@ -1,0 +1,34 @@
+{
+  "schema": "antzero-release-manifest-qa5-v1",
+  "build": "v30.61 B1 QA5 ordered royal chamber",
+  "source": {
+    "zip": "ANT_ZERO_v30_61_B1_QA4_ROYAL_CHAMBER_PLAYABLE (1).zip",
+    "size_bytes": 102626058,
+    "sha256": "a08608364183cc1aabe1318ae2efb51742dfb081d7774945dc39afb821c1c371"
+  },
+  "scope": "static code-authored B1 royal-chamber arrangement revision",
+  "runtime": {
+    "modified": false,
+    "playable_launcher": "RUN_WINDOWS_STABLE.bat",
+    "protected_files_crc_checked": 8492,
+    "protected_files_changed": 0
+  },
+  "art": {
+    "method": "deterministic offline code-authored pixel art",
+    "runtime_integrated": false,
+    "approval": "NOT_APPROVED",
+    "gate": "B1_PENDING"
+  },
+  "verification": {
+    "automated_passed": 19,
+    "expected_blocked": 1,
+    "failed": 0,
+    "ordered_layout_contract": "PASS",
+    "deterministic_art_outputs": 10,
+    "local_server_http": "200",
+    "served_html_bytes": 1199380,
+    "windows_manual_long_play": "NOT_RUN",
+    "real_save_three_generations": "NOT_RUN"
+  },
+  "release": "BLOCKED_BY_B1"
+}

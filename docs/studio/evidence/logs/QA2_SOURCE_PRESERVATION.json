@@ -1,0 +1,12 @@
+{
+  "schema": "antzero-qa2-preservation-v1",
+  "baselineZip": "ANT_ZERO_v30_61_QA1_UNIFIED_VERIFICATION_PLAYABLE.zip",
+  "baselineSha256": "0d4174203b156fce2cc397b18f73bd75fbcc72abc88f5ac5b696f158877159ac",
+  "method": "Compare unchanged workspace original assets, modules, master standards, launcher and HTML against user-upload ZIP entries using uncompressed CRC32 + byte length; source SHA is separately checked by studio_gate.",
+  "fileCount": 8493,
+  "bytesChecked": 97698495,
+  "missing": [],
+  "mismatches": [],
+  "passed": true,
+  "scopeNote": "QA tools, docs, and refreshed evidence logs intentionally excluded; no runtime source, assets, master standard, launcher, or HTML were edited."
+}

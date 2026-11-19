@@ -1,0 +1,831 @@
+﻿load_index,scope,source,line,method,assignment_snippet
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2100,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2123,Enemy.ai_guardian,Enemy.prototype.ai_guardian=Enemy.prototype.ai_elite;
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2126,Player.aimAngle,Player.prototype.aimAngle=function(w){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2130,Player.attack,Player.prototype.attack=function(w){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2150,Enemy.ai_bomber,"Enemy.prototype.ai_bomber=function(dt,p,w){const d=dist(this,p);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2155,Enemy.ai_beetle,"Enemy.prototype.ai_beetle=function(dt,p){this.melee(dt,p,this.r+p.r+3,this.spd)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2156,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2159,Enemy.ai_brooder,"Enemy.prototype.ai_brooder=function(dt,p,w){const d=dist(this,p);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2167,Enemy.ai_broodmother,"Enemy.prototype.ai_broodmother=function(dt,p,w){const d=dist(this,p);this.cd-=dt;this.cd2-=dt;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2199,Enemy.ai_leaf_worker,"Enemy.prototype.ai_leaf_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2205,Enemy.ai_leaf_soldier,"Enemy.prototype.ai_leaf_soldier=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2213,Enemy.ai_leaf_commander,"Enemy.prototype.ai_leaf_commander=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2230,Enemy.ai_jaw_worker,"Enemy.prototype.ai_jaw_worker=function(dt,p,w){aiJaw(this,dt,p,w,1)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2231,Enemy.ai_jaw_soldier,"Enemy.prototype.ai_jaw_soldier=function(dt,p,w){aiJaw(this,dt,p,w,1.25)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2232,Enemy.ai_jaw_commander,"Enemy.prototype.ai_jaw_commander=function(dt,p,w){aiJaw(this,dt,p,w,1.35);this.cd2-=dt;if(this.cd2<="
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2246,Enemy.ai_weave_worker,"Enemy.prototype.ai_weave_worker=function(dt,p,w){aiWeaver(this,dt,p,w,1)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2247,Enemy.ai_weave_soldier,"Enemy.prototype.ai_weave_soldier=function(dt,p,w){aiWeaver(this,dt,p,w,2)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2248,Enemy.ai_weave_commander,"Enemy.prototype.ai_weave_commander=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2298,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2315,Enemy.ai_fire_worker,"Enemy.prototype.ai_fire_worker=function(dt,p,w){aiFire(this,dt,p,w,1)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2316,Enemy.ai_fire_soldier,"Enemy.prototype.ai_fire_soldier=function(dt,p,w){aiFire(this,dt,p,w,1.25)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2317,Enemy.ai_fire_commander,"Enemy.prototype.ai_fire_commander=function(dt,p,w){aiFire(this,dt,p,w,1.25);this.cd2-=dt;if(this.cd2"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2319,Enemy.ai_army_worker,"Enemy.prototype.ai_army_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2323,Enemy.ai_army_soldier,"Enemy.prototype.ai_army_soldier=function(dt,p,w){this.ai_soldier(dt,p,w)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2324,Enemy.ai_army_commander,"Enemy.prototype.ai_army_commander=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2329,Enemy.ai_fire_queen,"Enemy.prototype.ai_fire_queen=function(dt,p,w){aiColonyQueen(this,dt,p,w,'fire')};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2330,Enemy.ai_army_queen,"Enemy.prototype.ai_army_queen=function(dt,p,w){aiColonyQueen(this,dt,p,w,'army')};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2337,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2346,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2359,Enemy.update,"Enemy.prototype.update=function(dt,w,p){this.tangleT=Math.max(0,(this.tangleT||0)-dt);return baseUpd"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2361,Enemy.steer,"Enemy.prototype.steer=function(dt,tx,ty,spd){return baseSteer.call(this,dt,tx,ty,spd*(this.tangleT>0"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2363,Player.draw,"Player.prototype.draw=function(c){basePlayerDraw.call(this,c);const t=GENE_TRAITS[this.geneTrait];if"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2368,Companion.update,"Companion.prototype.update=function(dt,w,p,mode){const role=this.role,R=ROLES[role];if(!R?.base)retu"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2390,Companion.gainXp,"Companion.prototype.gainXp=function(n){const p=G.sc?.player;return baseGainXp.call(this,n*(p?.geneTr"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2442,Enemy.draw,"Enemy.prototype.draw=function(c){highDraw.call(this,c);if(!this.D.rankGeneral)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2453,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2459,Enemy.die,Enemy.prototype.die=function(o={}){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2526,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2730,Enemy.ai_pavement_worker,"Enemy.prototype.ai_pavement_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2744,Enemy.ai_pavement_soldier,"Enemy.prototype.ai_pavement_soldier=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2755,Enemy.ai_turtle_worker,"Enemy.prototype.ai_turtle_worker=function(dt,p,w){this.ai_worker(dt,p,w)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2756,Enemy.ai_turtle_soldier,"Enemy.prototype.ai_turtle_soldier=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2770,Enemy.ai_honey_worker,"Enemy.prototype.ai_honey_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2775,Enemy.ai_honey_replete,"Enemy.prototype.ai_honey_replete=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2791,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2865,Enemy.ai_bighead_worker,"Enemy.prototype.ai_bighead_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2878,Enemy.ai_bighead_major,"Enemy.prototype.ai_bighead_major=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2890,Enemy.ai_jumper_forager,"Enemy.prototype.ai_jumper_forager=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2894,Enemy.ai_jumper_hunter,"Enemy.prototype.ai_jumper_hunter=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2920,Enemy.ai_spiny_worker,"Enemy.prototype.ai_spiny_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2923,Enemy.ai_spiny_guard,"Enemy.prototype.ai_spiny_guard=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2931,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2952,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,2977,Player.draw,"Player.prototype.draw=function(c){oldDraw.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3073,Enemy.ai_harvester_worker,"Enemy.prototype.ai_harvester_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3081,Enemy.ai_harvester_major,"Enemy.prototype.ai_harvester_major=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3084,Enemy.ai_snap_worker,"Enemy.prototype.ai_snap_worker=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3092,Enemy.ai_snap_hunter,"Enemy.prototype.ai_snap_hunter=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3115,Enemy.ai_desert_runner,"Enemy.prototype.ai_desert_runner=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3122,Enemy.ai_desert_raider,"Enemy.prototype.ai_desert_raider=function(dt,p,w){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3148,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3153,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3735,RunScene.openSecretVault,RunScene.prototype.openSecretVault=function(cb){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3746,RunScene.openEvent,"RunScene.prototype.openEvent=function(cb){const p=this.player,self=this,L=this.layer;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,3769,RunScene.openEquip,"RunScene.prototype.openEquip=function(it){const p=this.player,self=this,slot=EQ.slots[it.slot],cur=p"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4070,RunScene.openEvent,RunScene.prototype.openEvent=function(done){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4367,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4381,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=prev.call(this,type,x,y);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4388,Enemy.update,"Enemy.prototype.update=function(dt,...a){if(this.__nmBig&&G.sc&&G.sc.contract==='nightmare')dt*=1.2;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4512,Enemy.die,"Enemy.prototype.die=function(o){const was=this.dead;die0.call(this,o);if(was||!this.dead)return;cons"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4521,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){const b=this.hp,sp=this.spawnT>0;hurt0.call(this,d,ang,"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4526,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){const b=this.hp,r=phurt0.call(this,d,sx,sy);if(this.hp<b&&sc"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4530,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.call(this,type,x,y);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4555,RunScene.update,RunScene.prototype.update=function(rdt){const live=!this.done&&!UI.active&&this.player;
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4568,RunScene.enter,"RunScene.prototype.enter=function(){Object.assign(J,{combo:0,comboT:0,best:0,zoom:0,aber:0,slowT:0,s"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4575,RunScene.render,"RunScene.prototype.render=function(c){render0.call(this,c);const p=this.player;if(!p)return;const rm"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4595,RunScene.hud,"RunScene.prototype.hud=function(x){hud0.call(this,x);if(UI.active&&!J.cine)return;const sc=this,S=SC"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4652,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o){const hp0=this.hp,live=!this.dead&&this.spawnT<=0,hx=this."
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4669,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){const b=this.hp,r=phurt0.call(this,d,sx,sy);if(this.hp<b&&lv"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4674,RunScene.collect,"RunScene.prototype.collect=function(pk){col0.call(this,pk);if(lvl&&pk)sparks(pk.x,pk.y,-Math.PI/2,3,"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4692,RunScene.update,RunScene.prototype.update=function(rdt){const live=!this.done&&!UI.active&&this.player;
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4714,RunScene.enter,RunScene.prototype.enter=function(){spn=chn=stn=rgn=nmn=0;GJ.trauma=GJ.kx=GJ.ky=0;GJ.lag=1;lastLvl=0
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4719,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(df0)df0.call(this,c);if(!lvl)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4732,Enemy.draw,"Enemy.prototype.draw=function(c){if(lvl&&this.__sq>0.02&&!this.dead){const s=this.__sq*0.28,a=this._"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4736,RunScene.render,"RunScene.prototype.render=function(c){r0.call(this,c);const ox=lvl?GJ.kx:0,oy=lvl?GJ.ky:0;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4747,RunScene.hud,"RunScene.prototype.hud=function(x){hud0.call(this,x);const p=this.player;if(!p||!lvl)return;if(GJ.la"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4806,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){const before=this.hp;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4813,Player.hurt,"Player.prototype.hurt=function(){const hp=this.hp,r=ph0.apply(this,arguments);if(this.hp<hp)duck(tru"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4823,RunScene.update,RunScene.prototype.update=function(dt){sample();
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4837,RunScene.enter,RunScene.prototype.enter=function(){P.pending=Object.create(null);P.bad=P.good=0;P.frames=0;P.prev=0
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4839,RunScene.hud,"RunScene.prototype.hud=function(c){hud0.call(this,c);if(!P.show||UI.active)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4909,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,options){const out=en0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4912,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock,oldWorld=this.world,ret=u0.call(this,"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4928,Player.attack,"Player.prototype.attack=function(w){const count=this.combo||0,oldAtk=this.atkT,out=at0.apply(this,ar"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4938,Projectile.update,"Projectile.prototype.update=function(dt,w){const x0=this.x,y0=this.y,ret=pr0.call(this,dt,w);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4949,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(dr0)dr0.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4965,RunScene.hud,"RunScene.prototype.hud=function(c){h0.call(this,c);if(this.node?.type!=='combat'||this.cleared||!thi"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,4998,Queen.hurt,"Queen.prototype.hurt=function(d,ang,kb,o={}){init(this);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5017,Queen.ai_queen,"Queen.prototype.ai_queen=function(dt,p,w){init(this);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5025,Queen.draw,"Queen.prototype.draw=function(c){d0.call(this,c);if(this.breakT>0){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5029,RunScene.hud,"RunScene.prototype.hud=function(c){h0hud.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5046,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5056,Player.update,"Player.prototype.update=function(dt,w,mode){const was=this.dashT>0,r=upd.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5061,Player.attack,"Player.prototype.attack=function(w){const charge=this._precCharge||0,combo=this.combo||0,oldAtk=this"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5067,RunScene.hud,"RunScene.prototype.hud=function(c){hud.call(this,c);if(!this.player||!this.player._precCharge||UI.ac"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5089,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.call(this,type,x,y);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5098,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o){if(this.__af==='armored'&&!this.dead&&this.spawnT<=0){d*=0"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5100,Enemy.update,"Enemy.prototype.update=function(dt,...a){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5109,Enemy.die,"Enemy.prototype.die=function(o){const was=this.dead,k=this.__af;die0.call(this,o);if(was||!this.dead"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5117,RunScene.update,RunScene.prototype.update=function(rdt){const live=!this.done&&!UI.active&&this.player;
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5123,RunScene.enter,"RunScene.prototype.enter=function(){nova.length=0;return enter0.apply(this,arguments)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5125,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5134,RunScene.render,"RunScene.prototype.render=function(c){r0.call(this,c);for(const n of nova){const k=1-n.t/0.6;c.save("
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5211,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments);if(type==='que"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5213,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const ret=enter0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5216,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,r=update0.apply(this,arguments),ad"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5232,Queen.hurt,"Queen.prototype.hurt=function(){const old=this.breakT||0,ph=this.phase,ret=hurt0.apply(this,argument"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5237,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(back0)back0.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5245,RunScene.hud,"RunScene.prototype.hud=function(c){hud0.call(this,c);const z=this.queenArsenal;if(!z||this.node?.typ"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5485,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,options){const ret=enter0.apply(this,arguments);stampArena(t"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5487,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(draw0)draw0.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5516,Queen.nextPhase,"Queen.prototype.nextPhase=function(n){const before=this.phase,out=phase0.apply(this,arguments),s=G.s"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5660,RunScene.hud,"RunScene.prototype.hud=function(c){hud0.call(this,c);if(!window.__AZ_JUICE_PERF?.show||UI.active)ret"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5677,Player.update,"Player.prototype.update=function(dt,w,mode){const oldDash=this.dashT>0,r=pu0.call(this,dt,w,mode);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5687,Player.draw,Player.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5701,Companion.draw,Companion.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5716,RunScene.render,"RunScene.prototype.render=function(c){C.enemyBudget=0;return rr0.call(this,c)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5718,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5777,RunScene.enter,"RunScene.prototype.enter=function(){Q.length=0;priority=0;return enter0.apply(this,arguments)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,5781,RunScene.hud,"RunScene.prototype.hud=function(c){hud0.call(this,c);if(UI.active||this.done||!this.player)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6000,RunScene.enter,"RunScene.prototype.enter=function(){radarData=null;return enter0.apply(this,arguments)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6001,RunScene.hud,RunScene.prototype.hud=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6052,RunScene.update,RunScene.prototype.update=function(rdt){const live=!this.done&&!UI.active&&this.player&&this.world;
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6062,Enemy.update,"Enemy.prototype.update=function(dt,w,p,...r){"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6072,Enemy.die,"Enemy.prototype.die=function(o){const was=this.dead,sc0=this.__scarab;die0.call(this,o);if(was||!thi"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6078,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6083,RunScene.render,"RunScene.prototype.render=function(c){r0.call(this,c);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6190,Player.recalc,"Player.prototype.recalc=function(init){const old=recalc0.apply(this,arguments),h=state();if(!this.m)"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6279,HubScene.enter,"HubScene.prototype.enter=function(){const r=enter0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6285,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='home'){HiveHQ.open(this);return}return interact0.a
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6287,HubScene.update,HubScene.prototype.update=function(dt){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6293,HubScene.render,"HubScene.prototype.render=function(c){const list=this.npcs.filter(n=>n.spr&&n.alc).map(n=>({y:n.y+3,"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6298,HubScene.hud,"HubScene.prototype.hud=function(x){hud0.apply(this,arguments);if(UI.active)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6415,Player.recalc,"Player.prototype.recalc=function(init){const r=recalc0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6425,RunScene.enter,"RunScene.prototype.enter=function(){const o=this.o||{},q=o.resume;this._pendingHiveKit=q&&KIT[q.hive"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6443,RunScene.snapshot,"RunScene.prototype.snapshot=function(){const oldSave=Save.save,self=this;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6461,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const was=!!this.cleared;const r=clear0.apply(this,arguments"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6510,HubScene.hud,"HubScene.prototype.hud=function(x){oldHud.apply(this,arguments);if(UI.active)return;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6604,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const before=HiveLogistics.state().cleared,was=!!this.cleare"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6714,HubScene.hud,"HubScene.prototype.hud=function(ctx){const r=hud0.apply(this,arguments);if(UI.active)return r;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6720,HubScene.render,"HubScene.prototype.render=function(ctx){const r=hubRender0.apply(this,arguments);drawStations(ctx,th"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6855,HubScene.drawFront,"HubScene.prototype.drawFront=function(g){front0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6863,HubScene.drawBack,"HubScene.prototype.drawBack=function(g){back0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,6903,HubScene.hud,HubScene.prototype.hud=function(g){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7169,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){const hp=this.hp;const r=uh.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7174,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const v=wounds.get(this);if(v)v.time=Math.max(0,v.time-dt);r"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7176,Player.hurt,"Player.prototype.hurt=function(d,x,y){const hp=this.hp,r=ph.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7181,Player.update,"Player.prototype.update=function(dt,w,mode){const v=wounds.get(this);if(v)v.time=Math.max(0,v.time-d"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7183,Companion.hurt,"Companion.prototype.hurt=function(d){const hp=this.hp,r=ch.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7188,Companion.update,"Companion.prototype.update=function(dt,w,p,mode){const v=wounds.get(this);if(v)v.time=Math.max(0,v.t"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7191,RunScene.render,"RunScene.prototype.render=function(c){drawCount=0;stats.frames++;const r=rr.apply(this,arguments);st"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7193,Player.draw,"Player.prototype.draw=function(g){const r=pd.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7205,Companion.draw,"Companion.prototype.draw=function(g){const r=cd.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7212,Enemy.draw,"Enemy.prototype.draw=function(g){const r=ed.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7269,HubScene.render,"HubScene.prototype.render=function(g){const r=render.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7295,Enemy.die,"Enemy.prototype.die=function(o){const was=this.dead;die0.call(this,o);if(was||!this.dead||!Sfx.ctx||"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7310,RunScene.update,"RunScene.prototype.update=function(rdt){const j=J(),live=!this.done&&!UI.active&&this.player;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7319,RunScene.enter,"RunScene.prototype.enter=function(){I=0;hb=0;lastWrath=0;lastCine=null;return enter0.apply(this,argu"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7509,HubScene.drawBack,"HubScene.prototype.drawBack=function(c){const result=draw0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7585,RunScene.render,"RunScene.prototype.render=function(c){current.enemyN=0;stat.frames++;return run0.apply(this,argument"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7587,HubScene.render,"HubScene.prototype.render=function(c){current.enemyN=0;stat.frames++;return hub0.apply(this,argument"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7663,RunScene.render,"RunScene.prototype.render=function(g){stats.renderVisits++;once(this);return rend.apply(this,argumen"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7791,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){const hp=this.hp,out=eh.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7798,RunScene.update,"RunScene.prototype.update=function(dt){const r=upd.apply(this,arguments),step=Math.min(.05,Math.max("
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7802,RunScene.enter,"RunScene.prototype.enter=function(){active.length=0;return ent.apply(this,arguments)};"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7804,RunScene.render,"RunScene.prototype.render=function(c){const r=rend.apply(this,arguments);stats.frames++;"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7860,RunScene.hud,RunScene.prototype.hud=function(g){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7930,Player.draw,Player.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7943,Companion.draw,Companion.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,7949,Enemy.draw,Enemy.prototype.draw=function(c){
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8050,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8060,Queen.nextPhase,"Queen.prototype.nextPhase=function(n){const prior=this.phase,ret=phase0.apply(this,arguments),s=G.sc"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8066,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const was=!!this.cleared,r=clear0.apply(this,arguments);"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8072,HubScene.enter,"HubScene.prototype.enter=function(){const out=hub0.apply(this,arguments);announce(this,'home','제0군체"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8075,RunScene.update,"RunScene.prototype.update=function(dt){const ret=upR.apply(this,arguments);advance(this,dt);return r"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8076,HubScene.update,"HubScene.prototype.update=function(dt){const ret=upH.apply(this,arguments);advance(this,dt);return r"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8107,RunScene.hud,"RunScene.prototype.hud=function(g){const oldBanner=HUD.banner?.t,hide=!!this._cin48&&!UI.active&&ena"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8111,HubScene.hud,"HubScene.prototype.hud=function(g){const oldBanner=HUD.banner?.t,hide=!!this._cin48&&!UI.active&&ena"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8181,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=init0.apply(this,arguments),rng=mulberry32(((t"
+1,HTML_INLINE,PLAY_ANT_ZERO_DIRECTIONAL.html#script_1,8190,RunScene.render,"RunScene.prototype.render=function(c){const r=draw0.apply(this,arguments),a=this._atm48;"
+3,LOADED_MODULE,modules/player_directional.js,103,Player.hurt,Player.prototype.hurt=function(...args){
+3,LOADED_MODULE,modules/player_directional.js,110,Player.update,"Player.prototype.update=function(dt,...args){"
+3,LOADED_MODULE,modules/player_directional.js,115,Player.recalc,Player.prototype.recalc=function(...args){
+4,LOADED_MODULE,modules/colony_room_encounters.js,104,Enemy.ai_weave_gatekeeper,Enemy.prototype.ai_weave_gatekeeper=Enemy.prototype.ai_weave_commander;
+5,LOADED_MODULE,modules/midboss_archetypes.js,186,RunScene.enter,RunScene.prototype.enter=function(){
+5,LOADED_MODULE,modules/midboss_archetypes.js,192,RunScene.enterResume,RunScene.prototype.enterResume=function(r){
+5,LOADED_MODULE,modules/midboss_archetypes.js,197,Enemy.draw,Enemy.prototype.draw=function(c){
+5,LOADED_MODULE,modules/midboss_archetypes.js,208,RunScene.objective,RunScene.prototype.objective=function(){
+6,LOADED_MODULE,modules/midboss_directional_art.js,137,Enemy.draw,Enemy.prototype.draw=function(c){
+6,LOADED_MODULE,modules/midboss_directional_art.js,141,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+6,LOADED_MODULE,modules/midboss_directional_art.js,146,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+6,LOADED_MODULE,modules/midboss_directional_art.js,152,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){"
+7,LOADED_MODULE,modules/brood_cycle.js,196,RunScene.enter,RunScene.prototype.enter=function(){
+7,LOADED_MODULE,modules/brood_cycle.js,208,RunScene.snapshot,"RunScene.prototype.snapshot=function(){const outer=Save.save,run=this;"
+7,LOADED_MODULE,modules/brood_cycle.js,214,RunScene.collect,RunScene.prototype.collect=function(pk){
+7,LOADED_MODULE,modules/brood_cycle.js,225,RunScene.finish,"RunScene.prototype.finish=function(win,quit){"
+7,LOADED_MODULE,modules/brood_cycle.js,252,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const was=this.cleared;const r=clear0.apply(this,arguments);"
+7,LOADED_MODULE,modules/brood_cycle.js,257,Companion.state,Companion.prototype.state=function(){const r=state0.call(this);if(this.broodId)r.broodId=this.broodI
+7,LOADED_MODULE,modules/brood_cycle.js,259,Companion.restore,"Companion.prototype.restore=function(o){restore0.call(this,o);"
+7,LOADED_MODULE,modules/brood_cycle.js,266,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+7,LOADED_MODULE,modules/brood_cycle.js,278,Companion.draw,"Companion.prototype.draw=function(ctx){draw0.call(this,ctx);if(!this.broodId)return;"
+7,LOADED_MODULE,modules/brood_cycle.js,286,HubScene.enter,"HubScene.prototype.enter=function(){const r=enterHub0.apply(this,arguments);hubSync(this);return r};"
+7,LOADED_MODULE,modules/brood_cycle.js,288,RunScene.hud,"RunScene.prototype.hud=function(x){hud0.call(this,x);if(this.broodCargo?.length){"
+8,LOADED_MODULE,modules/brood_native_art.js,88,Companion.draw,"Companion.prototype.draw=function(ctx){if(!draw(this,ctx))return legacyDraw.call(this,ctx)};"
+8,LOADED_MODULE,modules/brood_native_art.js,90,RunScene.enter,"RunScene.prototype.enter=function(){const r=runEnter.apply(this,arguments);requestScene(this);return"
+8,LOADED_MODULE,modules/brood_native_art.js,92,HubScene.enter,"HubScene.prototype.enter=function(){const r=hubEnter.apply(this,arguments);requestScene(this);return"
+9,LOADED_MODULE,modules/golden_chamber.js,23,Enemy.draw,Enemy.prototype.draw=function(c){
+9,LOADED_MODULE,modules/golden_chamber.js,78,Enemy.ai_gold_mite,"Enemy.prototype.ai_gold_mite=function(dt,p,w){const d=dist(this,p);"
+9,LOADED_MODULE,modules/golden_chamber.js,89,Enemy.ai_gold_larva,"Enemy.prototype.ai_gold_larva=function(dt,p,w){const d=dist(this,p);"
+9,LOADED_MODULE,modules/golden_chamber.js,153,RunScene.enterNode,"RunScene.prototype.enterNode=function(node,opts={}){"
+9,LOADED_MODULE,modules/golden_chamber.js,162,RunScene.objective,RunScene.prototype.objective=function(){if(this.node?.type==='golden'&&!this.cleared)return this.gol
+9,LOADED_MODULE,modules/golden_chamber.js,164,RunScene.update,"RunScene.prototype.update=function(dt){const r=tick0.apply(this,arguments);if(!UI.active)tick(this);"
+10,LOADED_MODULE,modules/danger_ecology.js,39,Player.recalc,Player.prototype.recalc=function(init){
+10,LOADED_MODULE,modules/danger_ecology.js,99,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='medic')return openMedic(this);return interact0.app
+10,LOADED_MODULE,modules/danger_ecology.js,144,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){const r=enter0.apply(this,arguments);if(n?.type==='"
+10,LOADED_MODULE,modules/danger_ecology.js,146,RunScene.objective,RunScene.prototype.objective=function(){if(this.node?.type!=='danger'||this.cleared)return obj0.appl
+10,LOADED_MODULE,modules/danger_ecology.js,180,RunScene.update,"RunScene.prototype.update=function(dt){const oldClock=this.clock||0,oldWorldT=this.world?.t||0;"
+10,LOADED_MODULE,modules/danger_ecology.js,186,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(draw0)draw0.apply(this,arguments);if(this.node?.type!=='d"
+10,LOADED_MODULE,modules/danger_ecology.js,212,RunScene.hud,"RunScene.prototype.hud=function(x){hud0.apply(this,arguments);"
+10,LOADED_MODULE,modules/danger_ecology.js,258,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(oldFront)oldFront.apply(this,arguments);"
+10,LOADED_MODULE,modules/danger_ecology.js,270,RunScene.clearRoom,RunScene.prototype.clearRoom=function(){
+10,LOADED_MODULE,modules/danger_ecology.js,283,RunScene.snapshot,"RunScene.prototype.snapshot=function(){const original=Save.save,run=this;"
+10,LOADED_MODULE,modules/danger_ecology.js,289,RunScene.enter,RunScene.prototype.enter=function(){
+10,LOADED_MODULE,modules/danger_ecology.js,294,RunScene.finish,"RunScene.prototype.finish=function(win,quit){"
+13,LOADED_MODULE,modules/combat_sprite_prewarm_v86.js,99,RunScene.enterNode,"RunScene.prototype.enterNode=function(...args){const r=entry.apply(this,args);prepare(this);return r"
+13,LOADED_MODULE,modules/combat_sprite_prewarm_v86.js,101,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(...args){const r=spawn.apply(this,args);"
+15,LOADED_MODULE,modules/art_lock_v68.js,92,HubScene.enter,"HubScene.prototype.enter=function(){const r=oldEnter.apply(this,arguments);metrics.loadCalls++;retur"
+15,LOADED_MODULE,modules/art_lock_v68.js,93,HubScene.drawBack,HubScene.prototype.drawBack=function(c){
+15,LOADED_MODULE,modules/art_lock_v68.js,100,HubScene.drawFront,HubScene.prototype.drawFront=function(c){
+17,LOADED_MODULE,modules/hive_cutaway_v70.js,142,HubScene.update,HubScene.prototype.update=function(dt){
+17,LOADED_MODULE,modules/hive_cutaway_v70.js,147,HubScene.hud,"HubScene.prototype.hud=function(c){const r=hud0.apply(this,arguments);"
+18,LOADED_MODULE,modules/hub_native_layers_v71.js,65,HubScene.enter,"HubScene.prototype.enter=function(){const r=oldEnter.apply(this,arguments);saveBaseline(this);apply("
+18,LOADED_MODULE,modules/hub_native_layers_v71.js,67,HubScene.drawBack,"HubScene.prototype.drawBack=function(c){oldBack.call(this,c);"
+18,LOADED_MODULE,modules/hub_native_layers_v71.js,72,HubScene.drawFront,"HubScene.prototype.drawFront=function(c){oldFront.call(this,c);"
+18,LOADED_MODULE,modules/hub_native_layers_v71.js,76,HubScene.update,HubScene.prototype.update=function(dt){
+19,LOADED_MODULE,modules/hub_stations_v72.js,74,HubScene.enter,"HubScene.prototype.enter=function(){const r=enter0.apply(this,arguments);applyScene(this);return r};"
+19,LOADED_MODULE,modules/hub_stations_v72.js,76,HubScene.update,HubScene.prototype.update=function(dt){
+19,LOADED_MODULE,modules/hub_stations_v72.js,82,HubScene.hud,"HubScene.prototype.hud=function(g){const r=hud0.apply(this,arguments);"
+20,LOADED_MODULE,modules/midboss_candidate_v74.js,31,RunScene.hud,RunScene.prototype.hud=function(c){
+21,LOADED_MODULE,modules/claude_super_elites_v77.js,118,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+21,LOADED_MODULE,modules/claude_super_elites_v77.js,129,Enemy.die,Enemy.prototype.die=function(o){
+21,LOADED_MODULE,modules/claude_super_elites_v77.js,138,Enemy.draw,"Enemy.prototype.draw=function(c){originalDraw.call(this,c);"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,138,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,155,Enemy.die,Enemy.prototype.die=function(o){
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,196,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,226,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,247,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(draw0)draw0.call(this,c);"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,256,Enemy.draw,"Enemy.prototype.draw=function(c){drawEnemy0.call(this,c);"
+22,LOADED_MODULE,modules/claude_royal_court_v78.js,278,RunScene.objective,RunScene.prototype.objective=function(){
+23,LOADED_MODULE,modules/royal_combat_feedback_v79.js,16,RunScene.drawBack,RunScene.prototype.drawBack=function(c){
+23,LOADED_MODULE,modules/royal_combat_feedback_v79.js,51,RunScene.drawFront,RunScene.prototype.drawFront=function(c){
+25,LOADED_MODULE,modules/claude_species_tactics_v76.js,22,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,options){"
+25,LOADED_MODULE,modules/claude_species_tactics_v76.js,35,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+25,LOADED_MODULE,modules/claude_species_tactics_v76.js,64,Enemy.draw,Enemy.prototype.draw=function(ctx){
+25,LOADED_MODULE,modules/claude_species_tactics_v76.js,78,Enemy.die,Enemy.prototype.die=function(o){
+25,LOADED_MODULE,modules/claude_species_tactics_v76.js,159,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+26,LOADED_MODULE,modules/run_settlement_safety_v81.js,9,RunScene.finish,"RunScene.prototype.finish=function(win,quit){"
+29,LOADED_MODULE,modules/expedition_checkpoint_v88.js,13,RunScene.snapshot,RunScene.prototype.snapshot=function(...args){
+29,LOADED_MODULE,modules/expedition_checkpoint_v88.js,59,RunScene.openMap,RunScene.prototype.openMap=function(...args){
+30,LOADED_MODULE,modules/expedition_victory_recovery_v88.js,21,RunScene.clearRoom,RunScene.prototype.clearRoom=function(...args){
+30,LOADED_MODULE,modules/expedition_victory_recovery_v88.js,41,RunScene.enterResume,RunScene.prototype.enterResume=function(r){
+32,LOADED_MODULE,modules/ant_native_art_v90.js,113,Enemy.draw,"Enemy.prototype.draw=function(c){if(!draw(this,c))return oldDraw.call(this,c);};"
+32,LOADED_MODULE,modules/ant_native_art_v90.js,115,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){if(known.has(type))preload(type);return spawn.call("
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,247,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=enter0.apply(this,arguments);"
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,254,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,w=this.world,r=update0.apply(this,"
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,258,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(back0)back0.apply(this,arguments);"
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,263,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(front0)front0.apply(this,arguments);"
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,267,RunScene.objective,"RunScene.prototype.objective=function(){const base=objective0.apply(this,arguments),q=this.__az100;"
+33,LOADED_MODULE,modules/warfront_overhaul_v100.js,272,RunScene.clearRoom,RunScene.prototype.clearRoom=function(){const award=eligible(this)&&!this.__az100Rewarded&&(this.__a
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,173,Enemy.ai_fallen_expeditioner,"Enemy.prototype.ai_fallen_expeditioner=function(dt,p,w){ai(this,dt,p,w)};"
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,176,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,182,Enemy.die,"Enemy.prototype.die=function(o){const echo=this.__azEcho&&!this.dead,s=G.sc,out=die0.call(this,o);"
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,193,Enemy.draw,Enemy.prototype.draw=function(c){
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,211,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=enter0.apply(this,arguments),data=normalize(Sa"
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,216,RunScene.finish,"RunScene.prototype.finish=function(win,quit){"
+34,LOADED_MODULE,modules/fallen_expeditioner_v100.js,229,RunScene.objective,"RunScene.prototype.objective=function(){const base=objective0.apply(this,arguments),e=this.world?.en"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,28,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=enter0.apply(this,arguments);"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,34,Queen.nextPhase,"Queen.prototype.nextPhase=function(n){const before=this.phase,r=phase0.apply(this,arguments),s=G.sc;"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,42,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,r=update0.apply(this,arguments),ad"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,55,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const z=this.__az110Sovereign,award=this.node?.type==='boss'"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,61,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){if(front0)front0.apply(this,arguments);const z=this.__az110"
+35,LOADED_MODULE,modules/sovereign_warfront_v110.js,69,RunScene.objective,"RunScene.prototype.objective=function(){const base=objective0.apply(this,arguments),z=this.__az110So"
+36,LOADED_MODULE,modules/rank_loot_v110.js,55,RunScene.onKill,"RunScene.prototype.onKill=function(e){const r=kill0.apply(this,arguments),key=tier(e);if(key)award(t"
+37,LOADED_MODULE,modules/hive_life_v110.js,25,HubScene.enter,"HubScene.prototype.enter=function(){const r=enter0.apply(this,arguments);build(this);return r};"
+37,LOADED_MODULE,modules/hive_life_v110.js,27,HubScene.update,"HubScene.prototype.update=function(dt){const r=update0.apply(this,arguments),rm=!!Save.data?.opt?.re"
+37,LOADED_MODULE,modules/hive_life_v110.js,32,HubScene.drawBack,"HubScene.prototype.drawBack=function(c){if(back0)back0.apply(this,arguments);const t=this.t||0;c.sav"
+37,LOADED_MODULE,modules/hive_life_v110.js,38,HubScene.drawFront,"HubScene.prototype.drawFront=function(c){if(front0)front0.apply(this,arguments);const agents=this.__"
+38,LOADED_MODULE,modules/expedition_lineages_v110.js,99,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){if(this.D?.lineage==='shield'&&active(this)&&Math.abs(angDiff"
+38,LOADED_MODULE,modules/expedition_lineages_v110.js,101,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=enter0.apply(this,arguments),key=Object.keys(L"
+38,LOADED_MODULE,modules/expedition_lineages_v110.js,120,Enemy.draw,Enemy.prototype.draw=function(c){const artKey=this.D?.lineage?`${this.D.lineage}_${this.D.lineageRol
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,29,Player.recalc,"Player.prototype.recalc=function(init){const oldMax=this.maxhp||100,oldHp=Number.isFinite(this.hp)?t"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,32,RunScene.onKill,"RunScene.prototype.onKill=function(e){const r=kill0.apply(this,arguments),key=e?.D?.lineage;if(!key|"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,37,RunScene.collect,"RunScene.prototype.collect=function(pk){const r=collect0.apply(this,arguments);if(pk?.type==='dna'&&"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,48,RunScene.openGeneChoice,RunScene.prototype.openGeneChoice=function(){if(openChoice(this))return true;return gene0.apply(this
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,50,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const r=enterNode0.apply(this,arguments),p=ensure(this"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,52,Player.update,"Player.prototype.update=function(dt,w,mode){ensure(this);const was=this.dashT>0,r=update0.apply(this"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,58,Player.attack,"Player.prototype.attack=function(w){ensure(this);const k=this.lineageMutation,l=this.lineageLevel||0"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,67,Player.hurt,"Player.prototype.hurt=function(d,x,y){ensure(this);const shield=this.lineageMutation==='shield'?this"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,70,Player.draw,"Player.prototype.draw=function(c){const r=draw0.apply(this,arguments),p=ensure(this),d=M[p.lineageMu"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,79,RunScene.hud,"RunScene.prototype.hud=function(c){return hud0.apply(this,arguments)};"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,81,RunScene.enterResume,"RunScene.prototype.enterResume=function(data){const r=resume0.apply(this,arguments),p=ensure(this.pl"
+39,LOADED_MODULE,modules/lineage_mutations_v120.js,84,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const p=ensure(this.player),ratio=cap(p.hp/Math.max(1,p."
+40,LOADED_MODULE,modules/lineage_doctrines_v130.js,79,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){if(this.D?.lineage&&this.__doctrineGuard)d*=1-cap(this.__doct"
+40,LOADED_MODULE,modules/lineage_doctrines_v130.js,81,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);if(this.trainin"
+40,LOADED_MODULE,modules/lineage_doctrines_v130.js,85,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);if(!this.world||this."
+40,LOADED_MODULE,modules/lineage_doctrines_v130.js,91,Enemy.draw,"Enemy.prototype.draw=function(c){const out=draw0.apply(this,arguments);if(!this.D?.lineage||this.dea"
+41,LOADED_MODULE,modules/hive_command_v140.js,68,Player.recalc,"Player.prototype.recalc=function(init){const oldMax=this.maxhp||100,oldHp=Number.isFinite(this.hp)?t"
+41,LOADED_MODULE,modules/hive_command_v140.js,72,HubScene.enter,"HubScene.prototype.enter=function(){const out=enter0.apply(this,arguments),home=this.alcId?.home;if("
+41,LOADED_MODULE,modules/hive_command_v140.js,74,HubScene.interact,"HubScene.prototype.interact=function(id){const route={entrance:'operations',board:'operations',resea"
+41,LOADED_MODULE,modules/hive_command_v140.js,76,HubScene.update,"HubScene.prototype.update=function(dt){const out=update0.apply(this,arguments),L=levels();this.__com"
+41,LOADED_MODULE,modules/hive_command_v140.js,78,HubScene.drawBack,"HubScene.prototype.drawBack=function(c){if(back0)back0.apply(this,arguments);const t=this.__commandP"
+41,LOADED_MODULE,modules/hive_command_v140.js,80,HubScene.drawFront,"HubScene.prototype.drawFront=function(c){if(front0)front0.apply(this,arguments);const R=readiness(),"
+41,LOADED_MODULE,modules/hive_command_v140.js,82,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),R=readiness();T(c,`본진 준비도 ${"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,209,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enterNode0.apply(this,arguments);this.queenR"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,211,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,222,Queen.hurt,"Queen.prototype.hurt=function(){const old=this.breakT||0,out=qhurt0.apply(this,arguments),s=liveScen"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,224,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(back0)back0.apply(this,arguments);const z=this.queenRoyal"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,227,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),z=this.queenRoyal150;if(!z||"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,232,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);if(this.dead||(!this.D.rankGuardian&&!t"
+42,LOADED_MODULE,modules/royal_arsenal_v150.js,236,RunScene.objective,RunScene.prototype.objective=function(){const e=this.bossRef;if(this.node?.type==='midboss'&&e&&!thi
+43,LOADED_MODULE,modules/colony_forge_v160.js,88,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){const out=enterNode0.apply(this,arguments);if(!opts"
+43,LOADED_MODULE,modules/colony_forge_v160.js,90,Enemy.hurt,Enemy.prototype.hurt=function(d){const a=arguments[1];if(this.D?.forgePattern==='shield'&&this.forge
+43,LOADED_MODULE,modules/colony_forge_v160.js,92,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);if(!this.D?.forgeColony||this.dead)retu"
+44,LOADED_MODULE,modules/caste_silhouettes_v170.js,8,Enemy.draw,"Enemy.prototype.draw=function(c){const before=window.__AZ_LINEAGES110?.stats?.artDraws||0,out=draw0."
+45,LOADED_MODULE,modules/hierarchy_dominion_v180.js,58,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){const out=enterNode0.apply(this,arguments);if(!opts"
+45,LOADED_MODULE,modules/hierarchy_dominion_v180.js,59,Enemy.hurt,"Enemy.prototype.hurt=function(d){if(this.__hierWard>0&&d>0)d*=.68;return hurt0.call(this,d,...Array."
+45,LOADED_MODULE,modules/hierarchy_dominion_v180.js,60,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);const k=this.D?.hierarchyRank,m=META[k]"
+46,LOADED_MODULE,modules/expedition_director_v190.js,213,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,options={}){const result=enter0.apply(this,arguments);"
+46,LOADED_MODULE,modules/expedition_director_v190.js,222,Enemy.steer,"Enemy.prototype.steer=function(dt,tx,ty,spd){const sc=G.sc;"
+46,LOADED_MODULE,modules/expedition_director_v190.js,236,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,options){"
+46,LOADED_MODULE,modules/expedition_director_v190.js,240,RunScene.update,RunScene.prototype.update=function(dt){
+46,LOADED_MODULE,modules/expedition_director_v190.js,244,Enemy.die,"Enemy.prototype.die=function(o){const sc=G.sc,id=this.azDirSquad,leader=this.azDirRole==='leader';"
+46,LOADED_MODULE,modules/expedition_director_v190.js,253,RunScene.objective,"RunScene.prototype.objective=function(){const original=objective0.apply(this,arguments);"
+46,LOADED_MODULE,modules/expedition_director_v190.js,256,Enemy.draw,"Enemy.prototype.draw=function(ctx){draw0.apply(this,arguments);"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,102,RunScene.enter,RunScene.prototype.enter=function(){this.target=this.o?.resume?normalize(this.o.resume.target):norma
+47,LOADED_MODULE,modules/expedition_targets_v201.js,104,RunScene.enterResume,RunScene.prototype.enterResume=function(r){this.target=normalize(r?.target);this.azTargetBounty=!!r?
+47,LOADED_MODULE,modules/expedition_targets_v201.js,106,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const result=node0.apply(this,arguments);if(active(thi"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,108,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){if(active(this)&&type==='queen'&&this.node.type==='"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,249,RunScene.clearRoom,RunScene.prototype.clearRoom=function(){
+47,LOADED_MODULE,modules/expedition_targets_v201.js,263,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,269,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){if(this.D?.targetColony&&this.D.caste==='queen'&&!this.dead&"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,282,RunScene.update,"RunScene.prototype.update=function(rdt){const result=update0.apply(this,arguments);"
+47,LOADED_MODULE,modules/expedition_targets_v201.js,319,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0?.apply(this,arguments);"
+49,LOADED_MODULE,modules/target_native_art_v201.js,60,Enemy.draw,"Enemy.prototype.draw=function(c){if(!this.D?.targetColony)return oldDraw.apply(this,arguments);"
+51,LOADED_MODULE,modules/expedition_species.js,503,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o){"
+51,LOADED_MODULE,modules/expedition_species.js,518,Enemy.die,Enemy.prototype.die=function(o){
+51,LOADED_MODULE,modules/expedition_species.js,538,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+51,LOADED_MODULE,modules/expedition_species.js,543,Enemy.draw,Enemy.prototype.draw=function(c){
+51,LOADED_MODULE,modules/expedition_species.js,599,Pickup.draw,Pickup.prototype.draw=function(c){
+51,LOADED_MODULE,modules/expedition_species.js,608,RunScene.collect,RunScene.prototype.collect=function(pk){
+51,LOADED_MODULE,modules/expedition_species.js,641,HubScene.enter,"HubScene.prototype.enter=function(){const r=en0.apply(this,arguments);try{const st=lootStore();const"
+51,LOADED_MODULE,modules/expedition_species.js,649,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){"
+52,LOADED_MODULE,modules/expedition_ex1_integration_v210.js,48,RunScene.clearRoom,RunScene.prototype.clearRoom=function(){const b=reward[this.target];if(b&&this.node?.type==='boss'&&
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,122,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o={}){"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,134,Enemy.die,"Enemy.prototype.die=function(o){const was=!this.dead,ally=converted(this),out=die0.apply(this,argume"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,137,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,158,Enemy.draw,"Enemy.prototype.draw=function(c){const out=draw0.apply(this,arguments),lo=this.__phLoyalty||0;if(!lo"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,165,RunScene.update,RunScene.prototype.update=function(rdt){
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,173,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),p=this.player;if(!p?.m?.pher"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,179,RunScene.snapshot,"RunScene.prototype.snapshot=function(stageName){const ok=snapshot0.apply(this,arguments);if(ok&&Save"
+53,LOADED_MODULE,modules/pheromone_evolution_v211.js,181,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments),r=this.o?.resume?.p,p=thi"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,76,Player.recalc,"Player.prototype.recalc=function(init){const out=recalc0.apply(this,arguments);if(this.__dipAlliance"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,77,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments),id=this.target;if(!isTarg"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,82,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments);this.__dipWave"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,83,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments);if(!e||!isTarg"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,88,RunScene.update,RunScene.prototype.update=function(rdt){if(this.__dipState==='rebel'&&this.node?.type==='combat'&&!t
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,89,RunScene.snapshot,"RunScene.prototype.snapshot=function(stageName){const ok=snapshot0.apply(this,arguments);if(ok&&Save"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,91,RunScene.finish,"RunScene.prototype.finish=function(win,quit){"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,98,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments);if(isTarget(this.target)){co"
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,100,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyG')){openLedger();return}return
+54,LOADED_MODULE,modules/colony_diplomacy_v212.js,101,HubScene.hud,"HubScene.prototype.hud=function(c){return hubHud0.apply(this,arguments)};"
+55,LOADED_MODULE,modules/claude_ex1_squad_warfare_v205.js,124,RunScene.update,"RunScene.prototype.update=function(dt){const out=orig.apply(this,arguments);if(Number.isFinite(dt)&&"
+56,LOADED_MODULE,modules/colony_operations_v215.js,115,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);"
+56,LOADED_MODULE,modules/colony_operations_v215.js,126,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);"
+56,LOADED_MODULE,modules/colony_operations_v215.js,140,RunScene.objective,"RunScene.prototype.objective=function(){const original=objective0.apply(this,arguments);"
+56,LOADED_MODULE,modules/colony_operations_v215.js,153,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){if(this.cleared||this.training)return clear0.apply(this,argu"
+56,LOADED_MODULE,modules/colony_operations_v215.js,159,RunScene.finish,"RunScene.prototype.finish=function(win,quit){if(!this.done&&!win&&!this.training&&profile(this))reco"
+57,LOADED_MODULE,modules/colony_boss_theatre_v216.js,146,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=node0.apply(this,arguments);"
+57,LOADED_MODULE,modules/colony_boss_theatre_v216.js,151,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);"
+57,LOADED_MODULE,modules/colony_boss_theatre_v216.js,166,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){"
+58,LOADED_MODULE,modules/colony_boss_arena_v217.js,142,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);"
+58,LOADED_MODULE,modules/colony_boss_arena_v217.js,148,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);"
+58,LOADED_MODULE,modules/colony_boss_arena_v217.js,168,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(back0)back0.apply(this,arguments);"
+59,LOADED_MODULE,modules/colony_boss_counterplay_v218.js,35,RunScene.update,"RunScene.prototype.update=function(dt){const ret=up0.apply(this,arguments);"
+59,LOADED_MODULE,modules/colony_boss_counterplay_v218.js,62,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){const s=G.sc;"
+59,LOADED_MODULE,modules/colony_boss_counterplay_v218.js,117,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){if(drawBack0)drawBack0.apply(this,arguments);"
+60,LOADED_MODULE,modules/colony_boss_feedback_v219.js,30,Player.hurt,"Player.prototype.hurt=function(){const s=G.sc,track=active(s)&&s.player===this,before=this.hp;"
+60,LOADED_MODULE,modules/colony_boss_feedback_v219.js,37,Enemy.hurt,"Enemy.prototype.hurt=function(){const s=G.sc,track=active(s)&&s.bossRef===this,"
+60,LOADED_MODULE,modules/colony_boss_feedback_v219.js,87,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);"
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,190,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=back0&&back0.apply(this,arguments);if(active(this)"
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,193,Enemy.draw,"Enemy.prototype.draw=function(c){const s=G.sc,yes=active(s)&&s.bossRef===this;"
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,198,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=front0&&front0.apply(this,arguments);if(eligible("
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,200,Enemy.die,"Enemy.prototype.die=function(){const s=G.sc,tracked=active(s)&&s.bossRef===this,z=tracked?ensure(s):"
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,206,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments);"
+61,LOADED_MODULE,modules/colony_queen_metamorphosis_v220.js,220,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments);if(!active(this)||UI.active)"
+62,LOADED_MODULE,modules/colony_queen_phase_assets_v221.js,44,Enemy.draw,"Enemy.prototype.draw=function(c){const s=G.sc,id=s?.target,queen=s?.bossRef===this&&this.D?.caste==="
+62,LOADED_MODULE,modules/colony_queen_phase_assets_v221.js,50,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);if(n?.type==='b"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,51,Player.recalc,"Player.prototype.recalc=function(init){initPlayer(this);const oldMax=this.maxhp||1,oldHp=this.hp||ol"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,56,RunScene.checkEvo,"RunScene.prototype.checkEvo=function(){const out=check0.apply(this,arguments);if(!this.evoOpen&&!UI."
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,58,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){const p=G.sc?.player,before=this.hp,wasDead=this.dead,o"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,64,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){const before=this.hp,out=playerHurt0.apply(this,arguments);i"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,65,Player.update,"Player.prototype.update=function(dt){this.__azRetaliateCd=Math.max(0,(this.__azRetaliateCd||0)-dt);r"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,66,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments),p=this.player;"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,68,RunScene.snapshot,"RunScene.prototype.snapshot=function(stageName){const ok=snapshot0.apply(this,arguments);if(ok&&Save"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,69,RunScene.enterResume,"RunScene.prototype.enterResume=function(r){const out=resume0.apply(this,arguments),q=r?.p?.apex222,p"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,74,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const out=finish0.apply(this,arguments);if(!this.done||"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,75,RunScene.hud,"RunScene.prototype.hud=function(c){return hud0.apply(this,arguments)};"
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,77,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyV')){openMemory();return}return
+63,LOADED_MODULE,modules/evolution_ascendancy_v222.js,78,HubScene.hud,"HubScene.prototype.hud=function(c){return hubHud0.apply(this,arguments)};"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,42,Player.recalc,"Player.prototype.recalc=function(init){const out=recalc0.apply(this,arguments);if(this.__azConcord22"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,43,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments);if(!valid(this.target))re"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,44,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments);if(valid(this."
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,45,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments);if(!e||!valid("
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,46,RunScene.update,RunScene.prototype.update=function(dt){if(valid(this.target)&&this.node?.type==='combat'&&!this.clea
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,47,RunScene.snapshot,"RunScene.prototype.snapshot=function(stageName){const ok=snapshot0.apply(this,arguments);if(ok&&Save"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,51,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const out=finish0.apply(this,arguments);if(!this.done||"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,56,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments);if(valid(this.target)){const"
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,57,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyG')){openCouncil();return}return
+64,LOADED_MODULE,modules/diplomacy_endgame_v223.js,58,HubScene.hud,"HubScene.prototype.hud=function(c){return hubHud0.apply(this,arguments)};"
+65,LOADED_MODULE,modules/hive_nexus_v224.js,77,HubScene.interact,HubScene.prototype.interact=function(id){const route=ROUTES[id];if(!route)return interact0.apply(thi
+65,LOADED_MODULE,modules/hive_nexus_v224.js,78,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active){const topClick=Input.mclick&&!Input.touch&&Inp
+65,LOADED_MODULE,modules/hive_nexus_v224.js,79,HubScene.drawFront,"HubScene.prototype.drawFront=function(c){const out=drawFront0?.apply(this,arguments),home=this.alcId"
+65,LOADED_MODULE,modules/hive_nexus_v224.js,80,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hud0.apply(this,arguments);if(UI.active)return out;cons"
+66,LOADED_MODULE,modules/hud_clarity_v225.js,7,RunScene.hud,"RunScene.prototype.hud=function(c){const out=run0.apply(this,arguments);if(!UI.active&&this.player){"
+66,LOADED_MODULE,modules/hud_clarity_v225.js,8,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hub0.apply(this,arguments);if(!UI.active)stats.hubDraws"
+67,LOADED_MODULE,modules/expedition_pacing_v228.js,10,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments);if(o?.resume||"
+67,LOADED_MODULE,modules/expedition_pacing_v228.js,11,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){const was=this.cleared,out=clear0.apply(this,arguments);if(!"
+67,LOADED_MODULE,modules/expedition_pacing_v228.js,12,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const ok=snapshot0.apply(this,arguments);if(ok&&Save.dat"
+67,LOADED_MODULE,modules/expedition_pacing_v228.js,15,RunScene.enterResume,"RunScene.prototype.enterResume=function(r){const out=resume0.apply(this,arguments);this.__azPacing22"
+67,LOADED_MODULE,modules/expedition_pacing_v228.js,16,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),s=state(this);if(!UI.active&"
+70,LOADED_MODULE,modules/expedition_flow_v231.js,24,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments),gate=this.__azExit231"
+70,LOADED_MODULE,modules/expedition_flow_v231.js,30,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=front0&&front0.apply(this,arguments),g=this.__azE"
+70,LOADED_MODULE,modules/expedition_flow_v231.js,40,Player.update,"Player.prototype.update=function(dt,w,mode){if(mode==='run'&&this.__azLatchT>0){if(Input.dash()&&thi"
+70,LOADED_MODULE,modules/expedition_flow_v231.js,42,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const eligible=this.type!=='queen'&&!this.dead&&this.spawnT<"
+71,LOADED_MODULE,modules/little_fire_swarm_v232.js,42,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){const out=node0.apply(this,arguments);if(active(thi"
+71,LOADED_MODULE,modules/little_fire_swarm_v232.js,47,RunScene.update,"RunScene.prototype.update=function(rdt){const out=update0.apply(this,arguments);if(!active(this)||th"
+71,LOADED_MODULE,modules/little_fire_swarm_v232.js,55,Enemy.draw,"Enemy.prototype.draw=function(c){if(this.type!==TYPE)return draw0.apply(this,arguments);c.save();c.t"
+72,LOADED_MODULE,modules/blast_queen_relay_v233.js,27,Enemy.ai_blast_micro,"Enemy.prototype.ai_blast_micro=function(dt,p,w){if(this.__azRelayApproachT>0&&this.state!=='micro_fu"
+72,LOADED_MODULE,modules/blast_queen_relay_v233.js,31,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=node0.apply(this,arguments);if(['blast','little"
+72,LOADED_MODULE,modules/blast_queen_relay_v233.js,33,RunScene.update,"RunScene.prototype.update=function(rdt){const out=update0.apply(this,arguments);if(!valid(this)||UI."
+72,LOADED_MODULE,modules/blast_queen_relay_v233.js,39,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0&&kill0.apply(this,arguments);if(e&&this.__azRe"
+72,LOADED_MODULE,modules/blast_queen_relay_v233.js,41,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=front0&&front0.apply(this,arguments),o=this.__azR"
+73,LOADED_MODULE,modules/shieldhead_bastion_v234.js,32,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+74,LOADED_MODULE,modules/little_fire_colony_v235.js,41,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enter0.apply(this,arguments);if(active(this)){"
+74,LOADED_MODULE,modules/little_fire_colony_v235.js,46,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);if(!active(this)||thi"
+74,LOADED_MODULE,modules/little_fire_colony_v235.js,55,RunScene.clearRoom,RunScene.prototype.clearRoom=function(){const v=this.__azLittle235;if(active(this)&&nType(this)==='b
+75,LOADED_MODULE,modules/little_fire_caste_combat_v236.js,51,Enemy.draw,Enemy.prototype.draw=function(c){if(this.D?.targetColony!=='little_fire'||this.dead)return draw0.app
+76,LOADED_MODULE,modules/trapjaw_hunt_v237.js,28,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enter0.apply(this,arguments);if(this.world)this"
+76,LOADED_MODULE,modules/trapjaw_hunt_v237.js,30,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);if(valid(this,this.wo"
+76,LOADED_MODULE,modules/trapjaw_hunt_v237.js,32,Enemy.die,"Enemy.prototype.die=function(o){const was=!this.dead,out=die0.apply(this,arguments),w=G.sc?.world;"
+76,LOADED_MODULE,modules/trapjaw_hunt_v237.js,37,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=back0&&back0.apply(this,arguments),w=this.world;if"
+77,LOADED_MODULE,modules/trapjaw_hunt_v238.js,66,Player.attack,"Player.prototype.attack=function(w){const started=this.atkT<=0,out=attack0.apply(this,arguments);"
+77,LOADED_MODULE,modules/trapjaw_hunt_v238.js,81,Enemy.steer,"Enemy.prototype.steer=function(dt,tx,ty,spd){"
+77,LOADED_MODULE,modules/trapjaw_hunt_v238.js,94,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const result=back0&&back0.apply(this,arguments);"
+78,LOADED_MODULE,modules/ghost_ant_ambush_v240.js,110,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+78,LOADED_MODULE,modules/ghost_ant_ambush_v240.js,121,RunScene.update,RunScene.prototype.update=function(dt){
+78,LOADED_MODULE,modules/ghost_ant_ambush_v240.js,136,Enemy.draw,Enemy.prototype.draw=function(c){
+79,LOADED_MODULE,modules/honeypot_supply_v241.js,94,RunScene.update,RunScene.prototype.update=function(dt){
+79,LOADED_MODULE,modules/honeypot_supply_v241.js,109,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+79,LOADED_MODULE,modules/honeypot_supply_v241.js,114,Enemy.die,"Enemy.prototype.die=function(o){if(isHoney(this))stop(this,G.sc?.world,'death');return die0.apply(th"
+79,LOADED_MODULE,modules/honeypot_supply_v241.js,117,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);if(!isHoney(this))return;"
+80,LOADED_MODULE,modules/bulldog_duel_v242.js,121,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){const oldHp=this.hp;const out=hurt0.apply(this,arguments);"
+80,LOADED_MODULE,modules/bulldog_duel_v242.js,126,Enemy.die,"Enemy.prototype.die=function(o){if(isBulldog(this))clearWarn(this,G.sc?.world);return die0.apply(thi"
+80,LOADED_MODULE,modules/bulldog_duel_v242.js,129,RunScene.update,RunScene.prototype.update=function(dt){
+80,LOADED_MODULE,modules/bulldog_duel_v242.js,142,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);"
+81,LOADED_MODULE,modules/dracula_blood_pact_v243.js,118,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){const was=this.hp,r=hurt0.apply(this,arguments);"
+81,LOADED_MODULE,modules/dracula_blood_pact_v243.js,122,Enemy.die,"Enemy.prototype.die=function(o){if(this.D?.forgeColony===ID)clean(this,G.sc?.world);return die0.appl"
+81,LOADED_MODULE,modules/dracula_blood_pact_v243.js,124,RunScene.update,RunScene.prototype.update=function(dt){if(this.world&&this.player?.dashT>0&&this instanceof RunScene
+81,LOADED_MODULE,modules/dracula_blood_pact_v243.js,131,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);if(!isDracula(this))return;"
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,83,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,opt){const before=this.hp,result=hurt0.apply(this,arguments);"
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,86,Enemy.die,"Enemy.prototype.die=function(o){if(this.D?.forgeColony===ID)clean(this,G.sc?.world);return die0.appl"
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,88,Projectile.update,"Projectile.prototype.update=function(dt,w){const p=G.sc?.player,tracked=!!this.azMG244&&this.team==="
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,95,Player.update,"Player.prototype.update=function(dt,w,mode){const result=player0.apply(this,arguments);this.azMGMark"
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,97,RunScene.update,RunScene.prototype.update=function(dt){if(this.world&&this.player?.dashT>0&&!this.training&&!this.do
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,104,Enemy.draw,"Enemy.prototype.draw=function(c){draw0.apply(this,arguments);if(!rare(this))return;init(this);"
+82,LOADED_MODULE,modules/bullet_ant_magnum_v244.js,110,Player.draw,"Player.prototype.draw=function(c){playerDraw0.apply(this,arguments);if((this.azMGMark||0)<=0)return;"
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,152,Projectile.update,"Projectile.prototype.update=function(dt,w){const p=G.sc?.player,track=this.azPh245&&this.team==='e'&"
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,158,Player.update,"Player.prototype.update=function(dt,w,mode){const result=pUpdate0.apply(this,arguments);"
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,161,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){"
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,167,Enemy.die,Enemy.prototype.die=function(o){if(this.D?.forgeColony===ID){const w=G.sc?.world;
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,172,RunScene.update,RunScene.prototype.update=function(dt){
+83,LOADED_MODULE,modules/pharaoh_incense_network_v245.js,207,Player.draw,"Player.prototype.draw=function(c){pDraw0.apply(this,arguments);"
+84,LOADED_MODULE,modules/acacia_thorn_fortification_v246.js,133,Projectile.update,"Projectile.prototype.update=function(dt,w){const p=G.sc?.player,track=this.azAC246&&this.team==='e'&"
+84,LOADED_MODULE,modules/acacia_thorn_fortification_v246.js,138,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,opt={}){const w=G.sc?.world,eligible=isAc(this)&&w&&w.enemies"
+84,LOADED_MODULE,modules/acacia_thorn_fortification_v246.js,146,Enemy.die,Enemy.prototype.die=function(o){if(this.D?.forgeColony===ID){const w=G.sc?.world;
+84,LOADED_MODULE,modules/acacia_thorn_fortification_v246.js,151,Player.attack,Player.prototype.attack=function(w){if(activeWorld(w)&&stakes(w).length){const reach=30+(this.m?.ran
+84,LOADED_MODULE,modules/acacia_thorn_fortification_v246.js,166,RunScene.update,"RunScene.prototype.update=function(dt){const w=this.world,p=this.player;"
+85,LOADED_MODULE,modules/royal_midboss_duel_v247.js,38,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,opt){const s=G.sc,yes=active(s,this),o=opt||{},c=yes?cfg(th"
+85,LOADED_MODULE,modules/royal_midboss_duel_v247.js,57,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const s=G.sc,yes=active(s,this),pre= yes?this.state:null,old"
+85,LOADED_MODULE,modules/royal_midboss_duel_v247.js,78,Enemy.draw,"Enemy.prototype.draw=function(c){const out=draw0.apply(this,arguments),s=G.sc;"
+85,LOADED_MODULE,modules/royal_midboss_duel_v247.js,93,RunScene.enterNode,"RunScene.prototype.enterNode=function(node,opt){const out=enter0.apply(this,arguments);if(node?.type"
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,39,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){const s=G.sc,yes=active(s,this),before=this.hp;"
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,52,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,result=update0.apply(this,argument"
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,95,Enemy.draw,"Enemy.prototype.draw=function(c){return pose(c,this,enemyDraw,arguments)};"
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,99,Queen.draw,"Queen.prototype.draw=function(c){return pose(c,this,queenDraw,arguments)};"
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,101,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=back0?.apply(this,arguments);if(!active(this)||UI."
+86,LOADED_MODULE,modules/royal_combat_choreography_v248.js,116,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=front0?.apply(this,arguments);if(!active(this)||U"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,86,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments),q=ensure(this)"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,87,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments),q=ensure(this);if(q&&this"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,88,Player.attack,"Player.prototype.attack=function(w){const before=this.atkT||0,out=atk0.apply(this,arguments),sc=G.sc"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,91,Enemy.die,"Enemy.prototype.die=function(o){const was=!!this.dead,sc=G.sc,q=active(sc)?sc.__azWar249:null;const"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,92,RunScene.update,"RunScene.prototype.update=function(rdt){const q=ensure(this);const before=this.clock||0,out=update0."
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,93,RunScene.clearRoom,"RunScene.prototype.clearRoom=function(){finalizeRoom(this);return clear0.apply(this,arguments)};"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,94,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(){const e=spawn0.apply(this,arguments),q=ensure(this);if(e&&q"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,95,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const out=snap0.apply(this,arguments);if(out&&valid(this"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,98,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const out=finish0.apply(this,arguments);const result=sc"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,99,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),q=ensure(this);if(!q||!q.sta"
+87,LOADED_MODULE,modules/rebellion_warfront_v249.js,102,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=draw0.apply(this,arguments),q=ensure(this);if(!ac"
+88,LOADED_MODULE,modules/territory_fronts_v250.js,104,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments);if(!valid(this.target)||t"
+88,LOADED_MODULE,modules/territory_fronts_v250.js,113,RunScene.snapshot,"RunScene.prototype.snapshot=function(k){const out=snap0.apply(this,arguments);if(out&&valid(this.tar"
+88,LOADED_MODULE,modules/territory_fronts_v250.js,117,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const out=fin0.apply(this,arguments),r=resolve(this,!!w"
+88,LOADED_MODULE,modules/territory_fronts_v250.js,145,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyN')){list();return}return update
+88,LOADED_MODULE,modules/territory_fronts_v250.js,146,HubScene.hud,"HubScene.prototype.hud=function(x){const out=hud0.apply(this,arguments);if(!UI.active)T(x,'[N] 영토 전략"
+89,LOADED_MODULE,modules/legion_dispatch_v251.js,99,RunScene.enter,"RunScene.prototype.enter=function(){const result=enter0.apply(this,arguments);"
+89,LOADED_MODULE,modules/legion_dispatch_v251.js,112,RunScene.snapshot,"RunScene.prototype.snapshot=function(){const out=snapshot0.apply(this,arguments);"
+89,LOADED_MODULE,modules/legion_dispatch_v251.js,142,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyM')){openMap();return}return hub
+89,LOADED_MODULE,modules/legion_dispatch_v251.js,143,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hubHud0.apply(this,arguments);if(!UI.active)T(c,'[M] 군단"
+90,LOADED_MODULE,modules/front_defense_v252.js,245,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyL')){openBoard();return}return h
+90,LOADED_MODULE,modules/front_defense_v252.js,246,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hud0.apply(this,arguments);if(!UI.active)T(c,'[L] 전선 실전"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,158,Scene.enter,"Scene.prototype.enter=function(){const r=enter0.apply(this,arguments);"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,166,Scene.spawnEnemy,"Scene.prototype.spawnEnemy=function(type,x,y){const id=this.azCommander253,c=id?cmd(id):null;"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,180,Scene.update,"Scene.prototype.update=function(dt){const r=update0.apply(this,arguments);"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,195,Scene.hud,"Scene.prototype.hud=function(c){const result=hud0.apply(this,arguments);"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,199,Scene.finish,"Scene.prototype.finish=function(win,quit){const id=this.azCommander253;"
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,225,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyI')){openMap();return}return hub
+91,LOADED_MODULE,modules/enemy_high_command_v253.js,226,HubScene.hud,"HubScene.prototype.hud=function(c){const r=hubHud0.apply(this,arguments);"
+92,LOADED_MODULE,modules/territory_economy_v254.js,193,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyU')){openMap();return}return upd
+92,LOADED_MODULE,modules/territory_economy_v254.js,194,HubScene.hud,"HubScene.prototype.hud=function(c){const r=hud0.apply(this,arguments);"
+92,LOADED_MODULE,modules/territory_economy_v254.js,202,DefenseScene.enter,"DefenseScene.prototype.enter=function(){const result=enter0.apply(this,arguments);"
+93,LOADED_MODULE,modules/campaign_balance_v255.js,143,Scene.enter,"Scene.prototype.enter=function(){const out=enter0.apply(this,arguments);"
+93,LOADED_MODULE,modules/campaign_balance_v255.js,150,Scene.spawnEnemy,"Scene.prototype.spawnEnemy=function(){const unit=spawn0.apply(this,arguments),s=this.azBalance255;"
+93,LOADED_MODULE,modules/campaign_balance_v255.js,184,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyY')){openMap();return}return hub
+93,LOADED_MODULE,modules/campaign_balance_v255.js,185,HubScene.hud,"HubScene.prototype.hud=function(c){const o=hud0.apply(this,arguments);"
+94,LOADED_MODULE,modules/battlefield_tactics_v256.js,136,S.enter,"S.prototype.enter=function(){const result=enter0.apply(this,arguments),mode=B.data().mode;"
+94,LOADED_MODULE,modules/battlefield_tactics_v256.js,149,S.update,S.prototype.update=function(rdt){const a=this.azTactics256;
+94,LOADED_MODULE,modules/battlefield_tactics_v256.js,166,S.drawBack,"S.prototype.drawBack=function(c){const result=drawBack0.apply(this,arguments),a=this.azTactics256;"
+94,LOADED_MODULE,modules/battlefield_tactics_v256.js,174,S.hud,"S.prototype.hud=function(c){const result=hud0.apply(this,arguments),a=this.azTactics256;"
+94,LOADED_MODULE,modules/battlefield_tactics_v256.js,186,S.finish,"S.prototype.finish=function(win,quit){const a=this.azTactics256,d=data();"
+95,LOADED_MODULE,modules/royal_native_animation_v258.js,82,Enemy.draw,"Enemy.prototype.draw=function(c){const prior=drawing;drawing=this;try{return drawOld.apply(this,argu"
+95,LOADED_MODULE,modules/royal_native_animation_v258.js,96,Enemy.hurt,"Enemy.prototype.hurt=function(){const id=identify(this),before=this.hp,out=hurtOld.apply(this,argume"
+95,LOADED_MODULE,modules/royal_native_animation_v258.js,104,RunScene.update,"RunScene.prototype.update=function(dt){const clock=this.clock||0,out=updateOld.apply(this,arguments)"
+95,LOADED_MODULE,modules/royal_native_animation_v258.js,119,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enterOld.apply(this,arguments);"
+96,LOADED_MODULE,modules/hub_unify_v250.js,99,HubScene.hud,HubScene.prototype.hud=hubHud;
+96,LOADED_MODULE,modules/hub_unify_v250.js,104,HubScene.render,HubScene.prototype.render=function(c){
+97,LOADED_MODULE,modules/hub_nest_v260.js,633,HubScene.enter,HubScene.prototype.enter=function(){
+97,LOADED_MODULE,modules/hub_nest_v260.js,657,HubScene.update,HubScene.prototype.update=function(dt){
+97,LOADED_MODULE,modules/hub_nest_v260.js,669,HubScene.render,HubScene.prototype.render=function(c){
+97,LOADED_MODULE,modules/hub_nest_v260.js,722,HubScene.drawBack,HubScene.prototype.drawBack=function(c){};
+97,LOADED_MODULE,modules/hub_nest_v260.js,723,HubScene.drawFront,HubScene.prototype.drawFront=function(c){
+97,LOADED_MODULE,modules/hub_nest_v260.js,767,HubScene.hud,HubScene.prototype.hud=function(g){
+98,LOADED_MODULE,modules/queen_nest_v261.js,147,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='queen'){try{Sfx.play('click')}catch(e){};return op
+98,LOADED_MODULE,modules/queen_nest_v261.js,149,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyB')){
+99,LOADED_MODULE,modules/queen_faction_genetics_v262.js,100,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,k,o){const c=(o?.src==='comp'&&Number.isInteger(o.compSlot))?G.sc?"
+99,LOADED_MODULE,modules/queen_faction_genetics_v262.js,140,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='queen'){try{Sfx.play('click')}catch(e){}return ope
+99,LOADED_MODULE,modules/queen_faction_genetics_v262.js,142,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const out=finish0.apply(this,arguments);"
+100,LOADED_MODULE,modules/hive_progression_v263.js,81,Player.recalc,"Player.prototype.recalc=function(init){const ret=recalc0.apply(this,arguments);"
+101,LOADED_MODULE,modules/hive_living_v264.js,166,HubScene.enter,"HubScene.prototype.enter=function(){const r=enter0.apply(this,arguments);if(this._nest)rebuild(this)"
+101,LOADED_MODULE,modules/hive_living_v264.js,167,HubScene.update,"HubScene.prototype.update=function(dt){const r=update0.apply(this,arguments);update(this,dt);return"
+101,LOADED_MODULE,modules/hive_living_v264.js,168,HubScene.drawFront,HubScene.prototype.drawFront=function(ctx){const n=this._nest;
+101,LOADED_MODULE,modules/hive_living_v264.js,171,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='nursery'&&open('nursery'))return openNursery(this)
+102,LOADED_MODULE,modules/hive_facility_growth_v292.js,215,HubScene.drawBack,HubScene.prototype.drawBack=function(c){
+102,LOADED_MODULE,modules/hive_facility_growth_v292.js,235,HubScene.hud,HubScene.prototype.hud=function(g){
+103,LOADED_MODULE,modules/hive_visual_finish_v293.js,174,HubScene.drawBack,HubScene.prototype.drawBack=function(c){
+105,LOADED_MODULE,modules/stability_continuity_v267.js,29,RunScene.snapshot,RunScene.prototype.snapshot=function(){
+107,LOADED_MODULE,modules/stability_stageflow_v269.js,14,RunScene.openGeneChoice,RunScene.prototype.openGeneChoice=function(){
+107,LOADED_MODULE,modules/stability_stageflow_v269.js,26,RunScene.enterResume,RunScene.prototype.enterResume=function(data){
+108,LOADED_MODULE,modules/stability_roomflow_v270.js,44,RunScene.update,RunScene.prototype.update=function(dt){
+108,LOADED_MODULE,modules/stability_roomflow_v270.js,62,RunScene.enterNode,"RunScene.prototype.enterNode=function(){this.__az270OrphanFrames=0;return enter0.apply(this,argument"
+109,LOADED_MODULE,modules/stage_failure_recovery_v271.js,29,RunScene.enterNode,RunScene.prototype.enterNode=function(){
+113,LOADED_MODULE,modules/telegraph_entity_guard_v274.js,49,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+113,LOADED_MODULE,modules/telegraph_entity_guard_v274.js,61,Projectile.update,"Projectile.prototype.update=function(dt,w){"
+113,LOADED_MODULE,modules/telegraph_entity_guard_v274.js,67,Companion.update,"Companion.prototype.update=function(dt,w,p,mode){"
+114,LOADED_MODULE,modules/visual_continuity_v276.js,37,RunScene.update,RunScene.prototype.update=function(dt){
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,85,Player.recalc,"Player.prototype.recalc=function(init){const out=oldRecalc.apply(this,arguments);if(active(this)&&th"
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,87,RunScene.enter,"RunScene.prototype.enter=function(){const result=oldEnter.apply(this,arguments);"
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,94,Player.addXp,"Player.prototype.addXp=function(v){const previous=this.lvl,result=oldAddXp.apply(this,arguments);"
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,103,RunScene.update,RunScene.prototype.update=function(dt){const sig=squadSignature(this);
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,112,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o={}){"
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,135,Player.draw,"Player.prototype.draw=function(c){if(!active(this)||!this.__az278)return oldDraw.apply(this,argument"
+119,LOADED_MODULE,modules/hero_growth_resonance_v278.js,142,RunScene.hud,"RunScene.prototype.hud=function(c){const out=oldHud.apply(this,arguments),s=this.player?.__az278;"
+120,LOADED_MODULE,modules/player_field_command_v279.js,140,RunScene.enter,"RunScene.prototype.enter=function(){const out=previousEnter.apply(this,arguments);"
+120,LOADED_MODULE,modules/player_field_command_v279.js,151,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=oldNode.apply(this,arguments),s=ensure(this);"
+120,LOADED_MODULE,modules/player_field_command_v279.js,155,RunScene.openTactics,RunScene.prototype.openTactics=function(){if(this.training||!this.player||!this.comps)return oldTact
+120,LOADED_MODULE,modules/player_field_command_v279.js,166,RunScene.update,RunScene.prototype.update=function(dt){if(!this.done&&!this.training&&!UI.active&&G.sc===this&&Input
+120,LOADED_MODULE,modules/player_field_command_v279.js,173,Companion.hurt,Companion.prototype.hurt=function(d){const sc=G.sc;
+120,LOADED_MODULE,modules/player_field_command_v279.js,180,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){const sc=G.sc;"
+120,LOADED_MODULE,modules/player_field_command_v279.js,187,RunScene.hud,"RunScene.prototype.hud=function(c){const out=prevHud.apply(this,arguments);if(!this.player||!c)retur"
+120,LOADED_MODULE,modules/player_field_command_v279.js,193,Enemy.draw,"Enemy.prototype.draw=function(c){const out=prevEnemyDraw.apply(this,arguments),sc=G.sc;"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,138,Companion.update,"Companion.prototype.update=function(dt,w,p,mode){"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,153,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,o={}){"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,167,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=oldNode.apply(this,arguments),s=ensure(this);"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,170,RunScene.enter,"RunScene.prototype.enter=function(){const out=oldEnter.apply(this,arguments),rest=this.o?.resume?.sq"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,173,Enemy.draw,"Enemy.prototype.draw=function(g){const out=oldDraw.apply(this,arguments),sc=scene();"
+121,LOADED_MODULE,modules/squad_combo_tactics_v280.js,184,RunScene.hud,"RunScene.prototype.hud=function(g){const out=oldHUD.apply(this,arguments),s=ensure(this);"
+122,LOADED_MODULE,modules/faction_squad_doctrine_v281.js,180,Enemy.hurt,"Enemy.prototype.hurt=function(amount,angle,kb,options){"
+122,LOADED_MODULE,modules/faction_squad_doctrine_v281.js,197,RunScene.enter,"RunScene.prototype.enter=function(){const result=oldEnter.apply(this,arguments);"
+122,LOADED_MODULE,modules/faction_squad_doctrine_v281.js,203,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const result=oldNode.apply(this,arguments);"
+122,LOADED_MODULE,modules/faction_squad_doctrine_v281.js,207,RunScene.update,"RunScene.prototype.update=function(dt){const out=oldUpdate.apply(this,arguments),s=this.__az281;"
+122,LOADED_MODULE,modules/faction_squad_doctrine_v281.js,224,RunScene.hud,"RunScene.prototype.hud=function(ctx){const result=oldHud.apply(this,arguments);"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,158,Enemy.steer,"Enemy.prototype.steer=function(dt,tx,ty,spd){const sc=G.sc,cfg=ROSTER[this.D?.targetColony];"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,175,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(){const e=spawn0.apply(this,arguments);if(e?.D?.targetColony="
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,178,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const result=oldNode.apply(this,arguments);"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,184,RunScene.enter,"RunScene.prototype.enter=function(){const ret=oldEnter.apply(this,arguments);"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,195,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=onKill0.apply(this,arguments),z=this.__az282;"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,199,Player.attack,"Player.prototype.attack=function(w){const out=attack0.apply(this,arguments),sc=G.sc,z=sc?.__az282;"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,217,RunScene.update,"RunScene.prototype.update=function(dt){const result=update0.apply(this,arguments);"
+123,LOADED_MODULE,modules/faction_ecology_encounters_v282.js,223,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const ret=drawBack0?.apply(this,arguments),z=this.__az282;"
+124,LOADED_MODULE,modules/queen_rare_genetics_v283.js,87,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0.apply(this,arguments);try{award(this,e);awardS"
+124,LOADED_MODULE,modules/queen_rare_genetics_v283.js,121,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,o){const slot=o?.src==='comp'&&Number.isInteger(o.compSlot)"
+124,LOADED_MODULE,modules/queen_rare_genetics_v283.js,137,Companion.hurt,Companion.prototype.hurt=function(d){const now=Number.isFinite(G.sc?.elapsed)?G.sc.elapsed:0;
+124,LOADED_MODULE,modules/queen_rare_genetics_v283.js,142,Companion.draw,"Companion.prototype.draw=function(c){const out=draw0.apply(this,arguments);const d=recipe(this.brood"
+124,LOADED_MODULE,modules/queen_rare_genetics_v283.js,197,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='queen')return openQueen(this);return interact0.app
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,126,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){const sc=G.sc;"
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,139,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const sc=G.sc,now=cap(sc?.elapsed,0,1e8),orig=this.spd;"
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,147,Companion.hurt,"Companion.prototype.hurt=function(d){if(this.__az284GuardUntil>cap(G.sc?.elapsed,0,1e8)&&identity(th"
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,149,Companion.state,"Companion.prototype.state=function(){const s=compState0.apply(this,arguments);const z=this.__az284;i"
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,152,Companion.restore,"Companion.prototype.restore=function(s){const out=compRestore0.apply(this,arguments);if(s){"
+125,LOADED_MODULE,modules/companion_species_identity_v284.js,185,Companion.draw,"Companion.prototype.draw=function(ctx){const result=draw0.apply(this,arguments),profile=identity(thi"
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,101,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,o){"
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,149,Companion.update,"Companion.prototype.update=function(dt,w,p,mode){const out=compUpdate0.apply(this,arguments);"
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,170,Companion.hurt,Companion.prototype.hurt=function(d){const now=G.sc instanceof RunScene?(G.sc.elapsed||0):0;
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,175,Companion.state,"Companion.prototype.state=function(){const s=state0.apply(this,arguments);if(this.broodFusion){s.az2"
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,177,Companion.restore,"Companion.prototype.restore=function(s){const r=restore0.apply(this,arguments);if(this.broodFusion&&"
+126,LOADED_MODULE,modules/queen_caste_fusion_v285.js,180,Companion.draw,"Companion.prototype.draw=function(ctx){const result=draw0.apply(this,arguments);if(!this.broodFusion"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,47,RunScene.enterResume,RunScene.prototype.enterResume=function(r){this.royalSupplyF08=unpack(r?.royalSupplyF08);if(this.roy
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,57,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const ret=enter0.apply(this,arguments);"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,77,RunScene.onKill,"RunScene.prototype.onKill=function(e){const ret=kill0.apply(this,arguments),r=this.royalSupplyF08;"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,94,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments),r=this.royalSu"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,116,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o){const s=G.sc;"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,126,Queen.summon,"Queen.prototype.summon=function(type,count){const s=G.sc;"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,134,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const out=updEnemy0.apply(this,arguments),s=G.sc;"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,150,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,ret=update0.apply(this,arguments);"
+127,LOADED_MODULE,modules/royal_supply_collapse_v286.js,160,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=draw0?.apply(this,arguments),r=this.royalSupplyF0"
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,113,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='board'){try{Sfx.play('click')}catch(_){}return ope
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,115,RunScene.enter,RunScene.prototype.enter=function(){this.__eco287=cleanRun(this.o?.resume?.eco287||{hunt:state().tra
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,121,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opt){const ret=node0.apply(this,arguments),x=current(this),h"
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,131,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0.apply(this,arguments);onEnemyKilled(this,e);re"
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,133,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const ok=snap0.apply(this,arguments);if(ok&&Save.data.ru"
+128,LOADED_MODULE,modules/colony_ecology_campaign_v287.js,139,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const before=!!this.done,hadTargets=this.target&&valid("
+129,LOADED_MODULE,modules/royal_roster_v288.js,76,RunScene.onKill,"RunScene.prototype.onKill=function(e){const id=entId(this,e),isHunt=id&&this.azRoyalHunt288===id;"
+129,LOADED_MODULE,modules/royal_roster_v288.js,101,RunScene.enter,RunScene.prototype.enter=function(){
+129,LOADED_MODULE,modules/royal_roster_v288.js,110,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opt){const out=enterNode0.apply(this,arguments),b=selected(t"
+129,LOADED_MODULE,modules/royal_roster_v288.js,118,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments),b=selected(thi"
+129,LOADED_MODULE,modules/royal_roster_v288.js,170,RunScene.update,"RunScene.prototype.update=function(dt){const t=this.clock||0,out=update0.apply(this,arguments);"
+129,LOADED_MODULE,modules/royal_roster_v288.js,174,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const ok=snap0.apply(this,arguments);"
+129,LOADED_MODULE,modules/royal_roster_v288.js,191,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=draw0?.apply(this,arguments),b=selected(this),e=t"
+129,LOADED_MODULE,modules/royal_roster_v288.js,200,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='board')return openBoard();return priorInteract.app
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,60,Enemy.melee,"Enemy.prototype.melee=function(dt,p,reach,spd){const sc=G.sc;"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,78,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const sc=G.sc;"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,90,Player.hurt,"Player.prototype.hurt=function(d,x,y){const ok=hurt0.apply(this,arguments),sc=G.sc;"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,112,Player.update,"Player.prototype.update=function(dt,w,mode){const sc=G.sc,s=active(sc)&&sc.player===this?state(sc):n"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,128,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opt){const ret=node0.apply(this,arguments);"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,134,RunScene.update,"RunScene.prototype.update=function(rdt){const valid=active(this)&&!UI.active,s=valid?state(this):nul"
+130,LOADED_MODULE,modules/combat_fairness_director_v289.js,161,RunScene.hud,"RunScene.prototype.hud=function(c){const ret=hud0.apply(this,arguments),s=this.__azFair289;"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,74,Player.recalc,"Player.prototype.recalc=function(init){const result=player0.apply(this,arguments),s=state(),a=BY[s.e"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,138,RunScene.enter,"RunScene.prototype.enter=function(){this.__chronicle290=sceneState(this,this.o?.resume?.chronicle290"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,144,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opt){const res=node0.apply(this,arguments);"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,157,RunScene.onKill,"RunScene.prototype.onKill=function(e){const q=live(this)?this.__chronicle290:null,mission=q&&BY[q.id"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,172,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const active=live(this)?this.__chronicle290.id:null;"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,190,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const ok=snap0.apply(this,arguments);"
+131,LOADED_MODULE,modules/colony_chronicles_v290.js,206,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),q=this.__chronicle290;"
+132,LOADED_MODULE,modules/royal_war_council_v291.js,137,RunScene.enter,"RunScene.prototype.enter=function(){const out=start0.apply(this,arguments);"
+132,LOADED_MODULE,modules/royal_war_council_v291.js,150,Player.recalc,"Player.prototype.recalc=function(init){const out=recalc0.apply(this,arguments),run=G.sc?.__azWar291;"
+132,LOADED_MODULE,modules/royal_war_council_v291.js,158,RunScene.snapshot,"RunScene.prototype.snapshot=function(){const out=snap0.apply(this,arguments);"
+132,LOADED_MODULE,modules/royal_war_council_v291.js,168,RunScene.finish,"RunScene.prototype.finish=function(win,quit){const before=turn(),out=finish0.apply(this,arguments);"
+132,LOADED_MODULE,modules/royal_war_council_v291.js,194,HubScene.update,HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyZ')){Input.pressed.KeyZ=false;op
+132,LOADED_MODULE,modules/royal_war_council_v291.js,195,HubScene.hud,"HubScene.prototype.hud=function(c){const out=hubHud0.apply(this,arguments);if(!UI.active){try{TText("
+133,LOADED_MODULE,modules/combat_visual_harmony_v294.js,73,Player.draw,Player.prototype.draw=function(ctx){
+134,LOADED_MODULE,modules/art_direction_v295.js,53,Enemy.hurt,Enemy.prototype.hurt=function(){
+134,LOADED_MODULE,modules/art_direction_v295.js,67,Player.hurt,Player.prototype.hurt=function(){
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,30,RunScene.enter,"RunScene.prototype.enter=function(){const o=this.o||{},res=o.resume;"
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,33,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments),b=selected(thi"
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,68,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=up0.apply(this,arguments),b=se"
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,71,RunScene.onKill,"RunScene.prototype.onKill=function(e){const b=selected(this),valid=!!(b&&eligible(this,b)&&e===this."
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,78,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){const out=snap0.apply(this,arguments);if(out&&this.azRoy"
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,84,RunScene.drawFront,"RunScene.prototype.drawFront=function(g){const out=front0?.apply(this,arguments),b=selected(this),e="
+135,LOADED_MODULE,modules/royal_independent_bosses_v300.js,95,HubScene.interact,HubScene.prototype.interact=function(id){
+136,LOADED_MODULE,modules/expedition_direction_system_v2811.js,125,RunScene.hud,"RunScene.prototype.hud=function(g){const out=hud0.apply(this,arguments);if(!eligible(this)||UI.activ"
+138,LOADED_MODULE,modules/royal_tactics_runtime_v302.js,124,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(type,x,y){const e=spawn0.apply(this,arguments),p=activeBoss(t"
+138,LOADED_MODULE,modules/royal_tactics_runtime_v302.js,126,RunScene.update,"RunScene.prototype.update=function(dt){const prev=this.clock||0,out=update0.apply(this,arguments);"
+138,LOADED_MODULE,modules/royal_tactics_runtime_v302.js,162,RunScene.drawFront,"RunScene.prototype.drawFront=function(ctx){const out=draw0?.apply(this,arguments),e=this.bossRef,p=a"
+139,LOADED_MODULE,modules/royal_tactics_codex_v302.js,46,HubScene.interact,"HubScene.prototype.interact=function(id){const result=prev.apply(this,arguments);"
+140,LOADED_MODULE,modules/royal_f10_animations_v303.js,115,RunScene.update,"RunScene.prototype.update=function(dt){const prev=this.clock||0,out=update0.apply(this,arguments),e="
+140,LOADED_MODULE,modules/royal_f10_animations_v303.js,120,Enemy.hurt,"Enemy.prototype.hurt=function(){const before=this.hp,out=hurt0.apply(this,arguments),sc=G.sc;"
+140,LOADED_MODULE,modules/royal_f10_animations_v303.js,123,RunScene.drawFront,"RunScene.prototype.drawFront=function(g){const out=draw0.apply(this,arguments),e=this.bossRef;"
+140,LOADED_MODULE,modules/royal_f10_animations_v303.js,127,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);"
+141,LOADED_MODULE,modules/royal_ecology_director_v304.js,207,RunScene.update,RunScene.prototype.update=function(dt){
+141,LOADED_MODULE,modules/royal_ecology_director_v304.js,236,RunScene.drawFront,"RunScene.prototype.drawFront=function(ctx){const out=draw0?.apply(this,arguments),e=this.bossRef,p=T"
+142,LOADED_MODULE,modules/royal_seal_encounters_v305.js,199,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,o){"
+142,LOADED_MODULE,modules/royal_seal_encounters_v305.js,210,RunScene.update,RunScene.prototype.update=function(dt){
+142,LOADED_MODULE,modules/royal_seal_encounters_v305.js,253,RunScene.drawFront,"RunScene.prototype.drawFront=function(ctx){const out=draw0?.apply(this,arguments),e=this.bossRef,z=e"
+143,LOADED_MODULE,modules/companion_combat_rule_v306.js,23,Companion.restore,"Companion.prototype.restore=function(s){const out=restore0.apply(this,arguments);normalize(this,true"
+143,LOADED_MODULE,modules/companion_combat_rule_v306.js,25,Companion.state,"Companion.prototype.state=function(){normalize(this,false);const out=state0.apply(this,arguments);"
+143,LOADED_MODULE,modules/companion_combat_rule_v306.js,29,Companion.hurt,Companion.prototype.hurt=function(){
+143,LOADED_MODULE,modules/companion_combat_rule_v306.js,39,RunScene.enter,"RunScene.prototype.enter=function(){const out=enter0.apply(this,arguments);for(const c of this.comps"
+144,LOADED_MODULE,modules/expedition_command_board_v306.js,156,HubScene.interact,HubScene.prototype.interact=function(id){if(id==='board'){openBoard();return}return interact0.apply(
+145,LOADED_MODULE,modules/growth_morphology_v307.js,45,Player.recalc,"Player.prototype.recalc=function(init){const out=recalc0.apply(this,arguments);applyCaps(this);retur"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,50,RunScene.openLevel,"RunScene.prototype.openLevel=function(){const p=this.player,pool=ORDER.filter(k=>(p.picks[k]||0)<UPG"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,60,Player.update,"Player.prototype.update=function(dt,w,mode){const wasDash=this.dashT>0,out=update0.apply(this,argume"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,72,Player.attack,"Player.prototype.attack=function(w){const r=ranks(this),beforeAtk=this.atkT,beforeCombo=this.combo||"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,99,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,o){const out=enterNode0.apply(this,arguments),r=ranks(this.p"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,101,Player.hurt,"Player.prototype.hurt=function(d,x,y){const r=ranks(this),plate=(this.__az307Plate||0)>0&&r.chitin>="
+145,LOADED_MODULE,modules/growth_morphology_v307.js,107,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o={}){const p=G.sc?.player,r=ranks(p),direct=p&&(o.src==='bite'"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,114,Enemy.draw,"Enemy.prototype.draw=function(c){const out=enemyDraw0.apply(this,arguments);if(this.__az307WeakTo>(N"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,117,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0.apply(this,arguments),p=this.player,r=ranks(p)"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,136,Player.draw,"Player.prototype.draw=function(c){const out=playerDraw0.apply(this,arguments);drawMorph(c,this);retu"
+145,LOADED_MODULE,modules/growth_morphology_v307.js,138,Projectile.draw,"Projectile.prototype.draw=function(c){const out=projectileDraw0.apply(this,arguments),m=this.__az307"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,107,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=node0.apply(this,arguments),c=cfg(this);if(c"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,112,RunScene.spawnEnemy,"RunScene.prototype.spawnEnemy=function(){const e=spawn0.apply(this,arguments),c=cfg(this);if(e&&c&&e"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,115,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);if(!active(this)||UI."
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,118,RunScene.onKill,"RunScene.prototype.onKill=function(e){const out=kill0.apply(this,arguments),s=this.__az308;if(!s||th"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,123,Enemy.hurt,"Enemy.prototype.hurt=function(d,a,kb,o){const sc=G.sc,s=sc?.__az308;if(s&&active(sc)&&this.D?.target"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,128,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=drawBack0?.apply(this,arguments),s=this.__az308,C="
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,135,Enemy.draw,"Enemy.prototype.draw=function(c){const out=drawEnemy0.apply(this,arguments);if(!this.D?.targetColony"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,139,RunScene.objective,"RunScene.prototype.objective=function(){const text=objective0.apply(this,arguments),C=cfg(this);if(!"
+146,LOADED_MODULE,modules/three_colony_vertical_slice_v308.js,141,RunScene.hud,"RunScene.prototype.hud=function(c){const out=hud0.apply(this,arguments),s=this.__az308,C=cfg(this);i"
+147,LOADED_MODULE,modules/seeded_chamber_blueprints_v310.js,173,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts){const out=enter0.apply(this,arguments);if(eligible(thi"
+147,LOADED_MODULE,modules/seeded_chamber_blueprints_v310.js,175,RunScene.update,"RunScene.prototype.update=function(dt){const out=upd0.apply(this,arguments),z=this.__az310;if(!z||z."
+147,LOADED_MODULE,modules/seeded_chamber_blueprints_v310.js,179,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=draw0?.apply(this,arguments),z=this.__az310;if(!z|"
+148,LOADED_MODULE,modules/native_projectile_ballistics_v311.js,90,Enemy.update,"Enemy.prototype.update=function(dt,w,p){"
+148,LOADED_MODULE,modules/native_projectile_ballistics_v311.js,109,RunScene.update,"RunScene.prototype.update=function(dt){if(this.world)this.world.az311GlobalCd=Math.max(0,(this.world"
+148,LOADED_MODULE,modules/native_projectile_ballistics_v311.js,129,Projectile.update,"Projectile.prototype.update=function(dt,w){"
+148,LOADED_MODULE,modules/native_projectile_ballistics_v311.js,183,Projectile.draw,"Projectile.prototype.draw=function(c){const out=draw0.apply(this,arguments),k=this.az311Kind;if(!TYP"
+149,LOADED_MODULE,modules/ecological_chain_reactions_v312.js,149,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);enter(this);return ou"
+149,LOADED_MODULE,modules/ecological_chain_reactions_v312.js,151,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.world,z=this.__az312,wasActive=z&&compatibl"
+149,LOADED_MODULE,modules/ecological_chain_reactions_v312.js,164,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=draw0?.apply(this,arguments),z=this.__az312;"
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,95,Enemy.update,"Enemy.prototype.update=function(dt,w,p){const previous=p?.__azLatchT||0;"
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,105,Enemy.hurt,"Enemy.prototype.hurt=function(d,ang,kb,detail){const sc=G.sc,z=sc?.__azHold313;"
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,113,Player.update,"Player.prototype.update=function(dt,w,mode){const sc=G.sc,z=sc?.__azHold313,held=mode==='run'&&activ"
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,122,RunScene.update,RunScene.prototype.update=function(dt){const z=this.__azHold313;const before=!!UI.active;
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,140,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opt){if(this.__azHold313)clear(this,'room',true);"
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,169,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const ret=draw0.apply(this,arguments),z=this.__azHold313,e="
+150,LOADED_MODULE,modules/grapple_hang_state_v313.js,181,RunScene.hud,"RunScene.prototype.hud=function(c){const ret=hud0.apply(this,arguments),z=this.__azHold313;"
+151,LOADED_MODULE,modules/royal_native_fullbody_motion_v314.js,78,Enemy.draw,Enemy.prototype.draw=function(c){const prev=drawing;drawing=this;
+151,LOADED_MODULE,modules/royal_native_fullbody_motion_v314.js,97,RunScene.update,RunScene.prototype.update=function(dt){
+151,LOADED_MODULE,modules/royal_native_fullbody_motion_v314.js,116,RunScene.onKill,RunScene.prototype.onKill=function(e){
+151,LOADED_MODULE,modules/royal_native_fullbody_motion_v314.js,126,RunScene.drawFront,RunScene.prototype.drawFront=function(g){
+151,LOADED_MODULE,modules/royal_native_fullbody_motion_v314.js,140,RunScene.enterNode,RunScene.prototype.enterNode=function(){this.__azRoyalDeath314=null;
+152,LOADED_MODULE,modules/royal_encounter_flow_v316.js,92,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments);"
+152,LOADED_MODULE,modules/royal_encounter_flow_v316.js,116,RunScene.drawFront,"RunScene.prototype.drawFront=function(g){const out=draw0.apply(this,arguments);"
+153,LOADED_MODULE,modules/royal_species_presence_v317.js,132,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),"
+153,LOADED_MODULE,modules/royal_species_presence_v317.js,135,RunScene.drawFront,"RunScene.prototype.drawFront=function(g){const e=this.bossRef,p=e&&profiles.get(e.azRoyalSlotId),z=e"
+153,LOADED_MODULE,modules/royal_species_presence_v317.js,141,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);if(this.bossRef?.azRo"
+154,LOADED_MODULE,modules/royal_impact_feedback_v319.js,98,Player.hurt,"Player.prototype.hurt=function(d,x,y){const sc=G.sc,e=sc?.bossRef,p=e&&profile(sc,e),before=this.hp,"
+154,LOADED_MODULE,modules/royal_impact_feedback_v319.js,101,Enemy.hurt,"Enemy.prototype.hurt=function(d,angle,kb,o){const sc=G.sc,p=profile(sc,this),before=this.hp,out=enem"
+154,LOADED_MODULE,modules/royal_impact_feedback_v319.js,104,RunScene.onKill,"RunScene.prototype.onKill=function(e){const p=e===this.bossRef?profile(this,e):null,out=kill0.apply("
+154,LOADED_MODULE,modules/royal_impact_feedback_v319.js,106,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),"
+155,LOADED_MODULE,modules/royal_adapted_presence_v320.js,118,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),"
+155,LOADED_MODULE,modules/royal_adapted_presence_v320.js,120,RunScene.drawFront,"RunScene.prototype.drawFront=function(g){const e=this.bossRef,royal=e&&active(this,e),p=adapted(roya"
+155,LOADED_MODULE,modules/royal_adapted_presence_v320.js,126,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);if(this.bossRef)delet"
+156,LOADED_MODULE,modules/royal_adapted_source_art_v321.js,45,Enemy.draw,"Enemy.prototype.draw=function(c){const prior=drawing;drawing=this;try{return drawEnemy.apply(this,ar"
+156,LOADED_MODULE,modules/royal_adapted_source_art_v321.js,53,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments),e=this.bossRef,p=e&&r"
+156,LOADED_MODULE,modules/royal_adapted_source_art_v321.js,55,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);if(this.bossRef){dele"
+157,LOADED_MODULE,modules/royal_adapted_motion_v322.js,41,Enemy.draw,"Enemy.prototype.draw=function(c){const prior=drawing,sc=G.sc,eligible=!!(c&&sc instanceof RunScene&&"
+157,LOADED_MODULE,modules/royal_adapted_motion_v322.js,44,RunScene.update,"RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),"
+157,LOADED_MODULE,modules/royal_adapted_motion_v322.js,45,Enemy.hurt,"Enemy.prototype.hurt=function(){const before=this.hp,out=hurt0.apply(this,arguments),sc=G.sc,p=sc&&r"
+157,LOADED_MODULE,modules/royal_adapted_motion_v322.js,46,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=enter0.apply(this,arguments);if(this.bossRef){dele"
+159,LOADED_MODULE,modules/isaac_room_backtrack_v325.js,17,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){"
+159,LOADED_MODULE,modules/isaac_room_backtrack_v325.js,37,RunScene.openMap,RunScene.prototype.openMap=function(){
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,137,RunScene.snapshot,"RunScene.prototype.snapshot=function(stage){if(this.__azEnteringRevisit&&['entry','live'].includes(s"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,140,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,opts={}){"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,172,RunScene.enterResume,RunScene.prototype.enterResume=function(r){this.__azRoomCache=r.azRooms&&typeof r.azRooms==='object'
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,204,RunScene.update,"RunScene.prototype.update=function(dt){const out=update0.apply(this,arguments);"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,224,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=back0?.apply(this,arguments);"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,232,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=front0?.apply(this,arguments);"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,297,RunScene.openMap,"RunScene.prototype.openMap=function(){if(!spatial(this.map))return mapOpen0.apply(this,arguments);"
+161,LOADED_MODULE,modules/isaac_grid_dungeon_v326.js,306,RunScene.hud,"RunScene.prototype.hud=function(g){const out=hud0.apply(this,arguments);if(!spatial(this.map)||!this"
+164,LOADED_MODULE,modules/destructible_room_ecology_v328.js,192,World.constrain,"World.prototype.constrain=function(e,pad=0){oldConstrain.apply(this,arguments);"
+164,LOADED_MODULE,modules/destructible_room_ecology_v328.js,201,World.los,"World.prototype.los=function(x0,y0,x1,y1){if(!oldLos.apply(this,arguments))return false;"
+164,LOADED_MODULE,modules/destructible_room_ecology_v328.js,249,RunScene.enterNode,"RunScene.prototype.enterNode=function(){const out=oldEnter.apply(this,arguments);extraRoom(this);ret"
+164,LOADED_MODULE,modules/destructible_room_ecology_v328.js,258,RunScene.update,"RunScene.prototype.update=function(dt){const prior=this.world,out=oldUpdate.apply(this,arguments);"
+164,LOADED_MODULE,modules/destructible_room_ecology_v328.js,283,RunScene.drawFront,"RunScene.prototype.drawFront=function(c){const out=oldFront?.apply(this,arguments),w=this.world;"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,64,Player.hurt,"Player.prototype.hurt=function(d,sx,sy){const before=this.hp;const e=effects(this);"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,70,Player.heal,"Player.prototype.heal=function(amount,quiet){return heal0.call(this,finite(amount)*effects(this).hea"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,72,Player.attack,"Player.prototype.attack=function(w){const m=this.m;if(!m)return attack0.apply(this,arguments);const"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,77,Player.update,"Player.prototype.update=function(dt,w,mode){const m=this.m,e=effects(this);if(!m)return update0.appl"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,83,Player.recalc,Player.prototype.recalc=function(init){const previous=this.__azAnatomyEvo335??this.evoStage??0;const
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,92,RunScene.enterResume,"RunScene.prototype.enterResume=function(r){const out=resume0.apply(this,arguments);if(r?.p&&this.pla"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,94,RunScene.openRest,"RunScene.prototype.openRest=function(cb){const out=rest0.apply(this,arguments),m=UI.modal;"
+167,LOADED_MODULE,modules/player_anatomy_damage_v335.js,102,RunScene.update,RunScene.prototype.update=function(dt){if(!UI.active&&!this.done&&Input.hit('KeyI')){show(this);retu
+170,LOADED_MODULE,modules/biological_arsenal_morphology_v337.js,59,Player.attack,"Player.prototype.attack=function(w){const z=ensure(this),before=this.atkT,beforeN=w?.projs?.length||"
+170,LOADED_MODULE,modules/biological_arsenal_morphology_v337.js,61,Player.update,"Player.prototype.update=function(dt,w,mode){const z=ensure(this);z.pulse=Math.max(0,z.pulse-(+dt||0)"
+170,LOADED_MODULE,modules/biological_arsenal_morphology_v337.js,62,Player.draw,"Player.prototype.draw=function(c){const out=draw0.apply(this,arguments);drawOrgan(c,this);return out"
+170,LOADED_MODULE,modules/biological_arsenal_morphology_v337.js,63,Projectile.draw,"Projectile.prototype.draw=function(c){const out=projDraw0.apply(this,arguments),k=this.azBio337;if(!"
+172,LOADED_MODULE,modules/colony_ecology_layout_v339.js,74,RunScene.enterNode,"RunScene.prototype.enterNode=function(n,options={}){"
+173,LOADED_MODULE,modules/ecology_reaction_network_v339.js,109,RunScene.update,"RunScene.prototype.update=function(dt){const w=this.world,out=update0.apply(this,arguments);"
+173,LOADED_MODULE,modules/ecology_reaction_network_v339.js,127,RunScene.drawBack,"RunScene.prototype.drawBack=function(c){const out=back0?.apply(this,arguments),w=this.world;"
+175,LOADED_MODULE,modules/native_hurt_integrity_v340.js,82,Enemy.draw,"Enemy.prototype.draw=function(c){if(!c||this.dead||!isHit(this))return old.apply(this,arguments);"
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,73,Player.hurt,"Player.prototype.hurt=function(d,x,y){"
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,97,Player.heal,"Player.prototype.heal=function(amount,quiet){"
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,116,Player.update,"Player.prototype.update=function(dt,w,mode){"
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,137,Player.recalc,Player.prototype.recalc=function(init){
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,152,RunScene.update,RunScene.prototype.update=function(dt){
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,164,RunScene.openRest,RunScene.prototype.openRest=function(cb){
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,183,RunScene.openShopRoom,RunScene.prototype.openShopRoom=function(cb){
+180,LOADED_MODULE,modules/player_anatomy_rehabilitation_v343.js,204,RunScene.enterResume,"RunScene.prototype.enterResume=function(r){const out=resume0.apply(this,arguments);"
+181,LOADED_MODULE,modules/expedition_quick_command_v344.js,184,HubScene.interact,HubScene.prototype.interact=function(id){
+182,LOADED_MODULE,modules/hive_four_facilities_v346.js,166,HubScene.interact,HubScene.prototype.interact=function(id){
+182,LOADED_MODULE,modules/hive_four_facilities_v346.js,176,HubScene.update,HubScene.prototype.update=function(dt){
+183,LOADED_MODULE,modules/hive_spatial_wayfinding_v348.js,124,HubScene.enter,HubScene.prototype.enter=function(){
+183,LOADED_MODULE,modules/hive_spatial_wayfinding_v348.js,130,HubScene.update,HubScene.prototype.update=function(dt){
+183,LOADED_MODULE,modules/hive_spatial_wayfinding_v348.js,150,HubScene.interact,HubScene.prototype.interact=function(id){
+183,LOADED_MODULE,modules/hive_spatial_wayfinding_v348.js,157,HubScene.drawFront,HubScene.prototype.drawFront=function(c){
+183,LOADED_MODULE,modules/hive_spatial_wayfinding_v348.js,176,HubScene.hud,HubScene.prototype.hud=function(c){
+185,LOADED_MODULE,modules/hive_3x3_rebuild_v350.js,151,HubScene.enter,"HubScene.prototype.enter=function(){const out=enter0.apply(this,arguments),saved=Save.data.hive350;t"
+185,LOADED_MODULE,modules/hive_3x3_rebuild_v350.js,160,HubScene.update,"HubScene.prototype.update=function(dt){const h=this._hive350;if(!h)return update0.apply(this,argumen"
+185,LOADED_MODULE,modules/hive_3x3_rebuild_v350.js,176,HubScene.interact,"HubScene.prototype.interact=function(id){if(!this._hive350)return interact0.apply(this,arguments);st"
+185,LOADED_MODULE,modules/hive_3x3_rebuild_v350.js,199,HubScene.render,HubScene.prototype.render=function(c){const h=this._hive350;if(!h)return;const sx=Math.round(h.camX)
+185,LOADED_MODULE,modules/hive_3x3_rebuild_v350.js,219,HubScene.hud,"HubScene.prototype.hud=function(g){const h=this._hive350;if(!h)return;HUD.draw(g,{player:this.player"
+186,LOADED_MODULE,modules/hive_save_route_gate_v351.js,66,HubScene.enter,HubScene.prototype.enter=function(){
+186,LOADED_MODULE,modules/hive_save_route_gate_v351.js,83,HubScene.update,HubScene.prototype.update=function(dt){
+186,LOADED_MODULE,modules/hive_save_route_gate_v351.js,91,HubScene.interact,"HubScene.prototype.interact=function(){capture(this);return interact0.apply(this,arguments)};"
+187,LOADED_MODULE,modules/hive_claude_slice_v359.js,336,HubScene._hiveH1BackdropPass,"HubScene.prototype._hiveH1BackdropPass=function(c,h,cx,cy){"
+187,LOADED_MODULE,modules/hive_claude_slice_v359.js,363,HubScene._hiveH1LightPass,"HubScene.prototype._hiveH1LightPass=function(c,h,cx,cy){"
+187,LOADED_MODULE,modules/hive_claude_slice_v359.js,392,HubScene.enter,"HubScene.prototype.enter=function(){const result=oldEnter.apply(this,arguments);"
+188,LOADED_MODULE,modules/hive_large_h2_v360.js,44,HubScene.update,"HubScene.prototype.update=function(dt){const h=this._hive350,bx=h?.camX||0,by=h?.camY||0,was=!!(this"
+188,LOADED_MODULE,modules/hive_large_h2_v360.js,46,HubScene.render,"HubScene.prototype.render=function(c){const t=performance.now(),out=render0.apply(this,arguments),ms"
+188,LOADED_MODULE,modules/hive_large_h2_v360.js,48,HubScene.hud,"HubScene.prototype.hud=function(g){const out=hud0.apply(this,arguments);drawMap(g,this);return out};"
+189,LOADED_MODULE,modules/hive_native_parity_v361.js,165,HubScene._hiveH1BackdropPass,HubScene.prototype._hiveH1BackdropPass=function(){};
+189,LOADED_MODULE,modules/hive_native_parity_v361.js,168,HubScene._hiveH1LightPass,"HubScene.prototype._hiveH1LightPass=function(c,h,cx,cy){"

@@ -1,0 +1,44 @@
+{
+  "version": "30.58",
+  "base": "30.57",
+  "target": "Claude Hub H1 (queen+sortie only)",
+  "gate": "automated passed; manual and visual approval pending",
+  "changes": [
+    "legacy H1 3x3 ellipse removed from base background",
+    "organic cave shell drawn by Claude NEST native pixel renderer",
+    "58 deterministic fungal clusters cached into 2 tiles",
+    "no new image assets; no save-key changes"
+  ],
+  "sourceFiles": [
+    "modules/hive_3x3_rebuild_v350.js",
+    "modules/hive_claude_slice_v358.js",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "tools/run_local.cjs",
+    "tools/run_local.py",
+    "modules/frame_fault_budget_v277.js",
+    "RUN_WINDOWS_STABLE.bat"
+  ],
+  "tests": {
+    "chromiumHub": {
+      "passed": 13,
+      "failed": 0
+    },
+    "ecology": {
+      "passed": 31,
+      "failed": 0
+    },
+    "hitRegression": "passed",
+    "livingQueenFrames": 12,
+    "unchangedOtherRoomBaseTerrain": 7,
+    "originalAssets": 8291,
+    "newGameImages": 0
+  },
+  "screenshots": [
+    "docs/hub/H1_queen.png",
+    "docs/hub/H1_sortie.png",
+    "docs/hub/H1_expedition.png",
+    "docs/hub/H1_compare.png"
+  ],
+  "manualPending": true,
+  "H2BlockedWithoutH1Approval": true
+}

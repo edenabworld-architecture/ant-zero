@@ -1,0 +1,27 @@
+{
+  "schema": "antzero-adr-status-v1",
+  "authority": "human user",
+  "ADR-001": {
+    "status": "APPROVED",
+    "recommended_option": "A",
+    "selected_option": "A",
+    "name": "5층 레이어드 단면 + 탑다운 이동 평면",
+    "decision_evidence": "docs/studio/evidence/ADR001_USER_APPROVAL_A_20261118.md",
+    "date": "2026-11-18",
+    "note": "사용자 A안 명시 결정. B1 키아트 제작만 허용하며 현행/신규 미술 승인과 B2 적용은 별도 게이트."
+  },
+  "ADR-002": {
+    "status": "USER_LOCKED",
+    "name": "클로드 원본 방식의 코드 기반 정밀 픽셀 저작",
+    "note": "외부 PNG로 임의 변경 불가; PNG 고정 렌더 결과물은 허용"
+  },
+  "ADR-003": {
+    "status": "UNRESOLVED"
+  },
+  "ADR-004": {
+    "status": "UNRESOLVED"
+  },
+  "ADR-005": {
+    "status": "UNRESOLVED"
+  }
+}

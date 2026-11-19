@@ -1,0 +1,27 @@
+{
+  "version": "30.57",
+  "passed": true,
+  "checks": {
+    "passed": true,
+    "generatedCodeFrames": 12,
+    "changedPixelsByFrame": [
+      1124,
+      2573,
+      1865,
+      2292,
+      2709,
+      2115,
+      2398,
+      2445,
+      990,
+      1331,
+      1061
+    ],
+    "frameReuse": true,
+    "offscreenCulled": true,
+    "assetFilesAdded": 0,
+    "backgroundCacheBuilds": 1,
+    "queenFramesDrawn": 13
+  },
+  "pageErrors": []
+}

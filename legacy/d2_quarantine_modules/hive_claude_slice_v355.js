@@ -1,0 +1,299 @@
+'use strict';
+/* ANT//ZERO v30.55 / Claude NEST native source H1 visual slice.
+ * Only queen chamber and surface sortie throat are re-authored.
+ * Terrain palette, root pillars, fungal lamps, resin, cocoon clusters and
+ * lighting are drawn in canvas pixels as in hub_nest_v260.js, not with new
+ * image assets or CSS/primitive UI replacements. Other seven rooms untouched.
+ * Historic source nest art is sampled from the already-compiled Claude bg.
+ */
+(()=>{
+ if(window.__AZ_CLAUDE_H1_355)return;
+ const ORIGIN=window.__AZ_HUB_NEST260;
+ const THREE=window.__AZ_HIVE_3X3_350;
+ if(!ORIGIN||!THREE||typeof HubScene!=='function')throw Error('H1 requires Claude source nest and physical cave');
+ const rooms=THREE.rooms,queen=rooms.find(r=>r.id==='queen'),exit=rooms.find(r=>r.id==='exit');
+ const TWO=Math.PI*2,cache=new WeakMap(),glow=new Map();
+ const stats={version:'30.55-claude-h1-living-queen',builds:0,hits:0,renderFrames:0,visibleMotes:0,lightPreActorPasses:0,queenFrameBuilds:0,queenFramesDrawn:0,queenFramesSkipped:0,
+  cacheInvalidations:0,lightCulledMotes:0,
+  artSources:['modules/hub_nest_v260.js','modules/hive_facility_growth_v292.js'],
+  externalAssets:0,changedRooms:['queen','exit'],lastBuildMs:0};
+ const rect=(g,x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.max(1,Math.round(w)),Math.max(1,Math.round(h)))};
+ const line=(g,x,y,xx,yy,c,w=1)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(Math.round(x)+.5,Math.round(y)+.5);g.lineTo(Math.round(xx)+.5,Math.round(yy)+.5);g.stroke()};
+ function pixelEllipse(g,x,y,rx,ry,base,deep,light){
+  // CLAUDE/NEST pEll: discrete scan-line silhouette and left/top three-tone shading.
+  for(let j=-Math.ceil(ry);j<=Math.ceil(ry);j++){
+   const q=j/ry;if(Math.abs(q)>1)continue;
+   const reach=rx*Math.sqrt(Math.max(0,1-q*q)),a=Math.ceil(x-reach),b=Math.floor(x+reach);
+   for(let i=a;i<=b;i++){
+    const u=(i-x)/rx,edge=Math.abs(u)>.84||Math.abs(q)>.83;
+    rect(g,i,y+j,1,1,edge?deep:(u<-.22||q<-.3)?light:base);
+   }
+  }
+ }
+ function root(g,x,y0,y1,bend=1){
+  // NEST v260 rootPillar: shaded segmented roots, irregular tread, branch tips.
+  const height=y1-y0;for(let y=y0;y<=y1;y++){
+   const t=(y-y0)/height,dx=Math.round(Math.sin(t*5+x*.02)*2*bend),w=2+Math.round(t>.79?3*(t-.79)/.21:t<.14?3*(.14-t)/.14:0);
+   rect(g,x+dx-w-1,y,w*2+3,1,'#170e0c');rect(g,x+dx-w,y,w*2+1,1,'#60442d');rect(g,x+dx-w,y,1,1,'#b08b57');
+   if(y%7===0)rect(g,x+dx+1,y,1,1,'#392517');
+  }
+  for(const d of [-1,1]){line(g,x+d*2,y1-7,x+d*12,y1+1,'#785035',2);line(g,x+d*2,y0+6,x+d*10,y0-3,'#7b5636',1)}
+ }
+ function fungus(g,x,y,col='#69c0a4',s=1){
+  rect(g,x-1,y-8*s,3,9*s,'#a8aa89');pixelEllipse(g,x,y-8*s,7*s,4*s,col,'#1b3b34','#c2efca');
+  rect(g,x-3*s,y-10*s,3*s,1,'#f2eed0');
+ }
+ function cocoon(g,x,y,rx=5,ry=9,color='#d4c8a8'){
+  pixelEllipse(g,x,y,rx,ry,color,'#41302b','#f0ebd8');
+  rect(g,x-rx/3,y-ry*.7,2,3,'#fff4de');line(g,x-rx*.5,y-ry*.5,x+rx*.6,y+ry*.3,'#ab9984');
+ }
+ function resin(g,x,y,s=7){
+  pixelEllipse(g,x,y,s,s*.72,'#c17d35','#51301d','#ffe09a');
+  rect(g,x-s*.3,y-s*.45,Math.max(1,s*.36),2,'#fff2bd');
+ }
+ function jaggedPath(g,r,deflate=0){
+  g.beginPath();for(let k=0;k<=96;k++){
+   const a=TWO*k/96,offset=2.1*Math.sin(a*13+r.c*9)+1.7*Math.sin(a*23+r.r*6),rad=1+(offset-deflate)/Math.max(1,r.rx),xx=r.x+(r.rx-deflate)*Math.cos(a)*rad,yy=r.y+(r.ry-deflate*.7)*Math.sin(a)*(1+offset/r.ry);
+   if(k)g.lineTo(xx,yy);else g.moveTo(xx,yy);
+  }g.closePath();
+ }
+ function textureInside(g,r,seed){
+  let t=seed>>>0;const next=()=>{t=(Math.imul(1664525,t)+1013904223)>>>0;return t/4294967296};
+  // Fine, bounded stipple from NEST's restrained earth/bayer technique.
+  for(let k=0;k<1700;k++){
+   const xx=r.x+(next()*2-1)*r.rx*.95,yy=r.y+(next()*2-1)*r.ry*.91;
+   if(((xx-r.x)/r.rx)**2+((yy-r.y)/r.ry)**2>.88)continue;
+   const dark=next()>.7,col=dark?'#110d11':next()>.66?'#746043':'#473e32';
+   g.globalAlpha=dark?.43:.32;rect(g,xx,yy,1+Math.floor(next()*3),1,col);
+  }g.globalAlpha=1;
+ }
+ function chamberShell(g,r,src,from){
+  // The historic Claude terrain/props are *reused* as source pixels inside a
+  // changed silhouette. Drawing happens once per topology and is then cached.
+  g.save();jaggedPath(g,r,4);g.clip();
+  g.fillStyle='#160f12';g.fillRect(r.x-r.rx,r.y-r.ry,r.rx*2,r.ry*2);
+  if(src){
+   const srcRect=from==='home'?[379,52,180,69]:[68,54,208,72];
+   g.globalAlpha=.81;g.drawImage(src,...srcRect,r.x-188,r.y-88,376,148);g.globalAlpha=1;
+  }
+  const roof=g.createLinearGradient(0,r.y-r.ry,0,r.y+r.ry);
+  roof.addColorStop(0,'rgba(8,7,11,.79)');roof.addColorStop(.42,'rgba(24,18,19,.46)');roof.addColorStop(.76,'rgba(10,12,15,.18)');roof.addColorStop(1,'rgba(4,3,8,.55)');g.fillStyle=roof;g.fillRect(r.x-r.rx,r.y-r.ry,2*r.rx,2*r.ry);
+  textureInside(g,r,from==='home'?351027:352011);
+  // Horizontal cutaway strata and stepped floor, native 1px mosaics.
+  const fy=r.y+83,fx=r.x-185,w=370;
+  for(let row=0;row<5;row++)for(let x=fx;x<fx+w;x+=11){
+   const v=(x+row*7+from.length*31)%27;
+   rect(g,x,fy+row*4,10,3,row%2?'#4c372a':'#60452e');
+   rect(g,x,fy+row*4,10,1,'#98714a');
+   if(v<8)rect(g,x+4,fy+row*4+2,2,1,'#291c18');
+  }
+  // Side relief from the Claude source root architecture.
+  root(g,r.x-174,r.y-79,fy+14);
+  root(g,r.x+174,r.y-79,fy+14);
+  for(const dx of [-143,143]){root(g,r.x+dx,r.y-96,r.y-49,1.3);fungus(g,r.x+dx+(dx>0?-10:10),fy-5,'#59ae91',.9)}
+  for(let i=0;i<8;i++){
+   const x=r.x-145+i*41,y=fy+19;
+   pixelEllipse(g,x,y,4+(i%3),2+(i%2),'#4d4031','#1c1512','#827051');
+  }
+  g.restore();
+  // Edge seams and cliff lip: silhouette is biological, never a UI ring.
+  g.save();jaggedPath(g,r,10);g.strokeStyle='#5e4832';g.globalAlpha=.73;g.lineWidth=2;g.stroke();g.globalAlpha=1;g.restore();
+ }
+ function queenPodium(g,r){
+  const x=r.x,y=r.y+22;
+  // Living queen cradle. No facility stage upgrade is implied by this graphic.
+  pixelEllipse(g,x,y+54,98,19,'#302922','#15151a','#645e45');
+  pixelEllipse(g,x,y+44,91,16,'#3e6139','#142c29','#789258');
+  pixelEllipse(g,x,y+40,81,10,'#94846a','#2d4132','#c6b28e');
+  for(let i=-6;i<=6;i++){
+   const a=i*31,yy=y+41-3*(i%3===0);
+   if(Math.abs(i)>4)fungus(g,x+a*.31,yy,'#78bca1',.65);
+  }
+  // Nursery: organic silk cradles with imperfect egg silhouettes.
+  for(let i=0;i<27;i++){
+   const a=i*2.3999,rad=64+(i%5)*6,xx=x+Math.cos(a)*rad,yy=y+21+Math.sin(a)*rad*.36;
+   if(Math.abs(xx-x)<51&&Math.abs(yy-y)<20)continue;
+   cocoon(g,xx,yy,4+(i%3),5+(i%2),i%4===0?'#dcb5b6':'#dbd0b3');
+  }
+  // Animated weak queen is composited on the same organic cradle in the
+  // pre-actor living pass. No static duplicate silhouettes are left behind.
+  // Silky substrate and the smallest light organ, deliberately not royal boss scale.
+  for(let i=-8;i<=8;i++){const xx=x+i*8;
+   rect(g,xx,y+37+(i%3),5,1,i%2?'#719a66':'#d3c6a0');
+  }
+  resin(g,x+120,y+13,6);resin(g,x-118,y+17,6);
+ }
+ // H1 source-native living queen. 12 deterministic pre-rendered 1x pixel
+ // frames: abdomen breathing, antenna searching, slight foot flex. All drawing
+ // uses the same CLAUDE/NEST segment shading, no imported PNG/spritesheet.
+ const queenFrames=[];
+ const QUEEN_FRAMES=12, QUEEN_CX=85, QUEEN_CY=40;
+ function drawWeakQueenFrame(g,phase){
+  const breath=Math.sin(phase),antenna=Math.sin(phase+1.2),foot=Math.sin(phase+.7);
+  const qx=QUEEN_CX, qy=QUEEN_CY+Math.round(breath*.8);
+  for(const d of [-1,1])for(let i=0;i<3;i++){
+   const ax=qx-3+i*15,ay=qy+6,tx=ax+(-16+i*13),ty=qy+d*(21+i*3+Math.round(foot*(i%2?1:0))),fx=tx+(-11+i*6),fy=ty+d*8;
+   line(g,ax,ay,tx,ty,d<0?'#785644':'#513c34',2);
+   line(g,tx,ty,fx,fy,d<0?'#a48b69':'#705741',2);
+  }
+  pixelEllipse(g,qx-40,qy,43+Math.round(1.5*breath),20+Math.round(breath*.75),'#805c55','#30252b','#b49787');
+  for(let i=-1;i<=2;i++)line(g,qx-46+i*10,qy-16,qx-48+i*10,qy+17,'#45333a',1);
+  pixelEllipse(g,qx-5,qy-1,5,5,'#98705c','#3e2a2c','#dbc0a6');
+  pixelEllipse(g,qx+13,qy-2,17,9,'#755d52','#30282d','#ac9273');
+  pixelEllipse(g,qx+32,qy-5,13,11,'#83614e','#302526','#b9977a');
+  rect(g,qx+36,qy-8,2,2,'#f6deac');rect(g,qx+43,qy+3,3,2,'#38252b');
+  for(const side of [-1,1]){
+   line(g,qx+35,qy-13,qx+38+8*side,qy-22+Math.round(antenna*2),'#9b8269',1);
+   line(g,qx+38+8*side,qy-22+Math.round(antenna*2),qx+47+9*side,qy-26+Math.round(antenna*3),'#b6a282',1);
+  }
+ }
+ function queenSprite(frame){
+  if(queenFrames[frame])return queenFrames[frame];
+  const cv=document.createElement('canvas');cv.width=176;cv.height=92;
+  const g=cv.getContext('2d');g.imageSmoothingEnabled=false;
+  drawWeakQueenFrame(g,frame*Math.PI*2/QUEEN_FRAMES);
+  stats.queenFrameBuilds++;queenFrames[frame]=cv;return cv;
+ }
+ function drawLivingQueen(c,h,cx,cy){
+  const px=queen.x+10,py=queen.y+32;
+  if(px+96<cx||px-96>=cx+640||py+48<cy||py-48>=cy+360){stats.queenFramesSkipped++;return}
+  const frame=Math.floor(Math.max(0,h.t||0)*6)%QUEEN_FRAMES;
+  c.save();c.imageSmoothingEnabled=false;
+  c.drawImage(queenSprite(frame),Math.round(px-QUEEN_CX),Math.round(py-QUEEN_CY));
+  c.restore();stats.queenFramesDrawn++;
+ }
+ function exitArch(g,r){
+  // A physical cutaway of a root-braced earth passage, not a circular/portal
+  // aperture. Source-owned NEST techniques: 1px soil bands, stepped arch
+  // silhouette, irregular chitin/rock teeth, fungus and segmented roots.
+  const x=r.x,y=r.y+9,rand=(()=>{let n=260347>>>0;return()=>{
+   n=(Math.imul(1664525,n)+1013904223)>>>0;return n/4294967296;
+  }})();
+  // The open mouth is tall enough for the ant, with a rough vaulted roof.
+  // No full ellipses or concentric rim. Scanline edges only, to keep the
+  // passage visibly attached to the top earth shaft.
+  const tunnelTop=y-67,tunnelBottom=y+57;
+  for(let yy=tunnelTop;yy<=tunnelBottom;yy++){
+   const dy=(yy-tunnelTop)/(tunnelBottom-tunnelTop),
+    outer=dy<.37?17+46*Math.sqrt(Math.max(0,dy/.37)):63-8*((dy-.37)/.63),
+    offset=Math.sin(yy*.17)*2+Math.sin(yy*.43)*1.4,
+    left=Math.round(x-outer+offset),right=Math.round(x+outer+offset);
+   // Jagged alternating dark soil, chitin/timber support and earthen depth.
+   rect(g,left-11,yy,right-left+22,1,yy%5===0?'#34251f':'#21191a');
+   const inner=Math.max(7,outer-10-Math.round(2*Math.sin(yy*.26)));
+   rect(g,Math.round(x-inner+offset),yy,2*inner,1,
+    yy<tunnelTop+25?'#0b0c0f':yy<tunnelTop+75?'#0e0f11':'#191616');
+   for(const side of [-1,1]){
+    const edge=side<0?left:right;
+    rect(g,edge+(side<0?0:-5),yy,5,1,
+      yy%9<3?'#927550':yy%6<2?'#72543a':'#563c2b');
+    if(yy%11===0)rect(g,edge+(side<0?2:-4),yy,2,1,'#bca079');
+   }
+   // A narrow stony back passage grows fainter toward its top.
+   if(yy<tunnelTop+56&&yy%7<3){
+    const cut=Math.round(11+14*Math.sin((yy-tunnelTop)/56*Math.PI));
+    rect(g,x-cut+offset,yy,cut*2,1,'#191719');
+   }
+  }
+  // Rough strata across the crown, with no floating disk/portal core.
+  for(let layer=0;layer<4;layer++){
+   const sy=tunnelTop+layer*7;for(let i=-6;i<=6;i++){
+    const xx=x+i*9+(layer%2)*4,yy=sy+Math.abs(i)*2+Math.round(rand()*3);
+    rect(g,xx,yy,7,2,layer%2?'#725038':'#513c2c');
+    rect(g,xx,yy,5,1,layer%2?'#a38359':'#816244');
+   }
+  }
+  // Native root columns brace both sides; branch tips physically meet earth.
+  for(const side of [-1,1]){
+   const xx=x+side*83;
+   root(g,xx,y-80,y+63,1.3);
+   for(let j=0;j<4;j++){
+    const fromY=y-42+j*27;
+    line(g,xx-side*4,fromY,xx-side*(18+j%2*5),fromY+9,'#422d22',3);
+    line(g,xx-side*4,fromY-1,xx-side*(18+j%2*5),fromY+7,'#947451',1);
+   }
+   resin(g,xx-side*11,y-49,5);
+   for(let j=0;j<4;j++){
+    const fx=xx+side*(j*4+4),fy=y+55+(j%2)*3;
+    fungus(g,fx,fy,j%2?'#8ec7ad':'#60ad95',.65+(j%3)*.14);
+   }
+  }
+  // Toward the entrance mouth, uneven fragments step down onto the walkable
+  // floor. Walkable collision remains owned by the physical hub graph.
+  for(let i=0;i<30;i++){
+   const sx=x-67+i*4.6,sy=y+51+(i%4)+Math.round(rand()*2);
+   rect(g,sx,sy,3+(i%3),1+(i%2),i%5===0?'#b18c59':i%2?'#6c5239':'#49382d');
+  }
+  for(let i=0;i<18;i++){
+   const px=x+(rand()-.5)*194,py=y-61+rand()*120;
+   if(Math.abs(px-x)<61&&py>y-48&&py<y+48)continue;
+   rect(g,px,py,1+(i%2),1,i%4===0?'#c9a06d':'#715337');
+  }
+ }
+ function paint(source,nestbg){const started=performance.now();
+  const canvas=document.createElement('canvas');canvas.width=1920;canvas.height=1080;
+  const g=canvas.getContext('2d',{alpha:false});g.imageSmoothingEnabled=false;g.drawImage(source,0,0);
+  for(const [r,kind] of [[queen,'home'],[exit,'board']]){
+   chamberShell(g,r,nestbg,kind);
+   if(kind==='home')queenPodium(g,r);else exitArch(g,r);
+  }
+  stats.builds++;stats.lastBuildMs=+(performance.now()-started).toFixed(2);return canvas;
+ }
+ function get(bg,nestbg){const old=cache.get(bg);
+  if(old?.source===nestbg){stats.hits++;return old.canvas}
+  if(old)stats.cacheInvalidations++;
+  const canvas=paint(bg,nestbg);cache.set(bg,{source:nestbg,canvas});return canvas;
+ }
+ function lightSprite(col){let cv=glow.get(col);if(cv)return cv;
+  cv=document.createElement('canvas');cv.width=96;cv.height=96;const g=cv.getContext('2d');
+  const rgb=col==='queen'?'226,181,128':'114,233,185';
+  const gr=g.createRadialGradient(48,48,1,48,48,47);gr.addColorStop(0,`rgba(${rgb},.43)`);gr.addColorStop(.35,`rgba(${rgb},.15)`);gr.addColorStop(1,`rgba(${rgb},0)`);
+  g.fillStyle=gr;g.fillRect(0,0,96,96);glow.set(col,cv);return cv;
+ }
+ const oldRender=HubScene.prototype.render;
+ // Stage v30.54: bind a PRE-ACTOR light pass to the physical hub renderer.
+ // The prior post-render additive pass washed out the main character and NPCs.
+ // This preserves the same native Claude light/spore vocabulary, no new images.
+ HubScene.prototype._hiveH1LightPass=function(c,h,cx,cy){
+  c.save();c.imageSmoothingEnabled=false;c.globalCompositeOperation='lighter';
+  let visible=0,culled=0,t=h.t||0;
+  for(const [r,kind] of [[queen,'queen'],[exit,'exit']]){
+   if(r.x+r.rx<cx||r.x-r.rx>cx+640||r.y+r.ry<cy||r.y-r.ry>cy+360)continue;
+   const gl=lightSprite(kind);
+   const rhythm=.75+.18*Math.sin(t*2.3+r.c*4);
+   c.globalAlpha=rhythm*.35;
+   for(const dx of [-174,174])c.drawImage(gl,Math.round(r.x+dx-48),Math.round(r.y+36-48));
+   c.globalAlpha=.12+.04*Math.sin(t*1.7+r.x);
+   c.drawImage(gl,Math.round(r.x-48),Math.round(r.y-48));
+   for(let i=0;i<34;i++){
+    const phase=(t*(.09+(i%5)*.03)+i*.6180339)%1,
+      x=r.x-150+((i*83+17)%301)+7*Math.sin(phase*7+i),
+      y=r.y+70-(phase*122),w=i%6===0?2:1;
+    // Culling before collision: only paint motes inside this camera.
+    if(x<cx||x>=cx+640||y<cy||y>=cy+360){culled++;continue}
+    if(((x-r.x)/r.rx)**2+((y-r.y)/r.ry)**2>.91){culled++;continue}
+    c.globalAlpha=.12+.22*Math.sin(Math.PI*phase);
+    rect(c,x,y,w,1,i%3?'#9bdcb2':'#e8c499');visible++;
+   }
+  }
+  c.restore();stats.visibleMotes=visible;stats.lightCulledMotes+=culled;
+  // Source-over biological animation, after light and before player/NPC.
+  drawLivingQueen(c,h,cx,cy);
+  stats.renderFrames++;stats.lightPreActorPasses++;
+ };
+ HubScene.prototype.render=function(c){const h=this._hive350;
+  if(!h)return oldRender.apply(this,arguments);
+  h._nativeH1Lighting=true;const source=h.bg,painted=get(source,this._nest?.bg||null);
+  h.bg=painted;
+  try{return oldRender.apply(this,arguments)}finally{h.bg=source}
+ };
+ function audit(h=window.G?.sc){const cav=h?._hive350;
+  const built=!!cav?.bg,original=!!h?._nest?.bg,roomsOk=stats.changedRooms.join('|')==='queen|exit';
+  return{version:stats.version,passed:!!(built&&original&&roomsOk&&stats.externalAssets===0),
+   originalSource:original,sourceArtOnly:true,newPng:0,changedRooms:stats.changedRooms,
+   cacheBuilds:stats.builds,cacheHits:stats.hits,lastBuildMs:stats.lastBuildMs,frames:stats.renderFrames,
+   lightingPreActors:stats.lightPreActorPasses>0,sourceCacheInvalidations:stats.cacheInvalidations,queenFrameBuilds:stats.queenFrameBuilds,queenFramesDrawn:stats.queenFramesDrawn};
+ }
+ window.__AZ_CLAUDE_H1_355=Object.freeze({stats,audit});
+ document.documentElement.dataset.azClaudeH1=stats.version;
+})();

@@ -1,0 +1,72 @@
+{
+  "release": "30.41",
+  "engine": "browser-canvas-native",
+  "based_on": "30.40",
+  "modules": 176,
+  "new_features": [
+    "internal-white-card detector",
+    "hit-frame cache",
+    "24 pixel-code material detail",
+    "destruction pixel shards"
+  ],
+  "checks": {
+    "visual": {
+      "passed": true,
+      "report": "tools/VERIFY_V341_VISUAL_BROWSER_REPORT.json"
+    },
+    "live_battle": {
+      "passed": true,
+      "report": "tools/VERIFY_V341_LIVE_BATTLE_BROWSER_REPORT.json"
+    },
+    "compat": {
+      "passed": true,
+      "report": "tools/VERIFY_V341_COMPAT_BROWSER_REPORT.json"
+    }
+  },
+  "files": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "bytes": 1198745,
+      "sha256": "cc1ddc64da658c0b6c1c228a27f7d4b3291d658b8100a085985fafa081565238"
+    },
+    "modules/claude_source_ecology_v341.js": {
+      "bytes": 13397,
+      "sha256": "4f2e66b4e8a423d3da8b39a02dc7cb467321fdbe2e107e8ddb1926c0f5e675d7"
+    },
+    "modules/authoritative_hurt_sprite_v341.js": {
+      "bytes": 8506,
+      "sha256": "c11d2711a2d66859ef8f9ddba7bbdf3b1809af07552e54bbea92e5a91b2f686c"
+    },
+    "RUN_WINDOWS_STABLE.bat": {
+      "bytes": 43,
+      "sha256": "eff91700fe6606af1267f11db81fc9f884e32877dcea2b42218aef8cc2c4d614"
+    },
+    "RUN_WINDOWS_V341.bat": {
+      "bytes": 671,
+      "sha256": "286699f78ed2635a07d47f0a5f09e4367e618855e017f835c699be034483f27a"
+    },
+    "VERIFY_ALL_V341.bat": {
+      "bytes": 652,
+      "sha256": "10ac13167658b8b5eb1ea297c2d20f0e0c7571344c20d8b339bc5a805a9c1d40"
+    },
+    "tools/verify_v341_code_native.cjs": {
+      "bytes": 2403,
+      "sha256": "b9e8fe8b063bc16df255c15168e8850d0a176622d4395d5d30633f1ce22f7b65"
+    },
+    "tools/verify_v341_visual.py": {
+      "bytes": 6299,
+      "sha256": "8fe4c834444c56e40422f29e3c7cdf91d3b09f91b093cc647dfd369e39b598bb"
+    },
+    "tools/verify_v341_live_battle.py": {
+      "bytes": 6915,
+      "sha256": "8ed0f621a1ba4bf3b9afdbf8bf6c179a0b712922247e4450f42136243ec1cf22"
+    },
+    "tools/verify_v341_compat_browser.py": {
+      "bytes": 11277,
+      "sha256": "ad12b97884b0764c61ef500d7e2f8ae90126d6fe766f70cd0db6fa2d51b7f144"
+    }
+  },
+  "limitations": [
+    "Windows long manual run not completed",
+    "aesthetic approval by the user not completed"
+  ]
+}

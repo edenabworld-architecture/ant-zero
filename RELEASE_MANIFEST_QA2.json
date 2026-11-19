@@ -1,0 +1,46 @@
+{
+  "schema": "antzero-qa2-release-manifest-v1",
+  "gameVersion": "30.61",
+  "packageIteration": "QA2_STABILITY",
+  "scope": "Independent non-destructive stability/synthetic-save verification. No in-game feature/art/engine modifications.",
+  "masterStandard": [
+    "AGENTS.md",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf"
+  ],
+  "entrypointWindows": "RUN_WINDOWS_STABLE.bat",
+  "fullVerificationWindows": "VERIFY_ALL_LATEST.bat",
+  "automated": {
+    "pass": 18,
+    "expectedBlocked": 1,
+    "failed": 0
+  },
+  "syntheticStability": {
+    "pass": true,
+    "checks": 16,
+    "renderFrames": 3600,
+    "realHistoricalThreeGenerations": false,
+    "realWindowsLongPlay": false
+  },
+  "sourcePreservation": {
+    "passed": true,
+    "count": 8493,
+    "baselineZipSha256": "0d4174203b156fce2cc397b18f73bd75fbcc72abc88f5ac5b696f158877159ac"
+  },
+  "gates": {
+    "B0": "APPROVED record",
+    "ADR001": "A APPROVED",
+    "B1": "PENDING",
+    "B2-B8": "BLOCKED"
+  },
+  "independentVerdicts": {
+    "ART": "NOT_APPROVED",
+    "GAMEPLAY": "AUTOMATED_ONLY",
+    "SAVE": "SYNTHETIC_PASS_HISTORICAL_NOT_RUN",
+    "PERFORMANCE": "HEADLESS_ACCELERATED_ONLY",
+    "RELEASE": "BLOCKED_BY_B1"
+  },
+  "artAssetsGameplayAltered": false,
+  "qaCodeAltered": true,
+  "manualWindowsPlayPerformed": false
+}

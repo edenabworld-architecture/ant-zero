@@ -1,0 +1,30 @@
+{
+  "status": "BLOCKED",
+  "b0": "APPROVED",
+  "b1": "PENDING",
+  "adr001": "PROPOSED",
+  "release_blocked": true,
+  "details": {
+    "ref_expedition": {
+      "hash_match": true,
+      "size": "1280x720"
+    },
+    "ref_rejected_hub": {
+      "hash_match": true,
+      "size": "1280x720"
+    }
+  },
+  "requirements_not_met": [
+    "ADR-001: explicit user viewpoint approval has not been recorded",
+    "ART SOURCE: missing reproducible pixel authoring script",
+    "ART LAYER background: missing manifest",
+    "ART LAYER architecture: missing manifest",
+    "ART LAYER foreground: missing manifest",
+    "ART LAYER lighting: missing manifest",
+    "ART PREVIEW: native 640x360, nearest-2x 1280x720, side-by-side 2560x720 PNG files required"
+  ],
+  "warnings": [
+    "ART APPROVAL: separate human review; B1 registry = PENDING",
+    "No automatic aesthetic approval or real-user identity verification"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "command": "node tools/studio_gate.cjs inventory",
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"OBSERVATION_ONLY\",\n  \"modulesOnDisk\": 196,\n  \"loadedScriptTags\": 188,\n  \"hubAdjacent\": 27,\n  \"hiveSliceVersions\": [\n    \"hive_claude_slice_v352.js\",\n    \"hive_claude_slice_v354.js\",\n    \"hive_claude_slice_v355.js\",\n    \"hive_claude_slice_v356.js\",\n    \"hive_claude_slice_v357.js\",\n    \"hive_claude_slice_v358.js\",\n    \"hive_claude_slice_v359.js\"\n  ],\n  \"sourceVersion\": \"antzero-studio-gate-v1\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tools/studio_gate.cjs standards",
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"description\": \"AGENTS/DOCX/PDF absolute master standards match the locked size and SHA-256 manifest\",\n  \"failed\": []\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tools/studio_gate.cjs source",
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"description\": \"7 selected baseline source files unchanged (does not prove art quality)\",\n  \"failed\": []\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tools/studio_gate.cjs gate B0",
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"RECORDED_APPROVALS_ONLY\",\n  \"note\": \"Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.\",\n  \"checks\": [\n    {\n      \"stage\": \"B0\",\n      \"result\": [\n        \"RECORDED_APPROVAL\",\n        \"B0: verified evidence presence, NOT human identity or subjective art quality\"\n      ]\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tools/studio_gate.cjs gate B1",
+    "exit": 2,
+    "stdout": "{\n  \"status\": \"BLOCKED\",\n  \"note\": \"Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.\",\n  \"checks\": [\n    {\n      \"stage\": \"B0\",\n      \"result\": [\n        \"RECORDED_APPROVAL\",\n        \"B0: verified evidence presence, NOT human identity or subjective art quality\"\n      ]\n    },\n    {\n      \"stage\": \"B1\",\n      \"result\": [\n        \"BLOCKED\",\n        \"B1 approval is PENDING; user sign-off required\"\n      ]\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tools/verify_v361_static.cjs",
+    "exit": 0,
+    "stdout": "PASS v30.61 source-native static {\"scripts\":188,\"assets\":8291,\"png\":8157,\"assetDigest\":\"052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9\",\"originalCodeAssetsUnmodified\":true,\"codeNativeOnly\":true,\"newPng\":0,\"rooms\":9,\"facilities\":4,\"h1ChangedRooms\":[\"queen\",\"exit\"],\"h1SourceNative\":true,\"asymmetricCave\":true,\"continuousRoomRings\":0,\"h2ChunkSchema\":true,\"h2LazyChunks\":true,\"fullWorldCanvasRemoved\":true,\"h2Minimap\":true,\"h2DashOwnerReused\":true,\"h2CoreTravelGate\":true,\"nativeExpeditionBackground\":true,\"ecologySourceSprite\":true,\"allNineRoomsNative\":true,\"viewportChunkCacheMax\":9,\"collisionNativeFloorAligned\":true,\"offlineFonts\":true,\"snapshotPersistence\":true,\"lockedRouteSafety\":true,\"cachedCaveTopology\":true,\"viewportSpriteCulling\":true,\"preActorLightPass\":true}\n",
+    "stderr": ""
+  }
+]

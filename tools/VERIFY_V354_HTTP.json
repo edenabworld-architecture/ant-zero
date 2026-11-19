@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "responses": {
+    "/__az_build.json": {
+      "status": 200,
+      "bytes": 49,
+      "version": "30.54"
+    },
+    "/PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "status": 200,
+      "bytes": 1199426,
+      "version": null
+    },
+    "/modules/hive_claude_slice_v354.js": {
+      "status": 200,
+      "bytes": 14323,
+      "version": null
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "antzero-b1-qa11-code-native-report-v1",
+  "status": "ART_CONCEPT_MANUAL_PENDING",
+  "game_applied": false,
+  "B1_approved": false,
+  "B2_applied": false,
+  "dimensions": [
+    640,
+    360
+  ],
+  "native_sha256": "b1f258a0e9ddf18a0fd076411c6e39b7da0815cef5ac88868d45639a3b835f4b",
+  "golden_reference_sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+  "qa10_reference_sha256": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+  "rejected_hub_sha256": "9b26eedff21e2da9d7800b81986bfb503b038b3b8ea739ac53a32280b1d47033",
+  "pipeline": "EMPTY_CANVAS_DETERMINISTIC_CODE_NATIVE_PREBAKE",
+  "runtime_files_modified": false,
+  "long_play": "OUT_OF_SCOPE_BY_DIRECTOR",
+  "self_review": "ITERATION_2_VISUALLY_INSPECTED_CANDIDATE"
+}

@@ -1,0 +1,1529 @@
+{
+  "version": "30.15",
+  "description": "35 newly authored native-pixel, species-differentiated top-down ant characters; programmatic originals, NOT hand-painted",
+  "roster": 35,
+  "phases": 3,
+  "originalSprites": 105,
+  "poses": {
+    "idle": 4,
+    "windup": 4,
+    "attack": 6,
+    "hurt": 4,
+    "phase": 4
+  },
+  "motionFrames": 2310,
+  "pixelSize": [
+    96,
+    96
+  ],
+  "orientation": "gaster-left/head-and-mandibles-right",
+  "uniqueBaseRaster": 105,
+  "meanSolidPixels": 2367.5,
+  "individuals": [
+    {
+      "id": "Q-031",
+      "name": "거미알 여왕",
+      "source": "Discothyrea spp.",
+      "shape": "orb",
+      "features": "eggs",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            19,
+            92,
+            72
+          ],
+          "solidPixels": 2193,
+          "sha256": "866eb82c744a56cbdff50aa1d9d0dc6d90de40535be3ad1ff36c971351f94e9e"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            19,
+            92,
+            72
+          ],
+          "solidPixels": 2242,
+          "sha256": "9175285e0c13874cda6fb0ce855db1dbd6cdbd7d41525498848060f097545e4e"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            19,
+            92,
+            72
+          ],
+          "solidPixels": 2323,
+          "sha256": "3c3dba642a0627ef6a12344679e3107865ad341564791771f579f3d5e208e2c3"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-034",
+      "name": "목조르기 암살여왕",
+      "source": "Temnothorax ravouxi",
+      "shape": "hook",
+      "features": "collar",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            10,
+            20,
+            96,
+            77
+          ],
+          "solidPixels": 2140,
+          "sha256": "752e16e67ecce05134b7cd1efc4c643251c2953593960fe22a1ca0d11466ee0b"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            10,
+            20,
+            96,
+            77
+          ],
+          "solidPixels": 2164,
+          "sha256": "2b2f8ef7d6a7308788da4d30871ef99bd9439beba4148d0fe667460d03c3b77c"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            10,
+            20,
+            96,
+            77
+          ],
+          "solidPixels": 2220,
+          "sha256": "2d59a88d264093cb7c055fdcde033af89fda46828e3c513cf501779ac8713f4a"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-036",
+      "name": "체취 절도여왕",
+      "source": "Polyrhachis lamellidens",
+      "shape": "thorn",
+      "features": "coat",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            5,
+            20,
+            93,
+            71
+          ],
+          "solidPixels": 2138,
+          "sha256": "32c2971a9d4e5f617b51e0ea08d56ac6fa562117289d6a94010b0436d554d1fb"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            5,
+            20,
+            93,
+            71
+          ],
+          "solidPixels": 2169,
+          "sha256": "df35909bfc58723b9b356f23b3cc5c8771bc32fb4ebd6caa510123d4b923d1dd"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            5,
+            20,
+            93,
+            73
+          ],
+          "solidPixels": 2256,
+          "sha256": "69f0e68dcdea0d39c1266cdaff845f1e9f74f28cb96493696552c4519117ea3a"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-037",
+      "name": "균류 기생여왕",
+      "source": "Pseudoatta argentina",
+      "shape": "lobed",
+      "features": "fungus",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            21,
+            90,
+            72
+          ],
+          "solidPixels": 2132,
+          "sha256": "bd073360b2bdcedd9c8c558801c2f804d54164aa871a62b9018f3821349b5b9b"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            21,
+            90,
+            72
+          ],
+          "solidPixels": 2159,
+          "sha256": "67a6e0356b25d2381057fcd9ce6da346f320d3d41c47740b9441091173f8b5de"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            21,
+            90,
+            74
+          ],
+          "solidPixels": 2200,
+          "sha256": "f87a188cc6152ed0309b729242975884c2589b11b8c60fda1a76ba473ef52662"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-038",
+      "name": "연쇄 기생여왕",
+      "source": "Lasius fuliginosus",
+      "shape": "branch",
+      "features": "root",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            8,
+            21,
+            94,
+            74
+          ],
+          "solidPixels": 2306,
+          "sha256": "0cc7189d788ad0b4e71223dc9bb8781737648dab0442d1c2e93accc8f5605d68"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            8,
+            21,
+            94,
+            74
+          ],
+          "solidPixels": 2314,
+          "sha256": "07b530adc0c84732180c8ce45ca3db4eb75ef8bad6ceef833d3c0fbeb292b3ca"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            8,
+            21,
+            94,
+            75
+          ],
+          "solidPixels": 2414,
+          "sha256": "9ef8a1d3d119178e9dfc447e23f87ab11e4b7e2b9d60ef34a4b08d678354135b"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-039",
+      "name": "퇴화 병정여왕",
+      "source": "Pheidole lucida 종군",
+      "shape": "shield",
+      "features": "guard",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            21,
+            89,
+            76
+          ],
+          "solidPixels": 2341,
+          "sha256": "a5accf7b571d2cc758d6c39229b68e5c0cb54059f1b37df326d4562fceffd374"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            21,
+            89,
+            76
+          ],
+          "solidPixels": 2384,
+          "sha256": "2085f7fc451f18b908fc00810e092f00bf7e44a00e4020a4269c148e58ab0682"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            21,
+            89,
+            76
+          ],
+          "solidPixels": 2462,
+          "sha256": "82c1461467a401c61ab7b3b0ff3b7c80c6e54cb028d50d0eb7ea6d342dc62e66"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-040",
+      "name": "유광 소형기생여왕",
+      "source": "Acromyrmex fowleri",
+      "shape": "oval",
+      "features": "gloss",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            17,
+            90,
+            72
+          ],
+          "solidPixels": 2024,
+          "sha256": "74035bdeb42978aac69954d7c658d06b5e586a23e0d132b477a072e420a74957"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            17,
+            90,
+            72
+          ],
+          "solidPixels": 2039,
+          "sha256": "8fb05a71b2c477976169241cd0f1c80836570cdec32f021e18718528450ef366"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            17,
+            90,
+            72
+          ],
+          "solidPixels": 2104,
+          "sha256": "f345206863965ac49543974fdcd3dc5083f0fc75a02a8c09a48a71b6ea85dd33"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-041",
+      "name": "계절 기생여왕",
+      "source": "Acromyrmex charruanus",
+      "shape": "wing",
+      "features": "season",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            17,
+            92,
+            74
+          ],
+          "solidPixels": 2011,
+          "sha256": "3c4956b9584f82172f2ed6fd0a5f25c12df522dad2c94ca657ff85f4089a80b2"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            17,
+            92,
+            74
+          ],
+          "solidPixels": 2384,
+          "sha256": "c3802dea784e2438a95e7deb46b09e5ad4132e53f8b53e51838f45202c9043d9"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            17,
+            92,
+            74
+          ],
+          "solidPixels": 2458,
+          "sha256": "25d441cd8f6d5e244c80bcf6cb82f8fa6040177b3cf2c01c14d12272be9480ba"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-042",
+      "name": "다중 숙주여왕",
+      "source": "Polyrhachis lama",
+      "shape": "plate",
+      "features": "host",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            22,
+            95,
+            71
+          ],
+          "solidPixels": 2391,
+          "sha256": "316a4b26eb8a58c471543e5a9d163a41fcc4ae4cd39c409da816816215da055a"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            22,
+            95,
+            72
+          ],
+          "solidPixels": 2427,
+          "sha256": "4b1d0a9e4e8f373cb0c7e433c798930cf6d72e67d92806b1eb61be600259a223"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            21,
+            95,
+            74
+          ],
+          "solidPixels": 2514,
+          "sha256": "c6c2926c3d00d375878a48608fd2a8fa98eebc5fc35f82e70c7055ceb733afdb"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-044",
+      "name": "사체위장 여왕",
+      "source": "Lasius umbratus",
+      "shape": "husk",
+      "features": "carcass",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            2,
+            23,
+            90,
+            74
+          ],
+          "solidPixels": 2158,
+          "sha256": "3c4490ebc15c49b5812cd686d36217244ddfe37e8f9197168a2f27b1584bc4a2"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            2,
+            23,
+            90,
+            74
+          ],
+          "solidPixels": 2202,
+          "sha256": "1863dbfba1bbbde7fd3c0516aa37e1fe934f5320bba62fbe3b04ef2228a99225"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            2,
+            23,
+            90,
+            75
+          ],
+          "solidPixels": 2288,
+          "sha256": "5636b8a0b7f258de5d03cb7b971040045ef37bb441b3396368d926ddbd06a03a"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-045",
+      "name": "대나무 수문여왕",
+      "source": "Cataulacus muticus",
+      "shape": "plate",
+      "features": "bamboo",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            9,
+            18,
+            93,
+            71
+          ],
+          "solidPixels": 2490,
+          "sha256": "5b9d2be37605f4b79943e36737af368548281b3a108caf1f79769951a88bf3d7"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            9,
+            18,
+            93,
+            71
+          ],
+          "solidPixels": 2514,
+          "sha256": "cbdaa4681ae6b10f0572d4df114a3bc6047d8596f3dff5c42bb91d48eb1429c3"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            9,
+            18,
+            93,
+            71
+          ],
+          "solidPixels": 2565,
+          "sha256": "85b16acea4231877448212cd55a098b6cd9c13961a9b0b814afb71c0fb71d236"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-046",
+      "name": "부상병 회수여왕",
+      "source": "Megaponera analis",
+      "shape": "oval",
+      "features": "rescuer",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            18,
+            91,
+            73
+          ],
+          "solidPixels": 2223,
+          "sha256": "092136450c503908169414f2a6ec439458d48209e0bea06a7a6887b26b5a843e"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            18,
+            91,
+            73
+          ],
+          "solidPixels": 2266,
+          "sha256": "527ea76341450545d163b0b04fc2a755584a6d7871348648636d4fb96790f55c"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            18,
+            91,
+            73
+          ],
+          "solidPixels": 2351,
+          "sha256": "5926bc738d743d8394f155e45c3a20e3c3c4e322b4af0fe9c5af94c3ebbacf55"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-047",
+      "name": "목재회랑 여왕",
+      "source": "Melissotarsus emeryi",
+      "shape": "slat",
+      "features": "wood",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            4,
+            19,
+            94,
+            74
+          ],
+          "solidPixels": 2362,
+          "sha256": "6c707812c6fca692ed3c866a72b2154fb5f10761c31c997136e59435a66a0e10"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            4,
+            19,
+            94,
+            74
+          ],
+          "solidPixels": 2394,
+          "sha256": "2a9bf2a2fbaabe0baa38fa6a0039da9a886909488435d2f61e8cf8dbc95a6def"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            4,
+            19,
+            94,
+            74
+          ],
+          "solidPixels": 2479,
+          "sha256": "af169f2d98e786b7cbc96d28a2b05990b3d2e68a7a6167bffc5eff0e5b2378b4"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-049",
+      "name": "야생버섯 수확여왕",
+      "source": "Euprenolepis procera",
+      "shape": "lobed",
+      "features": "mushroom",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            8,
+            24,
+            91,
+            73
+          ],
+          "solidPixels": 2198,
+          "sha256": "425b52f0241298589a7e5ad7cad588634c80591f62d48fd35455474276e1c2cf"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            8,
+            24,
+            91,
+            75
+          ],
+          "solidPixels": 2207,
+          "sha256": "82ae822a7dfd0441084a8c87923919d94db893eca7f68169864740a492e19414"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            8,
+            22,
+            91,
+            75
+          ],
+          "solidPixels": 2249,
+          "sha256": "fcec2927fb508e7c036bc3e4182efd28cc78ab6e3a30164ca0e04b0e4e610a44"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-050",
+      "name": "양형태 무익여왕",
+      "source": "Pogonomyrmex laticeps",
+      "shape": "forked",
+      "features": "twinned",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            19,
+            95,
+            70
+          ],
+          "solidPixels": 2214,
+          "sha256": "af8fabfe71e3fbc8b247550913f42995ac73edd3ada7daac2dcf4637fb60d580"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            19,
+            95,
+            71
+          ],
+          "solidPixels": 2280,
+          "sha256": "e13cf0f0444fb1c3179e99a8c878a54d553e21db2eff34da78e2792d6fe746f3"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            18,
+            95,
+            71
+          ],
+          "solidPixels": 2354,
+          "sha256": "eae19123139cc2b0afb0965d865c95a4ef8882d5d9e4425f793f7146ff1e815e"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-051",
+      "name": "거대·초소형 이형여왕",
+      "source": "Temnothorax rugatulus",
+      "shape": "giant",
+      "features": "satellite",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            0,
+            20,
+            94,
+            71
+          ],
+          "solidPixels": 2715,
+          "sha256": "5b24c49f0cc147e1ca13985c31d1d9b6e1125dbea514b5e22979234549e9d65d"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            0,
+            20,
+            94,
+            72
+          ],
+          "solidPixels": 2740,
+          "sha256": "497739658b34bfef2c85c41b29b941ce4b9ef1da345aed1b0d51ec754721a2af"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            0,
+            19,
+            94,
+            72
+          ],
+          "solidPixels": 2807,
+          "sha256": "83d50fa9d836e1863cb5124d921381aae6d7ebbd268eb5800814484c1a6dd2a1"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-052",
+      "name": "소형 침입여왕",
+      "source": "Formica difficilis 계열",
+      "shape": "needle",
+      "features": "slim",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            11,
+            20,
+            89,
+            73
+          ],
+          "solidPixels": 1707,
+          "sha256": "11ad465ca9555a3f2f30a60f0bd457936c527b418db1be9c26709fe32c4c2c50"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            11,
+            20,
+            89,
+            73
+          ],
+          "solidPixels": 1752,
+          "sha256": "0864b5b0f00733764f4aa018bc7933ac474206cadb216edd372ad69afc3f4dc1"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            11,
+            20,
+            89,
+            73
+          ],
+          "solidPixels": 1824,
+          "sha256": "7bcd706a9b34bedcbd7169f4a56dda3b203d8ba94b63f20cf6ff90529fde8f15"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-053",
+      "name": "살아 있는 둥지 여왕",
+      "source": "Eciton burchellii",
+      "shape": "hive",
+      "features": "hive",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            1,
+            20,
+            94,
+            75
+          ],
+          "solidPixels": 2637,
+          "sha256": "946f0ad0f27b9f562423da1acbef5d7634892ee2b2ae14a736565b184ae9fbe2"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            1,
+            20,
+            94,
+            75
+          ],
+          "solidPixels": 2679,
+          "sha256": "3b5847b0a46b32dd39928c96a2fc02bf5fdadfae1ced0802e1d422a23661f8ff"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            1,
+            20,
+            94,
+            75
+          ],
+          "solidPixels": 2727,
+          "sha256": "af15d24b26709827b3476ab8b499cc94521d566dc4e94fcde9aa5a2f293d64e5"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-054",
+      "name": "근연 소형 기생형 여왕",
+      "source": "Myrmica rubra 소형 기생형",
+      "shape": "needle",
+      "features": "parasitic",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            12,
+            21,
+            92,
+            76
+          ],
+          "solidPixels": 1863,
+          "sha256": "95816478013c4143c9f0351f1f4a08edaae9c18a162b8cae203b066747cb1089"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            12,
+            21,
+            92,
+            76
+          ],
+          "solidPixels": 1919,
+          "sha256": "46377440f7ec26add11e83db5c3d0a77015459cfe8a3a51eb57320f1c4a93bcf"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            12,
+            21,
+            92,
+            76
+          ],
+          "solidPixels": 2012,
+          "sha256": "aa1d7e3a3cde7bfba270db0101258ee9154f2f45086e32830c7a5ce28ba77ff6"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-055",
+      "name": "키메라 혈통여왕",
+      "source": "Anoplolepis gracilipes",
+      "shape": "oval",
+      "features": "chimera",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            8,
+            16,
+            95,
+            73
+          ],
+          "solidPixels": 2283,
+          "sha256": "278e777c3d43f30f2475aa5086a3afdbf8a8a07258a147b114f70625ac67d14d"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            8,
+            16,
+            95,
+            73
+          ],
+          "solidPixels": 2315,
+          "sha256": "2fb0286d7ca3609e65e5a624ec9552862003156ad96b8332aa4701ea84eea25f"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            8,
+            16,
+            95,
+            73
+          ],
+          "solidPixels": 2398,
+          "sha256": "ef81274f74728bd864592fa53ad8d879853f75af64d3c52561ce7a600ce44135"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-056",
+      "name": "이중 복제계통 여왕",
+      "source": "Wasmannia auropunctata",
+      "shape": "twin",
+      "features": "mirror",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            3,
+            21,
+            90,
+            70
+          ],
+          "solidPixels": 2157,
+          "sha256": "8a094b736faa68505c9507c2e4d5ea1fdbd3cb390f1a30e557fa4960c9a257e7"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            3,
+            21,
+            90,
+            72
+          ],
+          "solidPixels": 2195,
+          "sha256": "bf726cf46d35663a11891764d7cf6363272c34ad561e3cd229040b917c12c252"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            3,
+            19,
+            90,
+            71
+          ],
+          "solidPixels": 2217,
+          "sha256": "dcce8dfe5fbfa678176790f3d198060d5998fd41fa19ebaed59134bc1d2b189d"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-057",
+      "name": "이중 혈통 광분산여왕",
+      "source": "Paratrechina longicornis",
+      "shape": "oval",
+      "features": "longleg",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            8,
+            21,
+            89,
+            72
+          ],
+          "solidPixels": 1929,
+          "sha256": "2c9453b605f305cde4961a1703d17c7ac32d97cb80aaafee5d3187074bbcdff2"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            8,
+            21,
+            89,
+            72
+          ],
+          "solidPixels": 1961,
+          "sha256": "2f95fd283ccbdbd885691453594898446bb9752d7e783e4cde9323c0e65d9f01"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            8,
+            20,
+            89,
+            72
+          ],
+          "solidPixels": 2062,
+          "sha256": "7e16a9dd997ba132ffb7d4502e584d813a153e58a0e2a79c1ac17d87e25039c4"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-059",
+      "name": "교차혈통 여왕",
+      "source": "Pogonomyrmex 잡종 혈통",
+      "shape": "plate",
+      "features": "mosaic",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            22,
+            94,
+            75
+          ],
+          "solidPixels": 2392,
+          "sha256": "f0acc3509697a4d045812250f3805f6aa3131e0cc02bb510a104f11b5a6b7f28"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            22,
+            94,
+            75
+          ],
+          "solidPixels": 2413,
+          "sha256": "2ebe56cc15d8536fa68c2ad9fe40630b00c8796beca2e684c333f956ddc326f5"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            21,
+            94,
+            75
+          ],
+          "solidPixels": 2490,
+          "sha256": "1bee8509e1a0d074bcacf5930b0dd9973315573f44da7e426c522a286f50f73b"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-060",
+      "name": "수컷 결투군체 여왕",
+      "source": "Cardiocondyla obscurior",
+      "shape": "oval",
+      "features": "duel",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            17,
+            96,
+            72
+          ],
+          "solidPixels": 2217,
+          "sha256": "d88e816e1af0060e04c25f74fb09fcfc53e5be5ed4d75608219a870f4e2fe3f8"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            17,
+            96,
+            72
+          ],
+          "solidPixels": 2264,
+          "sha256": "eada187cfb6a3fe90e73a499b8d7246e3aeda0cbfbc965d5772bd306f3990710"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            17,
+            96,
+            72
+          ],
+          "solidPixels": 2318,
+          "sha256": "5ae93a17e17b65efaca1e12111f6916c975a4027cb63b7331ef5ca36c1f2157d"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-061",
+      "name": "여왕 없는 지배 생식개체",
+      "source": "Dinoponera quadriceps",
+      "shape": "giant",
+      "features": "hunter",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            3,
+            18,
+            96,
+            73
+          ],
+          "solidPixels": 2722,
+          "sha256": "d49788c1d26304a8b90087568c56c837e2b82e07fcb6b1f3b0f993330ac9d2a3"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            3,
+            18,
+            96,
+            73
+          ],
+          "solidPixels": 2720,
+          "sha256": "3e02ce885116e08c2cebe86838d62383241f358afbbe1a178f6450fb1e817e4b"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            3,
+            18,
+            96,
+            73
+          ],
+          "solidPixels": 2734,
+          "sha256": "05ead885fca2844fa180c7b1ce8404d5ce7e2cca33d96e5840d609a0d34b75b7"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-062",
+      "name": "게마 절제 생식개체",
+      "source": "Diacamma spp.",
+      "shape": "shield",
+      "features": "gemma",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            7,
+            18,
+            93,
+            75
+          ],
+          "solidPixels": 2377,
+          "sha256": "bfdf4016c812e5037323d1bdc0938f792f668a966183b6672a34ae450d6e1e23"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            7,
+            18,
+            93,
+            75
+          ],
+          "solidPixels": 2430,
+          "sha256": "98915a0ec2e8c8e8f022f0f4e64f5fe6cfafcd2b00ffa048d530408fc41e4416"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            7,
+            18,
+            93,
+            75
+          ],
+          "solidPixels": 2512,
+          "sha256": "b926024682a257e2868e38aa0bc87b3163fabde072153ef63dfee373ce26e444"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-064",
+      "name": "단일·다여왕 사회형",
+      "source": "Formica selysi",
+      "shape": "twin",
+      "features": "duality",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            1,
+            23,
+            92,
+            74
+          ],
+          "solidPixels": 2225,
+          "sha256": "2afb17d2179aaa44d47805c34c5e4ae64ee93ff8dd9e98960b34c14b3a791c67"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            1,
+            23,
+            92,
+            74
+          ],
+          "solidPixels": 2242,
+          "sha256": "043ce9fa6550f8098bff8e91b33ec8e39762dbda7e860f12f10b712d5823bf8e"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            1,
+            21,
+            92,
+            74
+          ],
+          "solidPixels": 2272,
+          "sha256": "3741540fe295c50f8483c470f844d41618f8e41a13cc523b346aecd6799dbe12"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-065",
+      "name": "원시계승 여왕",
+      "source": "Nothomyrmecia macrops",
+      "shape": "needle",
+      "features": "relic",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            4,
+            19,
+            96,
+            70
+          ],
+          "solidPixels": 2405,
+          "sha256": "09608f7bd626286152b37514db28c963b41905b0bd9adca3e4208145d890028f"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            4,
+            19,
+            96,
+            70
+          ],
+          "solidPixels": 2460,
+          "sha256": "df2d1d8942233b490f51f958cfebce2e5d3a82c29142554d383a3c764a230481"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            4,
+            17,
+            96,
+            70
+          ],
+          "solidPixels": 2524,
+          "sha256": "f45765f265323293b817626d00054c9b2e9019348a8ba02f222d8fdeeebe6848"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-066",
+      "name": "근연 균류기생 여왕",
+      "source": "Mycocepurus castrator",
+      "shape": "lobed",
+      "features": "mycelium",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            6,
+            19,
+            91,
+            72
+          ],
+          "solidPixels": 2244,
+          "sha256": "ae479d4b7690fe9484456c92c9fb6a92b8228ed6d8e115491a25fffd3372285d"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            6,
+            19,
+            91,
+            72
+          ],
+          "solidPixels": 2285,
+          "sha256": "985ef9914b5ca83ef793cfcccd1096519fc1235b983deaf38972d3b08d33d783"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            6,
+            18,
+            91,
+            72
+          ],
+          "solidPixels": 2340,
+          "sha256": "8a28f3830a52edfe4eb84df43e657fd3cc073d2c0e2c82d87db9d63d0b767594"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-067",
+      "name": "공동창설 기생여왕",
+      "source": "Acromyrmex insinuator",
+      "shape": "wing",
+      "features": "cofound",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            9,
+            19,
+            93,
+            74
+          ],
+          "solidPixels": 2186,
+          "sha256": "b1811bdbab212d27aa6c255f7f5eb995c46189cb4bb46f9ccb4d48c0f754d9eb"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            9,
+            19,
+            93,
+            74
+          ],
+          "solidPixels": 2497,
+          "sha256": "81eb71d7bc90e2fd751b25e6869d1310967e62c430ff8640b74de919d048f66a"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            9,
+            19,
+            93,
+            74
+          ],
+          "solidPixels": 2591,
+          "sha256": "33105f26587b9a4041ac4d9d8df11a153f4597ce8534729b8d570a064db3e9c6"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-069",
+      "name": "양육 복귀여왕",
+      "source": "Lasius niger",
+      "shape": "hive",
+      "features": "brood",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            2,
+            20,
+            89,
+            77
+          ],
+          "solidPixels": 2372,
+          "sha256": "8b4d81dd3e7816c689deb06abeb3f0415135010bf2faf3ecd1c53655f7e77c4c"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            2,
+            20,
+            89,
+            77
+          ],
+          "solidPixels": 2406,
+          "sha256": "87e232f517097de3b3066b8883452029e3f205847a0be879ccc50b533b28cbf6"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            2,
+            20,
+            89,
+            77
+          ],
+          "solidPixels": 2502,
+          "sha256": "b4a55651f83eec9906c1c1fe69b34f0fd2ac04580b65e9c3bac57b6211d908d5"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-070",
+      "name": "왕실 알표식 여왕",
+      "source": "Camponotus floridanus",
+      "shape": "oval",
+      "features": "eggmark",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            5,
+            20,
+            92,
+            70
+          ],
+          "solidPixels": 2187,
+          "sha256": "0a0a13b230a0df9fb3286cf2553a67873260bfcee8cc4729e8767d8f8c4e7cc0"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            5,
+            19,
+            92,
+            69
+          ],
+          "solidPixels": 2186,
+          "sha256": "8230e8f99f31d367b600e25baea7fdece1246cfeb3d3244b4dc329a20abbcd2a"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            5,
+            18,
+            92,
+            69
+          ],
+          "solidPixels": 2251,
+          "sha256": "89d93e090f80c1a38a97d447655234b5ea4a11c4d3b5d56729063838160b1275"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-071",
+      "name": "직접 채집여왕",
+      "source": "Pogonomyrmex californicus",
+      "shape": "plate",
+      "features": "forage",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            9,
+            20,
+            96,
+            71
+          ],
+          "solidPixels": 2367,
+          "sha256": "722bd690e746846658836447bc611cf544897fb593b5ddacf67edd3c65912ff7"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            9,
+            20,
+            96,
+            71
+          ],
+          "solidPixels": 2414,
+          "sha256": "1abf905496d33eba8b56cd0f4ded6716328d6996eb0e085094a63081990e66c0"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            9,
+            19,
+            96,
+            71
+          ],
+          "solidPixels": 2469,
+          "sha256": "d0332aeadd78c6f347cee3789dd99e98eaa098f0bb67a8ce1ce76b725f63cb1d"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-072",
+      "name": "여왕만 생산하는 복제궁",
+      "source": "Temnothorax kinomurai",
+      "shape": "twin",
+      "features": "clone",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            0,
+            21,
+            87,
+            72
+          ],
+          "solidPixels": 2169,
+          "sha256": "858e57ff93d77036ae21b9215aa71178b22fc203862e6db7b4b0965788f50973"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            0,
+            20,
+            87,
+            72
+          ],
+          "solidPixels": 2197,
+          "sha256": "c49b5c01ef8928644d57a0a36b7ab500f1c4c68824ea2d6b105220d3f1146110"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            0,
+            20,
+            87,
+            72
+          ],
+          "solidPixels": 2244,
+          "sha256": "0852e556abf0bb4895305201066dfe0898c92f2b0556ab69e5e788ed0a414bd2"
+        }
+      ],
+      "motionFrames": 66
+    },
+    {
+      "id": "Q-073",
+      "name": "허리잠금 기생여왕",
+      "source": "Solenopsis phoretica",
+      "shape": "hook",
+      "features": "lock",
+      "phases": [
+        {
+          "phase": 1,
+          "bbox": [
+            5,
+            21,
+            92,
+            74
+          ],
+          "solidPixels": 2231,
+          "sha256": "5fd8a249b98d86b31bd2f5ab2cb29377a44a92bdba4481fb1fd4844d2dffd2d5"
+        },
+        {
+          "phase": 2,
+          "bbox": [
+            5,
+            21,
+            92,
+            74
+          ],
+          "solidPixels": 2269,
+          "sha256": "324c2095f4f028be2893bb98c471b154febc7a724789e8982f015f297f99d6c2"
+        },
+        {
+          "phase": 3,
+          "bbox": [
+            5,
+            21,
+            92,
+            74
+          ],
+          "solidPixels": 2333,
+          "sha256": "3b2e7af4b8ff642e707c588eebfcd482be63e59c09c9afc72fc19a7cbde441aa"
+        }
+      ],
+      "motionFrames": 66
+    }
+  ]
+}

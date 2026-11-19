@@ -1,0 +1,20 @@
+{
+  "schema": "antzero-d1-contract-guard-v1",
+  "passed": true,
+  "baselineSha256": "68226f86ebcc1dd7eecc44f4660f0e7fe554240bf6c7e90acaaaa89d59fa42aa",
+  "observedSourceSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "baselineSourceSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "expectedFields": 23,
+  "assertions": 58,
+  "assertionsPassed": 58,
+  "knownHpDelta": 0,
+  "elapsedMs": 2298.9685,
+  "regressionFailures": [],
+  "classification": {
+    "gameplay": "AUTOMATED_CHARACTERIZATION_ONLY",
+    "save": "SYNTHETIC_FIXTURES_ONLY",
+    "art": "B1_NOT_APPROVED",
+    "windowsManual": "NOT_RUN",
+    "release": "BLOCKED"
+  }
+}

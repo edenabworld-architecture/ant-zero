@@ -1,0 +1,50 @@
+{
+  "schema": "antzero-b1-qa10-natural-exit-v1",
+  "status": "ART_CONCEPT_MANUAL_PENDING",
+  "game_applied": false,
+  "B1_approved": false,
+  "B2_applied": false,
+  "dimensions": [
+    640,
+    360
+  ],
+  "qa9_source_sha256": "026d93447a9ef8e6de614aaa2044d98ae9c749d3fd8e93a27c3f8a48bf68c7a4",
+  "claude_expedition_reference_sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+  "approvals_sha256": "5c666f9c26abee18a96193cfe5e56c7f7eb55bc46e1c51406f9dba3e54043265",
+  "changed_pixels": 15537,
+  "changed_bbox": [
+    263,
+    24,
+    379,
+    177
+  ],
+  "exit_contract": {
+    "allowed_bbox": [
+      258,
+      24,
+      384,
+      177
+    ],
+    "passage_open_top": true,
+    "passage_open_bottom": true,
+    "complete_portal_ring": false,
+    "ladder_rungs": 0,
+    "left_strata": 6,
+    "right_strata": 6,
+    "excavation_scallops": 6,
+    "structural_roots": 4,
+    "random_calls": 0
+  },
+  "native_sha256": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+  "golden_compare_sha256": "e7ec8706c1c5df321abaa8e5143d64bf1553c35f4ca1be894895d70b5a2b1b2a",
+  "new_art_acceptance": "PENDING_HUMAN_REVIEW",
+  "pipeline": "STATIC_DETERMINISTIC_PREBAKE",
+  "runtime_files_modified": false,
+  "game_fps": "NOT_MEASURED_NO_RUNTIME_CHANGE",
+  "long_play": "OUT_OF_SCOPE_BY_DIRECTOR",
+  "limitations": [
+    "B1 art remains unapproved",
+    "candidate is not integrated into runtime",
+    "queen silhouette and remaining room materials are inherited from QA9"
+  ]
+}

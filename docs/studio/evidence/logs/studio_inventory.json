@@ -1,0 +1,16 @@
+{
+  "status": "OBSERVATION_ONLY",
+  "modulesOnDisk": 196,
+  "loadedScriptTags": 188,
+  "hubAdjacent": 27,
+  "hiveSliceVersions": [
+    "hive_claude_slice_v352.js",
+    "hive_claude_slice_v354.js",
+    "hive_claude_slice_v355.js",
+    "hive_claude_slice_v356.js",
+    "hive_claude_slice_v357.js",
+    "hive_claude_slice_v358.js",
+    "hive_claude_slice_v359.js"
+  ],
+  "sourceVersion": "antzero-studio-gate-v1"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "environment_counts": {
+    "strata_shelves": 8,
+    "wall_buttresses": 6,
+    "excavation_scallops": 12,
+    "nursery_membranes": 3,
+    "nursery_root_anchors": 7,
+    "brood_eggs": 13
+  },
+  "background_changed_pixels": 12950,
+  "background_changed_box": [
+    26,
+    74,
+    613,
+    328
+  ],
+  "nursery_changed_pixels": 15581,
+  "nursery_changed_box": [
+    48,
+    89,
+    239,
+    212
+  ],
+  "foreground_preserved": true,
+  "lighting_preserved": true,
+  "foreground_rgba_sha256": "e7a43be49e27a944ebb477b438b9dfce3515de25a79d26e07af49e062174ee67",
+  "lighting_rgba_sha256": "56b3e09c7dceb8734dcf779cf1836923239e9be5430effd46b63c54c3ed22908",
+  "comparison": "decoded RGBA pixels; exact equality, not PNG encoder bytes",
+  "approval": "B1_PENDING"
+}

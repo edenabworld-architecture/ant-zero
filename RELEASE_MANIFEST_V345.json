@@ -1,0 +1,95 @@
+{
+  "release": "30.45",
+  "based_on": "30.44",
+  "engine": "browser-html5-canvas",
+  "focus": "four authoritative facility command routes + consolidated resin depot; no economy rewrites",
+  "original_assets_locked": true,
+  "original_png_files": 8157,
+  "source_asset_files": 8291,
+  "source_asset_bytes": 93596937,
+  "asset_digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "modules": 180,
+  "new_modules": [
+    "modules/hive_four_facilities_v345.js"
+  ],
+  "qa": {
+    "chromium": {
+      "passed": true,
+      "checks": 55,
+      "failures": [],
+      "page_errors": []
+    },
+    "native_route": {
+      "passed": true,
+      "rooms": 276,
+      "mouths": 530
+    },
+    "generated_maps": {
+      "passed": true,
+      "seeds": 1000
+    },
+    "asset_static": {
+      "passed": true,
+      "checks": {
+        "modules": 180,
+        "png": 8157,
+        "assetFiles": 8291,
+        "assetBytes": 93596937,
+        "originDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+        "noNewGeneratedArt": true
+      }
+    }
+  },
+  "manual_windows_full_run": "deferred to user per explicit request",
+  "remaining": [
+    "4-facility physical world layout (only functional menu navigation merged)",
+    "destructible sprite artistic acceptance",
+    "white-card hit reproduction on Windows",
+    "6 mandible + 6 ranged biological weapons",
+    "DNA unlock crafts",
+    "queen boss systems",
+    "long-term performance and save migration tests"
+  ],
+  "file_hashes": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "sha256": "e6f65cb0b0a62639b40079132bad35a7680fb5ccfd2ec43dd57c39f364354746",
+      "bytes": 1199036
+    },
+    "modules/hive_four_facilities_v345.js": {
+      "sha256": "cfdb8c02e94d072150231ec957310325724ff1ff0decf421245fa30e938b1acc",
+      "bytes": 9772
+    },
+    "modules/hub_unify_v250.js": {
+      "sha256": "a42fab4e8c598eebd5ab69df85139358a8a74a8ea14ebad3ff60c1a47c42b9e8",
+      "bytes": 10995
+    },
+    "RUN_WINDOWS_STABLE.bat": {
+      "sha256": "f0af3494fddd1707e66eed0c225cb092e5bc91363ec89c392787e627c1a5d19d",
+      "bytes": 45
+    },
+    "RUN_WINDOWS_V345.bat": {
+      "sha256": "eec0b13ef79598a15c938479270a58401b8a23924ab3a894af1ac9ac14c7ea66",
+      "bytes": 732
+    },
+    "VERIFY_ALL_V345.bat": {
+      "sha256": "9e8efed4a08b6569d0b27e32000e2f0e61c824b1b781b3d0a94439431a86f402",
+      "bytes": 437
+    },
+    "tools/verify_v345_static.cjs": {
+      "sha256": "099119738fb3dced260b4bec72584ee595d175208601288adcecef982bd51253",
+      "bytes": 3343
+    },
+    "tools/verify_v345_browser.py": {
+      "sha256": "014e1077f5b576d889128f6dd4d4ef1851a0fbbc4756f98de1b081403e3012a6",
+      "bytes": 9235
+    },
+    "tools/run_local.cjs": {
+      "sha256": "24668e6f2b12c284eebad6e1bd2bb947dd8da2679670f98dc49b0c76bb23cfec",
+      "bytes": 3102
+    },
+    "tools/run_local.py": {
+      "sha256": "97130a2720e204a7d230e796911a76bfea42e2aaf21f215bdaf80504966b0eaa",
+      "bytes": 1511
+    }
+  }
+}

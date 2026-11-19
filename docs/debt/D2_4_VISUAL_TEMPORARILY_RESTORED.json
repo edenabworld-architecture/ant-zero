@@ -1,0 +1,72 @@
+{
+  "schema": "antzero-debt-d2-4-isolated-pixel-probe-v1",
+  "mode": "temporarily_restored",
+  "status": "AUTOTEST_PASS",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.3",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "chromium": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "isolatedBootMs": 565.598,
+    "qaHeap": {
+      "JSHeapUsedSize": 26597760,
+      "JSHeapTotalSize": 32821248
+    }
+  },
+  "sourceHTMLSHA256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "scriptCount": 188,
+  "checks": {
+    "manifest_eight_archive_hashes": true,
+    "archive_absent_from_active_html": true,
+    "legacy_mode_matches_disk": true,
+    "exactly_188_scripts_inlined": true,
+    "boot_game_classes": true,
+    "hub_dimensions_640x360": true,
+    "hub_visible_not_blank": true,
+    "hub_synthetic_storage_only": true,
+    "hub_no_boot_errors": true,
+    "run_dimensions_640x360": true,
+    "run_visible_not_blank": true,
+    "run_synthetic_storage_only": true,
+    "run_no_boot_errors": true,
+    "b1_gate_state_valid": true
+  },
+  "capture": {
+    "hub": {
+      "scene": "HubScene",
+      "width": 640,
+      "height": 360,
+      "pixelCount": 921600,
+      "pixelFnv32": "5aec7050",
+      "opaquePixels": 230400,
+      "coarseColors": 300,
+      "pngBytes": 124695,
+      "pngSha256": "c730356da46a7b5eb28a86743dad7c4c947b32676a37f7d3a427f5365c6b11e2",
+      "screenshot": "docs/debt/evidence/D2_4_TEMPORARILY_RESTORED_HUB.png",
+      "testStorage": true,
+      "bootErrors": []
+    },
+    "run": {
+      "scene": "RunScene",
+      "width": 640,
+      "height": 360,
+      "pixelCount": 921600,
+      "pixelFnv32": "349a4a3b",
+      "opaquePixels": 230400,
+      "coarseColors": 1326,
+      "pngBytes": 273856,
+      "pngSha256": "f392aee25f17f7f9b8d764dc6a6826de7f2fb0d8a1e811cdc6c7b94461b9a1ab",
+      "screenshot": "docs/debt/evidence/D2_4_TEMPORARILY_RESTORED_RUN.png",
+      "testStorage": true,
+      "bootErrors": []
+    }
+  },
+  "errors": [],
+  "caveats": [
+    "This capture uses the 188 unchanged game scripts in production script order, inlined into a private about:blank Chromium test page",
+    "Snapshots are scene.render() at fixed seeds with synthetic isolated storage, not a manual gameplay recording or local HTTP-navigation trace",
+    "Some external-file-only resources may not load in about:blank; these captures prove narrow source/render parity only",
+    "No user image/art approval, no Windows continuous play, no three real historical save generations",
+    "Performance metrics here are QA runtime observations, NOT real game FPS optimization"
+  ]
+}

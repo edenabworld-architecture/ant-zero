@@ -1,0 +1,15 @@
+{
+  "schema": "antzero-b2-qa13-source-preservation-v1",
+  "status": "PASS",
+  "baseline": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ANT_ZERO_v30_71_B1_QA12_CLAUDE_SOURCE_FIDELITY_WORK\\ANT_ZERO_v30_61_B1_QA12_CLAUDE_SOURCE_FIDELITY_PLAYABLE",
+  "protected_files": 8504,
+  "authorized_changes": [
+    "modules/hive_claude_slice_v359.js",
+    "modules/hive_native_parity_v361.js"
+  ],
+  "unauthorized_changes": [],
+  "missing": [],
+  "added": [],
+  "art_asset_files_changed": [],
+  "standards_changed": []
+}

@@ -1,0 +1,78 @@
+{
+  "release": "30.43",
+  "based_on": "30.42",
+  "engine": "browser-html5-canvas",
+  "modules": 178,
+  "focus": "player anatomy: damage/shock/fracture, healing/rest, evolution, revival, save integrity",
+  "art_policy": "source-locked: zero new/edited images; verified 8,291 existing assets including 8,157 transparent PNGs unchanged",
+  "new_code": "modules/player_anatomy_rehabilitation_v343.js",
+  "automated_checks": {
+    "browser_anatomy": {
+      "passed": true,
+      "checks": 82,
+      "errors": []
+    },
+    "mixed_hit": {
+      "passed": true
+    },
+    "ecology": {
+      "passed": true,
+      "checks": 31
+    },
+    "maps": {
+      "seeds": 1000,
+      "passed": true
+    },
+    "native_cave": {
+      "rooms": 276,
+      "passages": 530,
+      "passed": true
+    },
+    "room_profiles": {
+      "rooms": 2048,
+      "passed": true
+    },
+    "enemy_hurt_visual": {
+      "species": 449,
+      "cases": 1347,
+      "failed": 0
+    },
+    "prop_art": {
+      "types": 24,
+      "stages": 3,
+      "failed": 0
+    }
+  },
+  "limits": [
+    "Full Windows gameplay session not run",
+    "1h memory/performance not verified",
+    "White-card bug in end user Windows environment not reproduced by automated QA",
+    "Prop artistic approval pending"
+  ],
+  "source_sha256": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "size": 1198911,
+      "sha256": "db98098420d607109169bc5798ecc8fec2f466922ebd8e9ea7167eb976e30b2d"
+    },
+    "modules/player_anatomy_rehabilitation_v343.js": {
+      "size": 11200,
+      "sha256": "1095c0d23d2194c59c3baba3e171dbeb803f74be534f94d650b55c0a7caf5ab8"
+    },
+    "RUN_WINDOWS_STABLE.bat": {
+      "size": 43,
+      "sha256": "850af297b9cd4a8bc835eac20a67035c7d4404324f2b6cf6d156b1001319b31a"
+    },
+    "RUN_WINDOWS_V343.bat": {
+      "size": 701,
+      "sha256": "705306c93ea50ac1160170e64c401c3aaeae8ac93be063f20920269146e29955"
+    },
+    "tools/run_local.cjs": {
+      "size": 3101,
+      "sha256": "77e3a10de0b77f43e2c37923ab1167c2a501ab5e537d03a937d0592d1d42acf2"
+    },
+    "tools/run_local.py": {
+      "size": 1510,
+      "sha256": "bd3d0a5f92ac2b69fbcc2ef1b3821f7418fa7e1ac335352638d4771bfb6a22c4"
+    }
+  }
+}

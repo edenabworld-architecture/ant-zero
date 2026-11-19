@@ -1,0 +1,79 @@
+{
+  "schema": "antzero-debt-d2-quarantine-v1",
+  "sourceBuild": "ANT_ZERO_v30_61_QA7_D1_2_EXACT_HP_PLAYABLE.zip",
+  "sourceZipSHA256": "3dad189779bba32f932ce7cb57643c8032659021bf2d0c142d651b610a65deef",
+  "scope": "D2 reversible quarantine candidate, not final deletion",
+  "runtimeHTML": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "preModuleCount": 196,
+  "postModuleCount": 188,
+  "loadedModules": 188,
+  "archiveCount": 8,
+  "humanAcceptance": "PENDING",
+  "artStageB1": "PENDING",
+  "items": [
+    {
+      "name": "entity_visual_integrity_v329.js",
+      "original": "modules/entity_visual_integrity_v329.js",
+      "quarantined": "legacy/d2_quarantine_modules/entity_visual_integrity_v329.js",
+      "sha256": "84e0285519f7d9a580bbc79a7dcc22b809c6e8ee591ed3959be5b13b92e8edc7",
+      "bytes": 13928,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v352.js",
+      "original": "modules/hive_claude_slice_v352.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v352.js",
+      "sha256": "93857de6eef2b0460a4ee8b69fd52375f343a3543e3829e1fb2e8dad2ef2a8ec",
+      "bytes": 12240,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v354.js",
+      "original": "modules/hive_claude_slice_v354.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v354.js",
+      "sha256": "dcb8edaa10d55129ae5a632e0679a6ca4f1b94fb9c502b7cd67bf1e715e72e8e",
+      "bytes": 14323,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v355.js",
+      "original": "modules/hive_claude_slice_v355.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v355.js",
+      "sha256": "f2fb70f12d8ebaca83dc9d84b0c6327bcd782bc78c4cdb0f72ebfc597985bb14",
+      "bytes": 15885,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v356.js",
+      "original": "modules/hive_claude_slice_v356.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v356.js",
+      "sha256": "095f6d2fe029cb027f7c42d2a73da660921b7be3d935c8505fc4516d005ff76c",
+      "bytes": 17763,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v357.js",
+      "original": "modules/hive_claude_slice_v357.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v357.js",
+      "sha256": "51a33c3cf7091df0595708ab491cca353963e5474b222acbafeb6fd45e47084c",
+      "bytes": 19719,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_claude_slice_v358.js",
+      "original": "modules/hive_claude_slice_v358.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_claude_slice_v358.js",
+      "sha256": "b57b8cf66be5cc14a78ece735f6bb65ed88547be09eb59c69a88c341ad1fdb3f",
+      "bytes": 21288,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    },
+    {
+      "name": "hive_four_facilities_v345.js",
+      "original": "modules/hive_four_facilities_v345.js",
+      "quarantined": "legacy/d2_quarantine_modules/hive_four_facilities_v345.js",
+      "sha256": "cfdb8c02e94d072150231ec957310325724ff1ff0decf421245fa30e938b1acc",
+      "bytes": 9772,
+      "reason": "not directly loaded by current PLAY_ANT_ZERO_DIRECTIONAL.html; retained for historical source/tests"
+    }
+  ]
+}

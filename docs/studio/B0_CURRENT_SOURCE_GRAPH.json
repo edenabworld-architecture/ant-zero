@@ -1,0 +1,156 @@
+{
+  "baseline": "30.61",
+  "loaded_modules": 188,
+  "hub_modules": [
+    {
+      "file": "modules/claude_home_command_v75.js",
+      "lines": 203,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_3x3_rebuild_v350.js",
+      "lines": 232,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_claude_slice_v352.js",
+      "lines": 231,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v354.js",
+      "lines": 274,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v355.js",
+      "lines": 299,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v356.js",
+      "lines": 331,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v357.js",
+      "lines": 368,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v358.js",
+      "lines": 396,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_claude_slice_v359.js",
+      "lines": 413,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_command_v140.js",
+      "lines": 84,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_cutaway_v70.js",
+      "lines": 155,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_facility_growth_v292.js",
+      "lines": 250,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_four_facilities_v345.js",
+      "lines": 166,
+      "loaded": false
+    },
+    {
+      "file": "modules/hive_four_facilities_v346.js",
+      "lines": 226,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_large_h2_v360.js",
+      "lines": 57,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_life_v110.js",
+      "lines": 46,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_living_v264.js",
+      "lines": 173,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_native_parity_v361.js",
+      "lines": 190,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_nexus_v224.js",
+      "lines": 83,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_progression_v263.js",
+      "lines": 94,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_save_route_gate_v351.js",
+      "lines": 102,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_spatial_wayfinding_v348.js",
+      "lines": 191,
+      "loaded": true
+    },
+    {
+      "file": "modules/hive_visual_finish_v293.js",
+      "lines": 202,
+      "loaded": true
+    },
+    {
+      "file": "modules/hub_native_layers_v71.js",
+      "lines": 85,
+      "loaded": true
+    },
+    {
+      "file": "modules/hub_nest_v260.js",
+      "lines": 804,
+      "loaded": true
+    },
+    {
+      "file": "modules/hub_stations_v72.js",
+      "lines": 90,
+      "loaded": true
+    },
+    {
+      "file": "modules/hub_unify_v250.js",
+      "lines": 182,
+      "loaded": true
+    }
+  ],
+  "late_overlays": [
+    "modules/authoritative_hurt_sprite_v341.js",
+    "modules/native_cave_route_integrity_v342.js",
+    "modules/player_anatomy_rehabilitation_v343.js",
+    "modules/expedition_quick_command_v344.js",
+    "modules/hive_four_facilities_v346.js",
+    "modules/hive_spatial_wayfinding_v348.js",
+    "modules/source_visual_authority_v349.js",
+    "modules/hive_3x3_rebuild_v350.js",
+    "modules/hive_save_route_gate_v351.js",
+    "modules/hive_claude_slice_v359.js",
+    "modules/hive_large_h2_v360.js",
+    "modules/hive_native_parity_v361.js"
+  ],
+  "note": "load-order is evidence of chained behavior, not proof every module function is active"
+}

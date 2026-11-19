@@ -1,0 +1,9 @@
+{
+  "files": 8291,
+  "png": 8157,
+  "bytes": 93596937,
+  "digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "identical_to_v341": true,
+  "new_assets": 0,
+  "method": "sha256 of sorted(relative-path NUL sha256(contents)) including all assets"
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "antzero-b1-qa8-light-concept-v1",
+  "status": "ART_CONCEPT_MANUAL_PENDING",
+  "game_applied": false,
+  "B1_approved": false,
+  "dimensions": [
+    640,
+    360
+  ],
+  "official_qa7_source": "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+  "official_qa7_source_sha256": "c182a6a0a6520e151cacabe7efa45be4d5fd12e911276f905fa1cd5e14c46f6f",
+  "reference": "docs/hub/H1_expedition.png",
+  "reference_sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+  "warm_source": {
+    "kind": "amber queen key light",
+    "xy": [
+      463,
+      184
+    ],
+    "radii": [
+      201,
+      160
+    ]
+  },
+  "cool_sources": {
+    "kind": "fungus secondary lights",
+    "xy": [
+      [
+        67,
+        218
+      ],
+      [
+        576,
+        166
+      ]
+    ]
+  },
+  "changed_rgb_pixels": 229977,
+  "unchanged_alpha_pixels": 230400,
+  "native_sha256": "439d3798b66398d749d0c9d5ea50a031cde28190c7e279e0cec4e15bd69b2517",
+  "golden_side_by_side_sha256": "117c7436263655f0d599455dd449bfc5ca842f73aa09939cdc5ee991a369d807",
+  "candidate_brightness_median": 30.0,
+  "baseline_brightness_median": 33.0,
+  "quality_ruling": "not approved; requires actual user assessment at 640x360 versus expedition reference",
+  "runtime_performance": "not measured; candidate not integrated into runtime"
+}

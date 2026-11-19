@@ -1,0 +1,19 @@
+{
+  "schema": "antzero-qa5-runtime-preservation-v1",
+  "source_zip": "ANT_ZERO_v30_61_B1_QA4_ROYAL_CHAMBER_PLAYABLE (1).zip",
+  "source_zip_sha256": "a08608364183cc1aabe1318ae2efb51742dfb081d7774945dc39afb821c1c371",
+  "checked_files": 8492,
+  "protected_scope": [
+    "assets/**",
+    "modules/**",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "RUN_WINDOWS_STABLE.bat",
+    "AGENTS.md",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.docx",
+    "ANT_ZERO_CODEX_STUDIO_MASTER_STANDARD_v1.0.pdf"
+  ],
+  "missing": 0,
+  "changed": 0,
+  "status": "PASS",
+  "game_runtime_files_modified": false
+}

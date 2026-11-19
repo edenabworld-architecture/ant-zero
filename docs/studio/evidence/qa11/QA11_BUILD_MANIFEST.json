@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "builder": "65a2fb85b3ae8a41c702cb444c459ccecf7d850331a3d799510373bc8def634c",
+    "qa10_comparison_only": "b442f5cb8f4883514daab7ada726bcfeff99e60eb198bda3e210922856d22dee",
+    "golden_comparison_only": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+    "rejected_hub_comparison_only": "9b26eedff21e2da9d7800b81986bfb503b038b3b8ea739ac53a32280b1d47033",
+    "approvals": "5c666f9c26abee18a96193cfe5e56c7f7eb55bc46e1c51406f9dba3e54043265"
+  },
+  "outputs": {
+    "production/art/b1_qa11_claude_code_native/background_640x360.png": "59692c9aa83427e142c9cec4ff0eceb73e328e40efed789fa56e4a04a35a2509",
+    "production/art/b1_qa11_claude_code_native/architecture_640x360.png": "cd5f73b72af8b105656bc7e94349b93912d8b60531e5a7bbccf6e625e201327d",
+    "production/art/b1_qa11_claude_code_native/actors_640x360.png": "07bde8ad14c421fa5b51a4c9b907f395698bf9ea58846008511fff4257ec150d",
+    "production/art/b1_qa11_claude_code_native/lighting_640x360.png": "fdf05d8e69d94c7d520b366d3f4be980e9f6ae73b354c25d7bd3edd0b357f579",
+    "production/art/b1_qa11_claude_code_native/foreground_640x360.png": "132be27660b51ee86f7ae27517de3281cec983c4b05039328df7d6c8d78a69ce",
+    "production/art/b1_qa11_claude_code_native/B1_QA11_CODE_NATIVE_640x360.png": "b1f258a0e9ddf18a0fd076411c6e39b7da0815cef5ac88868d45639a3b835f4b",
+    "production/art/b1_qa11_claude_code_native/B1_QA11_CODE_NATIVE_1280x720.png": "36b0365a882ba95afdfe5ea47a3f195c1fe3e183ecab5f7279ec6c6537da58f6",
+    "docs/studio/evidence/qa11/QA10_VS_QA11_640x360.png": "d0b16bacd844f44044efb8b65cb152e41d0dcbd1fc7811532a389823ca255fd5",
+    "docs/studio/evidence/qa11/CLAUDE_GOLDEN_VS_QA11_640x360.png": "1f8e17dbd60a8e48cbeebc7df5be3b0ac49118344f72ad31d7d1e4eb9e3f7056",
+    "docs/studio/evidence/qa11/REJECTED_QA10_QA11_TRIPTYCH_640x360.png": "a80157378520cc86fac748894ea83d937ea633e67ffbed44999cc744b5e37f0a",
+    "docs/studio/evidence/qa11/QA11_ART_CONTRACT.json": "2e96750874817ab8491a3fba6f5a13f55bc41fb51831243fa74b4443a17af800",
+    "docs/studio/evidence/qa11/QA11_BUILD_REPORT.json": "46d1bb4466d50524503db0936e205eec5ebc8c143f411f18eedf471e7a004c25"
+  }
+}

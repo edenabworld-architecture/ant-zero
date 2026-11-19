@@ -1,0 +1,53 @@
+{
+  "baselineZip": "ANT_ZERO_v30_61_QA7_D1_1_FULL_VERIFICATION_PLAYABLE.zip",
+  "baselineSha256": "5c8033289c86ba953524d047117be30e3ad74cd7d8bdf47223e181dd8e4c334a",
+  "restoredUnapprovedConceptAndScreenshotFiles": [
+    "docs/studio/evidence/B1_A1_mass_640x360.png",
+    "docs/studio/evidence/B1_queen_room_keyart.png",
+    "docs/studio/evidence/B1_vs_expedition.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+    "docs/studio/evidence/qa5/QA5_ORDERED_LAYOUT_CONTRACT.json",
+    "docs/studio/evidence/qa7/B1_QA7_ORGANIC_ENVIRONMENT_BEFORE_AFTER.png",
+    "docs/studio/evidence/qa7/QA7_ORGANIC_ENVIRONMENT_CONTRACT.json",
+    "production/art/B1_ART_MANIFEST.json",
+    "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "production/art/b1_queen_room_a/architecture_640x360.png",
+    "production/art/b1_queen_room_a/background_640x360.png",
+    "production/art/b1_queen_room_a/foreground_640x360.png",
+    "production/art/b1_queen_room_a/lighting_640x360.png"
+  ],
+  "pixelDivergencesInQa1ScreenshotsBeforeRestoration": [
+    {
+      "file": "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+      "changedPixels": 128,
+      "totalPixels": 921600
+    },
+    {
+      "file": "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+      "changedPixels": 164,
+      "totalPixels": 921600
+    },
+    {
+      "file": "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+      "changedPixels": 136,
+      "totalPixels": 921600
+    },
+    {
+      "file": "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+      "changedPixels": 1511,
+      "totalPixels": 921600
+    },
+    {
+      "file": "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+      "changedPixels": 92,
+      "totalPixels": 921600
+    }
+  ],
+  "gameAssetsModified": false,
+  "approvalsModified": false,
+  "status": "B1 remains PENDING. QA1 screenshots are synthetic runtime captures whose animation/timing varied; existing locked image bytes restored."
+}

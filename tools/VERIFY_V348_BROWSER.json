@@ -1,0 +1,57 @@
+{
+  "version": "30.48",
+  "passed": true,
+  "checks": {
+    "boot_v348": true,
+    "four_unique_facility_anchors": true,
+    "original_9_rooms": true,
+    "original_room_pixel_art": true,
+    "untouched_saves": true,
+    "physically_open_expedition": true,
+    "actual_board_npc": true,
+    "expedition_path": true,
+    "start_F_cycle": true,
+    "expedition_route_pixels": true,
+    "route_overlay_painted": true,
+    "physical_E_exp_menu": true,
+    "all_rooms_showcase": true,
+    "showcase_save_unchanged": true,
+    "route_expedition": true,
+    "route_on_real_walkmask_expedition": true,
+    "physical_E_expedition": true,
+    "route_research": true,
+    "route_on_real_walkmask_research": true,
+    "physical_E_research": true,
+    "route_brood": true,
+    "route_on_real_walkmask_brood": true,
+    "physical_E_brood": true,
+    "route_archive": true,
+    "route_on_real_walkmask_archive": true,
+    "physical_E_archive": true,
+    "reopen_original_NPC": true,
+    "no_teleport": true,
+    "no_asset_changes": true,
+    "zero_boot_errors": true
+  },
+  "failures": [],
+  "pageErrors": [],
+  "metadata": {
+    "stats": {
+      "sceneEntries": 2,
+      "anchorRefresh": 6,
+      "pathsBuilt": 6,
+      "pathNodes": 780,
+      "unreachable": 0,
+      "locked": 0,
+      "keyboardCycles": 1,
+      "liveDraws": 1,
+      "saveWrites": 0,
+      "originalAssetChanges": 0,
+      "routeInteractions": 5
+    },
+    "renderPreview": {
+      "visible": 230400,
+      "route": 316
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "30.34",
+  "build": "native-hurt-ecology-rebuild",
+  "files": 8577,
+  "archive_expected": "ANT_ZERO_v30_34_NATIVE_HURT_ECOLOGY_REBUILD_PLAYABLE.zip",
+  "tested": {
+    "chromium_hit_types": 449,
+    "chromium_prop_damage_frames": 72,
+    "art_frames": 72,
+    "map_seeds": 1000,
+    "chambers": 2048
+  },
+  "unverified": [
+    "Windows full expedition manual QA",
+    "final art-direction approval"
+  ]
+}

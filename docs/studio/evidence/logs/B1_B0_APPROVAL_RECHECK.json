@@ -1,0 +1,13 @@
+{
+  "status": "RECORDED_APPROVALS_ONLY",
+  "note": "Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.",
+  "checks": [
+    {
+      "stage": "B0",
+      "result": [
+        "RECORDED_APPROVAL",
+        "B0: verified evidence presence, NOT human identity or subjective art quality"
+      ]
+    }
+  ]
+}

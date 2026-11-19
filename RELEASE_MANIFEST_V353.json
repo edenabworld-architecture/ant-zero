@@ -1,0 +1,129 @@
+{
+  "release": "30.53",
+  "based_on": "30.52 Claude Native H1",
+  "scope": "H1 native lighting performance and physical hive hotpath optimization; no new H2-H8 scope",
+  "claude_h0_h8_final_approval": false,
+  "h1_status": "implementation and automated verification passed; manual approval pending",
+  "windows_manual_approval": false,
+  "original_assets_locked": true,
+  "origin_source_assets": 8291,
+  "origin_png": 8157,
+  "new_game_png": 0,
+  "script_modules": 186,
+  "browser_gates_passed": 12,
+  "browser_gates_total": 12,
+  "page_errors": 0,
+  "simulated_seconds": 3600,
+  "performance": {
+    "v30.52": {
+      "version": "30.52-claude-h1-native-slice",
+      "metrics": {
+        "renderFrames": 390,
+        "renderAvgMs": 0.4517948717965434,
+        "renderP95Ms": 0.8999999999068677,
+        "renderWorstMs": 3.7000000001862645,
+        "collisionQueries": 30000,
+        "collisionElapsedMs": 29.299999999813735,
+        "insideCount": 13194,
+        "backgrounds": 1
+      },
+      "errors": []
+    },
+    "v30.53": {
+      "version": "30.53-claude-h1-performance-gate",
+      "metrics": {
+        "renderFrames": 390,
+        "renderAvgMs": 0.15846153845986685,
+        "renderP95Ms": 0.39999999990686774,
+        "renderWorstMs": 0.7000000001862645,
+        "collisionQueries": 30000,
+        "collisionElapsedMs": 10.800000000279397,
+        "insideCount": 13194,
+        "backgrounds": 1
+      },
+      "errors": []
+    },
+    "comparison": {
+      "renderAvgSpeedup": 2.85,
+      "collisionSpeedup": 2.71,
+      "geometrySame": true
+    }
+  },
+  "ecology_regression_passed": true,
+  "hit_regression_passed": true,
+  "changed_rooms": [
+    "queen",
+    "exit"
+  ],
+  "unchanged_rooms": 7,
+  "changed_files": [
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "modules/frame_fault_budget_v277.js",
+    "modules/hive_3x3_rebuild_v350.js",
+    "modules/hive_claude_slice_v352.js",
+    "RUN_WINDOWS_STABLE.bat",
+    "tools/run_local.cjs",
+    "tools/run_local.py",
+    "VERIFY_ALL_V353.bat",
+    "README_PLAY_V353.md",
+    "docs/hub/H1_manual_check.md",
+    "docs/hub/H1_v353_optimization_gate.md",
+    "docs/hub/H1_compare.png",
+    "docs/hub/H1_queen.png",
+    "docs/hub/H1_sortie.png",
+    "docs/hub/H1_expedition.png",
+    "tools/verify_v353_static.cjs",
+    "tools/verify_v353_h1_browser.py",
+    "tools/verify_v353_compare.py",
+    "tools/verify_v353_ecology_regression.py",
+    "tools/verify_v353_hit_regression.py",
+    "tools/VERIFY_V353_STATIC.json",
+    "tools/VERIFY_V353_H1_BROWSER.json",
+    "tools/VERIFY_V353_VISUAL.json",
+    "tools/VERIFY_V353_ECOLOGY_REGRESSION_REPORT.json",
+    "tools/VERIFY_V353_HIT_REGRESSION_REPORT.json",
+    "tools/VERIFY_V353_BASELINE_PERFORMANCE.json"
+  ],
+  "sha256": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "00ee6657f166e9fbd37dbc252b3f50a4abb9bc76ab6872155ab62eeea63f660d",
+    "modules/frame_fault_budget_v277.js": "0d356ddb3d6e3a0a1ecb7a3a5ed52701ef55ab21ddc68607355d716156272ff1",
+    "modules/hive_3x3_rebuild_v350.js": "5bbe48ea870713fcccc6490bc1ea2b99cd7ba4dd09a64b35d804050efb5e1358",
+    "modules/hive_claude_slice_v352.js": "93857de6eef2b0460a4ee8b69fd52375f343a3543e3829e1fb2e8dad2ef2a8ec",
+    "RUN_WINDOWS_STABLE.bat": "37c22e0dbb228da39848d3e563fde214ced1d1e7925d2dfb462ad0e56ced6d52",
+    "tools/run_local.cjs": "6642fd2fe66c46405477adc27fadffde7514b6c9c4ecab87ba044d175c08b395",
+    "tools/run_local.py": "8a82eeb5d6aa9f0a62b8034f878a43c3411c4f964f15233667503991b10384b4",
+    "VERIFY_ALL_V353.bat": "26a792c661abbf9ed8cd86327f974b98328e30d8114349c7649082b9369322c9",
+    "README_PLAY_V353.md": "fb716e5d9d8739384827057e3fbd2f1b70a9625d2336fdedc919607031f34b2a",
+    "docs/hub/H1_manual_check.md": "6ca25fd483e6fe9ff7e6b3d30e4747f95b083017c798ef44f3a9fbf131e68165",
+    "docs/hub/H1_v353_optimization_gate.md": "6ee820e4ecd1cb4eb9bbfacc470d5ed512b14fa91ac2e2b8979445931db6e853",
+    "docs/hub/H1_compare.png": "d6303e4befe3b9b9dd998108226535ef4feff8f3f313404bd29e0b3898e33df0",
+    "docs/hub/H1_queen.png": "c3893a90f0ce47e28b681dc3a638e99725061fa16f93eeb28080a10e0546384d",
+    "docs/hub/H1_sortie.png": "75da47509c084c79772f0d517ca1722f14ae7f70e35f83fe1ab4d8eba9e21343",
+    "docs/hub/H1_expedition.png": "db599615761f09ff9c939b4e152fe65331405d6d5da70c3de95714c2ccbffa21",
+    "tools/verify_v353_static.cjs": "26c2fe0aff6119c8db016eaf8692b5171af3fbe7248814351ef4b323e1bd70e8",
+    "tools/verify_v353_h1_browser.py": "c6d44760aa29acc67ecc7c54df2ad52edbb98a06d78b2249004aabc4769469c0",
+    "tools/verify_v353_compare.py": "e17de81b56b43938a273233a6349ebdba04881a482a04ac2716414ae0a0574e2",
+    "tools/verify_v353_ecology_regression.py": "cbbe03bfbb6cd3b62795cb517ee25323a8e97e5f8628c9f8faf9b2c1311c1a49",
+    "tools/verify_v353_hit_regression.py": "99daaf5be8dbcb736ef485988e810ada939cccd43706e37654e18e915eb0e49c",
+    "tools/VERIFY_V353_STATIC.json": "bce849254ab2afe0473c2fa9a82e36743d419c0bb746d61644b34088b5427f65",
+    "tools/VERIFY_V353_H1_BROWSER.json": "5e6913bee2cc3be0f8d436dbb5887bf69ca99222984cd2cb3120dee85cd4a089",
+    "tools/VERIFY_V353_VISUAL.json": "a289ebb1143f1f24d04485b5332fa8fa34822792009cbcc27eb4231c031fcaf1",
+    "tools/VERIFY_V353_ECOLOGY_REGRESSION_REPORT.json": "836bd784b8e362d21e8ae714a803b450be294ca6fd8a7063642704083e1c121f",
+    "tools/VERIFY_V353_HIT_REGRESSION_REPORT.json": "614abe7bb8a811061d6bcafec8e6b570fc5a642650924ae6ef0d50aa7d7738e5",
+    "tools/VERIFY_V353_BASELINE_PERFORMANCE.json": "dabf8d8a3ec85920af3e13385c3f5b4443e7cbe2c47867b6342bded4d3eb82d1"
+  },
+  "limits": [
+    "Windows real 30+ minute manual test pending",
+    "H1 human visual approval pending",
+    "H0 user review pending",
+    "Saved game compatibility tests use sandbox Storage shim; native browser origin needs manual test",
+    "H2-H8 not approved as final"
+  ],
+  "local_http_server_smoke": {
+    "build_endpoint": "HTTP 200 / version 30.53",
+    "html": "HTTP 200",
+    "native_js": "HTTP 200",
+    "original_png": "HTTP 200"
+  },
+  "browser_real_origin_test": "Blocked by CI policy ERR_BLOCKED_BY_ADMINISTRATOR; not claimed as passed"
+}

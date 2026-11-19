@@ -1,0 +1,1054 @@
+{
+  "audit": {
+    "version": "30.47-pixel-atelier",
+    "cases": 288,
+    "unique": 216,
+    "failed": 0,
+    "failures": [],
+    "cachedNativeArt": 72,
+    "lodFrames": 216
+  },
+  "trueSize": [
+    {
+      "kind": "rock",
+      "r": 7,
+      "filled": 177,
+      "white": 0,
+      "corner": 0,
+      "h": 2574279735
+    },
+    {
+      "kind": "rock",
+      "r": 10,
+      "filled": 364,
+      "white": 0,
+      "corner": 0,
+      "h": 1787591413
+    },
+    {
+      "kind": "rock",
+      "r": 17,
+      "filled": 1004,
+      "white": 0,
+      "corner": 0,
+      "h": 2795390866
+    },
+    {
+      "kind": "rock",
+      "r": 26,
+      "filled": 2359,
+      "white": 0,
+      "corner": 0,
+      "h": 3470876305
+    },
+    {
+      "kind": "ore",
+      "r": 7,
+      "filled": 150,
+      "white": 0,
+      "corner": 0,
+      "h": 2369091857
+    },
+    {
+      "kind": "ore",
+      "r": 10,
+      "filled": 295,
+      "white": 0,
+      "corner": 0,
+      "h": 1078911013
+    },
+    {
+      "kind": "ore",
+      "r": 17,
+      "filled": 863,
+      "white": 0,
+      "corner": 0,
+      "h": 3308921521
+    },
+    {
+      "kind": "ore",
+      "r": 26,
+      "filled": 2024,
+      "white": 0,
+      "corner": 0,
+      "h": 3523720877
+    },
+    {
+      "kind": "mushroom",
+      "r": 7,
+      "filled": 140,
+      "white": 0,
+      "corner": 0,
+      "h": 3539257402
+    },
+    {
+      "kind": "mushroom",
+      "r": 10,
+      "filled": 298,
+      "white": 0,
+      "corner": 0,
+      "h": 1797741769
+    },
+    {
+      "kind": "mushroom",
+      "r": 17,
+      "filled": 820,
+      "white": 0,
+      "corner": 0,
+      "h": 600637944
+    },
+    {
+      "kind": "mushroom",
+      "r": 26,
+      "filled": 1908,
+      "white": 0,
+      "corner": 0,
+      "h": 2553762892
+    },
+    {
+      "kind": "egg",
+      "r": 7,
+      "filled": 166,
+      "white": 0,
+      "corner": 0,
+      "h": 1827708811
+    },
+    {
+      "kind": "egg",
+      "r": 10,
+      "filled": 340,
+      "white": 0,
+      "corner": 0,
+      "h": 3798186095
+    },
+    {
+      "kind": "egg",
+      "r": 17,
+      "filled": 1009,
+      "white": 0,
+      "corner": 0,
+      "h": 336184306
+    },
+    {
+      "kind": "egg",
+      "r": 26,
+      "filled": 2357,
+      "white": 0,
+      "corner": 0,
+      "h": 3504182596
+    },
+    {
+      "kind": "cocoon",
+      "r": 7,
+      "filled": 128,
+      "white": 0,
+      "corner": 0,
+      "h": 1808283160
+    },
+    {
+      "kind": "cocoon",
+      "r": 10,
+      "filled": 281,
+      "white": 0,
+      "corner": 0,
+      "h": 553291506
+    },
+    {
+      "kind": "cocoon",
+      "r": 17,
+      "filled": 754,
+      "white": 0,
+      "corner": 0,
+      "h": 2877335659
+    },
+    {
+      "kind": "cocoon",
+      "r": 26,
+      "filled": 1768,
+      "white": 0,
+      "corner": 0,
+      "h": 2820037720
+    },
+    {
+      "kind": "carcass",
+      "r": 7,
+      "filled": 123,
+      "white": 0,
+      "corner": 0,
+      "h": 4195090710
+    },
+    {
+      "kind": "carcass",
+      "r": 10,
+      "filled": 260,
+      "white": 0,
+      "corner": 0,
+      "h": 3677966710
+    },
+    {
+      "kind": "carcass",
+      "r": 17,
+      "filled": 717,
+      "white": 0,
+      "corner": 0,
+      "h": 21449267
+    },
+    {
+      "kind": "carcass",
+      "r": 26,
+      "filled": 1684,
+      "white": 0,
+      "corner": 0,
+      "h": 1625134588
+    },
+    {
+      "kind": "aphid",
+      "r": 7,
+      "filled": 134,
+      "white": 0,
+      "corner": 0,
+      "h": 22151832
+    },
+    {
+      "kind": "aphid",
+      "r": 10,
+      "filled": 283,
+      "white": 0,
+      "corner": 0,
+      "h": 3801115499
+    },
+    {
+      "kind": "aphid",
+      "r": 17,
+      "filled": 817,
+      "white": 0,
+      "corner": 0,
+      "h": 3417846833
+    },
+    {
+      "kind": "aphid",
+      "r": 26,
+      "filled": 1887,
+      "white": 0,
+      "corner": 0,
+      "h": 2696907711
+    },
+    {
+      "kind": "golden",
+      "r": 7,
+      "filled": 141,
+      "white": 0,
+      "corner": 0,
+      "h": 3420645927
+    },
+    {
+      "kind": "golden",
+      "r": 10,
+      "filled": 287,
+      "white": 0,
+      "corner": 0,
+      "h": 187434571
+    },
+    {
+      "kind": "golden",
+      "r": 17,
+      "filled": 810,
+      "white": 0,
+      "corner": 0,
+      "h": 2349078549
+    },
+    {
+      "kind": "golden",
+      "r": 26,
+      "filled": 1897,
+      "white": 0,
+      "corner": 0,
+      "h": 1034690513
+    },
+    {
+      "kind": "resin_cache",
+      "r": 7,
+      "filled": 140,
+      "white": 0,
+      "corner": 0,
+      "h": 1306204254
+    },
+    {
+      "kind": "resin_cache",
+      "r": 10,
+      "filled": 284,
+      "white": 0,
+      "corner": 0,
+      "h": 2236641242
+    },
+    {
+      "kind": "resin_cache",
+      "r": 17,
+      "filled": 805,
+      "white": 0,
+      "corner": 0,
+      "h": 88957221
+    },
+    {
+      "kind": "resin_cache",
+      "r": 26,
+      "filled": 1868,
+      "white": 0,
+      "corner": 0,
+      "h": 1126940377
+    },
+    {
+      "kind": "acid_sac",
+      "r": 7,
+      "filled": 157,
+      "white": 0,
+      "corner": 0,
+      "h": 3033297348
+    },
+    {
+      "kind": "acid_sac",
+      "r": 10,
+      "filled": 309,
+      "white": 0,
+      "corner": 0,
+      "h": 1360566573
+    },
+    {
+      "kind": "acid_sac",
+      "r": 17,
+      "filled": 865,
+      "white": 0,
+      "corner": 0,
+      "h": 673488261
+    },
+    {
+      "kind": "acid_sac",
+      "r": 26,
+      "filled": 2003,
+      "white": 0,
+      "corner": 0,
+      "h": 1753515237
+    },
+    {
+      "kind": "spore_sac",
+      "r": 7,
+      "filled": 154,
+      "white": 0,
+      "corner": 0,
+      "h": 2724122225
+    },
+    {
+      "kind": "spore_sac",
+      "r": 10,
+      "filled": 303,
+      "white": 0,
+      "corner": 0,
+      "h": 3389719465
+    },
+    {
+      "kind": "spore_sac",
+      "r": 17,
+      "filled": 841,
+      "white": 0,
+      "corner": 0,
+      "h": 1656468548
+    },
+    {
+      "kind": "spore_sac",
+      "r": 26,
+      "filled": 1962,
+      "white": 0,
+      "corner": 0,
+      "h": 120820643
+    },
+    {
+      "kind": "silk_web",
+      "r": 7,
+      "filled": 68,
+      "white": 0,
+      "corner": 0,
+      "h": 2127560785
+    },
+    {
+      "kind": "silk_web",
+      "r": 10,
+      "filled": 131,
+      "white": 0,
+      "corner": 0,
+      "h": 3553943938
+    },
+    {
+      "kind": "silk_web",
+      "r": 17,
+      "filled": 332,
+      "white": 0,
+      "corner": 0,
+      "h": 4289594771
+    },
+    {
+      "kind": "silk_web",
+      "r": 26,
+      "filled": 864,
+      "white": 0,
+      "corner": 0,
+      "h": 1007361864
+    },
+    {
+      "kind": "thorn_root",
+      "r": 7,
+      "filled": 102,
+      "white": 0,
+      "corner": 0,
+      "h": 476300853
+    },
+    {
+      "kind": "thorn_root",
+      "r": 10,
+      "filled": 227,
+      "white": 0,
+      "corner": 0,
+      "h": 4062949100
+    },
+    {
+      "kind": "thorn_root",
+      "r": 17,
+      "filled": 589,
+      "white": 0,
+      "corner": 0,
+      "h": 3975785352
+    },
+    {
+      "kind": "thorn_root",
+      "r": 26,
+      "filled": 1361,
+      "white": 0,
+      "corner": 0,
+      "h": 3116672583
+    },
+    {
+      "kind": "barricade",
+      "r": 7,
+      "filled": 157,
+      "white": 0,
+      "corner": 0,
+      "h": 1782713942
+    },
+    {
+      "kind": "barricade",
+      "r": 10,
+      "filled": 315,
+      "white": 0,
+      "corner": 0,
+      "h": 3301230797
+    },
+    {
+      "kind": "barricade",
+      "r": 17,
+      "filled": 877,
+      "white": 0,
+      "corner": 0,
+      "h": 765466683
+    },
+    {
+      "kind": "barricade",
+      "r": 26,
+      "filled": 2040,
+      "white": 0,
+      "corner": 0,
+      "h": 1154454206
+    },
+    {
+      "kind": "crystal_vein",
+      "r": 7,
+      "filled": 144,
+      "white": 0,
+      "corner": 0,
+      "h": 3769033113
+    },
+    {
+      "kind": "crystal_vein",
+      "r": 10,
+      "filled": 275,
+      "white": 0,
+      "corner": 0,
+      "h": 582243926
+    },
+    {
+      "kind": "crystal_vein",
+      "r": 17,
+      "filled": 814,
+      "white": 0,
+      "corner": 0,
+      "h": 171836400
+    },
+    {
+      "kind": "crystal_vein",
+      "r": 26,
+      "filled": 1908,
+      "white": 0,
+      "corner": 0,
+      "h": 3481804356
+    },
+    {
+      "kind": "fungal_tower",
+      "r": 7,
+      "filled": 146,
+      "white": 0,
+      "corner": 0,
+      "h": 1709995380
+    },
+    {
+      "kind": "fungal_tower",
+      "r": 10,
+      "filled": 321,
+      "white": 0,
+      "corner": 0,
+      "h": 1403288500
+    },
+    {
+      "kind": "fungal_tower",
+      "r": 17,
+      "filled": 888,
+      "white": 0,
+      "corner": 0,
+      "h": 3551279309
+    },
+    {
+      "kind": "fungal_tower",
+      "r": 26,
+      "filled": 2095,
+      "white": 0,
+      "corner": 0,
+      "h": 970756766
+    },
+    {
+      "kind": "honeycomb",
+      "r": 7,
+      "filled": 169,
+      "white": 0,
+      "corner": 0,
+      "h": 1735754839
+    },
+    {
+      "kind": "honeycomb",
+      "r": 10,
+      "filled": 331,
+      "white": 0,
+      "corner": 0,
+      "h": 1507794874
+    },
+    {
+      "kind": "honeycomb",
+      "r": 17,
+      "filled": 945,
+      "white": 0,
+      "corner": 0,
+      "h": 3029603925
+    },
+    {
+      "kind": "honeycomb",
+      "r": 26,
+      "filled": 2218,
+      "white": 0,
+      "corner": 0,
+      "h": 412666224
+    },
+    {
+      "kind": "bone_pile",
+      "r": 7,
+      "filled": 188,
+      "white": 0,
+      "corner": 0,
+      "h": 2615647920
+    },
+    {
+      "kind": "bone_pile",
+      "r": 10,
+      "filled": 383,
+      "white": 0,
+      "corner": 0,
+      "h": 13777750
+    },
+    {
+      "kind": "bone_pile",
+      "r": 17,
+      "filled": 1104,
+      "white": 0,
+      "corner": 0,
+      "h": 322165791
+    },
+    {
+      "kind": "bone_pile",
+      "r": 26,
+      "filled": 2585,
+      "white": 0,
+      "corner": 0,
+      "h": 186429453
+    },
+    {
+      "kind": "alarm_node",
+      "r": 7,
+      "filled": 143,
+      "white": 0,
+      "corner": 0,
+      "h": 3579485284
+    },
+    {
+      "kind": "alarm_node",
+      "r": 10,
+      "filled": 295,
+      "white": 0,
+      "corner": 0,
+      "h": 2059128043
+    },
+    {
+      "kind": "alarm_node",
+      "r": 17,
+      "filled": 784,
+      "white": 0,
+      "corner": 0,
+      "h": 1616259051
+    },
+    {
+      "kind": "alarm_node",
+      "r": 26,
+      "filled": 1845,
+      "white": 0,
+      "corner": 0,
+      "h": 3024897466
+    },
+    {
+      "kind": "seal_amber",
+      "r": 7,
+      "filled": 204,
+      "white": 0,
+      "corner": 0,
+      "h": 2587805326
+    },
+    {
+      "kind": "seal_amber",
+      "r": 10,
+      "filled": 435,
+      "white": 0,
+      "corner": 0,
+      "h": 3682261877
+    },
+    {
+      "kind": "seal_amber",
+      "r": 17,
+      "filled": 1198,
+      "white": 0,
+      "corner": 0,
+      "h": 122877688
+    },
+    {
+      "kind": "seal_amber",
+      "r": 26,
+      "filled": 2825,
+      "white": 0,
+      "corner": 0,
+      "h": 846898322
+    },
+    {
+      "kind": "seal_cyan",
+      "r": 7,
+      "filled": 204,
+      "white": 18,
+      "corner": 0,
+      "h": 2598009003
+    },
+    {
+      "kind": "seal_cyan",
+      "r": 10,
+      "filled": 435,
+      "white": 43,
+      "corner": 0,
+      "h": 2891298945
+    },
+    {
+      "kind": "seal_cyan",
+      "r": 17,
+      "filled": 1198,
+      "white": 0,
+      "corner": 0,
+      "h": 582103790
+    },
+    {
+      "kind": "seal_cyan",
+      "r": 26,
+      "filled": 2825,
+      "white": 0,
+      "corner": 0,
+      "h": 421042878
+    },
+    {
+      "kind": "vault_core",
+      "r": 7,
+      "filled": 169,
+      "white": 0,
+      "corner": 0,
+      "h": 3048289569
+    },
+    {
+      "kind": "vault_core",
+      "r": 10,
+      "filled": 326,
+      "white": 0,
+      "corner": 0,
+      "h": 2030124837
+    },
+    {
+      "kind": "vault_core",
+      "r": 17,
+      "filled": 916,
+      "white": 0,
+      "corner": 0,
+      "h": 225018742
+    },
+    {
+      "kind": "vault_core",
+      "r": 26,
+      "filled": 2141,
+      "white": 0,
+      "corner": 0,
+      "h": 3723397896
+    },
+    {
+      "kind": "fossil_plate",
+      "r": 7,
+      "filled": 185,
+      "white": 0,
+      "corner": 0,
+      "h": 1700096041
+    },
+    {
+      "kind": "fossil_plate",
+      "r": 10,
+      "filled": 361,
+      "white": 0,
+      "corner": 0,
+      "h": 1521464620
+    },
+    {
+      "kind": "fossil_plate",
+      "r": 17,
+      "filled": 1039,
+      "white": 0,
+      "corner": 0,
+      "h": 347546448
+    },
+    {
+      "kind": "fossil_plate",
+      "r": 26,
+      "filled": 2425,
+      "white": 0,
+      "corner": 0,
+      "h": 1929203301
+    },
+    {
+      "kind": "sap_pillar",
+      "r": 7,
+      "filled": 168,
+      "white": 0,
+      "corner": 0,
+      "h": 3633340499
+    },
+    {
+      "kind": "sap_pillar",
+      "r": 10,
+      "filled": 370,
+      "white": 0,
+      "corner": 0,
+      "h": 2608241903
+    },
+    {
+      "kind": "sap_pillar",
+      "r": 17,
+      "filled": 970,
+      "white": 0,
+      "corner": 0,
+      "h": 1746168355
+    },
+    {
+      "kind": "sap_pillar",
+      "r": 26,
+      "filled": 2262,
+      "white": 0,
+      "corner": 0,
+      "h": 3113900149
+    }
+  ],
+  "hitFlash": [
+    {
+      "kind": "rock",
+      "filled": 364,
+      "white": 0,
+      "corner": 0,
+      "h": 992695489
+    },
+    {
+      "kind": "ore",
+      "filled": 295,
+      "white": 0,
+      "corner": 0,
+      "h": 2714747825
+    },
+    {
+      "kind": "mushroom",
+      "filled": 298,
+      "white": 0,
+      "corner": 0,
+      "h": 4039412275
+    },
+    {
+      "kind": "egg",
+      "filled": 340,
+      "white": 0,
+      "corner": 0,
+      "h": 3158771521
+    },
+    {
+      "kind": "cocoon",
+      "filled": 281,
+      "white": 0,
+      "corner": 0,
+      "h": 2650077814
+    },
+    {
+      "kind": "carcass",
+      "filled": 260,
+      "white": 0,
+      "corner": 0,
+      "h": 1382715427
+    },
+    {
+      "kind": "aphid",
+      "filled": 283,
+      "white": 0,
+      "corner": 0,
+      "h": 3508162322
+    },
+    {
+      "kind": "golden",
+      "filled": 287,
+      "white": 0,
+      "corner": 0,
+      "h": 908556546
+    },
+    {
+      "kind": "resin_cache",
+      "filled": 284,
+      "white": 0,
+      "corner": 0,
+      "h": 3611357087
+    },
+    {
+      "kind": "acid_sac",
+      "filled": 309,
+      "white": 0,
+      "corner": 0,
+      "h": 570675653
+    },
+    {
+      "kind": "spore_sac",
+      "filled": 303,
+      "white": 0,
+      "corner": 0,
+      "h": 4184535791
+    },
+    {
+      "kind": "silk_web",
+      "filled": 131,
+      "white": 0,
+      "corner": 0,
+      "h": 100226378
+    },
+    {
+      "kind": "thorn_root",
+      "filled": 227,
+      "white": 0,
+      "corner": 0,
+      "h": 2927370827
+    },
+    {
+      "kind": "barricade",
+      "filled": 315,
+      "white": 0,
+      "corner": 0,
+      "h": 434125999
+    },
+    {
+      "kind": "crystal_vein",
+      "filled": 275,
+      "white": 0,
+      "corner": 0,
+      "h": 4270679065
+    },
+    {
+      "kind": "fungal_tower",
+      "filled": 321,
+      "white": 0,
+      "corner": 0,
+      "h": 4038266575
+    },
+    {
+      "kind": "honeycomb",
+      "filled": 331,
+      "white": 0,
+      "corner": 0,
+      "h": 1770615993
+    },
+    {
+      "kind": "bone_pile",
+      "filled": 383,
+      "white": 0,
+      "corner": 0,
+      "h": 2795434366
+    },
+    {
+      "kind": "alarm_node",
+      "filled": 295,
+      "white": 0,
+      "corner": 0,
+      "h": 4248476787
+    },
+    {
+      "kind": "seal_amber",
+      "filled": 435,
+      "white": 0,
+      "corner": 0,
+      "h": 1311610363
+    },
+    {
+      "kind": "seal_cyan",
+      "filled": 435,
+      "white": 0,
+      "corner": 0,
+      "h": 468325346
+    },
+    {
+      "kind": "vault_core",
+      "filled": 326,
+      "white": 0,
+      "corner": 0,
+      "h": 1787506831
+    },
+    {
+      "kind": "fossil_plate",
+      "filled": 361,
+      "white": 0,
+      "corner": 0,
+      "h": 2827152743
+    },
+    {
+      "kind": "sap_pillar",
+      "filled": 370,
+      "white": 0,
+      "corner": 0,
+      "h": 144625278
+    }
+  ],
+  "differentStates": 24,
+  "shading": [],
+  "backgroundIntegrity": [
+    {
+      "kind": "rock",
+      "changed": 0
+    },
+    {
+      "kind": "ore",
+      "changed": 0
+    },
+    {
+      "kind": "mushroom",
+      "changed": 0
+    },
+    {
+      "kind": "egg",
+      "changed": 0
+    },
+    {
+      "kind": "cocoon",
+      "changed": 0
+    },
+    {
+      "kind": "carcass",
+      "changed": 0
+    },
+    {
+      "kind": "aphid",
+      "changed": 0
+    },
+    {
+      "kind": "golden",
+      "changed": 0
+    },
+    {
+      "kind": "resin_cache",
+      "changed": 0
+    },
+    {
+      "kind": "acid_sac",
+      "changed": 0
+    },
+    {
+      "kind": "spore_sac",
+      "changed": 0
+    },
+    {
+      "kind": "silk_web",
+      "changed": 0
+    },
+    {
+      "kind": "thorn_root",
+      "changed": 0
+    },
+    {
+      "kind": "barricade",
+      "changed": 0
+    },
+    {
+      "kind": "crystal_vein",
+      "changed": 0
+    },
+    {
+      "kind": "fungal_tower",
+      "changed": 0
+    },
+    {
+      "kind": "honeycomb",
+      "changed": 0
+    },
+    {
+      "kind": "bone_pile",
+      "changed": 0
+    },
+    {
+      "kind": "alarm_node",
+      "changed": 0
+    },
+    {
+      "kind": "seal_amber",
+      "changed": 0
+    },
+    {
+      "kind": "seal_cyan",
+      "changed": 0
+    },
+    {
+      "kind": "vault_core",
+      "changed": 0
+    },
+    {
+      "kind": "fossil_plate",
+      "changed": 0
+    },
+    {
+      "kind": "sap_pillar",
+      "changed": 0
+    }
+  ],
+  "drawErrors": [],
+  "pageErrors": [],
+  "passed": true
+}

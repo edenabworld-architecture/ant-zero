@@ -1,0 +1,73 @@
+{
+  "schema": "antzero-b1-qa3-art-revision-audit-v1",
+  "baselineZip": "ANT_ZERO_v30_61_QA2_STABILITY_PLAYABLE.zip",
+  "baselineZipSha256": "4e2d9b5a20cd0ec0a4019dc858240270a03d7869d953a9594d9428d0d2a763da",
+  "baselineFilesCompared": 8997,
+  "identicalFiles": 8979,
+  "changedExistingFiles": [
+    "docs/studio/evidence/B1_A1_mass_640x360.png",
+    "docs/studio/evidence/B1_queen_room_keyart.png",
+    "docs/studio/evidence/B1_vs_expedition.png",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+    "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+    "production/art/B1_ART_MANIFEST.json",
+    "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "production/art/b1_queen_room_a/architecture_640x360.png",
+    "production/art/b1_queen_room_a/background_640x360.png",
+    "production/art/b1_queen_room_a/foreground_640x360.png",
+    "production/art/b1_queen_room_a/lighting_640x360.png",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "tools/render_b1_queen_keyart_a.py"
+  ],
+  "missingExistingFiles": [],
+  "protectedRuntimeOrStandardFilesChanged": [],
+  "preservationPassed": true,
+  "art": {
+    "stage": "B1",
+    "layout": "ADR-001 A unchanged",
+    "status": "UNAPPROVED_STATIC_CANDIDATE",
+    "source": "tools/render_b1_queen_keyart_a.py",
+    "oldSourceSha256": "5fe1787927087f81218a67330f00c04db9c705c8b9b1459b2d143938a2db84e9",
+    "newSourceSha256": "aba6c78c77bf63739bda8e6016f86572c4dd04ca3ba05569bc9aae326e6ca6aa",
+    "oldNativeSha256": "5f52a33f63fc32ba359e7d16953b75e9f62ae2673c06dda09e6200ae9f4aa530",
+    "newNativeSha256": "2750867d0f0daf72fa0fc35d201ce589e1590194adacabed905396ee6bbc8848",
+    "nativePixelsChanged": 230202,
+    "nativeTotalPixels": 230400,
+    "renderOutputSha256": "789e5d1a2c5a8fa5f2c833219b068e76425817b9d5ff72f81f939a674cca6d00",
+    "nativePngBytes": 38951,
+    "sourceAppliedToGame": false
+  },
+  "testSummary": {
+    "autoGate": "PASS",
+    "passed": 18,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 19,
+    "releaseReady": false
+  },
+  "testEnvironment": {
+    "platform": "linux",
+    "release": "6.18.57",
+    "arch": "x64",
+    "node": "v22.16.0",
+    "python": "python3",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 5,
+    "totalMemoryBytes": 6236844032
+  },
+  "performanceClaim": "Only offline art build reproducibility/tech checks; no runtime performance change claimed.",
+  "manualWindowsTest": "NOT_RUN",
+  "realHistoricalSaveThreeGenerations": "NOT_RUN",
+  "gate": {
+    "B0": "APPROVED recorded",
+    "ADR001": "A APPROVED recorded",
+    "B1": "PENDING",
+    "B2-B8": "BLOCKED"
+  },
+  "release": "BLOCKED_B1"
+}

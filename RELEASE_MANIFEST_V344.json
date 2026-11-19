@@ -1,0 +1,81 @@
+{
+  "release": "30.44",
+  "based_on": "30.43",
+  "engine": "browser-html5-canvas",
+  "focus": "expedition quick-command / recommend-three / explicit checkpoint preservation and 3-click launch",
+  "asset_policy": "original code-based pixel art unchanged; 8291 art files, 8157 PNG files SHA256 aggregate identical",
+  "new_module": "modules/expedition_quick_command_v344.js",
+  "script_modules": 179,
+  "qa": {
+    "browser_checks": {
+      "passed": true,
+      "checks": 45,
+      "errors": []
+    },
+    "source_fidelity": {
+      "modules": 179,
+      "png": 8157,
+      "assetFiles": 8291,
+      "assetBytes": 93596937,
+      "originDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+      "noNewGeneratedArt": true
+    },
+    "native_route": {
+      "passed": true,
+      "rooms": 276,
+      "mouths": 530,
+      "mapSeeds": 1000
+    },
+    "production_maps": {
+      "passed": true,
+      "mapSeeds": 1000
+    },
+    "hit_regression": {
+      "passed": true,
+      "colonies": 3,
+      "entitiesPerColony": 26,
+      "framesPerColony": 18
+    },
+    "ecology_regression": {
+      "passed": true,
+      "checks": 31,
+      "reactionKinds": 13,
+      "seeds": 72
+    }
+  },
+  "remaining": [
+    "Windows continuous/complete expedition manual QA",
+    "hit-white-card issue on user Windows environment",
+    "destructible art artistic approval and redesign",
+    "hub 4-facility simplification",
+    "6 mandible and 6 ranged bio weapons",
+    "DNA craft unlock and royal boss vertical completion",
+    "1h stress and save migration QA"
+  ],
+  "fileHashes": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": {
+      "sha256": "09398d3484780fb846bed999245c422aba4ce862300911091b45a58d783344bd",
+      "bytes": 1198978
+    },
+    "modules/expedition_quick_command_v344.js": {
+      "sha256": "0866278107d626299bf04ce2ff23eb0836c027a8700d4ae08f13d78890be935a",
+      "bytes": 12713
+    },
+    "RUN_WINDOWS_STABLE.bat": {
+      "sha256": "6a8e4a10877113b70ce24d21711f2d2ebeb0b559b08c5a227faf62a3300b0968",
+      "bytes": 45
+    },
+    "RUN_WINDOWS_V344.bat": {
+      "sha256": "e53959dad4c7d3f4664e535efc134f29f2ce312abee06ecde4449fa023ff969a",
+      "bytes": 694
+    },
+    "tools/run_local.cjs": {
+      "sha256": "82cc142e15b23a31fa0e8aa62ad255c0f6fb43e108c680a22f0843e0e3c58a37",
+      "bytes": 3103
+    },
+    "tools/run_local.py": {
+      "sha256": "1e24d8dfada3771c1510ce95a81315c32b643cf112d029295f654247bf9b5f78",
+      "bytes": 1512
+    }
+  }
+}

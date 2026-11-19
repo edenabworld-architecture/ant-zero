@@ -1,0 +1,9 @@
+{
+  "technical_gate": "PASS",
+  "art_gate": "NOT EVALUATED",
+  "stage_B0": "RECORDED USER SIGNOFF",
+  "stage_B1": "BLOCKED",
+  "adr_001": "PROPOSED",
+  "verified_images": 4,
+  "errors": []
+}

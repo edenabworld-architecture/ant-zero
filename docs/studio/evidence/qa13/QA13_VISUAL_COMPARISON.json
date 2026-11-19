@@ -1,0 +1,32 @@
+{
+  "schema": "antzero-b2-qa13-comparison-v1",
+  "status": "VISUAL_EVIDENCE_BUILT",
+  "approved_frame": {
+    "sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+    "dimensions": [
+      640,
+      360
+    ]
+  },
+  "runtime_world": {
+    "sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+    "dimensions": [
+      640,
+      360
+    ]
+  },
+  "approved_to_runtime": {
+    "different_pixels": 0,
+    "total_pixels": 230400,
+    "different_ratio": 0.0,
+    "bbox": null,
+    "assessment": "PIXEL_IDENTICAL"
+  },
+  "boards": {
+    "docs/studio/evidence/qa13/QA12_APPROVED_VS_B2_RUNTIME_WORLD_640x360.png": "c1281dce2346d2aa2438e8a3b13f00fbdb9b7f1b94723e0f31bd945979edf55e",
+    "docs/studio/evidence/qa13/CLAUDE_EXPEDITION_VS_B2_RUNTIME_WORLD_640x360.png": "d5a68ac6e7a59f9df6719bffca6584443bb63b161f492d5601ca26e4183aa7d8",
+    "docs/studio/evidence/qa13/B2_RUNTIME_VS_QUEEN_INTERACTION_640x360.png": "9cb16468f7d8ac5ebfe96065458119ce5d77c4564fb8421f9d08d2eda82b0517",
+    "docs/studio/evidence/qa13/QA12_TO_B2_LOCALIZED_PIXEL_DIFF_X8.png": "9f685877c80b3c7624a986669a83d177305938b64ccfa50612090a0af2ec84bd"
+  },
+  "note": "Boards are lossless source/runtime juxtaposition. No retouching or replacement art is applied."
+}

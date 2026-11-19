@@ -1,0 +1,43 @@
+{
+  "schema": "antzero-release-manifest-qa12-v1",
+  "build": "v30.61 B1 QA12 CLAUDE SOURCE FIDELITY",
+  "correction": "QA11 rejected for insufficient art quality",
+  "method": "REAL_CLAUDE_SOURCE_RUNTIME_CAPTURE_NOT_NEW_CODEX_DRAWING",
+  "source_modules": [
+    "modules/hub_nest_v260.js",
+    "modules/hive_claude_slice_v359.js",
+    "modules/source_pixel_ecology_master_v347.js"
+  ],
+  "candidate_sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+  "determinism": {
+    "independent_captures": 2,
+    "identical_sha256": true,
+    "fixed_random_seed": true,
+    "fixed_game_time": true,
+    "fixed_camera_and_player_position": true
+  },
+  "quality_evidence": {
+    "qa11_unique_rgb_colors": 328,
+    "qa12_unique_rgb_colors": 3254,
+    "golden_side_by_side_complete": true,
+    "visual_inspection_complete": true
+  },
+  "verification": {
+    "qa12_technical_checks": 27,
+    "unified_passed": 29,
+    "expected_blocked": 1,
+    "failed": 0,
+    "total": 30
+  },
+  "preservation": {
+    "protected_files_checked": 8485,
+    "missing": 0,
+    "mismatched": 0
+  },
+  "approval": {
+    "B1": "PENDING_MANUAL_ART_REVIEW",
+    "B2": "BLOCKED_UNTIL_B1_APPROVAL",
+    "runtime_source_modified": false,
+    "art_quality_approved": false
+  }
+}

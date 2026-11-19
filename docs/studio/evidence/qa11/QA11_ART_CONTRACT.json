@@ -1,0 +1,50 @@
+{
+  "schema": "antzero-b1-qa11-code-native-contract-v1",
+  "authoring": {
+    "empty_canvas_rebuild": true,
+    "ImageDraw_used": false,
+    "image_generation_used": false,
+    "previous_candidate_used_as_paint_base": false,
+    "runtime_primitive_overlay": false,
+    "authored_landmarks": true,
+    "scanline_silhouettes": true,
+    "semantic_layers": [
+      "background",
+      "architecture",
+      "actors",
+      "lighting",
+      "foreground"
+    ],
+    "deterministic_cluster_texture": true,
+    "unseeded_random_calls": 0
+  },
+  "composition": {
+    "view": "TOP_DOWN_ADR001_A",
+    "queen": "RIGHT_FOCAL_THIRD",
+    "brood_alcove": "LEFT_FUNCTIONAL_CLUSTER",
+    "sortie_throat": "TOP_CENTER_OPEN_BURROW",
+    "interaction_lane": "BOTTOM_CENTER_TO_QUEEN",
+    "labels_required": false
+  },
+  "queen_anatomy": {
+    "abdomen_tergites": 5,
+    "waist_nodes": 2,
+    "thorax": 1,
+    "head": 1,
+    "articulated_legs": 6,
+    "antennae": 2,
+    "opposed_mandibles": 2,
+    "wing_scars": 2
+  },
+  "lighting": {
+    "warm_queen_sources": 1,
+    "cool_fungal_sources": 3,
+    "quantized_bands": 4,
+    "blurred_glows": 0
+  },
+  "approval": {
+    "B1": "PENDING",
+    "game_applied": false,
+    "art_approved": false
+  }
+}

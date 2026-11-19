@@ -1,0 +1,31 @@
+{
+  "baselineZip": "ANT_ZERO_v30_61_QA7_D2_REVERSIBLE_LEGACY_CLEANUP_PLAYABLE.zip",
+  "baselineZipSHA256": "283ef08df78752bab0dcdeb733a5ed643cf2f796c1746543bd341c27df717a64",
+  "filesInBaseline": 9100,
+  "changedOriginalFilesBeforeRevert": [
+    "VERIFY_DEBT_D2.bat",
+    "docs/debt/D1_behavior_lock_results.json",
+    "docs/debt/D1_guard_results.json"
+  ],
+  "missingBaselineFiles": [],
+  "restoredToExactZipBytes": [
+    "docs/debt/D1_behavior_lock_results.json",
+    "docs/debt/D1_guard_results.json"
+  ],
+  "newFiles": [
+    "UPDATE_LIST_D2_1.md",
+    "README_D2_1_REVERSIBLE_COMPATIBILITY.md",
+    "tools/debt_d2_recover.cjs",
+    "tools/debt_d2_with_legacy.cjs",
+    "tools/debt_d2_compat_contract.cjs",
+    "docs/debt/D2_1_FULL_VERIFICATION.log",
+    "docs/debt/D2_1_FULL_VERIFICATION.exit",
+    "docs/debt/D2_1_B1_GATE_TEST.log",
+    "docs/debt/D2_1_VERIFICATION_SUMMARY.json",
+    "docs/debt/D2_1_HTTP_SMOKE.json",
+    "docs/debt/D2_1_SOURCE_DIFF.json"
+  ],
+  "allowedChangedOriginalFiles": [
+    "VERIFY_DEBT_D2.bat"
+  ]
+}

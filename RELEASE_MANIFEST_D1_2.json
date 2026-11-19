@@ -1,0 +1,29 @@
+{
+  "build": "ANT_ZERO_v30_61_QA7_D1_2_EXACT_HP",
+  "basedOn": "ANT_ZERO_v30_61_QA7_D1_1_FULL_VERIFICATION_PLAYABLE.zip",
+  "baseSha256": "5c8033289c86ba953524d047117be30e3ad74cd7d8bdf47223e181dd8e4c334a",
+  "artApproved": false,
+  "B1": "PENDING",
+  "runtimeModuleChanged": "modules/companion_combat_rule_v306.js",
+  "moduleSha256": "0f2c8cca110285ff6961e9c248fe85750caf2caf7523c0cd6635678dfae04ef0",
+  "runtimeScriptCount": 188,
+  "sourceModuleCount": 196,
+  "checks": {
+    "full": {
+      "autoGate": "PASS",
+      "passed": 22,
+      "expectedBlocked": 1,
+      "failed": 0,
+      "total": 23,
+      "releaseReady": false
+    },
+    "d1Assertions": 58,
+    "d1GoldenFields": 23,
+    "checkpointHpError": 0
+  },
+  "historicSaveThreeGenerations": "NOT TESTED",
+  "windowsManual": "NOT TESTED",
+  "runtimeFPSImprovement": "NOT CLAIMED",
+  "approvalsAltered": false,
+  "artAltered": false
+}

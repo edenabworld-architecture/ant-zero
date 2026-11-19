@@ -1,0 +1,27 @@
+{
+  "release_id": "B1_GATE_TECH_ONLY",
+  "runtime_version": "30.61",
+  "source_zip_sha256": "0fded145ae2e913064f33d4ede1fda0101f05f024eac04d497162ff345d61be7",
+  "gate": "B0 APPROVED / ADR001 PROPOSED / B1 BLOCKED",
+  "changed_runtime_js": 0,
+  "changed_original_assets": 0,
+  "new_game_png": 0,
+  "art_improved": false,
+  "windows_real_play": "NOT_VERIFIED",
+  "static_test": "PASS",
+  "independent_art_tool_unit_tests": "13/13 PASS",
+  "studio_integrated_spoof_test": "PASS",
+  "baseline_reference": "VALID",
+  "b1_candidate": "BLOCKED",
+  "release": "BLOCKED",
+  "new_or_modified_files_sha256": {
+    "tools/b1_art_preflight.py": "59a118a5d739e1b66bce3f0144c174f7b49c6b49dae51e2a3a26758ae04c94b1",
+    "tools/test_b1_art_preflight.py": "7c0886c225bc7c417a4f57340532eb8302b88180977bb95df4b5880368a9b611",
+    "tools/test_studio_b1_gate.cjs": "536744319e9483d0e87a868425664967443ece3bf77eec2ced801e5ce85ca83a",
+    "tools/studio_gate.cjs": "edf620c1a7e75f10655c102d34f736881d87d5bf27e33eb3671fd5839bab43f6",
+    "production/art/B1_ART_MANIFEST.json": "835424d8b3229f16c1768aa15c82a2679fb4b23442bd0e5eb62abb6042baf48a",
+    "docs/studio/B1_PIXEL_ART_PRODUCTION_QA.md": "c1d95a3926e88ca573dece63c469274fdd73c6a3ae6ec7346cf3ddbb4d8b558e",
+    "CHECK_STUDIO_ART_GATES.bat": "7d7546c7d1217fd459118b2019e5e80bc1b4b6a30ab4ea111da1c5fdb47507d3",
+    "README_B1_TECHNICAL_PRODUCTION_GATE.md": "f12c9b6d66c09bbaccefd213866e668fe1800deab773c976a616faf8fe9265fd"
+  }
+}

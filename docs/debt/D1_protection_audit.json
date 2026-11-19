@@ -1,0 +1,8 @@
+{
+  "schema": "antzero-d1-protected-input-audit-v1",
+  "basis": "ANT_ZERO_v30_61_QA7_D0_DEBT_AUDIT_PLAYABLE.zip",
+  "protectedByteIdentical": 8502,
+  "violations": [],
+  "protectionScope": "assets, modules, production/art, production/gates, AGENTS, DOCX, PDF, main HTML, Windows launcher",
+  "unprotectedScope": "D0/D1 reports and tools may change; actual user save file not included"
+}

@@ -1,0 +1,193 @@
+{
+  "version": "30.52",
+  "passed": true,
+  "checks": {
+    "boot": {
+      "passed": true,
+      "version": "30.52-claude-h1-native-slice",
+      "world": [
+        1920,
+        1080
+      ],
+      "initial": [
+        960,
+        576
+      ],
+      "originalArtwork": true
+    },
+    "locked_tunnels_and_movement": {
+      "passed": true,
+      "roomCount": 5,
+      "blockedAtX": 1189.005616131709,
+      "py": 576,
+      "valid2": true,
+      "valid5": true,
+      "closed": true,
+      "valid": true
+    },
+    "four_facility_round_trip": {
+      "passed": true,
+      "initial": {
+        "rooms": 9,
+        "showAll": true,
+        "npcs": [
+          "entrance",
+          "facility_expedition",
+          "facility_depot",
+          "facility_research",
+          "home",
+          "facility_brood",
+          "facility_archive"
+        ],
+        "topology": "waste|exit|expedition|depot|queen|research|brood|nursery|archive"
+      },
+      "checks": [
+        {
+          "name": "expedition",
+          "passed": true,
+          "title": "원정 작전실 · 통합 작전",
+          "returnedTitle": "제0군체 · 본진 4대 시설"
+        },
+        {
+          "name": "research",
+          "passed": true,
+          "title": "형질 연구실 · 생체 연구",
+          "returnedTitle": "제0군체 · 본진 4대 시설"
+        },
+        {
+          "name": "brood",
+          "passed": true,
+          "title": "친위 번식실 · 군단 편성",
+          "returnedTitle": "제0군체 · 본진 4대 시설"
+        },
+        {
+          "name": "archive",
+          "passed": true,
+          "title": "기록 표본실 · 군체 연대기",
+          "returnedTitle": "제0군체 · 본진 4대 시설"
+        }
+      ],
+      "child": "연구 개미 · 아르카",
+      "returned": "형질 연구실 · 생체 연구"
+    },
+    "route_replan_and_lock_guard": {
+      "passed": true,
+      "first": "expedition",
+      "valid": true,
+      "before": true,
+      "points": 35,
+      "invalidated": true,
+      "stats": {
+        "snapshots": 133,
+        "malformedDiscoveredRecovered": 0,
+        "positionRepairs": 1,
+        "legacySnapshots": 2,
+        "routeReplans": 2,
+        "routeInvalidated": 1,
+        "originalArtModifications": 0
+      }
+    },
+    "immediate_save_checkpoint": {
+      "passed": true,
+      "saved": true,
+      "position": [
+        1008,
+        540
+      ],
+      "disk": [
+        1008,
+        540
+      ],
+      "schema": "antzero_save_v2"
+    },
+    "legacy_save_generations": {
+      "passed": true,
+      "samples": [
+        [
+          "legacy-v1",
+          true,
+          7231,
+          960
+        ],
+        [
+          "legacy-v2",
+          true,
+          8118,
+          960
+        ],
+        [
+          "v30.50-native",
+          true,
+          9919,
+          [
+            1040,
+            600
+          ]
+        ],
+        [
+          "locked-room-recovery",
+          true,
+          9920,
+          [
+            960,
+            576
+          ]
+        ],
+        [
+          "malformed-optional-map",
+          true,
+          9921,
+          960
+        ]
+      ]
+    },
+    "save_generations_backup_recovery": {
+      "passed": true,
+      "first": true,
+      "backupCurrency": 3337,
+      "primaryCurrency": 3666,
+      "recovered": true,
+      "resin": 3337,
+      "origin": "자동 백업"
+    },
+    "one_hour_simulated_and_render_budget": {
+      "passed": true,
+      "simulatedSeconds": 3600,
+      "simulationWallMs": 87,
+      "avgRenderMs": 0.6,
+      "worstRenderMs": 33.9,
+      "opaquePixels": 230400,
+      "point": [
+        960,
+        576
+      ],
+      "cachedBackgrounds": 2
+    },
+    "claude_h1_native_slice": {
+      "version": "30.53-claude-h1-optimized",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 1,
+      "cacheHits": 80,
+      "lastBuildMs": 21.2,
+      "frames": 81,
+      "lightingPreActors": true,
+      "sourceCacheInvalidations": 0
+    }
+  },
+  "failures": [],
+  "pageErrors": [],
+  "measurements": {
+    "preview": "tools/VERIFY_V352_BROWSER_HIVE.png",
+    "browserErrors": 0
+  },
+  "limitations": [
+    "CI blocks all localhost navigation, so browser validation uses full game scripts inlined and a Storage API shim; Windows file server and persistence across real page reload require manual test"
+  ]
+}

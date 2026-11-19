@@ -1,0 +1,33 @@
+{
+  "version": "30.40",
+  "title": "native-hit-integrity-and-source-pixel-ecology",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V340.bat",
+  "new_modules": [
+    "modules/pixel_ecology_atlas_v340.js",
+    "modules/native_hurt_integrity_v340.js"
+  ],
+  "delivery_scope": "white rectangle hit regression and 24 species-authored destructible source-pixel art, no new raster images in active game",
+  "previous_assets_preserved": true,
+  "native_code_pixel": true,
+  "art_kinds": 24,
+  "art_damage_stages": 3,
+  "tested_enemy_types": 449,
+  "hurt_modes": [
+    "flash",
+    "invulnerable",
+    "hurt-pose"
+  ],
+  "hurt_render_cases": 1347,
+  "hurt_render_failures": 0,
+  "art_test_cases": 72,
+  "art_unique": 72,
+  "art_failed": 0,
+  "chromium_compat_passed": true,
+  "manual_windows_full_run": "pending",
+  "qa_reports": [
+    "tools/VERIFY_V340_VISUAL_BROWSER_REPORT.json",
+    "tools/VERIFY_V340_COMPAT_BROWSER_REPORT.json"
+  ]
+}

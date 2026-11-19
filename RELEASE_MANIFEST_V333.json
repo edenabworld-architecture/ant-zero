@@ -1,0 +1,20 @@
+{
+  "title": "ANT//ZERO",
+  "version": "30.33",
+  "build": "native-organic-ecology-and-hit-isolation",
+  "engine": "local-browser-js",
+  "module_count": 166,
+  "types_ecology": 24,
+  "ecology_damage_png": 72,
+  "hurt_roster_types": 449,
+  "hurt_render_tests": 1800,
+  "map_seeds": 1000,
+  "map_rooms": 27804,
+  "rect_room_seeds": 2048,
+  "godot_build": false,
+  "manual_windows_full_expedition_verified": false,
+  "main": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "launcher": "RUN_WINDOWS_STABLE.bat",
+  "verification": "VERIFY_ALL_V333.bat",
+  "headless_test": "tools/VERIFY_V333_CHROMIUM_REPORT.json"
+}

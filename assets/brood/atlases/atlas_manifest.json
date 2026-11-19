@@ -1,0 +1,934 @@
+{
+  "format": "AZ_BROOD_NATIVE_V1_WEBP_LOSSLESS_V309",
+  "tile": 96,
+  "directions": 16,
+  "poses": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt"
+  ],
+  "frames": 3,
+  "columns": 16,
+  "rows": 12,
+  "families": [
+    "leaf",
+    "weave",
+    "jaw",
+    "fire",
+    "army"
+  ],
+  "ranks": 5,
+  "rarities": [
+    "common",
+    "rare",
+    "unusual",
+    "mutant"
+  ],
+  "sprites": {
+    "leaf_r0_q0": {
+      "file": "assets/brood/atlases/leaf_r0_q0.webp",
+      "sha256": "4ebcf004ff0db57e44445b5fb6e6cbf146edcd71bcbd71f884ca98ab5ca55cc4",
+      "uniqueFrames": 176,
+      "bytes": 43176,
+      "sourceSha256": "c9a52adfb2fed7cbc105971a83655db514f60d5b276159fd72b96bd895f4eb56",
+      "sourceBytes": 196964,
+      "losslessPixelSha256": "7795e56739a5c8fa9bc1b17cf74f0e4e1176dd5e733a13ca2698df687facc2d8"
+    },
+    "leaf_r0_q1": {
+      "file": "assets/brood/atlases/leaf_r0_q1.webp",
+      "sha256": "7648d5ee62c9b74bc38088cd3bdcdb1495dbbe4e6fa0b5a99dc067cd258fb95e",
+      "uniqueFrames": 176,
+      "bytes": 42964,
+      "sourceSha256": "6ed1b54f3e2ac1e9a78af271a15820e1a7994c96657d0555a88dfbaf9cec5dc7",
+      "sourceBytes": 205136,
+      "losslessPixelSha256": "bcacc03e0c8f73aa41183974e4f5c80cc09f1f7a950e749806e516ee4c6428b6"
+    },
+    "leaf_r0_q2": {
+      "file": "assets/brood/atlases/leaf_r0_q2.webp",
+      "sha256": "e794e157fa2ca106be0d9bb7796c5a68b31f7753833366051e25ae1483cbd524",
+      "uniqueFrames": 176,
+      "bytes": 43214,
+      "sourceSha256": "767966405aaf2d403f3b82ca5861ef2312d960072c9bfd27667b4189b353f461",
+      "sourceBytes": 210069,
+      "losslessPixelSha256": "88c6019f79b84d0508cd621a50270737bb18232980bde0f68192297827263dee"
+    },
+    "leaf_r0_q3": {
+      "file": "assets/brood/atlases/leaf_r0_q3.webp",
+      "sha256": "47685a6c0dfcfbe504b195b504da6172da2b976f51aea97315d2d4756097ed9a",
+      "uniqueFrames": 176,
+      "bytes": 43640,
+      "sourceSha256": "7df08642a8fd8203f75cc39c58d07763654e4f384de4b80cdf67adf7e3e26da6",
+      "sourceBytes": 214558,
+      "losslessPixelSha256": "7768d13f697864504c2c911c0f48416e2eb94128ca40ac583744ff0fa88121d7"
+    },
+    "leaf_r1_q0": {
+      "file": "assets/brood/atlases/leaf_r1_q0.webp",
+      "sha256": "e8717ce56a3385c8943811afc81d14505233843003b6e7f06a15d89f560676e6",
+      "uniqueFrames": 176,
+      "bytes": 46732,
+      "sourceSha256": "cdb5d615641ff58e59f2b4398194d567e0b2c3f9bca9bcea7a59c05e8b3154af",
+      "sourceBytes": 214788,
+      "losslessPixelSha256": "9621e788d4b13055918019f6191b49e90339645c1a1f1a282f27747246f17efb"
+    },
+    "leaf_r1_q1": {
+      "file": "assets/brood/atlases/leaf_r1_q1.webp",
+      "sha256": "0705501b6ad6cdb9bffae19b4045110dd25cd16b2ad22b6f49a8010d0398824c",
+      "uniqueFrames": 176,
+      "bytes": 47316,
+      "sourceSha256": "a54bd706d6891d8d023a4db50fd84369ef9ad38e4c1de16af5edc5e4ee9ab48b",
+      "sourceBytes": 224004,
+      "losslessPixelSha256": "d7055c70df89058a9630f10fdcdab57161c6b77a5eb6cca5b919a58f61b44441"
+    },
+    "leaf_r1_q2": {
+      "file": "assets/brood/atlases/leaf_r1_q2.webp",
+      "sha256": "574184cd0bce1f6363293a68bcc94493a01d7ea694c001b15f111c219d5be9da",
+      "uniqueFrames": 176,
+      "bytes": 46988,
+      "sourceSha256": "d3d670b91b8983e4589abfc47df3a8904ba64a6eaf5765b26771720d5cf45082",
+      "sourceBytes": 228866,
+      "losslessPixelSha256": "1e3cbbfa1a4f912f64ea842a398a0a5d2c9761cd5946842d7b79084108f8e863"
+    },
+    "leaf_r1_q3": {
+      "file": "assets/brood/atlases/leaf_r1_q3.webp",
+      "sha256": "042bca58eeac6d2fa3e879b4b2f453764a4fc8e9a940de7501d6d90f642a2332",
+      "uniqueFrames": 176,
+      "bytes": 47314,
+      "sourceSha256": "a5c66800069601100d9de1a94fd9bb4d126e77f830f2d189f2781925d6d0bf2d",
+      "sourceBytes": 234769,
+      "losslessPixelSha256": "8334f4e02aa432b5c56a01ee765057bbfb7e27b20574a8c65951f631397268a7"
+    },
+    "leaf_r2_q0": {
+      "file": "assets/brood/atlases/leaf_r2_q0.webp",
+      "sha256": "6f01c7dea2ef62152e7cc95011e78c922000ef80819a5902eb0da692fe42a5df",
+      "uniqueFrames": 176,
+      "bytes": 49830,
+      "sourceSha256": "d17e2391a3fec58b8171c535a5a2b6082e7f6deb73a14306995a779c550165ba",
+      "sourceBytes": 232098,
+      "losslessPixelSha256": "388c95ecd4c017b2d327ad7e499848b0626bda3478fd607abbae20bb5a135698"
+    },
+    "leaf_r2_q1": {
+      "file": "assets/brood/atlases/leaf_r2_q1.webp",
+      "sha256": "9afc4a77b7d90540c60c542cf9e9a1315e3c08539017c7f031acd24351579830",
+      "uniqueFrames": 176,
+      "bytes": 49474,
+      "sourceSha256": "826fe2edc7248c75b1f1036047e9e266bea8da43cc5949ca83c7bc0675726ec0",
+      "sourceBytes": 241122,
+      "losslessPixelSha256": "078877a978ee5afe7dbb5860fe1327da56ec976854b430f2c777a0a33249bc05"
+    },
+    "leaf_r2_q2": {
+      "file": "assets/brood/atlases/leaf_r2_q2.webp",
+      "sha256": "f08f4bce29756c7e3ec1859b0d0bdac7ae831d1e0241fc2877fa960e45700f4e",
+      "uniqueFrames": 176,
+      "bytes": 49536,
+      "sourceSha256": "c90835ca653b785dab13bf65bf7a041dfa53ff243f26f2a31d43d4e6070b6cb4",
+      "sourceBytes": 244820,
+      "losslessPixelSha256": "cf5c138c475207fb008f9cfaa728e7ab55531466208452301d3b3000a2cd3c7c"
+    },
+    "leaf_r2_q3": {
+      "file": "assets/brood/atlases/leaf_r2_q3.webp",
+      "sha256": "d9d1836cd47c590d21ad21f464f13274c3f1cdacaf6781eeb0766c279abe6208",
+      "uniqueFrames": 176,
+      "bytes": 49818,
+      "sourceSha256": "2748cfb95b35286ad692d15a4935704ee74b21ff7801e373771cf0bcdf87f442",
+      "sourceBytes": 250397,
+      "losslessPixelSha256": "a73d8bbbc1929c0147f770f426bea1f4cb60ad49ec069879fd16d3c85d696e90"
+    },
+    "leaf_r3_q0": {
+      "file": "assets/brood/atlases/leaf_r3_q0.webp",
+      "sha256": "8f63715b43b512aeb8cf7ec8d512ffc3012ba22db34f031699ad5d4f2831afb0",
+      "uniqueFrames": 176,
+      "bytes": 52292,
+      "sourceSha256": "72e81e6c066ed857c6414c2c04ad13283dd392c09400908a306bd026fc4a1b3a",
+      "sourceBytes": 255354,
+      "losslessPixelSha256": "a5e2110d4123ddbc7574cfde5fa3ea2199c0c94da4a10041d0c919cc104131fd"
+    },
+    "leaf_r3_q1": {
+      "file": "assets/brood/atlases/leaf_r3_q1.webp",
+      "sha256": "a26da5b5fa0666b3f85e29ab9a5ab7b77324e0aac45364d4bd0f42d7caa84ed0",
+      "uniqueFrames": 176,
+      "bytes": 52208,
+      "sourceSha256": "29eed3a1403095a5194ccc810108fb1b8b3e0e914bd8a942684a31a0b1c65c51",
+      "sourceBytes": 263296,
+      "losslessPixelSha256": "103101e75df98f10be392ba8fc8f06c5448f178aaf7d627051779c2c49c4f68e"
+    },
+    "leaf_r3_q2": {
+      "file": "assets/brood/atlases/leaf_r3_q2.webp",
+      "sha256": "64bd059f7a5cdfdeb1d425c24ca55db87663b805df1079bf5396efc004a60004",
+      "uniqueFrames": 176,
+      "bytes": 52800,
+      "sourceSha256": "c730c017f6dbef581cd4f41855b79889b4deeb178bd129f251a524e3e8d31140",
+      "sourceBytes": 269877,
+      "losslessPixelSha256": "f946a7132b85b76618b7c10bf58060fc78418d8935cf308de3941c4fb48effd4"
+    },
+    "leaf_r3_q3": {
+      "file": "assets/brood/atlases/leaf_r3_q3.webp",
+      "sha256": "aa5fe15e15b96d51acaabee4ef0f89920df423536beeb3fe279421d6323ef143",
+      "uniqueFrames": 176,
+      "bytes": 53558,
+      "sourceSha256": "09306d690d3fef31d9fa7213efd2e4ce77a424ca92cbb5067e318e5472049617",
+      "sourceBytes": 275464,
+      "losslessPixelSha256": "7046f029311de9282db74cb9a1110e3eec45811fbbc7cbce190a95e8ef498ca5"
+    },
+    "leaf_r4_q0": {
+      "file": "assets/brood/atlases/leaf_r4_q0.webp",
+      "sha256": "d3e4d780c991c05e2e8ab4e51f0b1f3a4ec4fa47fe19a067860f6e3fa2d0f6c7",
+      "uniqueFrames": 176,
+      "bytes": 56432,
+      "sourceSha256": "86cc48047cd36de7d54374f6966de7e38769d872d70927b5c368e34204c4b290",
+      "sourceBytes": 266627,
+      "losslessPixelSha256": "a7a8acfc3cfe81faec592d31285894cc2be915bb79ee906fc79c3d1d66c75311"
+    },
+    "leaf_r4_q1": {
+      "file": "assets/brood/atlases/leaf_r4_q1.webp",
+      "sha256": "b140aed84a79bedc12cdf6cd8984782b851781b59794744931b98114eddf3da3",
+      "uniqueFrames": 176,
+      "bytes": 56562,
+      "sourceSha256": "2b39d601f4346f5803a1fcc48c278e8904dde7c53666ee07cd38eb725f53b932",
+      "sourceBytes": 275937,
+      "losslessPixelSha256": "f483fffe4881dfd66ffdce893e28d62e8996798a032f9c6bdabc83ed954f7f68"
+    },
+    "leaf_r4_q2": {
+      "file": "assets/brood/atlases/leaf_r4_q2.webp",
+      "sha256": "40e73cfd96ad324b40f4ef1694b31c41863059e2981190f8554a9a102906eea5",
+      "uniqueFrames": 176,
+      "bytes": 56976,
+      "sourceSha256": "b00333321cc73fe3130b1b0b26d073bd36a3e66b741f63c8e07bb5cc5b61ea5d",
+      "sourceBytes": 280603,
+      "losslessPixelSha256": "d638aa603d6c7b38f313482e9c52640f2aaf9eea1c6f6d3dc12bc1e88b3c3fad"
+    },
+    "leaf_r4_q3": {
+      "file": "assets/brood/atlases/leaf_r4_q3.webp",
+      "sha256": "ba9002192bbda6b0cb09d4923480b60b3cdd08b192d409d75bd6c880d0719055",
+      "uniqueFrames": 176,
+      "bytes": 57574,
+      "sourceSha256": "2744bf07573843db2ac3b5588244faf449b6314ee92d37cca44b281599978088",
+      "sourceBytes": 286242,
+      "losslessPixelSha256": "a66d957d90d0ff0e249a0894ecd31b031727338aadcd22dfc24238f23b994c9b"
+    },
+    "weave_r0_q0": {
+      "file": "assets/brood/atlases/weave_r0_q0.webp",
+      "sha256": "8e833a862cc92497b939eeb11d5c0e9dc6ded2f089bcb10c6b5d0dac7afbdeab",
+      "uniqueFrames": 176,
+      "bytes": 41438,
+      "sourceSha256": "6461b4d782df56282680ccabf1c1f5f6c65b271c69827f03291738738eef6673",
+      "sourceBytes": 193120,
+      "losslessPixelSha256": "35e659015fae52fc64f7f5055776563c35fd65b5c0a8a05d74fa9cab798d91af"
+    },
+    "weave_r0_q1": {
+      "file": "assets/brood/atlases/weave_r0_q1.webp",
+      "sha256": "6bfb6e440e481c3feefaf98538f5f2e7d8535c5ced101bceee3d6e8c89fb8f60",
+      "uniqueFrames": 176,
+      "bytes": 41512,
+      "sourceSha256": "1ce67c75fcedb7252821ec7d7a6b70524ccb9eff1e3b4900a17021228c5a21cb",
+      "sourceBytes": 200434,
+      "losslessPixelSha256": "80bb254dbf1c649eda9bce04341b3564107e5d6197417244f6de8de43a16adcb"
+    },
+    "weave_r0_q2": {
+      "file": "assets/brood/atlases/weave_r0_q2.webp",
+      "sha256": "22b198b4ed327fff0cfac9916f27bf822fee6f13fa9862669a0b33873066c312",
+      "uniqueFrames": 176,
+      "bytes": 41506,
+      "sourceSha256": "9bec9852c75f66569833ffcc4d464671b8f4a8b80046baa8b7e16ccb0f5433d9",
+      "sourceBytes": 204829,
+      "losslessPixelSha256": "54bc7ebbe556e3459b9d12c1fc01909936009f63499a33d00b0d0765bef40a80"
+    },
+    "weave_r0_q3": {
+      "file": "assets/brood/atlases/weave_r0_q3.webp",
+      "sha256": "1523c4b00cd9f18b70c73ea8da056d4636327680a002c4380a3014a547b0c0a2",
+      "uniqueFrames": 176,
+      "bytes": 41866,
+      "sourceSha256": "1df0c77223fbcfccf873e72dd16990c1eab4f6fac950edea962e41c3ac6c0710",
+      "sourceBytes": 209323,
+      "losslessPixelSha256": "2937999f12d1d16b4e25b6d16ca9c87c000f13ceb267865e790f0bd630635399"
+    },
+    "weave_r1_q0": {
+      "file": "assets/brood/atlases/weave_r1_q0.webp",
+      "sha256": "e0f0074cc516b90567ac665aac5fae373cc9c1893a412d8854596c1ebe3f9129",
+      "uniqueFrames": 176,
+      "bytes": 45968,
+      "sourceSha256": "628b755a29bdcc771fee21a3a45d40c380e514b7d453814a9fbd42b4ad548dd8",
+      "sourceBytes": 208988,
+      "losslessPixelSha256": "e56ff74f36a6e97928eac97f7b06f7ce2b5c33fc6a5471d2afd092e9e831a085"
+    },
+    "weave_r1_q1": {
+      "file": "assets/brood/atlases/weave_r1_q1.webp",
+      "sha256": "1c864599aecf9d194a86493c727415565e214826157d15340036680687bde299",
+      "uniqueFrames": 176,
+      "bytes": 45662,
+      "sourceSha256": "f88536e65b5510a6f65ba30ec3ba17784a30b7baf7b81f9493802df995c1e46f",
+      "sourceBytes": 216545,
+      "losslessPixelSha256": "6485a1261fa2dbdedce2283cefce59432170375f2e990d78aa047a5ddde3b82d"
+    },
+    "weave_r1_q2": {
+      "file": "assets/brood/atlases/weave_r1_q2.webp",
+      "sha256": "92d546049d088cd86ddb764448281a82b954cced922eb62185ce75b9ba1d34d4",
+      "uniqueFrames": 176,
+      "bytes": 45974,
+      "sourceSha256": "3ef1e292a7806809d9f8e54d966e5ada44feff2ca1f78717da7b2e84b2d78939",
+      "sourceBytes": 221325,
+      "losslessPixelSha256": "f3d3f76453eed507c270e63052a78e034ab03e80b015e84439e8f6a57bcc06e1"
+    },
+    "weave_r1_q3": {
+      "file": "assets/brood/atlases/weave_r1_q3.webp",
+      "sha256": "7b15351ff2ff73137234156bbd0c74361bde16f1ecc3204bd7beefc8013ec4f5",
+      "uniqueFrames": 176,
+      "bytes": 46204,
+      "sourceSha256": "9a48a53def2584c8955a15fe2d203267f4fe9bfbd093720dd2553408817970fc",
+      "sourceBytes": 227642,
+      "losslessPixelSha256": "344f55ba0d83799f7e8a91c0ec0617f6a6da70cbd3dcfbe2fccf5fc1e350b329"
+    },
+    "weave_r2_q0": {
+      "file": "assets/brood/atlases/weave_r2_q0.webp",
+      "sha256": "5a5d34948aba1d10a698517333b74a074e4c37e916a54cd4c0797990a15cce2d",
+      "uniqueFrames": 176,
+      "bytes": 49574,
+      "sourceSha256": "b3919d6c965affeb94d42fee49a968ce3094e295ceac9df6d110567b465a7970",
+      "sourceBytes": 228254,
+      "losslessPixelSha256": "61c6f25f81d7c0edb9936b4e9adec6e903df103424aecc1817db1679675cec64"
+    },
+    "weave_r2_q1": {
+      "file": "assets/brood/atlases/weave_r2_q1.webp",
+      "sha256": "f9675b6eab0da1c3464ebcd7b49f8cc00cfd357f85721fd7d6f7b3082fb8101c",
+      "uniqueFrames": 176,
+      "bytes": 49514,
+      "sourceSha256": "79c1a8f98c4004b9e8d89601d874f6972cccae41b309cfaa84af88a5198a1916",
+      "sourceBytes": 236721,
+      "losslessPixelSha256": "b19efc9d73c6b91f6f4f05061daa4abc2b36353aa8fc2254432ab7231bf238e7"
+    },
+    "weave_r2_q2": {
+      "file": "assets/brood/atlases/weave_r2_q2.webp",
+      "sha256": "d6b0c7e6573dcd0d47980e0801addf8a3c0ca683e59faaa2c9b40eb3889b2ed4",
+      "uniqueFrames": 176,
+      "bytes": 49066,
+      "sourceSha256": "61d53645103eb3d70bd7a624c741a00324567dc15402b3d813658a57dba22a93",
+      "sourceBytes": 240433,
+      "losslessPixelSha256": "7ce712441ae66a83c00aba00a7228a867076eb1b7f57e6302d00d0cd82c1a6a7"
+    },
+    "weave_r2_q3": {
+      "file": "assets/brood/atlases/weave_r2_q3.webp",
+      "sha256": "56e94eb2dc418638a1cbdbbcfcee6574cf34c82e1af31f4e276e0ec5b4fbfca7",
+      "uniqueFrames": 176,
+      "bytes": 49924,
+      "sourceSha256": "b9b50be62db41d396f09bd29b776002123a13fcd2f77bfb89eea96aea688d47d",
+      "sourceBytes": 246790,
+      "losslessPixelSha256": "152c473b724c971c7bb124e6e2c046c7f0a7ba8f502b86d5b7237ff43cc6ca54"
+    },
+    "weave_r3_q0": {
+      "file": "assets/brood/atlases/weave_r3_q0.webp",
+      "sha256": "e004a01f4351d3f78f67ad48e1a563e3b333b62a34ae7a2161c9a60cbb47a168",
+      "uniqueFrames": 176,
+      "bytes": 51088,
+      "sourceSha256": "91d26d521f68bdc91b318ffbac6f4f74467db5960692ff7952028bf4851dc31b",
+      "sourceBytes": 244097,
+      "losslessPixelSha256": "f24e131e531f5697ec0d1143f8dc664da52fa9d4500f35eaaef475db288756a9"
+    },
+    "weave_r3_q1": {
+      "file": "assets/brood/atlases/weave_r3_q1.webp",
+      "sha256": "d8b0e09f5f3dc59711c1b899e6ccc7649f7097ba0429227784ac257971af5fe8",
+      "uniqueFrames": 176,
+      "bytes": 51302,
+      "sourceSha256": "44457ca4ac40411d46b22c57e6cff0417563c548c339c8b3b9085b924adede3c",
+      "sourceBytes": 251211,
+      "losslessPixelSha256": "c5ea1e76e5e5eb07745c38defba3a9f89bcd0bd83757139a14897afbeab40055"
+    },
+    "weave_r3_q2": {
+      "file": "assets/brood/atlases/weave_r3_q2.webp",
+      "sha256": "6d17ed38e845cd1c9c14d1349f05d8ccabd038aee44f823e2db0fe9daf12037a",
+      "uniqueFrames": 176,
+      "bytes": 51012,
+      "sourceSha256": "8549dc158009e8e9fff7913f89c3fd39a21aae0fb5d8b8cdd3e9ca316b1f67eb",
+      "sourceBytes": 255460,
+      "losslessPixelSha256": "5e39905c64bc6f8036b34e5964e5b931dd7f6b0809ac3d3645611ebf4fdd112e"
+    },
+    "weave_r3_q3": {
+      "file": "assets/brood/atlases/weave_r3_q3.webp",
+      "sha256": "9a4406f4e717545b97bfecb73952586d9364cad13164fa549d25152f5d679e4e",
+      "uniqueFrames": 176,
+      "bytes": 51546,
+      "sourceSha256": "8c363a676604e31a0bd667d238cc559e4401fad778f790aa8dcc988d4534ec84",
+      "sourceBytes": 262919,
+      "losslessPixelSha256": "d0da2d17b04a010eae286d8b3d93ddc99e5b43c49be8b30493622be1a4ac20fe"
+    },
+    "weave_r4_q0": {
+      "file": "assets/brood/atlases/weave_r4_q0.webp",
+      "sha256": "860ba1143c85f34a0b0bb3a6d020839af5d43731482efb72fde3b97afb4f9394",
+      "uniqueFrames": 176,
+      "bytes": 55356,
+      "sourceSha256": "a994aec41cd5b9de7533763b9b0219440de29be1ab66381979204e1dd310bb71",
+      "sourceBytes": 252862,
+      "losslessPixelSha256": "240a935c86b5419029bcb0c5eea928b8b874c7cf1c1915f2ed3698e54f6e5a05"
+    },
+    "weave_r4_q1": {
+      "file": "assets/brood/atlases/weave_r4_q1.webp",
+      "sha256": "100d91050214b305ff73628b5c9cfcb460432193a283a0e2736b1575e7a5786e",
+      "uniqueFrames": 176,
+      "bytes": 55786,
+      "sourceSha256": "374b00b88d877e4edb717129680f759d09c467cbc766bbf753e38de6bf4b90ac",
+      "sourceBytes": 259897,
+      "losslessPixelSha256": "53b9cf6db418d0adebe430137c515c2f61ba72650dc6fd6920211e808f0b2fb6"
+    },
+    "weave_r4_q2": {
+      "file": "assets/brood/atlases/weave_r4_q2.webp",
+      "sha256": "f26cf4e69c5862a4e96f47415f5a778f236fc335a744475df354b7169ac3786f",
+      "uniqueFrames": 176,
+      "bytes": 55842,
+      "sourceSha256": "103d87895beecd757e9950b5bcdbae9682c97b6eac485481cd195a891d6f2198",
+      "sourceBytes": 263866,
+      "losslessPixelSha256": "362e85c75506b83e42854a8549f9e9200313b9cd04d801550689e7a01201f9fd"
+    },
+    "weave_r4_q3": {
+      "file": "assets/brood/atlases/weave_r4_q3.webp",
+      "sha256": "7aae97ca758ff7fc6a8adfc3633bf8456fb727d2df40b5950aa9c4160fa8b846",
+      "uniqueFrames": 176,
+      "bytes": 56288,
+      "sourceSha256": "83a6487d96f4b0bb24f2b693227da208d7fb9e5bc6ba85b37f46d679c74ec1cc",
+      "sourceBytes": 272029,
+      "losslessPixelSha256": "c1be58a78755819b368e74d68077909abace4db9ded22c0012b0300dfd06ebca"
+    },
+    "jaw_r0_q0": {
+      "file": "assets/brood/atlases/jaw_r0_q0.webp",
+      "sha256": "2b5be0c6d181a682244e74e33cbdaf0b2d0785ac75fa31df40e667584c3169b9",
+      "uniqueFrames": 176,
+      "bytes": 42420,
+      "sourceSha256": "cd7022f8bbc7074e665073963e6080455464cf67254cbe495fd7c2011218d88d",
+      "sourceBytes": 190991,
+      "losslessPixelSha256": "7b9cf126b6ea0fffe2e570925530d0b47d5d22edb8d75b146c02f31c291dc168"
+    },
+    "jaw_r0_q1": {
+      "file": "assets/brood/atlases/jaw_r0_q1.webp",
+      "sha256": "24472496d9f63c4e31a40a2f378e85be3ec1ec72a6f139028995d5749aca7edb",
+      "uniqueFrames": 176,
+      "bytes": 42292,
+      "sourceSha256": "e7aa70484626e00ed4d7cd2bcde3c809de1bd241f7b45a499cbd911fd29542fe",
+      "sourceBytes": 198871,
+      "losslessPixelSha256": "32fc10e1925ecc542bafa565d945bf7e434abe55881bfcfb0b9b3d66c92614af"
+    },
+    "jaw_r0_q2": {
+      "file": "assets/brood/atlases/jaw_r0_q2.webp",
+      "sha256": "6bf5e190d36dd924632cc52075cb7a32ba94bd3242f46a6cfb76907870fb0063",
+      "uniqueFrames": 176,
+      "bytes": 42462,
+      "sourceSha256": "c6e01953c17e5f03a70bb24ae18ed843853c25dba0bb87ae165e3c7e91545663",
+      "sourceBytes": 203370,
+      "losslessPixelSha256": "476302bbd8eb9c778b205a0f180ab9b21484f908e695ab048b04194fcdacd339"
+    },
+    "jaw_r0_q3": {
+      "file": "assets/brood/atlases/jaw_r0_q3.webp",
+      "sha256": "13a9543f7eea1e9df956a7f353cfd784873eb1944023655a4503f92cefa4dacb",
+      "uniqueFrames": 176,
+      "bytes": 42750,
+      "sourceSha256": "733aeadce977e4206cfdb76471e211ebe23127ddfec61a5df49e41805eeebd21",
+      "sourceBytes": 206093,
+      "losslessPixelSha256": "57c55bc7ffb21257b306ab22b266d5c4d85fda25f22edb35b6a85e418286741f"
+    },
+    "jaw_r1_q0": {
+      "file": "assets/brood/atlases/jaw_r1_q0.webp",
+      "sha256": "98a215c4adfcef1febfbb26a035ab6aa70f99869eaa1d3b9fba8e7e315eb3c7f",
+      "uniqueFrames": 176,
+      "bytes": 45464,
+      "sourceSha256": "d75ca0cd247ca1c1a3a1087587ee1e4049be70d591ea71508414cd5ee2bd11ca",
+      "sourceBytes": 207589,
+      "losslessPixelSha256": "28664d09754d83dc626d597f1a31c9d9b69fd5201c7052a3ae6c1d27647d93b3"
+    },
+    "jaw_r1_q1": {
+      "file": "assets/brood/atlases/jaw_r1_q1.webp",
+      "sha256": "8904740a9f70d8afc059414746e6f048b45c482ac6fcb554dd0a2e6d47a68c6c",
+      "uniqueFrames": 176,
+      "bytes": 45448,
+      "sourceSha256": "c7ae7c25fe1f0c3b50315f7f22baa0565b80df88662279f69d8ecba08b7b4a71",
+      "sourceBytes": 215105,
+      "losslessPixelSha256": "217bff4e50a1b9d1578a3b2fa26208a5d903701626d0e4afebf23c5ce9fbfa1b"
+    },
+    "jaw_r1_q2": {
+      "file": "assets/brood/atlases/jaw_r1_q2.webp",
+      "sha256": "9a3739eb42fbcdca2324481f4df99f90f3a12ab5cacc80ee1081a07de627a259",
+      "uniqueFrames": 176,
+      "bytes": 45494,
+      "sourceSha256": "2dd50d54da9345739c713b52e5031f759692b2a08ccf9110f27e042796fb25b9",
+      "sourceBytes": 219939,
+      "losslessPixelSha256": "367ef34be1c84849c6f22f93af8c13f717976b8618c3f4987f37acaba402211f"
+    },
+    "jaw_r1_q3": {
+      "file": "assets/brood/atlases/jaw_r1_q3.webp",
+      "sha256": "38debee75cc929b299627155a0b2097a68dd09345b0cca5e8443ed2020ecceae",
+      "uniqueFrames": 176,
+      "bytes": 46216,
+      "sourceSha256": "b288ac4647b65ec1859fd9a89291cc52a2fa237134a84cfe6073b13e93ee2c19",
+      "sourceBytes": 224058,
+      "losslessPixelSha256": "89a8a339a8e742fac9ab66115fa62456c3d0d1abe6fe60c7e81c1b2685b86c15"
+    },
+    "jaw_r2_q0": {
+      "file": "assets/brood/atlases/jaw_r2_q0.webp",
+      "sha256": "b00fa8790f8b95c138b2edb781a3ea899f17d4b9c9b43dfe9eced6d31f1a0469",
+      "uniqueFrames": 176,
+      "bytes": 49480,
+      "sourceSha256": "bda71f0ec610c69b04eaf0f10fa2b8ca71975cab64e880dbf883bf2dc08781e3",
+      "sourceBytes": 224249,
+      "losslessPixelSha256": "37bdbe136f33099f627a568c00791c4773ef580a011b610ab431daf5bfa84d43"
+    },
+    "jaw_r2_q1": {
+      "file": "assets/brood/atlases/jaw_r2_q1.webp",
+      "sha256": "e481411a874c6ad0596a44a1a18e92492d89050fc1c6a06e05c237cf7e281ef9",
+      "uniqueFrames": 176,
+      "bytes": 49354,
+      "sourceSha256": "53a1371ba38394ef9ac20f004105f2764c33aff2aa86cbadb4d6a1c446d6ae8b",
+      "sourceBytes": 232676,
+      "losslessPixelSha256": "dc35ffd2ceb5d31f40c718872f57baab436f1559b679ac2b98edec1a7d715da5"
+    },
+    "jaw_r2_q2": {
+      "file": "assets/brood/atlases/jaw_r2_q2.webp",
+      "sha256": "f9e401e0349b3e2d7a334822c3f46055e74c8595a342fe7e3bf2ef231cf774b0",
+      "uniqueFrames": 176,
+      "bytes": 49334,
+      "sourceSha256": "be5c59cf93bf3f71f948b197f1c7d28de4ef7d098b15e0068a8985bd2b223cd7",
+      "sourceBytes": 238124,
+      "losslessPixelSha256": "188a268ce8f47303423a29d3cef289d35d8a12f98468ab0af8786ee9a3a8b107"
+    },
+    "jaw_r2_q3": {
+      "file": "assets/brood/atlases/jaw_r2_q3.webp",
+      "sha256": "7bdaf9efd5c40b3f2d5055387c097974bb823440e4a4975bf6b2fa82326b1daa",
+      "uniqueFrames": 176,
+      "bytes": 49870,
+      "sourceSha256": "79159cd3fdbf2a51fc4e201b00a77a8cfcfcd272415ef649c9d79bad2993168b",
+      "sourceBytes": 243669,
+      "losslessPixelSha256": "8130a919f146c4355d1a479a4f099cfb9b2cfe20e9208435bedc9b971d2ce4e4"
+    },
+    "jaw_r3_q0": {
+      "file": "assets/brood/atlases/jaw_r3_q0.webp",
+      "sha256": "9763b0e922ab6090e6020d6673ac531f15dba954ff37a5a0c4524bc522211e13",
+      "uniqueFrames": 176,
+      "bytes": 53012,
+      "sourceSha256": "7511aeb1e17dc31b460a10c0649d2aefc02dd5c8e7048b2ebaaec706d4f7d427",
+      "sourceBytes": 241054,
+      "losslessPixelSha256": "e2d630286da2131a1f669d9ab743dc0cd1225dff6f41308c99e4271ebddc01ef"
+    },
+    "jaw_r3_q1": {
+      "file": "assets/brood/atlases/jaw_r3_q1.webp",
+      "sha256": "5e4b9a3e5a90ecb85e3bd0de89b8b8672f142e88d63501deca74b17ff409e0f1",
+      "uniqueFrames": 176,
+      "bytes": 52950,
+      "sourceSha256": "d38f46bd5c7d4d1d103bb8c745ddd4320ce3c28356d13f1e8c21ace35e6c8e47",
+      "sourceBytes": 249291,
+      "losslessPixelSha256": "2d74c02afe6156ac2476dc0022d5a9c870702ef753bc65f097b123c5a6b51629"
+    },
+    "jaw_r3_q2": {
+      "file": "assets/brood/atlases/jaw_r3_q2.webp",
+      "sha256": "0b627a99e9abac663352b85c71526ed5d2c453825dd44016bfe66b76b3a0096f",
+      "uniqueFrames": 176,
+      "bytes": 53004,
+      "sourceSha256": "bab673f690d250f8873e16a9c0760b3d84e7d04686fa1f1b6494360e9029aace",
+      "sourceBytes": 255250,
+      "losslessPixelSha256": "55ae4cf9c06467cd1dd26ac95e26fafe99997a9f45df7a65c013f1c1c434011d"
+    },
+    "jaw_r3_q3": {
+      "file": "assets/brood/atlases/jaw_r3_q3.webp",
+      "sha256": "3b996accb1a88757e2e0e711f8b4a6179cb55b4916d9724860e136949c2b4f9e",
+      "uniqueFrames": 176,
+      "bytes": 53460,
+      "sourceSha256": "9d4dcff7abe244e3f8225cf8bbc8682f6383ea4d3bd3ec7b3f8d06dd33dc4dac",
+      "sourceBytes": 259412,
+      "losslessPixelSha256": "31722fa3a4cd986bd57d75b96f75c0c8433fe2d59ccd3cdef699868d15572388"
+    },
+    "jaw_r4_q0": {
+      "file": "assets/brood/atlases/jaw_r4_q0.webp",
+      "sha256": "9981aa207d1d7b8b1e07e02c53f67f0d9c336390b5eb32a72b9535de78e4798a",
+      "uniqueFrames": 176,
+      "bytes": 56290,
+      "sourceSha256": "83178bf3dcc324658e36d7752606e85bca9647e7629126f9ca48925cad4e2ba2",
+      "sourceBytes": 253530,
+      "losslessPixelSha256": "c1da555abe292f00f2a3479b9cf994a7926709bc83a3823914e24a1a2b1c4bbd"
+    },
+    "jaw_r4_q1": {
+      "file": "assets/brood/atlases/jaw_r4_q1.webp",
+      "sha256": "b819e00bd1239e379bc25f8cf2c83c5390038695dacc6f05cac21cfb7dcab391",
+      "uniqueFrames": 176,
+      "bytes": 56330,
+      "sourceSha256": "62e3baedc25c03eee5ce85a78a7cb3d0a287adf7e202fff4ebe139f8b920dab5",
+      "sourceBytes": 261949,
+      "losslessPixelSha256": "e8fda9b2f547f923654bc8b44bff08b53b09f2e5194abea89fe789452533d23d"
+    },
+    "jaw_r4_q2": {
+      "file": "assets/brood/atlases/jaw_r4_q2.webp",
+      "sha256": "d5dae13e74064e91fffb65b499c8cef84ec5421e06069a759f50d8e853a5725f",
+      "uniqueFrames": 176,
+      "bytes": 56314,
+      "sourceSha256": "49c14cc7449aebe8e93208c2a1117fd7250ccab91e2f8605aa9d74a5dbd73959",
+      "sourceBytes": 265797,
+      "losslessPixelSha256": "1530454de9d44ab634909ec4a2588c367a76e13851755f67fa4bc3282a5c54d2"
+    },
+    "jaw_r4_q3": {
+      "file": "assets/brood/atlases/jaw_r4_q3.webp",
+      "sha256": "0d587a5bd489c8c1e7991102e99922bfc808f0030ce4e6745065334a4b5c9cf9",
+      "uniqueFrames": 176,
+      "bytes": 56904,
+      "sourceSha256": "54168c90da56a4fe4db9024df7c256a04b13979e83e070d5b683461acd00d102",
+      "sourceBytes": 268786,
+      "losslessPixelSha256": "bfd6603e4bc315b47f42b8ea13cd990f110c3bd0b7b65579854671910e4e95b8"
+    },
+    "fire_r0_q0": {
+      "file": "assets/brood/atlases/fire_r0_q0.webp",
+      "sha256": "0289ef8686b75b63e3871fc0434f18a64a78ff7c37c0dceb6ad5fca0cee75e1c",
+      "uniqueFrames": 176,
+      "bytes": 40956,
+      "sourceSha256": "a8925ebc11052b7be58a5a5c98290e36dbb2e038b6770db23aba9929ffa44913",
+      "sourceBytes": 185823,
+      "losslessPixelSha256": "0e1cd915c56968fab12f796e4c28aba3119a8533b71af4c9b0c0a1c77e5dccdd"
+    },
+    "fire_r0_q1": {
+      "file": "assets/brood/atlases/fire_r0_q1.webp",
+      "sha256": "c8efd5f8c6a08e190909c66cfc7e1c5095575d001260dcce175bd107498484ca",
+      "uniqueFrames": 176,
+      "bytes": 40846,
+      "sourceSha256": "17de27cfb9b986aba3f0000d8b48a849c669492f7020afd975bb250b46771b94",
+      "sourceBytes": 192894,
+      "losslessPixelSha256": "faf8295c3b55bbc344068ab9bdf0a750bf808d0a20049ba9b18273fd71e91e10"
+    },
+    "fire_r0_q2": {
+      "file": "assets/brood/atlases/fire_r0_q2.webp",
+      "sha256": "f177b697b7116753985aa8ea34228081d60cb9af1040cbda559e0dfbb6b37b20",
+      "uniqueFrames": 176,
+      "bytes": 41186,
+      "sourceSha256": "a93eeaab54773f6ad39888df19b2b7730f2a80d219277de17e1e53d521c891a8",
+      "sourceBytes": 198491,
+      "losslessPixelSha256": "e4653fafea1c556fbb502bc317d2d41edc8f9950fbd72d988844397cbfdbb94a"
+    },
+    "fire_r0_q3": {
+      "file": "assets/brood/atlases/fire_r0_q3.webp",
+      "sha256": "eec53629fddbfe0e9124adad794b3408336e6e5da03c441a8d569f466b5f764a",
+      "uniqueFrames": 176,
+      "bytes": 41574,
+      "sourceSha256": "d5aeecf9d7be588a55c13e292817abf6d4d430ade444b8001259712f37f4c351",
+      "sourceBytes": 202129,
+      "losslessPixelSha256": "b5aa9c49be68949f197cb26af90c5748dc3b312c8fd1b872ab8cda88838eca43"
+    },
+    "fire_r1_q0": {
+      "file": "assets/brood/atlases/fire_r1_q0.webp",
+      "sha256": "2a7e4eccd85ecaaeccf7ec17b6c09f3319d9f3b232c2dc921894edcaecfdec81",
+      "uniqueFrames": 176,
+      "bytes": 45044,
+      "sourceSha256": "25758ad71d34ba195ae073ec79fac4d1152053b2f43b206449b5df2cd3284034",
+      "sourceBytes": 203821,
+      "losslessPixelSha256": "71cdba9541240689e110555b224a459b66cd29b9a248bff4a3e16e9e441fbab5"
+    },
+    "fire_r1_q1": {
+      "file": "assets/brood/atlases/fire_r1_q1.webp",
+      "sha256": "1c5d1efc4b7fdb7229bb77be8248ec59b8843920b360e90e810cea85c41dec15",
+      "uniqueFrames": 176,
+      "bytes": 45138,
+      "sourceSha256": "7d92a08ae929303635bae8069f938ed5645da5433bfa6cbfde91fd4f5e735218",
+      "sourceBytes": 209981,
+      "losslessPixelSha256": "3080c7416c2d4da58cd0e36d12acf01be71121f55e01aaff90293eabf0cd60e1"
+    },
+    "fire_r1_q2": {
+      "file": "assets/brood/atlases/fire_r1_q2.webp",
+      "sha256": "83a6e109837d2ab1929f11906c50520d5fa8e0056913c64be7a2c91bb72485d6",
+      "uniqueFrames": 176,
+      "bytes": 44984,
+      "sourceSha256": "3fe3683978c590765364b14b5d97db21f84644cba7e8d28a9d359431d0b4f0ab",
+      "sourceBytes": 215453,
+      "losslessPixelSha256": "e0440ea180b9484edc077f88ada8a91ee32537829c5d6e59622902f1b57b3bf4"
+    },
+    "fire_r1_q3": {
+      "file": "assets/brood/atlases/fire_r1_q3.webp",
+      "sha256": "ed1e8683adb8baaa817db94974d721a94c5160fb8d93b0d7a1b8cefa71f00e5e",
+      "uniqueFrames": 176,
+      "bytes": 45578,
+      "sourceSha256": "8410c0c4550bf5d3eae70e63366f0a83ed80eaca9d6302a31ea3769fbb0ca11f",
+      "sourceBytes": 219665,
+      "losslessPixelSha256": "175af742221962c2c37880f5e28a21f194fd3afd993b0f71858ab6df5d08e195"
+    },
+    "fire_r2_q0": {
+      "file": "assets/brood/atlases/fire_r2_q0.webp",
+      "sha256": "175cee516d2ec372e8313568f35fa6cd0b781da47575f826dca3eff47bfaad75",
+      "uniqueFrames": 176,
+      "bytes": 48134,
+      "sourceSha256": "5a24312ce868bcb3985b65c1dc19cfc039abcf78a1dcbbcada3711ef96342e2d",
+      "sourceBytes": 221329,
+      "losslessPixelSha256": "15ee1cc98bcc10e8f101d8908526b34203df89a9b0685f8f25bdc3c25adbaa92"
+    },
+    "fire_r2_q1": {
+      "file": "assets/brood/atlases/fire_r2_q1.webp",
+      "sha256": "d970e7e581190829d319d75af62bfb4071449a0c205c218bbfb3f5bb633d3a60",
+      "uniqueFrames": 176,
+      "bytes": 47832,
+      "sourceSha256": "bb7c16f1a9ef927f722a9a4e49788ef117ef1500bc956903afde03e3898cc1f4",
+      "sourceBytes": 229044,
+      "losslessPixelSha256": "5b5c3c11d7e59952c1717bd00e958ec670b010d7d17bc62684400036675d23f8"
+    },
+    "fire_r2_q2": {
+      "file": "assets/brood/atlases/fire_r2_q2.webp",
+      "sha256": "acb08c875b0ab780f7e562dd0c88a8159e9453a2eb744604bb76c8129442c272",
+      "uniqueFrames": 176,
+      "bytes": 47764,
+      "sourceSha256": "be4fd7c1f0349d145065a5bb9ada269a13884d2287a9286f7af91447f4336073",
+      "sourceBytes": 235477,
+      "losslessPixelSha256": "ba6cae05f05af6ca172b8390254a29d9cb8c8d876e350284d3a51c1bf04156b0"
+    },
+    "fire_r2_q3": {
+      "file": "assets/brood/atlases/fire_r2_q3.webp",
+      "sha256": "492261001c8442f2b92d59821a843079d68c2ea619e38dbfc9e9e0644783a18d",
+      "uniqueFrames": 176,
+      "bytes": 48658,
+      "sourceSha256": "b4f304d41c4803f82b0a5ce5d561111abea0c925157d5a6a30966d4ab6ea3062",
+      "sourceBytes": 239364,
+      "losslessPixelSha256": "e70b7d03318b0c25ad4ceeaa4c165889990e173cb032afc3f75d6fb42b94e801"
+    },
+    "fire_r3_q0": {
+      "file": "assets/brood/atlases/fire_r3_q0.webp",
+      "sha256": "3993642ce5188b6752c6f20d75b036ddc9cd23caf5cf59837c5a4d4558e9e92f",
+      "uniqueFrames": 176,
+      "bytes": 50476,
+      "sourceSha256": "c97ed2e2751155c552025c68f5662b7de29dbafc56396a77b6231501077dea50",
+      "sourceBytes": 238704,
+      "losslessPixelSha256": "a2fec7aedbbf37f4286dcfcd936009354a8c8c9782bfc65dee5bf00a7a3bb543"
+    },
+    "fire_r3_q1": {
+      "file": "assets/brood/atlases/fire_r3_q1.webp",
+      "sha256": "52a060d667e4ceea0438ca2e729fc19710ddfb6da3ab4195807dbbf6cc332961",
+      "uniqueFrames": 176,
+      "bytes": 50152,
+      "sourceSha256": "97b0a8f3f7e7ad8f92fa08011ba135fa1be3ec711371205f822bd17895974bf7",
+      "sourceBytes": 244849,
+      "losslessPixelSha256": "b90c0548042b582468be008a447032e71bd964faef814862bbf757e9cae8e985"
+    },
+    "fire_r3_q2": {
+      "file": "assets/brood/atlases/fire_r3_q2.webp",
+      "sha256": "5627e876bf8705636582bdf32203c9b2bea6e0a7677769208efb0ddf575a0cc4",
+      "uniqueFrames": 176,
+      "bytes": 50280,
+      "sourceSha256": "d4715d7f02d7153f2a9f64f2f9f4714b4ecd77c0815ecd731a6b060de05e1dea",
+      "sourceBytes": 251493,
+      "losslessPixelSha256": "2d38566c59acabe13dacd4fb4e357777204ff290f06e599969d5b6509ecf2011"
+    },
+    "fire_r3_q3": {
+      "file": "assets/brood/atlases/fire_r3_q3.webp",
+      "sha256": "a26ef1dceaf9ec65c2f78ae854613f74c1db272af84dd027e7531a664c69065a",
+      "uniqueFrames": 176,
+      "bytes": 50836,
+      "sourceSha256": "6da51278793d72b6f4bdbda07fb2d966b75ddc0cf4a1577ce3b11e91cc238425",
+      "sourceBytes": 255125,
+      "losslessPixelSha256": "3d33488d76bd221fe83fff9624d1c983fcc05a16007889ad7b4381747570f732"
+    },
+    "fire_r4_q0": {
+      "file": "assets/brood/atlases/fire_r4_q0.webp",
+      "sha256": "104107845577477e8723b1a7910f6197e67dd5c00bf5f608dc021aa8a1eff88c",
+      "uniqueFrames": 176,
+      "bytes": 54514,
+      "sourceSha256": "078d4891fd69ad15a11c859abc75138a84e23402c1a33f9ea64547a162080610",
+      "sourceBytes": 246503,
+      "losslessPixelSha256": "cbbec97fda2ed2a591ff41fb894a96d30afae6b21778f51604c3046407a7541f"
+    },
+    "fire_r4_q1": {
+      "file": "assets/brood/atlases/fire_r4_q1.webp",
+      "sha256": "10a034ee650893a964acfaa885640a8ade54a84f79dcd2625f4c15be8c351c75",
+      "uniqueFrames": 176,
+      "bytes": 54538,
+      "sourceSha256": "b52cd38cd6bd9fa048032c286740f8af0842f80f37f09f1106277a5a96fcbf5b",
+      "sourceBytes": 254254,
+      "losslessPixelSha256": "06ed26307cd79e90747e99b2cb32302463760a84288e556c7c1a193bd756bcfd"
+    },
+    "fire_r4_q2": {
+      "file": "assets/brood/atlases/fire_r4_q2.webp",
+      "sha256": "c9858ac1abd4bb579f43f79cfcd6395cb63ccc19be96d102bbefc151c745653c",
+      "uniqueFrames": 176,
+      "bytes": 54294,
+      "sourceSha256": "cc161894fdaa6ca811f1906b02971affb9b2eabe7fbf4a044fe9cce7ffe1e16c",
+      "sourceBytes": 258430,
+      "losslessPixelSha256": "59edf90cfdf57d15709ff4d239192dd117edd4645ae9153c2aafadf250ec7ad1"
+    },
+    "fire_r4_q3": {
+      "file": "assets/brood/atlases/fire_r4_q3.webp",
+      "sha256": "6d5b3ea84008fe192c360ad72d817a4f20f1ab318ff8de242aca47bc1044ed5f",
+      "uniqueFrames": 176,
+      "bytes": 54804,
+      "sourceSha256": "8389fe9a5863d4cefd690599f17b13d97f87e1e6eb3de0ff9d600b2916b5e4d6",
+      "sourceBytes": 261404,
+      "losslessPixelSha256": "307b844775e0d8e4ceba1519c9d69871327c3d41b321a1f2a84b3a4b6b232fb5"
+    },
+    "army_r0_q0": {
+      "file": "assets/brood/atlases/army_r0_q0.webp",
+      "sha256": "b5b0c4423b84ab36cdc9510d6fdea90f290054c974667494a283496729d83120",
+      "uniqueFrames": 176,
+      "bytes": 40706,
+      "sourceSha256": "cbe262436ba49e733207e9a56afc63d70d5cffca510d3576e9eec7fa911dd805",
+      "sourceBytes": 176007,
+      "losslessPixelSha256": "ae1762afd77a1fe8c995c0647f7b1c5ba3af7af46e1194c2d800ad07d34171a6"
+    },
+    "army_r0_q1": {
+      "file": "assets/brood/atlases/army_r0_q1.webp",
+      "sha256": "7962517131817c330658c2ccba00aec11b02acaf24d36ddb5c5c76a434d2663e",
+      "uniqueFrames": 176,
+      "bytes": 40786,
+      "sourceSha256": "a0e46f772bacf614abf373efddb0f280cc3a422b06f2c57097bad0e25458ffd2",
+      "sourceBytes": 185114,
+      "losslessPixelSha256": "f1aa538e94919b57160c8c39087c2f1cf36ade047ab622e0323c1247fa1468f2"
+    },
+    "army_r0_q2": {
+      "file": "assets/brood/atlases/army_r0_q2.webp",
+      "sha256": "ae9788ddb2ddb30b3f490058705a287bcb8c3ce1b655c0fbc9f75dc1b86a0a53",
+      "uniqueFrames": 176,
+      "bytes": 40940,
+      "sourceSha256": "213e014646203b7d985181ac7b6c22d8955b7a6e318b57b4fd0d555b24856d77",
+      "sourceBytes": 189079,
+      "losslessPixelSha256": "03eee7a43e2e08874e3a5b34003ffaaacf0346b0d14ac593476672b54b13ed8b"
+    },
+    "army_r0_q3": {
+      "file": "assets/brood/atlases/army_r0_q3.webp",
+      "sha256": "ae3ff70625325a00bd7ade126dd377e198e61ac5a90cf22e0a5f7cafa091f422",
+      "uniqueFrames": 176,
+      "bytes": 41180,
+      "sourceSha256": "06864a3b1fbc5010b86121b8764de28b2f21a281b686cd4698c9cf42c78c89f8",
+      "sourceBytes": 193762,
+      "losslessPixelSha256": "9fe664ce4311a6d9685555591d7909ec1c43c1a811c41003c8ba96d5fd551d42"
+    },
+    "army_r1_q0": {
+      "file": "assets/brood/atlases/army_r1_q0.webp",
+      "sha256": "880ef66cd52c35951a7bcab126324dcb7fd1945ef542f21ed9fa1798615f24fb",
+      "uniqueFrames": 176,
+      "bytes": 44230,
+      "sourceSha256": "a4283bd475cefb609e2cc3ef3a36498c01cdc9b2ed5770851395c3940572ca43",
+      "sourceBytes": 191655,
+      "losslessPixelSha256": "b8f87870991e25e04fd0c7aa9634722030aace147c38afb0f0b6dfe91dba9ca7"
+    },
+    "army_r1_q1": {
+      "file": "assets/brood/atlases/army_r1_q1.webp",
+      "sha256": "9e840e4e49fa0f7c2bbc8948c066f7aa046ac103811eff5ef5d2430f36b8875a",
+      "uniqueFrames": 176,
+      "bytes": 44296,
+      "sourceSha256": "930df28471d54ae6f9ba127c64df4b96e7ecff258e09d56c71bb86e65f390991",
+      "sourceBytes": 199912,
+      "losslessPixelSha256": "067516d7cd9e484bace18b826e1c24c6ed680c95ca7f96c0a556bf428b650788"
+    },
+    "army_r1_q2": {
+      "file": "assets/brood/atlases/army_r1_q2.webp",
+      "sha256": "f87daeae1e76df965c92b9c361a49b448adedde10d630e4c22815a72560d7075",
+      "uniqueFrames": 176,
+      "bytes": 44222,
+      "sourceSha256": "7c74b5a6c37128971561d44cda309485a65e698feb3df5f4af6b823496a26db6",
+      "sourceBytes": 203992,
+      "losslessPixelSha256": "03e99c89202a7a8e4b6549b6767769daa12fbf87717c23bc79188b105b0f3755"
+    },
+    "army_r1_q3": {
+      "file": "assets/brood/atlases/army_r1_q3.webp",
+      "sha256": "e51c639278d2af293dd20a509e9b992e476d7ed628f62be191ded1bfae4b138c",
+      "uniqueFrames": 176,
+      "bytes": 44662,
+      "sourceSha256": "87aaba4bcda4da68af9c991d98ff9c7d0a0fb7c16e29760f77d7538a1e0196e2",
+      "sourceBytes": 209667,
+      "losslessPixelSha256": "e9a93927e8703021334244714e788b3886b1ebc77597e1ff7c65888f25c0f5f6"
+    },
+    "army_r2_q0": {
+      "file": "assets/brood/atlases/army_r2_q0.webp",
+      "sha256": "d45f438ea9149ae1f88b8a83bd2801a284508e72a2750083a9a4cf786df7094d",
+      "uniqueFrames": 176,
+      "bytes": 48276,
+      "sourceSha256": "fa7296f2e414fe71e039214ec063a931163a7d239ee4ff44a65848ade6ba3dba",
+      "sourceBytes": 211206,
+      "losslessPixelSha256": "0d3dde40dc56a4c4090b8beb7b270f10705f3ed518837b247e7620e24e3a3c00"
+    },
+    "army_r2_q1": {
+      "file": "assets/brood/atlases/army_r2_q1.webp",
+      "sha256": "62edbdda92e4d9dcf86eb34f2c77cc0775facee1ae67d022664f077f46c2ae55",
+      "uniqueFrames": 176,
+      "bytes": 48268,
+      "sourceSha256": "a6008940c06091d58a3b62111fec0b9c06d6176442e4a11dd4e0c7c5e8496cbd",
+      "sourceBytes": 219388,
+      "losslessPixelSha256": "39c129e72a08869be8b179b54254129b8f7fb0bd37732da34a86cc32f7b1f646"
+    },
+    "army_r2_q2": {
+      "file": "assets/brood/atlases/army_r2_q2.webp",
+      "sha256": "32b7e7838f3c8cbd6223a761577d389b45b2cea11d5b7750f4fb87a77c27505a",
+      "uniqueFrames": 176,
+      "bytes": 48380,
+      "sourceSha256": "f4aa85de8c000d91ecc59529d392ea4563e93ba0644789ac4ffaa8b745d8bec9",
+      "sourceBytes": 224206,
+      "losslessPixelSha256": "8c268086870799d9eaa8d6082b182cb46e101f955d751291d7b7823180977fae"
+    },
+    "army_r2_q3": {
+      "file": "assets/brood/atlases/army_r2_q3.webp",
+      "sha256": "a923a515d42bdeda3add1a875ae98d97ae30e54097fa87d0bd70d39b79efdeb0",
+      "uniqueFrames": 176,
+      "bytes": 48686,
+      "sourceSha256": "2a54fa3d66eb97c2d34e127a18f6dc01b6a0e2f677d9466e4ed380dbac11e61f",
+      "sourceBytes": 228033,
+      "losslessPixelSha256": "ad993b163b5525126da227626fa7679eefa2ecbd5006f84167e1582a9cf9827d"
+    },
+    "army_r3_q0": {
+      "file": "assets/brood/atlases/army_r3_q0.webp",
+      "sha256": "d8a135ed7fa442b3e8ca2ca402bb30fe8e1593787b2bdfa76485fa32cab97a01",
+      "uniqueFrames": 176,
+      "bytes": 52392,
+      "sourceSha256": "7c58d72a165eacbcd1bfa09f87a7ee098a4ff8604d219eefe645cbd97f8e24b3",
+      "sourceBytes": 229683,
+      "losslessPixelSha256": "d4bf291933cedc7455965c512922165d2436ebf4f1b1482897887057281acd85"
+    },
+    "army_r3_q1": {
+      "file": "assets/brood/atlases/army_r3_q1.webp",
+      "sha256": "7f4fe753e5896e15b1de779d146934d9b4bb83dd09d6db621b438b539bad403f",
+      "uniqueFrames": 176,
+      "bytes": 52538,
+      "sourceSha256": "21753fb21af8bad8cfdaa97aeaabd77fe52d6c5c5c1fade8e05b6c913980dc54",
+      "sourceBytes": 237878,
+      "losslessPixelSha256": "b517cb30e5bb254090d815a9c341cb056b406c5092a75d04aca86ef8a99abde3"
+    },
+    "army_r3_q2": {
+      "file": "assets/brood/atlases/army_r3_q2.webp",
+      "sha256": "a21752a2d3ac981a41815f53b48fb2bf22ecc1c67817acadc251c06dc493c800",
+      "uniqueFrames": 176,
+      "bytes": 52554,
+      "sourceSha256": "489d0b5258734fe81b6883feca5e7f649944611275c0404a180eab415807f7c2",
+      "sourceBytes": 242553,
+      "losslessPixelSha256": "4d02f572451fb47aec842fc763c183c1818bea3b8e3ff559c632d026df4d04c5"
+    },
+    "army_r3_q3": {
+      "file": "assets/brood/atlases/army_r3_q3.webp",
+      "sha256": "684f10e30ceed70c9fa07696499ced268080377bc21af94be6773a9d0bd7b214",
+      "uniqueFrames": 176,
+      "bytes": 52974,
+      "sourceSha256": "c3c64aea16aa7fa1c4f488aa2377b74fc284ff815c2db7373791077558c5f02e",
+      "sourceBytes": 245616,
+      "losslessPixelSha256": "2521ad74d02d8b91d92049cbf422568c18e269817aba2582999cd505a07adbb3"
+    },
+    "army_r4_q0": {
+      "file": "assets/brood/atlases/army_r4_q0.webp",
+      "sha256": "ae33192767b84ecda807cda8bc6d0724fa175fb2e391fb3cc9dcc203e8ecd8ab",
+      "uniqueFrames": 176,
+      "bytes": 54606,
+      "sourceSha256": "c155bd079b2301cea6c9b51516518e0d0ce620d4bce3d0917cd17d909cc68e50",
+      "sourceBytes": 238135,
+      "losslessPixelSha256": "9238b2ab1df38c74e1bbae5a5c5fd339175347396a4e76eebb202831515b5aa5"
+    },
+    "army_r4_q1": {
+      "file": "assets/brood/atlases/army_r4_q1.webp",
+      "sha256": "51906624f5b535865b3040ffc59915ee4f31a5a72ee0711dd2d09e203214bf99",
+      "uniqueFrames": 176,
+      "bytes": 54536,
+      "sourceSha256": "2d0e7ee9134ac6c28bc03484c150c26c54b9e70c1574ddd3bbcf85e45fae11e7",
+      "sourceBytes": 246700,
+      "losslessPixelSha256": "f9aee948d7d1356a62be6086b130831d147a08c437ab2d85d30ee01ffc2b2ce2"
+    },
+    "army_r4_q2": {
+      "file": "assets/brood/atlases/army_r4_q2.webp",
+      "sha256": "8aba0b387f3ae7f9a7616dec003f78061880a302c7cca543d322460b5a6aa153",
+      "uniqueFrames": 176,
+      "bytes": 54862,
+      "sourceSha256": "62c87a557c61bcebdc8d4816c7bc45b1da901364ef79b4ee6e58fd417c6b272f",
+      "sourceBytes": 249408,
+      "losslessPixelSha256": "d54e901f5e9b3f0f4494d8a410777ddef10117a7540336753794f241227611e7"
+    },
+    "army_r4_q3": {
+      "file": "assets/brood/atlases/army_r4_q3.webp",
+      "sha256": "10b0ac8b0e1340f81965585080b39dde2f596c5a5f5dd522322c8067ee60b480",
+      "uniqueFrames": 176,
+      "bytes": 55490,
+      "sourceSha256": "b8b64a78faa2b6f34d9a5f92670e5316bc855ceb4e83c4bbb9d5e548ad955eb1",
+      "sourceBytes": 252718,
+      "losslessPixelSha256": "b5dccdc2b9097bb22f9b28a1b06256f79eb996d91e8996b117b3ab599e34db1f"
+    }
+  },
+  "totalSheets": 100,
+  "totalFrames": 19200,
+  "uniqueSheets": 100,
+  "minUniqueFramesPerSheet": 176
+}

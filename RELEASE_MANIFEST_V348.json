@@ -1,0 +1,54 @@
+{
+  "release": "30.48",
+  "based_on": "30.47",
+  "engine": "browser-html5-canvas",
+  "focus": "source-locked four-facility physical access using original native cutaway collision mask",
+  "new_modules": [
+    "modules/hive_spatial_wayfinding_v348.js"
+  ],
+  "original_assets_locked": true,
+  "original_png_files": 8157,
+  "source_asset_files": 8291,
+  "source_asset_bytes": 93596937,
+  "asset_digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "new_pixel_replacements": 0,
+  "qa": {
+    "spatial_chromium": {
+      "passed": true,
+      "checks": 30
+    },
+    "legacy_hub_chromium": {
+      "passed": true,
+      "checks": 74
+    },
+    "ecology": {
+      "passed": true,
+      "checks": 31
+    },
+    "hit": {
+      "passed": true
+    },
+    "pixel_art": {
+      "passed": true
+    },
+    "static": {
+      "version": "30.48",
+      "passed": true,
+      "checks": {
+        "modules": 182,
+        "png": 8157,
+        "assetFiles": 8291,
+        "assetBytes": 93596937,
+        "originDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+        "noNewGeneratedArt": true
+      },
+      "message": "Original artwork 100% byte-identical. Game source modules parse."
+    },
+    "mapSeeds": 1000,
+    "routeRooms": 276,
+    "routeMouths": 530
+  },
+  "windows_manual_play": "deferred_by_user",
+  "full_hub_3x3_camera_geometry": "not_implemented",
+  "final_art_signoff": "pending_human_review"
+}

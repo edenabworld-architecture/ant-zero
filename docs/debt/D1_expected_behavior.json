@@ -1,0 +1,37 @@
+{
+  "schema": "antzero-d1-observed-golden-v1",
+  "sourceSha256": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+  "source": "QA7+D0 execution captured 2026-11-18; headless isolated Chrome",
+  "expectedAssertionsAtLeast": 55,
+  "stableObservedFields": {
+    "fresh_hub.roomCount": 9,
+    "fresh_hub.npcCount": 4,
+    "expedition_enter.nodeType": "combat",
+    "expedition_enter.worldKind": "combat",
+    "expedition_enter.rooms": 1,
+    "expedition_enter.enemyCount": 10,
+    "expedition_enter.checkpointStage": "entry",
+    "expedition_enter.layerCount": 7,
+    "simulation_and_damage.playerHpBefore": 126,
+    "simulation_and_damage.playerHpAfter": 123,
+    "simulation_and_damage.enemyHpBefore": 15,
+    "simulation_and_damage.enemyHpAfter": 12,
+    "checkpoint_resume.nodeId": 0,
+    "checkpoint_resume.resumeNodeId": 0,
+    "checkpoint_resume.stage": "live",
+    "quit_settlement_return.reward": 60,
+    "quit_settlement_return.runIncrement": 1,
+    "enemy_kill_and_rewards.killsAfter": 1,
+    "deterministic_map.nodes": 28,
+    "deterministic_map.firstGraphPrefix": "[[[0,\"combat\",286785334,0,[1]]],[[1,\"combat\",979931676,1,[3,2]],[2,\"combat\",945500738,1,[14]],[14,\"combat\",10028786,1,[1",
+    "synthetic_legacy_and_corrupt.recoveredFrom": "자동 백업",
+    "synthetic_legacy_and_corrupt.legacyKey": "antzero_save_v1",
+    "synthetic_legacy_and_corrupt.activeSaveKey": "antzero_save_v2"
+  },
+  "allowedLiveHpRestorationDeltaAbs": 0,
+  "notes": [
+    "Source hash identifies provenance; refactors should not be falsely blocked because source code hashes change",
+    "Golden fields are behavior characterizations rather than gameplay quality approvals",
+    "D1.2 requires exactly restored checkpoint HP after all ability recalculations; see separate regression evidence"
+  ]
+}

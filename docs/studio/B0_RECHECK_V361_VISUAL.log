@@ -1,0 +1,14 @@
+v361 true checks {
+  bootErrors: true,
+  hubInside: true,
+  hubRooms: true,
+  nativeRenderer: true,
+  noNewPng: true,
+  cacheLimit: true,
+  oldH1NotRendered: true,
+  saveRoute: true,
+  h2Map: true,
+  facilities: true,
+  nativeCollisionSuperellipse: true,
+  lockedTopology: true
+} failures [] performance 1.2240740740757987

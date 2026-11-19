@@ -1,0 +1,188 @@
+  1 modules/approved_art_registry.js
+  2 modules/player_directional.js
+  3 modules/colony_room_encounters.js
+  4 modules/midboss_archetypes.js
+  5 modules/midboss_directional_art.js
+  6 modules/brood_cycle.js
+  7 modules/brood_native_art.js
+  8 modules/golden_chamber.js
+  9 modules/danger_ecology.js
+ 10 modules/danger_native_fx.js
+ 11 modules/frame_pacer.js
+ 12 modules/combat_sprite_prewarm_v86.js
+ 13 modules/visual_recovery.js
+ 14 modules/art_lock_v68.js
+ 15 modules/art_review_v69.js
+ 16 modules/hive_cutaway_v70.js
+ 17 modules/hub_native_layers_v71.js
+ 18 modules/hub_stations_v72.js
+ 19 modules/midboss_candidate_v74.js
+ 20 modules/claude_super_elites_v77.js
+ 21 modules/claude_royal_court_v78.js
+ 22 modules/royal_combat_feedback_v79.js
+ 23 modules/claude_home_command_v75.js
+ 24 modules/claude_species_tactics_v76.js
+ 25 modules/run_settlement_safety_v81.js
+ 26 modules/combat_entity_render_v84.js
+ 27 modules/rotation_compositor_v85.js
+ 28 modules/expedition_checkpoint_v88.js
+ 29 modules/expedition_victory_recovery_v88.js
+ 30 modules/enemy_navigation_v89.js
+ 31 modules/ant_native_art_v90.js
+ 32 modules/warfront_overhaul_v100.js
+ 33 modules/fallen_expeditioner_v100.js
+ 34 modules/sovereign_warfront_v110.js
+ 35 modules/rank_loot_v110.js
+ 36 modules/hive_life_v110.js
+ 37 modules/expedition_lineages_v110.js
+ 38 modules/lineage_mutations_v120.js
+ 39 modules/lineage_doctrines_v130.js
+ 40 modules/hive_command_v140.js
+ 41 modules/royal_arsenal_v150.js
+ 42 modules/colony_forge_v160.js
+ 43 modules/caste_silhouettes_v170.js
+ 44 modules/hierarchy_dominion_v180.js
+ 45 modules/expedition_director_v190.js
+ 46 modules/expedition_targets_v201.js
+ 47 modules/target_colony_doctrines_v203.js
+ 48 modules/target_native_art_v201.js
+ 49 modules/expedition_data.js
+ 50 modules/expedition_species.js
+ 51 modules/expedition_ex1_integration_v210.js
+ 52 modules/pheromone_evolution_v211.js
+ 53 modules/colony_diplomacy_v212.js
+ 54 modules/claude_ex1_squad_warfare_v205.js
+ 55 modules/colony_operations_v215.js
+ 56 modules/colony_boss_theatre_v216.js
+ 57 modules/colony_boss_arena_v217.js
+ 58 modules/colony_boss_counterplay_v218.js
+ 59 modules/colony_boss_feedback_v219.js
+ 60 modules/colony_queen_metamorphosis_v220.js
+ 61 modules/colony_queen_phase_assets_v221.js
+ 62 modules/evolution_ascendancy_v222.js
+ 63 modules/diplomacy_endgame_v223.js
+ 64 modules/hive_nexus_v224.js
+ 65 modules/hud_clarity_v225.js
+ 66 modules/expedition_pacing_v228.js
+ 67 modules/result_readability_v229.js
+ 68 modules/card_layout_v230.js
+ 69 modules/expedition_flow_v231.js
+ 70 modules/little_fire_swarm_v232.js
+ 71 modules/blast_queen_relay_v233.js
+ 72 modules/shieldhead_bastion_v234.js
+ 73 modules/little_fire_colony_v235.js
+ 74 modules/little_fire_caste_combat_v236.js
+ 75 modules/trapjaw_hunt_v237.js
+ 76 modules/trapjaw_hunt_v238.js
+ 77 modules/ghost_ant_ambush_v240.js
+ 78 modules/honeypot_supply_v241.js
+ 79 modules/bulldog_duel_v242.js
+ 80 modules/dracula_blood_pact_v243.js
+ 81 modules/bullet_ant_magnum_v244.js
+ 82 modules/pharaoh_incense_network_v245.js
+ 83 modules/acacia_thorn_fortification_v246.js
+ 84 modules/royal_midboss_duel_v247.js
+ 85 modules/royal_combat_choreography_v248.js
+ 86 modules/rebellion_warfront_v249.js
+ 87 modules/territory_fronts_v250.js
+ 88 modules/legion_dispatch_v251.js
+ 89 modules/front_defense_v252.js
+ 90 modules/enemy_high_command_v253.js
+ 91 modules/territory_economy_v254.js
+ 92 modules/campaign_balance_v255.js
+ 93 modules/battlefield_tactics_v256.js
+ 94 modules/royal_native_animation_v258.js
+ 95 modules/hub_unify_v250.js
+ 96 modules/hub_nest_v260.js
+ 97 modules/queen_nest_v261.js
+ 98 modules/queen_faction_genetics_v262.js
+ 99 modules/hive_progression_v263.js
+100 modules/hive_living_v264.js
+101 modules/hive_facility_growth_v292.js
+102 modules/hive_visual_finish_v293.js
+103 modules/stability_runtime_v266.js
+104 modules/stability_continuity_v267.js
+105 modules/stability_combat_v268.js
+106 modules/stability_stageflow_v269.js
+107 modules/stability_roomflow_v270.js
+108 modules/stage_failure_recovery_v271.js
+109 modules/stage_rescue_v272.js
+110 modules/error_journal_v272.js
+111 modules/render_safety_v273.js
+112 modules/telegraph_entity_guard_v274.js
+113 modules/visual_continuity_v276.js
+114 modules/frame_fault_budget_v277.js
+115 modules/runtime_fault_guard_v296.js
+116 modules/longrun_observer_v299.js
+117 modules/paused_world_paint_v298.js
+118 modules/hero_growth_resonance_v278.js
+119 modules/player_field_command_v279.js
+120 modules/squad_combo_tactics_v280.js
+121 modules/faction_squad_doctrine_v281.js
+122 modules/faction_ecology_encounters_v282.js
+123 modules/queen_rare_genetics_v283.js
+124 modules/companion_species_identity_v284.js
+125 modules/queen_caste_fusion_v285.js
+126 modules/royal_supply_collapse_v286.js
+127 modules/colony_ecology_campaign_v287.js
+128 modules/royal_roster_v288.js
+129 modules/combat_fairness_director_v289.js
+130 modules/colony_chronicles_v290.js
+131 modules/royal_war_council_v291.js
+132 modules/combat_visual_harmony_v294.js
+133 modules/art_direction_v295.js
+134 modules/royal_independent_bosses_v300.js
+135 modules/expedition_direction_system_v2811.js
+136 modules/royal_tactic_profiles_v302.js
+137 modules/royal_tactics_runtime_v302.js
+138 modules/royal_tactics_codex_v302.js
+139 modules/royal_f10_animations_v303.js
+140 modules/royal_ecology_director_v304.js
+141 modules/royal_seal_encounters_v305.js
+142 modules/companion_combat_rule_v306.js
+143 modules/expedition_command_board_v306.js
+144 modules/growth_morphology_v307.js
+145 modules/three_colony_vertical_slice_v308.js
+146 modules/seeded_chamber_blueprints_v310.js
+147 modules/native_projectile_ballistics_v311.js
+148 modules/ecological_chain_reactions_v312.js
+149 modules/grapple_hang_state_v313.js
+150 modules/royal_native_fullbody_motion_v314.js
+151 modules/royal_encounter_flow_v316.js
+152 modules/royal_species_presence_v317.js
+153 modules/royal_impact_feedback_v319.js
+154 modules/royal_adapted_presence_v320.js
+155 modules/royal_adapted_source_art_v321.js
+156 modules/royal_adapted_motion_v322.js
+157 modules/isaac_map_and_colony_picker_v323.js
+158 modules/isaac_room_backtrack_v325.js
+159 modules/native_cave_connections_v330.js
+160 modules/isaac_grid_dungeon_v326.js
+161 modules/colony_picker_quality_v326.js
+162 modules/isaac_expedition_variety_v327.js
+163 modules/destructible_room_ecology_v328.js
+164 modules/entity_visual_integrity_v331.js
+165 modules/hit_render_guard_v334.js
+166 modules/player_anatomy_damage_v335.js
+167 modules/code_ecology_art_v336.js
+168 modules/damage_render_pipeline_v336.js
+169 modules/biological_arsenal_morphology_v337.js
+170 modules/dynamic_destructible_ecology_v338.js
+171 modules/colony_ecology_layout_v339.js
+172 modules/ecology_reaction_network_v339.js
+173 modules/pixel_ecology_atlas_v340.js
+174 modules/native_hurt_integrity_v340.js
+175 modules/claude_source_ecology_v341.js
+176 modules/source_pixel_ecology_master_v347.js
+177 modules/authoritative_hurt_sprite_v341.js
+178 modules/native_cave_route_integrity_v342.js
+179 modules/player_anatomy_rehabilitation_v343.js
+180 modules/expedition_quick_command_v344.js
+181 modules/hive_four_facilities_v346.js
+182 modules/hive_spatial_wayfinding_v348.js
+183 modules/source_visual_authority_v349.js
+184 modules/hive_3x3_rebuild_v350.js
+185 modules/hive_save_route_gate_v351.js
+186 modules/hive_claude_slice_v359.js
+187 modules/hive_large_h2_v360.js
+188 modules/hive_native_parity_v361.js

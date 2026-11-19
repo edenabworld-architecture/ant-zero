@@ -1,0 +1,66 @@
+{
+  "version": "30.35-visual-regression",
+  "validation": "real Chromium local HTTP",
+  "boot": {
+    "scene": "TitleScene",
+    "version": "30.35-anatomy-combat-restoration",
+    "ready": 72,
+    "whiteResult": "opaque-card",
+    "antResult": "ok",
+    "artFrames": 72,
+    "actualPropFrames": 72,
+    "liveProps": [],
+    "problems": [],
+    "spriteErrors": [],
+    "enemyTypes": 449,
+    "tested": 449,
+    "injection": {
+      "badRendered": true,
+      "badError": "",
+      "quarantined": 1,
+      "nativeFallback": 0,
+      "legacyDetected": 0
+    },
+    "hit": {
+      "version": "30.34",
+      "healthy": 0,
+      "hurt": 450,
+      "originalHurtPoses": 450,
+      "draws": 408,
+      "quarantined": 42,
+      "cleaned": 0,
+      "approvedArt": 42,
+      "legacyArt": 0,
+      "empty": 42,
+      "errors": 0,
+      "readback": 450,
+      "maxCanvas": 320
+    },
+    "ecology": {
+      "version": "30.34",
+      "types": 24,
+      "variants": 72,
+      "loaded": 72,
+      "failed": 0,
+      "renders": 84,
+      "damaged": 48,
+      "bodyPulses": 21,
+      "impacts": 0,
+      "particles": 0,
+      "missing": 4,
+      "sourceFrames": 0
+    },
+    "bootErrors": []
+  },
+  "run": {
+    "scene": "RunScene",
+    "enemies": 10,
+    "props": 8,
+    "damaged": 450,
+    "ecology": 608,
+    "retainedHurt": 450,
+    "errors": []
+  },
+  "pageErrors": [],
+  "pass": true
+}

@@ -1,0 +1,35 @@
+{
+  "v30.52": {
+    "version": "30.52-claude-h1-native-slice",
+    "metrics": {
+      "renderFrames": 390,
+      "renderAvgMs": 0.4517948717965434,
+      "renderP95Ms": 0.8999999999068677,
+      "renderWorstMs": 3.7000000001862645,
+      "collisionQueries": 30000,
+      "collisionElapsedMs": 29.299999999813735,
+      "insideCount": 13194,
+      "backgrounds": 1
+    },
+    "errors": []
+  },
+  "v30.53": {
+    "version": "30.53-claude-h1-performance-gate",
+    "metrics": {
+      "renderFrames": 390,
+      "renderAvgMs": 0.15846153845986685,
+      "renderP95Ms": 0.39999999990686774,
+      "renderWorstMs": 0.7000000001862645,
+      "collisionQueries": 30000,
+      "collisionElapsedMs": 10.800000000279397,
+      "insideCount": 13194,
+      "backgrounds": 1
+    },
+    "errors": []
+  },
+  "comparison": {
+    "renderAvgSpeedup": 2.85,
+    "collisionSpeedup": 2.71,
+    "geometrySame": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "30.60",
+  "base": "30.59",
+  "target": "Claude Hub H2 large hive camera, minimap and chunk optimization",
+  "gate": "implementation and automated Chrome gates passed; user manual play approval pending",
+  "changes": [
+    "nine chunk schema with unlockStage",
+    "visible-only chunk rendering and six-entry LRU cache",
+    "idle prewarming around current room",
+    "camera clamp and natural movement measurement",
+    "biological facility and sortie minimap icons",
+    "todo and locked-region map semantics",
+    "existing hub dash exposed and behavior-verified"
+  ],
+  "sourceFiles": [
+    "modules/hive_3x3_rebuild_v350.js",
+    "modules/hive_large_h2_v360.js",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "tools/verify_v360_static.cjs",
+    "tools/verify_v360_chrome.cjs",
+    "tools/run_local.cjs",
+    "tools/run_local.py",
+    "modules/frame_fault_budget_v277.js",
+    "RUN_WINDOWS_STABLE.bat"
+  ],
+  "tests": {
+    "static": {"passed": true, "scripts": 187, "assets": 8291, "newGameImages": 0},
+    "chrome": {"passed": 16, "failed": 0, "pageErrors": 0},
+    "performance": {"frames": 324, "averageMs": 0.467, "p95Ms": 0.5, "worstMs": 44.8},
+    "camera": {"frames": 396, "maxStepPx": 3.775, "clampViolations": 0},
+    "travelSeconds": {"queenToDepot": 6.1, "queenToNursery": 3.43, "queenToSortie": 3.43},
+    "chunks": {"visibleBudget": 4, "cacheEntries": 6, "cacheBytes": 5529600, "draws": 338, "culls": 2650}
+  },
+  "screenshots": [
+    "docs/hub/H2_queen_minimap_v360.png",
+    "docs/hub/H2_archive_camera_v360.png"
+  ],
+  "manualPending": true,
+  "nextStage": "H3 queen growth stages 0-5"
+}

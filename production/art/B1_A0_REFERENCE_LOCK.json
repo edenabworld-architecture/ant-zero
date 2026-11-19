@@ -1,0 +1,81 @@
+{
+  "schema": "antzero-b1-a0-reference-lock-v1",
+  "status": "REFERENCE_LOCKED_A0_MANUAL_PENDING",
+  "source_build": "v30.61 B1.2",
+  "references": [
+    {
+      "id": "expedition_runtime_style",
+      "role": "RUNTIME_STYLE_REFERENCE_ONLY",
+      "path": "docs/hub/H1_expedition.png",
+      "sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+      "bytes": 243649,
+      "width": 1280,
+      "height": 720,
+      "approval": "REFERENCE_ONLY",
+      "notes": "Existing expedition evidence; not freshly recaptured in this revision and not a hub layout approval."
+    },
+    {
+      "id": "current_hub_rejected",
+      "role": "NEGATIVE_REFERENCE",
+      "path": "docs/hub/H1_NATIVE_QUEEN_V361.png",
+      "sha256": "9b26eedff21e2da9d7800b81986bfb503b038b3b8ea739ac53a32280b1d47033",
+      "bytes": 193556,
+      "width": 1280,
+      "height": 720,
+      "approval": "REJECTED",
+      "notes": "Do not reuse as key art, composition target, or approval evidence."
+    },
+    {
+      "id": "historical_hub_composition",
+      "role": "HISTORICAL_COMPOSITION_STUDY",
+      "path": "docs/hub/H0_visual_regression_review.png",
+      "sha256": "eb7eecf5e7b74c0e4e434a2e3d1f2f4c26801b072a26a3f5946074dc3803922b",
+      "bytes": 538394,
+      "width": 2560,
+      "height": 774,
+      "approval": "HISTORICAL_NOT_APPROVED",
+      "notes": "May inform functional room differentiation only; mechanical forms and labels are prohibited."
+    },
+    {
+      "id": "viewpoint_option_a",
+      "role": "STRUCTURE_ONLY_NOT_ART",
+      "path": "docs/studio/evidence/ADR001_A_640x360.png",
+      "sha256": "d0595eb5a128812f80a61de91acbca308669c9782731ee35f1e1576b2ab4155a",
+      "bytes": 23526,
+      "width": 640,
+      "height": 360,
+      "approval": "PROPOSED",
+      "notes": "Recommended layered cutaway plus top-down movement plane; user decision absent."
+    },
+    {
+      "id": "viewpoint_option_b",
+      "role": "STRUCTURE_ONLY_NOT_ART",
+      "path": "docs/studio/evidence/ADR001_B_640x360.png",
+      "sha256": "52b8788069e83df63db7f4453848b814add7ff5a9707e75bb019ee9fb9542954",
+      "bytes": 19973,
+      "width": 640,
+      "height": 360,
+      "approval": "PROPOSED",
+      "notes": "Side-view alternative; requires new character art and movement rules."
+    }
+  ],
+  "approved_hub_direction": {
+    "path": null,
+    "user_approved": false,
+    "approval_evidence": null
+  },
+  "locked_rules": {
+    "native_canvas": [640, 360],
+    "review_scale": [1280, 720],
+    "review_resampling": "nearest-neighbor only",
+    "macro_order": ["macro mass", "mid structure", "material", "decoration", "lighting", "particles"],
+    "lighting": "one warm queen focal light plus restrained cool fungal support",
+    "negative_space": "preserve readable movement and interaction area; do not fill with uniform props",
+    "forbidden": ["machines", "holograms", "portal language", "persistent world labels", "ellipse stacks", "random spray", "runtime procedural decoration presented as finished art"]
+  },
+  "requirements_not_met": [
+    "ADR-001 A/B user decision and evidence",
+    "user-approved hub direction reference",
+    "fresh same-build expedition capture for final A5 comparison"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": "30.42",
+  "passed": true,
+  "checks": {
+    "version": true,
+    "native-art-loaded": true,
+    "room-gates-0": true,
+    "gate-kind-0": true,
+    "save-passages-0": true,
+    "no-auto-travel-0": true,
+    "failed-save-blocks-travel-0": true,
+    "real-e-travel-0": true,
+    "safe-reverse-spawn-0": true,
+    "reverse-mouth-0": true,
+    "physical-backtrack-0": true,
+    "return-anchor-0": true,
+    "save-resume-0": true,
+    "restored-mouth-0": true,
+    "room-gates-1": true,
+    "gate-kind-1": true,
+    "save-passages-1": true,
+    "no-auto-travel-1": true,
+    "failed-save-blocks-travel-1": true,
+    "real-e-travel-1": true,
+    "safe-reverse-spawn-1": true,
+    "reverse-mouth-1": true,
+    "physical-backtrack-1": true,
+    "return-anchor-1": true,
+    "save-resume-1": true,
+    "restored-mouth-1": true,
+    "room-gates-2": true,
+    "gate-kind-2": true,
+    "save-passages-2": true,
+    "no-auto-travel-2": true,
+    "failed-save-blocks-travel-2": true,
+    "real-e-travel-2": true,
+    "safe-reverse-spawn-2": true,
+    "reverse-mouth-2": true,
+    "physical-backtrack-2": true,
+    "return-anchor-2": true,
+    "save-resume-2": true,
+    "restored-mouth-2": true,
+    "boot-errors-zero": true
+  },
+  "details": {
+    "runs": [
+      {
+        "target": "thorn_savanna",
+        "start": 0,
+        "entered": 1,
+        "gateKind": "root_corridor",
+        "route": {
+          "ok": true,
+          "exits": 1,
+          "failures": [],
+          "visitedCells": 914
+        },
+        "returned": 0,
+        "storedRooms": 1
+      },
+      {
+        "target": "fungal_ossuary",
+        "start": 0,
+        "entered": 1,
+        "gateKind": "mycelium_membrane",
+        "route": {
+          "ok": true,
+          "exits": 2,
+          "failures": [],
+          "visitedCells": 785
+        },
+        "returned": 0,
+        "storedRooms": 1
+      },
+      {
+        "target": "tideglass_littoral",
+        "start": 0,
+        "entered": 1,
+        "gateKind": "earth_tunnel",
+        "route": {
+          "ok": true,
+          "exits": 1,
+          "failures": [],
+          "visitedCells": 873
+        },
+        "returned": 0,
+        "storedRooms": 1
+      }
+    ],
+    "routeStats": {
+      "plans": 6,
+      "cacheHits": 24,
+      "restored": 4,
+      "invalidSaves": 0,
+      "reachable": 12,
+      "unreachable": 0,
+      "fallback": 0,
+      "spawnRepairs": 6,
+      "spawnFailures": 0,
+      "checks": 3,
+      "maxCells": 2698,
+      "msTotal": 28.200000000651926
+    },
+    "drawStats": {
+      "loads": 5,
+      "failed": 0,
+      "draws": 0,
+      "interactions": 6,
+      "cleared": 0
+    },
+    "bootErrors": []
+  },
+  "pageErrors": [],
+  "errors": []
+}

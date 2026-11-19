@@ -1,0 +1,85 @@
+{
+  "schema": "az-b1-art-production-contract-v1",
+  "status": "ART_CONCEPT_MANUAL_PENDING",
+  "source_build": "v30.61 B1 organic-environment art revision QA7 / B0 approved / ADR-001 A approved / B1 art unapproved, replacement pending review",
+  "a0_reference_lock": "production/art/B1_A0_REFERENCE_LOCK.json",
+  "reference_lock": {
+    "expedition": {
+      "path": "docs/hub/H1_expedition.png",
+      "sha256": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+      "approval": "REFERENCE_ONLY"
+    },
+    "rejected_hub": {
+      "path": "docs/hub/H1_NATIVE_QUEEN_V361.png",
+      "sha256": "9b26eedff21e2da9d7800b81986bfb503b038b3b8ea739ac53a32280b1d47033",
+      "approval": "REJECTED"
+    }
+  },
+  "production_input_sha256": {
+    "tools/render_b1_queen_keyart_a.py": "093dd5382c66a215b4e54f16bf93084ff3df46c35844a44226ecf8e68772112d",
+    "assets/player/player/d00_walk_f0.png": "c8fa986174797d2964e64d6160f6716919e9f6d2d777fa6998a9503c586a4265",
+    "docs/hub/H1_expedition.png": "a89bea8ea158696154f5868802574c4deb24dd517cd9acfbd4a11c0883c05931",
+    "production/art/B1_A0_REFERENCE_LOCK.json": "3dbc0db777ff8a8cd26da9b03f7e1cf238a2cebcce704d7741dc8397bfb8bb87",
+    "docs/studio/evidence/qa5/QA4_BASELINE_KEYART.png": "0770b82837b7e3409c7ef143bd87e5c98c24210748007af5beb6a3273ead85e0",
+    "docs/studio/evidence/qa6/QA5_BASELINE_KEYART.png": "3d6fa9f7ba9e816e6be69a7fa696e4c5f58a0f5267ac7b974f5be7a45fb14c48",
+    "docs/studio/evidence/qa7/QA6_BASELINE_KEYART.png": "6d0ce2af105a02865bf1c928769343dc110f0069e9724ae91741c8a2b031aab0"
+  },
+  "production_output_sha256": {
+    "background": "1a64f355c196a65299649435a5bf27e7c2cdbdda45e6414e024fe5e828de28d8",
+    "architecture": "5a0fcab54af2d33c739774b2b2f041a49c2b2f4f92e31138ab93528b751f8248",
+    "foreground": "8842649ce6f019abfc95057dfc2a7ec8618cb7e88687d7549262b2a8c038015a",
+    "lighting": "9b77d647f0736eb67e5509782eb028572f95b0997a38c5df3c76e78764bdcbd6",
+    "native": "c182a6a0a6520e151cacabe7efa45be4d5fd12e911276f905fa1cd5e14c46f6f",
+    "enlarged": "ff8a46e54e0f5336010196c18dd4502e8357e37adbd7bcf6c35eea0133cbed9a",
+    "comparison": "b8adc6620f9aab857c6d1dc84772b0b5712d3740303e617c18197587add72d6b",
+    "mass_study": "d4f3d1b68e522d34e76430a3d8200e388c96be637b7f6f1230c5b546d3cbcc33",
+    "qa5_before_after": "ad882c790bb39b8910f8063a018be9a0bc131d9acb51afd8fac67f52568a11b8",
+    "layout_contract": "790104d1166bbfee0b335c75c8dcb01d3107a4ee206c60217008947d7070a9e3",
+    "qa6_before_after": "db5f14efd7cc92b9a02a980dfa738b81e4a54d5c8b58aae83d4e4e463cbfb333",
+    "anatomy_contract": "d87d7db822d36b18bac17cb985cfa3045cadae57efc429dffd02ffda3271315b",
+    "qa7_before_after": "1f36f9231b957d2ce96c4d220c8b3ef9988c2120f52138a63282e3b6a570a6bf",
+    "environment_contract": "97f17839dec0aca5c1cd2cafa70dd53ab6c4bf12194cb50d5d0654e77c7d308b"
+  },
+  "artwork": {
+    "authoring_method": "claude-code-locked-pixel",
+    "source": "tools/render_b1_queen_keyart_a.py",
+    "source_sha256": "093dd5382c66a215b4e54f16bf93084ff3df46c35844a44226ecf8e68772112d",
+    "layers": {
+      "background": {
+        "path": "production/art/b1_queen_room_a/background_640x360.png",
+        "sha256": "1a64f355c196a65299649435a5bf27e7c2cdbdda45e6414e024fe5e828de28d8"
+      },
+      "architecture": {
+        "path": "production/art/b1_queen_room_a/architecture_640x360.png",
+        "sha256": "5a0fcab54af2d33c739774b2b2f041a49c2b2f4f92e31138ab93528b751f8248"
+      },
+      "foreground": {
+        "path": "production/art/b1_queen_room_a/foreground_640x360.png",
+        "sha256": "8842649ce6f019abfc95057dfc2a7ec8618cb7e88687d7549262b2a8c038015a"
+      },
+      "lighting": {
+        "path": "production/art/b1_queen_room_a/lighting_640x360.png",
+        "sha256": "9b77d647f0736eb67e5509782eb028572f95b0997a38c5df3c76e78764bdcbd6"
+      }
+    },
+    "native_preview": "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "enlarged_preview": "docs/studio/evidence/B1_queen_room_keyart.png",
+    "comparison": "docs/studio/evidence/B1_vs_expedition.png",
+    "mass_study": "docs/studio/evidence/B1_A1_mass_640x360.png",
+    "qa5_before_after": "docs/studio/evidence/qa5/B1_QA5_ORDERED_BEFORE_AFTER.png",
+    "layout_contract": "docs/studio/evidence/qa5/QA5_ORDERED_LAYOUT_CONTRACT.json",
+    "qa6_before_after": "docs/studio/evidence/qa6/B1_QA6_QUEEN_ANATOMY_BEFORE_AFTER.png",
+    "anatomy_contract": "docs/studio/evidence/qa6/QA6_QUEEN_ANATOMY_CONTRACT.json",
+    "qa7_before_after": "docs/studio/evidence/qa7/B1_QA7_ORGANIC_ENVIRONMENT_BEFORE_AFTER.png",
+    "environment_contract": "docs/studio/evidence/qa7/QA7_ORGANIC_ENVIRONMENT_CONTRACT.json",
+    "user_visual_approval": false
+  },
+  "notes": [
+    "Offline deterministic code-authored pixel art; no runtime procedural painting.",
+    "Existing player sprite is used at native scale only as a gameplay-size reference.",
+    "QA5 bounded functional prop clusters and reserved circulation lane remain unchanged.",
+    "QA6 rebuilds the queen with six five-joint legs, five tergites, two waist nodes, wing scars, antennae and opposing mandibles.",
+    "QA7 replaces flat repetitive nursery and wall marks with bounded strata shelves, load buttresses, excavation scallops and a rooted three-membrane brood alcove.",
+    "Technical evidence does not equal user art approval or runtime implementation."
+  ]
+}

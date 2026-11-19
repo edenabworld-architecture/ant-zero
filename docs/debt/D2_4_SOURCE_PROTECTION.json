@@ -1,0 +1,65 @@
+{
+  "schema": "antzero-d2-4-source-protection-v1",
+  "sourceBaseline": "ANT_ZERO_v30_61_QA7_D2_3_HTTP_PARITY_PLAYABLE.zip",
+  "originalCount": 9132,
+  "restoredGeneratedOutputsCount": 27,
+  "changedExisting": {
+    "VERIFY_DEBT_D2.bat": {
+      "old_sha256": "c26c6ff63bad0a62f77e6f75f0b893d1a7635ff92aca10354238e80f0dec8aee",
+      "new_sha256": "861cdc8f506872f1dcd4fd339f027d011514a0b10c9c3b9f5c6d6656910621da"
+    },
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json": {
+      "old_sha256": "471e0f7929d490de24e1a16827a1f5a531c0d9e3cd84dac06d7fd2d59c2ade74",
+      "new_sha256": "52fd5bb0e7177b920683d472fd5b92741deb2090269bda01626a4eb9de4e4a88"
+    },
+    "tools/verify_latest.cjs": {
+      "old_sha256": "de1b110b061e502515e6cced24888f027819ec2596c66b9c060c3244fa5160e9",
+      "new_sha256": "5c71c4d10f92799b3cac3a89f4e55add3e7c84d3ed46fc42e52434fdf95c52c2"
+    }
+  },
+  "deletedExisting": [],
+  "gameCoreHTMLSame": true,
+  "protectedCodeAndAssetSame": true,
+  "B1ApprovalUnchanged": true,
+  "oldEvidenceRestored": [
+    "docs/studio/evidence/B1_vs_expedition.png",
+    "docs/studio/evidence/qa7/B1_QA7_ORGANIC_ENVIRONMENT_BEFORE_AFTER.png",
+    "production/art/b1_queen_room_a/background_640x360.png",
+    "docs/debt/D1_behavior_lock_results.json",
+    "production/art/b1_queen_room_a/B1_queen_room_native_640x360.png",
+    "production/art/b1_queen_room_a/architecture_640x360.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_QUEEN_V361.png",
+    "docs/studio/evidence/B1_queen_room_keyart.png",
+    "production/art/B1_ART_MANIFEST.json",
+    "docs/debt/D2_3_HTTP_QUARANTINED.json",
+    "docs/studio/evidence/qa1/QA1_NATIVE_RESEARCH_V361.png",
+    "production/art/b1_queen_room_a/foreground_640x360.png",
+    "docs/studio/evidence/B1_A1_mass_640x360.png",
+    "production/art/b1_queen_room_a/lighting_640x360.png",
+    "docs/studio/evidence/qa1/QA1_NATIVE_EXIT_V361.png",
+    "tools/__pycache__/render_b1_queen_keyart_a.cpython-313.pyc",
+    "docs/debt/D2_2_RUNTIME_PARITY.json",
+    "docs/debt/D2_3_HTTP_PARITY_SUMMARY.json",
+    "tools/__pycache__/b1_art_preflight.cpython-313.pyc",
+    "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+    "docs/debt/D2_3_HTTP_TEMPORARILY_RESTORED.json",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "docs/studio/evidence/qa5/QA5_ORDERED_LAYOUT_CONTRACT.json",
+    "docs/debt/D1_guard_results.json",
+    "docs/studio/evidence/qa1/QA1_NATIVE_DEPOT_V361.png",
+    "docs/studio/evidence/qa7/QA7_ORGANIC_ENVIRONMENT_CONTRACT.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json"
+  ],
+  "fullVerification": {
+    "autoGate": "PASS",
+    "passed": 25,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 26,
+    "releaseReady": false
+  },
+  "D2_4Comparison": {
+    "status": "AUTOTEST_PASS",
+    "checks": 22
+  }
+}

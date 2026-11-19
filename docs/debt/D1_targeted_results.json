@@ -1,0 +1,70 @@
+{
+  "schema": "antzero-d1-targeted-verification-v1",
+  "result": "PASS",
+  "environment": {
+    "platform": "linux",
+    "node": "v22.16.0"
+  },
+  "results": [
+    {
+      "name": "locked_standards",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 62.954861,
+      "stdoutTail": "{\n  \"status\": \"PASS\",\n  \"description\": \"AGENTS/DOCX/PDF absolute master standards match the locked size and SHA-256 manifest\",\n  \"failed\": []\n}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "protected_game_source",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 56.231731,
+      "stdoutTail": "{\n  \"status\": \"PASS\",\n  \"description\": \"7 selected baseline source files unchanged (does not prove art quality)\",\n  \"failed\": []\n}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "baseline_source_static",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 599.465881,
+      "stdoutTail": "PASS v30.61 source-native static {\"scripts\":188,\"assets\":8291,\"png\":8157,\"assetDigest\":\"052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9\",\"originalCodeAssetsUnmodified\":true,\"codeNativeOnly\":true,\"newPng\":0,\"rooms\":9,\"facilities\":4,\"h1ChangedRooms\":[\"queen\",\"exit\"],\"h1SourceNative\":true,\"asymmetricCave\":true,\"continuousRoomRings\":0,\"h2ChunkSchema\":true,\"h2LazyChunks\":true,\"fullWorldCanvasRemoved\":true,\"h2Minimap\":true,\"h2DashOwnerReused\":true,\"h2CoreTravelGate\":true,\"nativeExpeditionBackground\":true,\"ecologySourceSprite\":true,\"allNineRoomsNative\":true,\"viewportChunkCacheMax\":9,\"collisionNativeFloorAligned\":true,\"offlineFonts\":true,\"snapshotPersistence\":true,\"lockedRouteSafety\":true,\"cachedCaveTopology\":true,\"viewportSpriteCulling\":true,\"preActorLightPass\":true}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "isolated_save_and_render_smoke",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 6787.684675,
+      "stdoutTail": "QA2 PASS 16/16 checks, 3600 synthetic frames; report=docs/studio/evidence/logs/QA2_STABILITY_REPORT.json\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "chromium_hub_smoke",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 4084.373607,
+      "stdoutTail": "v361 true checks {\n  bootErrors: true,\n  hubInside: true,\n  hubRooms: true,\n  nativeRenderer: true,\n  noNewPng: true,\n  cacheLimit: true,\n  oldH1NotRendered: true,\n  saveRoute: true,\n  h2Map: true,\n  facilities: true,\n  nativeCollisionSuperellipse: true,\n  lockedTopology: true\n} failures [] performance 1.0453703703738197\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "d1_behavior_characterization_and_golden_guard",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 4271.07908,
+      "stdoutTail": "D1 contract-guard PASS; 55/55 invariants; 23 golden fields; 4163.0 ms\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "b1_approval_still_blocked",
+      "status": "EXPECTED_BLOCK",
+      "exitCode": 2,
+      "durationMs": 50.904273,
+      "stdoutTail": "{\n  \"status\": \"BLOCKED\",\n  \"note\": \"Does not authenticate reviewer or certify aesthetic/Windows test. No auto-approval.\",\n  \"checks\": [\n    {\n      \"stage\": \"B0\",\n      \"result\": [\n        \"RECORDED_APPROVAL\",\n        \"B0: verified evidence presence, NOT human identity or subjective art quality\"\n      ]\n    },\n    {\n      \"stage\": \"B1\",\n      \"result\": [\n        \"BLOCKED\",\n        \"B1 approval is PENDING; user sign-off required\"\n      ]\n    }\n  ]\n}\n",
+      "stderrTail": ""
+    }
+  ],
+  "fullSuite": "NOT_COMPLETED: prior full run timed out in native_route_1000_seeds; no full-suite PASS claimed",
+  "gameModulesModified": false,
+  "artApproval": "B1 PENDING",
+  "windowsManual": "NOT_RUN"
+}

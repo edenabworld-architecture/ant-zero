@@ -1,0 +1,66 @@
+{
+  "version": "30.59",
+  "passed": true,
+  "checks": {
+    "version": true,
+    "h1_audit": true,
+    "hub_save_route_gate": true,
+    "nine_rooms": true,
+    "four_facilities": true,
+    "source_only": true,
+    "asymmetric_vertices": true,
+    "no_continuous_ring": true,
+    "organic_pockets": true,
+    "living_queen": true,
+    "cached_tiles": true,
+    "zero_boot_errors": true,
+    "warm_frame_budget": true
+  },
+  "failures": [],
+  "pageErrors": [],
+  "measurements": {
+    "audit": {
+      "version": "30.59-claude-h1-asymmetric-cave",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 1,
+      "cacheHits": 1,
+      "lastBuildMs": 31.4,
+      "frames": 2,
+      "gradedTiles": 2,
+      "gradedPixels": 103163,
+      "palettePassMs": 19.3,
+      "organicClusters": 36,
+      "organicChambers": 2,
+      "legacyRingsRemoved": 2,
+      "continuousRings": 0,
+      "asymmetricVertices": 45,
+      "soilFringePixels": 56,
+      "lightingPreActors": true,
+      "sourceCacheInvalidations": 0,
+      "queenFrameBuilds": 1,
+      "queenFramesDrawn": 1,
+      "tileDraws": 2,
+      "tileCulls": 2,
+      "transparentTileBytes": 1179648,
+      "fullWorldCopies": 0,
+      "sharedExpeditionGlowCalls": 2
+    },
+    "performance": {
+      "frames": 324,
+      "avgMs": 0.347,
+      "p95Ms": 0.4,
+      "worstMs": 23.9
+    }
+  },
+  "screenshots": [
+    "docs/hub/H1_queen_v359.png",
+    "docs/hub/H1_sortie_v359.png"
+  ]
+}

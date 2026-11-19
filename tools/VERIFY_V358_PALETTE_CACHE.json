@@ -1,0 +1,25 @@
+{
+  "version": "30.58",
+  "passed": true,
+  "checks": {
+    "passed": true,
+    "first": {
+      "tiles": 2,
+      "pixels": 93479,
+      "builds": 1,
+      "hits": 23,
+      "pass": 27.8
+    },
+    "second": {
+      "tiles": 2,
+      "pixels": 93479,
+      "builds": 1,
+      "hits": 263,
+      "pass": 27.8
+    },
+    "rooms": 9,
+    "assetsAdded": 0,
+    "generatedPng": 0
+  },
+  "pageErrors": []
+}

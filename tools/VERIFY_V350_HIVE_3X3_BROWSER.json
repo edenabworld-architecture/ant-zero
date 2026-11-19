@@ -1,0 +1,20 @@
+{
+  "release": "30.50",
+  "url": "http://127.0.0.1:8765/PLAY_ANT_ZERO_DIRECTIONAL.html?release=30.50&nest=all",
+  "passed": true,
+  "observed": {
+    "titleToHubEntry": true,
+    "queenRoomRendered": true,
+    "continuousTunnelMovement": true,
+    "cameraTracking": true,
+    "discoveryMinimap": true,
+    "hudFacilityGuide": true,
+    "whiteBoxOnEntry": false
+  },
+  "artPolicy": {
+    "codeRenderedHive": true,
+    "generatedImages": 0,
+    "newPngFiles": 0
+  },
+  "note": "Chrome actual-play inspection; one-hour endurance and user save-generation matrix remain final stability work."
+}

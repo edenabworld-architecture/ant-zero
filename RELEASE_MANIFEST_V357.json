@@ -1,0 +1,49 @@
+{
+  "name": "ANT_ZERO",
+  "version": "30.57",
+  "status": "implementation_and_automated_QA_passed_manual_approval_pending",
+  "changedModule": "modules/hive_claude_slice_v357.js",
+  "assetsModified": 0,
+  "newGamePng": 0,
+  "tested": {
+    "chrome_h1": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_H1_BROWSER.json"
+    },
+    "queen_12frame": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_LIVING_QUEEN.json"
+    },
+    "palette_cached": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_PALETTE_CACHE.json"
+    },
+    "ecology": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_ECOLOGY_REGRESSION_REPORT.json"
+    },
+    "hit": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_HIT_REGRESSION_REPORT.json"
+    },
+    "visual": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_VISUAL.json"
+    },
+    "legacy_terrain": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_TILE_REGRESSION.json"
+    },
+    "static": {
+      "passed": true,
+      "report": "tools/VERIFY_V357_STATIC.json"
+    }
+  },
+  "knownLimitations": [
+    "H0 human review not signed off",
+    "H1 same-game visual judgement awaits human approval",
+    "H2-H8 do not satisfy all Claude gates",
+    "simulated one-hour check is not live play",
+    "H1 screenshot retains original 3x3 surrounding soil: not equivalent to an expedition scene"
+  ]
+}

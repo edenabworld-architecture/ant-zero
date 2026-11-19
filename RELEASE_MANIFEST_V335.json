@@ -1,0 +1,15 @@
+{
+  "version": "30.35",
+  "title": "anatomical-combat-and-restoration",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V335.bat",
+  "new_module": "modules/player_anatomy_damage_v335.js",
+  "chromium_reports": [
+    "tools/VERIFY_V335_CHROMIUM_REPORT.json",
+    "tools/VERIFY_V335_VISUAL_REGRESSION_REPORT.json"
+  ],
+  "existing_art_preserved": true,
+  "manual_windows_full_expedition": "pending",
+  "manual_ecology_visual_approval": "pending"
+}

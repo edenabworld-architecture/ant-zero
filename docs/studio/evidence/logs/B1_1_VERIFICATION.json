@@ -1,0 +1,32 @@
+{
+  "schema": "antzero-b1-1-verification-v1",
+  "date": "2026-11-18",
+  "input_zip": {
+    "name": "ANT_ZERO_v30_61_B1_ART_PRODUCTION_GATE_PLAYABLE.zip",
+    "sha256": "b94d70903842d67bfdb3aab7d67ce9314f92f804ba76bcc885a26b42392b8bc8"
+  },
+  "scope": "master standards integrity and independent current-hub art rejection review only",
+  "game_runtime_modified": false,
+  "tests": {
+    "master_standards": "PASS",
+    "master_standards_tamper_rejection": "PASS",
+    "baseline_source_fingerprints": "PASS",
+    "v361_static": "PASS: 188 modules / 8291 assets / 8157 PNG",
+    "b1_pixel_unit_tests": "PASS: 13",
+    "b1_reference_lock": "PASS",
+    "b0_gate": "RECORDED_APPROVAL",
+    "b1_gate": "BLOCKED_EXPECTED",
+    "release_gate": "BLOCKED_EXPECTED",
+    "windows_gate_batch": "PASS_WITH_EXPECTED_B1_BLOCK",
+    "browser_visual": "NOT_RUN: verifier hardcodes unavailable /usr/bin/chromium",
+    "windows_manual_play": "NOT_VERIFIED",
+    "save_migration": "NOT_RETESTED_RUNTIME_UNCHANGED",
+    "performance": "NOT_MEASURED_RUNTIME_UNCHANGED"
+  },
+  "art": {
+    "current_hub": "REJECTED",
+    "new_b1_keyart": "NOT_CREATED",
+    "adr_001": "PROPOSED",
+    "b1_user_approval": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "directions": 16,
+  "poses": [
+    "idle",
+    "wind",
+    "attack",
+    "hurt"
+  ],
+  "frames": 3,
+  "tile": 96,
+  "sprites": {
+    "larva": {
+      "file": "assets/golden/gold_larva.png",
+      "width": 1536,
+      "height": 1152,
+      "sha256": "a8b5106b65af01833c625876ad2334040fa17e595721c70272298aa13a30b9fc",
+      "bytes": 286383
+    },
+    "mite": {
+      "file": "assets/golden/gold_mite.png",
+      "width": 1536,
+      "height": 1152,
+      "sha256": "238f151c32ee804c55b0e11b754dc084cd6dda85ee831d6ac3c3726dea80552f",
+      "bytes": 171976
+    }
+  }
+}

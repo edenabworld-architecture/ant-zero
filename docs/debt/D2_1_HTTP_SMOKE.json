@@ -1,0 +1,9 @@
+{
+  "command": "node tools/run_local.cjs --no-open",
+  "local": true,
+  "testCases": {
+    "buildInfo": "PASS: HTTP 200 / 30.61",
+    "/PLAY_ANT_ZERO_DIRECTIONAL.html": "PASS HTTP 200",
+    "/modules/companion_combat_rule_v306.js": "PASS HTTP 200"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "antzero-d2-tamper-test-v1",
+  "result": "PASS",
+  "candidate": "entity_visual_integrity_v329.js",
+  "tamperRejected": true,
+  "integrityRecheckedAfterRestore": true
+}

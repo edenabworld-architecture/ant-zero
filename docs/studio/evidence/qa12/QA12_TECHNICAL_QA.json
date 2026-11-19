@@ -1,0 +1,16 @@
+{
+  "schema": "antzero-b1-qa12-source-fidelity-technical-v1",
+  "status": "AUTOTEST_PASS_ART_CONCEPT_ONLY",
+  "checks": 27,
+  "full_build_ms": [
+    1345.588,
+    1352.03
+  ],
+  "cache_build_ms": 537.431,
+  "native_sha256": "734747800f0c8e91791d18d62582e4c0a4505e59868ab5560db8398e886b907f",
+  "unique_rgb_colors": 3254,
+  "qa11_unique_rgb_colors": 328,
+  "B1": "PENDING",
+  "game_applied": false,
+  "art_quality_approved": false
+}

@@ -1,0 +1,25 @@
+PASS           standards_integrity 63.7 ms
+PASS           baseline_source_lock 53.9 ms
+PASS           source_inventory 67.1 ms
+PASS           b0_recorded_approval 51.9 ms
+EXPECTED_BLOCK b1_expected_block 52.1 ms
+PASS           master_standard_tamper_test 207.2 ms
+PASS           b1_gate_bypass_test 2665.4 ms
+PASS           current_source_static 881.2 ms
+PASS           current_windows_browser 4020.5 ms
+PASS           production_map_1000_seeds 4283.0 ms
+PASS           native_route_1000_seeds 26528.8 ms
+PASS           rect_room_2048_seeds 8296.2 ms
+PASS           white_matte_runtime 96.1 ms
+PASS           qa2_isolated_save_and_memory 8565.3 ms
+PASS           d1_regression_behavior_lock 5153.0 ms
+PASS           a0_reference_lock 1216.8 ms
+PASS           a0_reference_lock_tests 4769.7 ms
+PASS           b1_preflight 8360.6 ms
+PASS           b1_preflight_tests 1795.8 ms
+PASS           b1_keyart_reproducibility 11271.2 ms
+PASS           b1_ordered_layout_contract 1362.5 ms
+PASS           b1_queen_anatomy_contract 1422.9 ms
+PASS           b1_environment_morphology_contract 1208.2 ms
+REPORT docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json
+AUTO PASS; RELEASE BLOCKED_BY_B1; 22/23 pass, 1 expected block, 0 fail

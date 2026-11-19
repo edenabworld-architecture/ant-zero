@@ -1,0 +1,31 @@
+{
+  "sourceZip": "ANT_ZERO_v30_61_QA7_D1_1_FULL_VERIFICATION_PLAYABLE.zip",
+  "existingFiles": 9080,
+  "sourceGameModifiedFiles": [
+    "modules/companion_combat_rule_v306.js"
+  ],
+  "artModifiedFiles": [],
+  "lockedStandardsModifiedFiles": [],
+  "deletedFiles": [],
+  "changedExistingFiles": [
+    "docs/debt/D1_behavior_lock_results.json",
+    "docs/debt/D1_expected_behavior.json",
+    "docs/debt/D1_guard_results.json",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+    "modules/companion_combat_rule_v306.js",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "tools/debt_d1_behavior_lock.cjs"
+  ],
+  "addedFiles": [
+    "README_D1_2_HP_RESTORE.md",
+    "UPDATE_LIST_D1_2.md",
+    "docs/debt/D1_2_FULL_VERIFICATION.log",
+    "docs/debt/D1_2_REPORT.md",
+    "docs/debt/D1_2_performance_comparison.json",
+    "docs/debt/D1_2_visual_preservation.json"
+  ],
+  "loadedScriptsCount": 188,
+  "physicalModuleFilesCount": 196,
+  "classification": "D1.2 checkpoint HP exactness only; legacy debt still present"
+}

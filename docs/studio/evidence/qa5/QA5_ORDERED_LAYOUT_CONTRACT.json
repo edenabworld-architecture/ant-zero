@@ -1,0 +1,226 @@
+{
+  "schema": "antzero-b1-ordered-layout-v1",
+  "canvas": [
+    640,
+    360
+  ],
+  "functional_clusters": {
+    "nursery": [
+      55,
+      99,
+      232,
+      198
+    ],
+    "offering": [
+      216,
+      208,
+      318,
+      265
+    ],
+    "royal_care": [
+      345,
+      186,
+      585,
+      306
+    ],
+    "left_fungus_bed": [
+      45,
+      205,
+      100,
+      250
+    ],
+    "right_fungus_bed": [
+      555,
+      145,
+      604,
+      200
+    ]
+  },
+  "reserved_negative_space": {
+    "entry_descent": [
+      300,
+      116,
+      340,
+      205
+    ],
+    "player_staging": [
+      285,
+      265,
+      350,
+      310
+    ]
+  },
+  "authored_anchors": {
+    "brood_rows": [
+      [
+        113,
+        128,
+        6,
+        -1
+      ],
+      [
+        137,
+        127,
+        7,
+        1
+      ],
+      [
+        162,
+        128,
+        7,
+        -1
+      ],
+      [
+        186,
+        130,
+        6,
+        1
+      ],
+      [
+        98,
+        148,
+        6,
+        1
+      ],
+      [
+        124,
+        147,
+        7,
+        -1
+      ],
+      [
+        150,
+        148,
+        7,
+        0
+      ],
+      [
+        176,
+        147,
+        7,
+        1
+      ],
+      [
+        201,
+        149,
+        6,
+        -1
+      ],
+      [
+        111,
+        166,
+        6,
+        -1
+      ],
+      [
+        137,
+        165,
+        7,
+        1
+      ],
+      [
+        164,
+        166,
+        7,
+        -1
+      ],
+      [
+        189,
+        165,
+        6,
+        1
+      ]
+    ],
+    "fungus_beds": [
+      [
+        55,
+        219,
+        1,
+        1
+      ],
+      [
+        69,
+        231,
+        1,
+        -1
+      ],
+      [
+        84,
+        219,
+        1,
+        1
+      ],
+      [
+        574,
+        156,
+        1,
+        -1
+      ],
+      [
+        591,
+        167,
+        1,
+        1
+      ],
+      [
+        566,
+        181,
+        1,
+        -1
+      ]
+    ],
+    "royal_attendants": [
+      [
+        385,
+        288,
+        1
+      ],
+      [
+        514,
+        302,
+        1
+      ],
+      [
+        551,
+        288,
+        -1
+      ]
+    ],
+    "offering_seeds": [
+      [
+        249,
+        232
+      ],
+      [
+        254,
+        241
+      ],
+      [
+        259,
+        226
+      ]
+    ],
+    "offering_pellets": [
+      [
+        286,
+        229
+      ],
+      [
+        292,
+        237
+      ],
+      [
+        286,
+        245
+      ]
+    ]
+  },
+  "rules": [
+    "props belong to a functional cluster",
+    "no ambient prop scatter in entry or player staging space",
+    "mushrooms remain in two edge beds",
+    "brood uses three readable clutch rows",
+    "offering cup separates seeds, resin and fungus pellets"
+  ],
+  "approval": "B1_PENDING"
+}

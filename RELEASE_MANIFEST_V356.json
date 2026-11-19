@@ -1,0 +1,101 @@
+{
+  "version": "30.56",
+  "scope": [
+    "H1 queen chamber",
+    "H1 exit"
+  ],
+  "status": "Implemented and automated verification passed; human acceptance pending",
+  "sourceLocked": "Claude hub_nest_v260.js; source-generated visuals only",
+  "newGameAssets": 0,
+  "assetsPreserved": 8291,
+  "backgroundMemory": {
+    "previousCopiedCanvasBytes": 8294400,
+    "currentTwoTilesBytes": 1179648,
+    "savedBytes": 7114752
+  },
+  "changedFiles": [
+    {
+      "path": "modules/hive_3x3_rebuild_v350.js",
+      "sha256": "da57e7d51e3cbd5585aa345089ffe25eb0b2c51eae204336457de3448b7cd171"
+    },
+    {
+      "path": "modules/hive_claude_slice_v356.js",
+      "sha256": "095f6d2fe029cb027f7c42d2a73da660921b7be3d935c8505fc4516d005ff76c"
+    },
+    {
+      "path": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+      "sha256": "406c8efdabb91ef7a0b789e2db2f623d9e9d9a31b3d68ca2941585dc2ae16303"
+    },
+    {
+      "path": "modules/frame_fault_budget_v277.js",
+      "sha256": "00b598184ea2159ce5f0205375e587ce8849b4af0ddd20b9204b51a9b1b0c6a1"
+    },
+    {
+      "path": "tools/run_local.cjs",
+      "sha256": "d77a8dff5eb3aec12b2da869ba3a37d81ecb6fde2e6621f3e852f95abedaecfc"
+    },
+    {
+      "path": "tools/run_local.py",
+      "sha256": "f990118b16e2dd7d53fb82ebb64d0c499ca3d7738bddf2a1d9b6555093e34203"
+    },
+    {
+      "path": "RUN_WINDOWS_STABLE.bat",
+      "sha256": "19b46d9254ba89e581b18c81c71004f899de689952f42074458b9b87ae02ad74"
+    },
+    {
+      "path": "VERIFY_ALL_V356.bat",
+      "sha256": "a9c8c6c88120efe35b819cfaa9d2d44e566a128820cc46da58e1b77578d5ce0e"
+    },
+    {
+      "path": "README_PLAY_V356.md",
+      "sha256": "40ac0dfa83383cc174967178faf453bed707ad99219b4cd17015fd60c52dd06e"
+    },
+    {
+      "path": "UPDATE_LIST_V356.md",
+      "sha256": "3c5c7f3ccac84dd6035c8164b445b6a846079bf74b561f85e34e65f626f9bf20"
+    },
+    {
+      "path": "docs/hub/H1_manual_check.md",
+      "sha256": "4db50007d2710216fb23bf8f63a0635ec9fab2fba75321b18ddb726db3f93fee"
+    }
+  ],
+  "qa": {
+    "VERIFY_V356_ECOLOGY_REGRESSION_REPORT.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_H1_BROWSER.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_HIT_REGRESSION_REPORT.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_LIVING_QUEEN.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_SERVER_SMOKE.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_STATIC.json": {
+      "passed": true,
+      "errors": []
+    },
+    "VERIFY_V356_TILE_REGRESSION.json": {
+      "passed": true,
+      "errors": {
+        "before": [],
+        "after": []
+      }
+    },
+    "VERIFY_V356_VISUAL.json": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "humanApproval": false,
+  "todo": "H0 survey approval, H1 visual approval and Windows manual play; H2-H8 not final"
+}

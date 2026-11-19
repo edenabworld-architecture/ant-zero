@@ -1,0 +1,946 @@
+{
+  "version": "20.1-native-pixel",
+  "provenance": "algorithmically authored independent pixel sprites; not hand-painted Claude approved",
+  "size": [
+    96,
+    96
+  ],
+  "sprites": [
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/worker/idle.png",
+      "sha256": "007395c92e0430f531e9ac92dfdc7a47700faeede1b66a8bb3abdfc84048a102",
+      "bounds": [
+        19,
+        23,
+        79,
+        74
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/worker/walk.png",
+      "sha256": "d5e7168c847cfd9a02e2aa13a4337f15a778a1a586ffb0c5136e70e400dc6149",
+      "bounds": [
+        20,
+        21,
+        80,
+        76
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/worker/attack.png",
+      "sha256": "fa8699a602fff51ed40a14e7d93b96983545cb540cdf7b6f866805320ad3289a",
+      "bounds": [
+        21,
+        24,
+        84,
+        73
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/worker/hurt.png",
+      "sha256": "37bae7afc91c1c4dd0144bda08b685e4214b0dadafa5474a3a18c9fd64ba5aea",
+      "bounds": [
+        17,
+        25,
+        77,
+        75
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/soldier/idle.png",
+      "sha256": "e63b4109b9adca326f501d8c181e073ec752f8352a21b88d773fd21cd8047210",
+      "bounds": [
+        12,
+        18,
+        85,
+        79
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/soldier/walk.png",
+      "sha256": "8b43ffb8ce66e4295473437ceceb8b106554f1cac797433bc2cc2e872a27e641",
+      "bounds": [
+        14,
+        15,
+        87,
+        82
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/soldier/attack.png",
+      "sha256": "d784937f3e26988cf0d99f4c7b37ce970dba11db5b9344c194b29985f7fc54b4",
+      "bounds": [
+        15,
+        18,
+        92,
+        79
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/soldier/hurt.png",
+      "sha256": "0e1eddaa06568433f05f338d69c4a028d765f42948061c715f0af1d5f1b1725c",
+      "bounds": [
+        11,
+        19,
+        83,
+        80
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/commander/idle.png",
+      "sha256": "c428e0ab7bf9482cce62e18a8c8ffc42086bcb8c7880d8625ed9939d5e0514b1",
+      "bounds": [
+        8,
+        13,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/commander/walk.png",
+      "sha256": "5b7967b74cf2f3f464fe3665bfea33360483a0e484713c5d5880fc1ea081a8ac",
+      "bounds": [
+        10,
+        10,
+        95,
+        87
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/commander/attack.png",
+      "sha256": "1915171915ba3f06b5a093729f9b289117fa5b3a650f37b9676cb7cea487f725",
+      "bounds": [
+        11,
+        13,
+        96,
+        84
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/commander/hurt.png",
+      "sha256": "81f1c09db933c1aa4cdefa21c07ab0d29f056ca9fcf26c3dd7a4830025c07cf1",
+      "bounds": [
+        6,
+        15,
+        90,
+        85
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/elite/idle.png",
+      "sha256": "308931260503be414f847010052967cf1989f31a0a81e9922079cf98f0c4fe4e",
+      "bounds": [
+        10,
+        15,
+        91,
+        81
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/elite/walk.png",
+      "sha256": "61ee15a22cfc5fc7b048d946141da0002f84b06db013f5fe498ca150a33de9a5",
+      "bounds": [
+        12,
+        12,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/elite/attack.png",
+      "sha256": "cf1b8c458d528af58416139a28513ea3e7498f65ebf9d22e2029feafb1238bf8",
+      "bounds": [
+        13,
+        15,
+        96,
+        81
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/elite/hurt.png",
+      "sha256": "053e4b07e4ec8679672aee1abc0e061b14b65f0008eced3ca2de308ff44506d1",
+      "bounds": [
+        7,
+        17,
+        89,
+        83
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/midboss/idle.png",
+      "sha256": "8984efe8d8d96ddb637b7b35ed731096663c4259faa69c2d88dac8be1a03058f",
+      "bounds": [
+        0,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/midboss/walk.png",
+      "sha256": "ad5e334a7cddba0d85910c987f5d2b22594f064380eb27fac7f6b0f12af7537a",
+      "bounds": [
+        1,
+        6,
+        96,
+        91
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/midboss/attack.png",
+      "sha256": "f90c9e6297b228049ea3ed8c814f81de9d21249c5a4abf4b68dc0cc0f40c53c1",
+      "bounds": [
+        2,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/midboss/hurt.png",
+      "sha256": "d0dc88f06745efe651a54626dfbf9fa1e6e72bd89f64bcb42140b8bfd9566b6b",
+      "bounds": [
+        0,
+        12,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "idle",
+      "path": "assets/targets_v201/thorn20/queen/idle.png",
+      "sha256": "f2ad54412e8e25c9bcbde7d4477c6272ca926774ca86214eb8c2b76e78c3cd67",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "walk",
+      "path": "assets/targets_v201/thorn20/queen/walk.png",
+      "sha256": "36d845c2ddfa67d97723d586365529d41e2c2bda62cdb9e5066942c3ecb9f1cc",
+      "bounds": [
+        0,
+        3,
+        96,
+        94
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "attack",
+      "path": "assets/targets_v201/thorn20/queen/attack.png",
+      "sha256": "a8d03f4afcb50bc1f8a6800072ada093373b6bce3bb1f58ae53a4af1398d338b",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "hurt",
+      "path": "assets/targets_v201/thorn20/queen/hurt.png",
+      "sha256": "dd39b6bec536bff2e08c73a31d327d900c7965493d70806bc9d2f2a5ac0b3f61",
+      "bounds": [
+        0,
+        9,
+        96,
+        93
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "worker",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/worker/idle.png",
+      "sha256": "602254a21be91c0be4b54ad2f502574f6b8cf4eb2cacefa97d9dba29e3199929",
+      "bounds": [
+        19,
+        23,
+        79,
+        74
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "worker",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/worker/walk.png",
+      "sha256": "3ad7ddf62732a3555377ad36d36d532d1fde524b4e940aaf0d7ec6fe6f50bbf4",
+      "bounds": [
+        20,
+        21,
+        80,
+        76
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "worker",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/worker/attack.png",
+      "sha256": "c6c78f470439fd662a13a100f7cc54c55867c18423b1d1bbad3dbe8bd5b5d457",
+      "bounds": [
+        21,
+        24,
+        84,
+        73
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "worker",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/worker/hurt.png",
+      "sha256": "04739b00ece9d1f427c2769e2751ed2b8e334efda4b21ab5fd83f3a42fa52418",
+      "bounds": [
+        17,
+        25,
+        77,
+        75
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "soldier",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/soldier/idle.png",
+      "sha256": "b99f80e2a578b9b20e1757a76591ace34fd90e1ce881d4cbeeb89d464f7d29c7",
+      "bounds": [
+        12,
+        18,
+        85,
+        79
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "soldier",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/soldier/walk.png",
+      "sha256": "f2f4123a39ae93365d5c866805f40e25d26b715c4cdd48c5cd7fe3ec36ddc6b7",
+      "bounds": [
+        14,
+        15,
+        87,
+        82
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "soldier",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/soldier/attack.png",
+      "sha256": "80db7452e4608043e87be2f39c0c2b07ebfb708b03fac4bbb2d0570ef718516c",
+      "bounds": [
+        15,
+        18,
+        92,
+        79
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "soldier",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/soldier/hurt.png",
+      "sha256": "56a6e5e678b607b0535f2ecaf2f59414fde3ac0a3561b45c2c0044a91e7b3e5b",
+      "bounds": [
+        11,
+        19,
+        83,
+        80
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "commander",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/commander/idle.png",
+      "sha256": "171ab084ba213ba71140ba0a3baf36d7633c27c4466a80d938a4bd1042e4ed31",
+      "bounds": [
+        8,
+        13,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "commander",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/commander/walk.png",
+      "sha256": "0266563c2f5e83027bf394ae064244cad8c22822f1cd4c3e7f98560ec8231bbb",
+      "bounds": [
+        10,
+        10,
+        95,
+        87
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "commander",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/commander/attack.png",
+      "sha256": "c3170a70ebe4e497530807471941df1ccc018560e98e568ee729e69faa18d8ba",
+      "bounds": [
+        11,
+        13,
+        96,
+        84
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "commander",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/commander/hurt.png",
+      "sha256": "5abb07ea675f366818bce49c878998d983505a58fd1815afef55a59301f046df",
+      "bounds": [
+        6,
+        15,
+        90,
+        85
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "elite",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/elite/idle.png",
+      "sha256": "814bfa99ffb1de10c2ccaa66c066d30453f838a219fcd7e1904efc6d09cd3257",
+      "bounds": [
+        10,
+        15,
+        91,
+        81
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "elite",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/elite/walk.png",
+      "sha256": "f4325c4e31d7602a2eae94141eac083398aecda59c21c19fa25c45645579961f",
+      "bounds": [
+        12,
+        12,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "elite",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/elite/attack.png",
+      "sha256": "a8b1b8b2062cab814c7abe2fa5752d944dbfa42c047051343885af597e9df2e9",
+      "bounds": [
+        13,
+        15,
+        96,
+        81
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "elite",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/elite/hurt.png",
+      "sha256": "f4a2e4851ae3346d62ed8afcd8bebabfdaa5b0e1ff2cff41825960b94de0d74f",
+      "bounds": [
+        7,
+        17,
+        89,
+        83
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "midboss",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/midboss/idle.png",
+      "sha256": "a91fe055b8ce07ac22ffbeec2670cb2e4882a68d57d7dd07fe40ac0a2ca3dff8",
+      "bounds": [
+        0,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "midboss",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/midboss/walk.png",
+      "sha256": "76411718002237de25b0ffb385e235e2d7d8ce64a44df1d10284f88aad24b916",
+      "bounds": [
+        1,
+        6,
+        96,
+        91
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "midboss",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/midboss/attack.png",
+      "sha256": "6001d0a01cf1b6dd1eecaf17ae5642e5ff353619628290e6b7f02f6b9c4ee361",
+      "bounds": [
+        2,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "midboss",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/midboss/hurt.png",
+      "sha256": "cb4e9676f49daa41b498d1f8c68586bd95b7b5d755304f03397bf782dce76c6c",
+      "bounds": [
+        0,
+        12,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "queen",
+      "pose": "idle",
+      "path": "assets/targets_v201/tide20/queen/idle.png",
+      "sha256": "5dc46b5b867562aa38440cabed8f44668d7020837177081d3c6e4974338debd6",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "queen",
+      "pose": "walk",
+      "path": "assets/targets_v201/tide20/queen/walk.png",
+      "sha256": "53f175e794119c60d85b1c9a864ede629938668a2fd0419d794d3bc195ecb8cd",
+      "bounds": [
+        0,
+        3,
+        96,
+        94
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "queen",
+      "pose": "attack",
+      "path": "assets/targets_v201/tide20/queen/attack.png",
+      "sha256": "2c4339e55c567dbe4d89303f7d71551cfcb3b5bb983707d0109ef2892bf396ba",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "tide20",
+      "rank": "queen",
+      "pose": "hurt",
+      "path": "assets/targets_v201/tide20/queen/hurt.png",
+      "sha256": "eab2d3203a6f6274d1c9ecec395b1823aa3e3dd0414978ee4f57064bd3c1054f",
+      "bounds": [
+        0,
+        9,
+        96,
+        93
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "worker",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/worker/idle.png",
+      "sha256": "4f13d279cc30542297eeb3b83ab899a7092c40d0ab120e240a23c57d51baf285",
+      "bounds": [
+        19,
+        23,
+        79,
+        74
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "worker",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/worker/walk.png",
+      "sha256": "5ddd5b05e0b6076eb36a8987a9afe2878d4499c1ffcb04d10a0c4c7518b432af",
+      "bounds": [
+        20,
+        21,
+        80,
+        76
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "worker",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/worker/attack.png",
+      "sha256": "eb91477c6b00794e4949c1bbaea3567c34602453a0d9b78ff17f7e64b70a9536",
+      "bounds": [
+        21,
+        24,
+        84,
+        73
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "worker",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/worker/hurt.png",
+      "sha256": "b1f93cfc71bf191fe821c4593d336aa986c7943f0740aba51c1637f690bbd1ca",
+      "bounds": [
+        17,
+        25,
+        77,
+        75
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "soldier",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/soldier/idle.png",
+      "sha256": "e7b6d0f02f73fa79648a879155aaedbc400a05a9685d4bec0ca9898d90f421d2",
+      "bounds": [
+        12,
+        18,
+        85,
+        79
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "soldier",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/soldier/walk.png",
+      "sha256": "c207554b5b629c6378e051c90e480c7366b9c59ed1f261941c3ac4615e14120e",
+      "bounds": [
+        14,
+        15,
+        87,
+        82
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "soldier",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/soldier/attack.png",
+      "sha256": "66f60265729030bf709ba2a8ccc0980c93124a84345f8c3f6a31ea2d6353001f",
+      "bounds": [
+        15,
+        18,
+        92,
+        79
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "soldier",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/soldier/hurt.png",
+      "sha256": "4d40f6292727e58fd03d8992f2b033694be6bd7e39d2f38eb81d0d39cd5a4311",
+      "bounds": [
+        11,
+        19,
+        83,
+        80
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "commander",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/commander/idle.png",
+      "sha256": "8355b06df0f501fbf5d3b33255de73b65c498d4c092fa5c910f0cf81ea1e0222",
+      "bounds": [
+        8,
+        13,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "commander",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/commander/walk.png",
+      "sha256": "70debac86eb14d359fff1e76fd35f0b9d4d1683c99ce97fd39a1d22270ce1b03",
+      "bounds": [
+        10,
+        10,
+        95,
+        87
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "commander",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/commander/attack.png",
+      "sha256": "764a101687f4cddd0785a6ea7858a50ac9ac8c2911ecfe470584ee65d4f0b40a",
+      "bounds": [
+        11,
+        13,
+        96,
+        84
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "commander",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/commander/hurt.png",
+      "sha256": "d703228c45aecce69635410e321a235647a44e8e5c53593dfe4b427815e7fbb3",
+      "bounds": [
+        5,
+        15,
+        90,
+        85
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "elite",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/elite/idle.png",
+      "sha256": "bdd73e9dd4d100c3a86ef262f47316ba6a9202cfec25964c2437294c6239ec77",
+      "bounds": [
+        10,
+        15,
+        91,
+        81
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "elite",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/elite/walk.png",
+      "sha256": "4870e69c3f2f32e8eeca46be98be23204eac6cb8c30c362de8718c5ddc5a0cb1",
+      "bounds": [
+        12,
+        12,
+        93,
+        84
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "elite",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/elite/attack.png",
+      "sha256": "0b07f50cdb35f8030fc620a84a1e5f836970d7323bfbb4fca8979b3d3b7e2194",
+      "bounds": [
+        13,
+        15,
+        96,
+        81
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "elite",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/elite/hurt.png",
+      "sha256": "786968c14f072e912b405b1185267095361958665c022d9c9c0412544d01b9dc",
+      "bounds": [
+        7,
+        17,
+        89,
+        83
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "midboss",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/midboss/idle.png",
+      "sha256": "b45fd345eb1a5785c7593ed6d321341f33921a9b88cdc668309c0e820ffabd28",
+      "bounds": [
+        0,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "midboss",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/midboss/walk.png",
+      "sha256": "fbc98adb1fe75d3c3bfc8dc00623f36cdd4a8155293deb7ec6762bfe3a169328",
+      "bounds": [
+        1,
+        6,
+        96,
+        91
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "midboss",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/midboss/attack.png",
+      "sha256": "65bc798fcc6df3ac16ab4d2d34a3c760b268a28d486892d9d3511bde7df9f7ac",
+      "bounds": [
+        2,
+        9,
+        96,
+        88
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "midboss",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/midboss/hurt.png",
+      "sha256": "40f67a7175890b6aa0a62117c77a9c6c386cfb2354ba8b4fec7724c83f5e6132",
+      "bounds": [
+        0,
+        12,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "queen",
+      "pose": "idle",
+      "path": "assets/targets_v201/ossuary20/queen/idle.png",
+      "sha256": "99835961ad7c86cb99779a2c73c991f9015f8145f8100b04ba4ee0ffb458f332",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "queen",
+      "pose": "walk",
+      "path": "assets/targets_v201/ossuary20/queen/walk.png",
+      "sha256": "832a32d1ee976bfb8adb4db9c588c8155185dff1f3c116f1ab011dd8d99bfe7b",
+      "bounds": [
+        0,
+        3,
+        96,
+        94
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "queen",
+      "pose": "attack",
+      "path": "assets/targets_v201/ossuary20/queen/attack.png",
+      "sha256": "ab1fe402c669afb9d64f1762baef20bcac8c910b2729684e4d261a8aad43177d",
+      "bounds": [
+        0,
+        7,
+        96,
+        90
+      ]
+    },
+    {
+      "family": "ossuary20",
+      "rank": "queen",
+      "pose": "hurt",
+      "path": "assets/targets_v201/ossuary20/queen/hurt.png",
+      "sha256": "594b3c350091a147cd8a1129503452fea76934b2b7d70f4c994acd549b5205ba",
+      "bounds": [
+        0,
+        9,
+        96,
+        93
+      ]
+    }
+  ]
+}

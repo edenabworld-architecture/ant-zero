@@ -1,0 +1,40 @@
+{
+  "release": "30.49",
+  "based_on": "30.48",
+  "focus": "source-only visual authority for hurt actors and biological destructibles",
+  "new_modules": ["modules/source_visual_authority_v349.js"],
+  "modified_modules": [
+    "modules/authoritative_hurt_sprite_v341.js",
+    "modules/hit_render_guard_v334.js",
+    "modules/damage_render_pipeline_v336.js",
+    "modules/destructible_room_ecology_v328.js",
+    "modules/royal_seal_encounters_v305.js"
+  ],
+  "original_assets_locked": true,
+  "original_png_files": 8157,
+  "source_asset_files": 8291,
+  "source_asset_bytes": 93596937,
+  "asset_digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "new_pixel_replacements": 0,
+  "generated_art": 0,
+  "qa": {
+    "static": {
+      "passed": true,
+      "modules": 183,
+      "assetHashLocked": true
+    },
+    "runtime_source_audit": {
+      "passed": true,
+      "ecologyCases": 288,
+      "ecologyFailures": 0,
+      "creatureCases": 68,
+      "creatureFailures": 0
+    },
+    "mapSeeds": 1000,
+    "nativeRoutes": {
+      "rooms": 276,
+      "mouths": 530,
+      "fallbacks": 0
+    }
+  }
+}

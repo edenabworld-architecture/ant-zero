@@ -1,0 +1,47 @@
+{
+  "release": "30.47",
+  "based_on": "30.46",
+  "engine": "browser-html5-canvas",
+  "focus": "source-locked 24x3 pixel destructible art and alpha-locked damage, three render LODs",
+  "original_assets_locked": true,
+  "original_png_files": 8157,
+  "source_asset_files": 8291,
+  "source_asset_bytes": 93596937,
+  "asset_digest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+  "new_modules": [
+    "modules/source_pixel_ecology_master_v347.js"
+  ],
+  "source_art_only": true,
+  "qa": {
+    "pixel": {
+      "passed": true,
+      "cases": 288,
+      "failed": 0,
+      "backgroundIntegrityFailures": 0
+    },
+    "chromium": {
+      "passed": true,
+      "checks": 74,
+      "failed": 0,
+      "page_errors": 0
+    },
+    "ecology": {
+      "passed": true,
+      "checks": 31,
+      "failed": 0
+    },
+    "hit": {
+      "passed": true,
+      "checks": 12
+    },
+    "static": {
+      "passed": true,
+      "modules": 181
+    },
+    "mapSeeds": 1000,
+    "routeRooms": 276,
+    "routeMouths": 530
+  },
+  "windows_manual_play": "deferred_by_user",
+  "final_art_signoff": "pending_human_review"
+}

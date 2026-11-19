@@ -1,0 +1,23 @@
+{
+  "version": "30.37",
+  "validation": "real Chromium local HTTP",
+  "bootErrors": [],
+  "serverVersionWarning": false,
+  "morphology": {
+    "combatOrgans": 4,
+    "damageStates": 4,
+    "growthProfiles": 3,
+    "renderCases": 48,
+    "uniqueFrameHashes": 44,
+    "failed": 0,
+    "visualGalleryReviewed": true
+  },
+  "counterplay": [
+    {"organ": "jaw", "enemyProjectilesRemoved": 6, "reflected": 3, "passed": true},
+    {"organ": "spit", "enemyProjectilesRemoved": 0, "reflected": 0, "passed": true},
+    {"organ": "ram", "enemyProjectilesRemoved": 6, "reflected": 0, "passed": true},
+    {"organ": "lance", "enemyProjectilesRemoved": 6, "reflected": 0, "passed": true}
+  ],
+  "totalCases": 52,
+  "totalFailed": 0
+}

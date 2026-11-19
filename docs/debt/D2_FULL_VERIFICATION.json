@@ -1,0 +1,140 @@
+{
+  "schema": "antzero-d2-full-verification-snapshot-v1",
+  "classification": "FULL_AUTO_SUITE_PASS_B1_EXPECTED_BLOCK",
+  "summary": {
+    "autoGate": "PASS",
+    "passed": 22,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 23,
+    "releaseReady": false
+  },
+  "results": [
+    {
+      "id": "standards_integrity",
+      "status": "PASS",
+      "durationMs": 52.0
+    },
+    {
+      "id": "baseline_source_lock",
+      "status": "PASS",
+      "durationMs": 43.4
+    },
+    {
+      "id": "source_inventory",
+      "status": "PASS",
+      "durationMs": 49.2
+    },
+    {
+      "id": "b0_recorded_approval",
+      "status": "PASS",
+      "durationMs": 42.5
+    },
+    {
+      "id": "b1_expected_block",
+      "status": "EXPECTED_BLOCK",
+      "durationMs": 52.4
+    },
+    {
+      "id": "master_standard_tamper_test",
+      "status": "PASS",
+      "durationMs": 182.1
+    },
+    {
+      "id": "b1_gate_bypass_test",
+      "status": "PASS",
+      "durationMs": 2293.4
+    },
+    {
+      "id": "current_source_static",
+      "status": "PASS",
+      "durationMs": 1828.1
+    },
+    {
+      "id": "current_windows_browser",
+      "status": "PASS",
+      "durationMs": 3764.0
+    },
+    {
+      "id": "production_map_1000_seeds",
+      "status": "PASS",
+      "durationMs": 3249.2
+    },
+    {
+      "id": "native_route_1000_seeds",
+      "status": "PASS",
+      "durationMs": 20727.3
+    },
+    {
+      "id": "rect_room_2048_seeds",
+      "status": "PASS",
+      "durationMs": 5779.6
+    },
+    {
+      "id": "white_matte_runtime",
+      "status": "PASS",
+      "durationMs": 57.4
+    },
+    {
+      "id": "qa2_isolated_save_and_memory",
+      "status": "PASS",
+      "durationMs": 7674.9
+    },
+    {
+      "id": "d1_regression_behavior_lock",
+      "status": "PASS",
+      "durationMs": 4158.6
+    },
+    {
+      "id": "a0_reference_lock",
+      "status": "PASS",
+      "durationMs": 941.0
+    },
+    {
+      "id": "a0_reference_lock_tests",
+      "status": "PASS",
+      "durationMs": 4243.1
+    },
+    {
+      "id": "b1_preflight",
+      "status": "PASS",
+      "durationMs": 6117.4
+    },
+    {
+      "id": "b1_preflight_tests",
+      "status": "PASS",
+      "durationMs": 1314.2
+    },
+    {
+      "id": "b1_keyart_reproducibility",
+      "status": "PASS",
+      "durationMs": 8739.9
+    },
+    {
+      "id": "b1_ordered_layout_contract",
+      "status": "PASS",
+      "durationMs": 1182.4
+    },
+    {
+      "id": "b1_queen_anatomy_contract",
+      "status": "PASS",
+      "durationMs": 1183.0
+    },
+    {
+      "id": "b1_environment_morphology_contract",
+      "status": "PASS",
+      "durationMs": 1655.7
+    }
+  ],
+  "environment": {
+    "platform": "linux",
+    "release": "6.18.57",
+    "arch": "x64",
+    "node": "v22.16.0",
+    "python": "python3",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpus": 5,
+    "totalMemoryBytes": 6236844032
+  },
+  "note": "Captured after D2 quarantine test. Restoring generated art/evidence bytes to original afterward; gameplay and art files unchanged."
+}

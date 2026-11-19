@@ -1,0 +1,16 @@
+{
+  "version": "30.36",
+  "title": "code-native-ecology-and-species-safe-damage",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V336.bat",
+  "new_modules": [
+    "modules/code_ecology_art_v336.js",
+    "modules/damage_render_pipeline_v336.js"
+  ],
+  "generated_ecology_assets": false,
+  "ecology_types": 24,
+  "damage_render_policy": "healthy same-species frame plus alpha-masked impact tint",
+  "browser_report": "tools/VERIFY_V336_BROWSER_REPORT.json",
+  "manual_windows_full_expedition": "pending"
+}

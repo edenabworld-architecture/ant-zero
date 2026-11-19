@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "test": "fake 1280x720 header + spoofed approval files cannot bypass B1 code/asset validation",
+  "rejection_reason": "B1 pixel evidence failed or incomplete (exit 3); run python tools/b1_art_preflight.py verify",
+  "release": "BLOCKED"
+}

@@ -1,0 +1,24 @@
+{
+  "version": "30.38",
+  "validation": "real Chromium local HTTP",
+  "bootErrors": [],
+  "serverVersionWarning": false,
+  "dynamicEcology": {
+    "types": 24,
+    "states": ["healthy", "damaged", "critical", "directional-hit", "destroyed-residue"],
+    "cases": 120,
+    "uniqueFrameHashes": 120,
+    "failed": 0,
+    "visualGalleryReviewed": true
+  },
+  "monsterRender": {
+    "enemyTypes": 449,
+    "directions": 4,
+    "states": ["healthy", "flash", "invulnerable", "hurt", "poisoned", "stunned"],
+    "cases": 10776,
+    "failed": 0,
+    "whiteOrEmptyFaults": 0
+  },
+  "totalCases": 10896,
+  "totalFailed": 0
+}

@@ -1,0 +1,13 @@
+{
+  "baseline_version": "v30.61+B2-QA13",
+  "sha256": {
+    "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
+    "modules/hive_native_parity_v361.js": "1a0624307c6aca24eb439ce591d344466c21585699d24618fa1071ecc3a45840",
+    "modules/hive_3x3_rebuild_v350.js": "03b99bb88549c90ca1a2558787a7c4142638eed1aff6b66031a4cab65c06cbe6",
+    "modules/hive_claude_slice_v359.js": "aed6ba9874fee1bc86f7de6c654f4df8a5cb146c221738111465a90fb736425a",
+    "modules/hub_nest_v260.js": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456",
+    "modules/hive_large_h2_v360.js": "d378537e61246fd03a2959dd99b1e8a894e6ad6399aa8dd7c6c7d0ec0bf65f47",
+    "modules/hive_save_route_gate_v351.js": "fcc8fdc121fc79fb49e5fc1979151ac2528b1a11c385d232b213ff9d1e4a2059"
+  },
+  "policy": "B1-approved QA12 baseline plus authorized B2 queen runtime animation binding; all other protected runtime source unchanged"
+}

@@ -1,0 +1,232 @@
+{
+  "version": "30.58",
+  "passed": true,
+  "unmodifiedRoomsPixelExact": 3,
+  "unmodifiedRoomTerrainExact": 7,
+  "untouchedRooms": [
+    {
+      "camera": [
+        0,
+        0
+      ],
+      "kind": "other",
+      "same": true,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        1280,
+        0
+      ],
+      "kind": "other",
+      "same": true,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        0,
+        360
+      ],
+      "kind": "other",
+      "same": false,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        1280,
+        360
+      ],
+      "kind": "other",
+      "same": false,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        0,
+        720
+      ],
+      "kind": "other",
+      "same": false,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        640,
+        720
+      ],
+      "kind": "other",
+      "same": true,
+      "terrainSame": true
+    },
+    {
+      "camera": [
+        1280,
+        720
+      ],
+      "kind": "other",
+      "same": false,
+      "terrainSame": true
+    }
+  ],
+  "modifiedH1Rooms": [
+    {
+      "camera": [
+        640,
+        0
+      ],
+      "kind": "exit",
+      "same": false,
+      "terrainSame": false
+    },
+    {
+      "camera": [
+        640,
+        360
+      ],
+      "kind": "queen",
+      "same": false,
+      "terrainSame": false
+    }
+  ],
+  "bytesBeforeH1BackgroundCopy": 8294400,
+  "bytesAfterH1TileCache": 1179648,
+  "bytesAvoided": 7114752,
+  "before": {
+    "rooms": [
+      {
+        "x": 0,
+        "y": 0,
+        "hash": 3815523546,
+        "groundHash": 2483535018
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "hash": 3057259070,
+        "groundHash": 1983219585
+      },
+      {
+        "x": 1280,
+        "y": 0,
+        "hash": 1515305037,
+        "groundHash": 3840519635
+      },
+      {
+        "x": 0,
+        "y": 360,
+        "hash": 2218823682,
+        "groundHash": 2419758938
+      },
+      {
+        "x": 640,
+        "y": 360,
+        "hash": 1294341403,
+        "groundHash": 2319873011
+      },
+      {
+        "x": 1280,
+        "y": 360,
+        "hash": 2886758894,
+        "groundHash": 1310744166
+      },
+      {
+        "x": 0,
+        "y": 720,
+        "hash": 1116908026,
+        "groundHash": 1730629089
+      },
+      {
+        "x": 640,
+        "y": 720,
+        "hash": 552157494,
+        "groundHash": 3606786519
+      },
+      {
+        "x": 1280,
+        "y": 720,
+        "hash": 601241462,
+        "groundHash": 2976180877
+      }
+    ],
+    "meanMs": 0.1879,
+    "p95Ms": 0.4,
+    "tileBuilds": 1,
+    "tileDraws": null,
+    "tileCulls": null,
+    "tileBytes": null,
+    "fullWorldCopies": null,
+    "sharedGlow": null,
+    "originalSource": true
+  },
+  "after": {
+    "rooms": [
+      {
+        "x": 0,
+        "y": 0,
+        "hash": 3815523546,
+        "groundHash": 2483535018
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "hash": 1888362969,
+        "groundHash": 3708105648
+      },
+      {
+        "x": 1280,
+        "y": 0,
+        "hash": 1515305037,
+        "groundHash": 3840519635
+      },
+      {
+        "x": 0,
+        "y": 360,
+        "hash": 473963162,
+        "groundHash": 2419758938
+      },
+      {
+        "x": 640,
+        "y": 360,
+        "hash": 971608027,
+        "groundHash": 64141613
+      },
+      {
+        "x": 1280,
+        "y": 360,
+        "hash": 3261325574,
+        "groundHash": 1310744166
+      },
+      {
+        "x": 0,
+        "y": 720,
+        "hash": 363313634,
+        "groundHash": 1730629089
+      },
+      {
+        "x": 640,
+        "y": 720,
+        "hash": 552157494,
+        "groundHash": 3606786519
+      },
+      {
+        "x": 1280,
+        "y": 720,
+        "hash": 3873598518,
+        "groundHash": 2976180877
+      }
+    ],
+    "meanMs": 0.2165,
+    "p95Ms": 0.5,
+    "tileBuilds": 1,
+    "tileDraws": 72,
+    "tileCulls": 576,
+    "tileBytes": 1179648,
+    "fullWorldCopies": 0,
+    "sharedGlow": 72,
+    "originalSource": true
+  },
+  "pageErrors": {
+    "before": [],
+    "after": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "antzero-b1-2-a0-verification-v1",
+  "date": "2026-11-18",
+  "scope": "B1 A0 reference lock only",
+  "game_runtime_modified": false,
+  "tests": {
+    "master_standards": "PASS",
+    "b0_recorded_approval": "PASS",
+    "a0_reference_integrity": "PASS: 5 references",
+    "a0_tamper_and_forgery_tests": "PASS: 3",
+    "b1_art_preflight_tests": "PASS: 13",
+    "v361_static": "PASS: 188 modules / 8291 assets / 8157 PNG",
+    "windows_gate_batch": "PASS_WITH_EXPECTED_B1_BLOCK",
+    "b1_gate": "BLOCKED_EXPECTED",
+    "windows_manual_play": "NOT_VERIFIED",
+    "save": "NOT_RETESTED_RUNTIME_UNCHANGED",
+    "performance": "NOT_MEASURED_RUNTIME_UNCHANGED"
+  },
+  "status": {
+    "B0": "APPROVED",
+    "A0_technical": "AUTOTEST_PASS",
+    "A0_human": "MANUAL_PENDING",
+    "ADR-001": "PROPOSED",
+    "current_hub_art": "REJECTED",
+    "B1": "BLOCKED"
+  }
+}

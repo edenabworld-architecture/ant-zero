@@ -1,0 +1,540 @@
+{
+  "version": "30.15",
+  "roster": 35,
+  "phases": 3,
+  "poses": {
+    "idle": 4,
+    "windup": 4,
+    "attack": 6,
+    "hurt": 4,
+    "phase": 4
+  },
+  "individual_png": 2310,
+  "checks": [
+    {
+      "id": "Q-031",
+      "source": "Discothyrea spp.",
+      "phase": 1
+    },
+    {
+      "id": "Q-031",
+      "source": "Discothyrea spp.",
+      "phase": 2
+    },
+    {
+      "id": "Q-031",
+      "source": "Discothyrea spp.",
+      "phase": 3
+    },
+    {
+      "id": "Q-034",
+      "source": "Temnothorax ravouxi",
+      "phase": 1
+    },
+    {
+      "id": "Q-034",
+      "source": "Temnothorax ravouxi",
+      "phase": 2
+    },
+    {
+      "id": "Q-034",
+      "source": "Temnothorax ravouxi",
+      "phase": 3
+    },
+    {
+      "id": "Q-036",
+      "source": "Polyrhachis lamellidens",
+      "phase": 1
+    },
+    {
+      "id": "Q-036",
+      "source": "Polyrhachis lamellidens",
+      "phase": 2
+    },
+    {
+      "id": "Q-036",
+      "source": "Polyrhachis lamellidens",
+      "phase": 3
+    },
+    {
+      "id": "Q-037",
+      "source": "Pseudoatta argentina",
+      "phase": 1
+    },
+    {
+      "id": "Q-037",
+      "source": "Pseudoatta argentina",
+      "phase": 2
+    },
+    {
+      "id": "Q-037",
+      "source": "Pseudoatta argentina",
+      "phase": 3
+    },
+    {
+      "id": "Q-038",
+      "source": "Lasius fuliginosus",
+      "phase": 1
+    },
+    {
+      "id": "Q-038",
+      "source": "Lasius fuliginosus",
+      "phase": 2
+    },
+    {
+      "id": "Q-038",
+      "source": "Lasius fuliginosus",
+      "phase": 3
+    },
+    {
+      "id": "Q-039",
+      "source": "Pheidole lucida 종군",
+      "phase": 1
+    },
+    {
+      "id": "Q-039",
+      "source": "Pheidole lucida 종군",
+      "phase": 2
+    },
+    {
+      "id": "Q-039",
+      "source": "Pheidole lucida 종군",
+      "phase": 3
+    },
+    {
+      "id": "Q-040",
+      "source": "Acromyrmex fowleri",
+      "phase": 1
+    },
+    {
+      "id": "Q-040",
+      "source": "Acromyrmex fowleri",
+      "phase": 2
+    },
+    {
+      "id": "Q-040",
+      "source": "Acromyrmex fowleri",
+      "phase": 3
+    },
+    {
+      "id": "Q-041",
+      "source": "Acromyrmex charruanus",
+      "phase": 1
+    },
+    {
+      "id": "Q-041",
+      "source": "Acromyrmex charruanus",
+      "phase": 2
+    },
+    {
+      "id": "Q-041",
+      "source": "Acromyrmex charruanus",
+      "phase": 3
+    },
+    {
+      "id": "Q-042",
+      "source": "Polyrhachis lama",
+      "phase": 1
+    },
+    {
+      "id": "Q-042",
+      "source": "Polyrhachis lama",
+      "phase": 2
+    },
+    {
+      "id": "Q-042",
+      "source": "Polyrhachis lama",
+      "phase": 3
+    },
+    {
+      "id": "Q-044",
+      "source": "Lasius umbratus",
+      "phase": 1
+    },
+    {
+      "id": "Q-044",
+      "source": "Lasius umbratus",
+      "phase": 2
+    },
+    {
+      "id": "Q-044",
+      "source": "Lasius umbratus",
+      "phase": 3
+    },
+    {
+      "id": "Q-045",
+      "source": "Cataulacus muticus",
+      "phase": 1
+    },
+    {
+      "id": "Q-045",
+      "source": "Cataulacus muticus",
+      "phase": 2
+    },
+    {
+      "id": "Q-045",
+      "source": "Cataulacus muticus",
+      "phase": 3
+    },
+    {
+      "id": "Q-046",
+      "source": "Megaponera analis",
+      "phase": 1
+    },
+    {
+      "id": "Q-046",
+      "source": "Megaponera analis",
+      "phase": 2
+    },
+    {
+      "id": "Q-046",
+      "source": "Megaponera analis",
+      "phase": 3
+    },
+    {
+      "id": "Q-047",
+      "source": "Melissotarsus emeryi",
+      "phase": 1
+    },
+    {
+      "id": "Q-047",
+      "source": "Melissotarsus emeryi",
+      "phase": 2
+    },
+    {
+      "id": "Q-047",
+      "source": "Melissotarsus emeryi",
+      "phase": 3
+    },
+    {
+      "id": "Q-049",
+      "source": "Euprenolepis procera",
+      "phase": 1
+    },
+    {
+      "id": "Q-049",
+      "source": "Euprenolepis procera",
+      "phase": 2
+    },
+    {
+      "id": "Q-049",
+      "source": "Euprenolepis procera",
+      "phase": 3
+    },
+    {
+      "id": "Q-050",
+      "source": "Pogonomyrmex laticeps",
+      "phase": 1
+    },
+    {
+      "id": "Q-050",
+      "source": "Pogonomyrmex laticeps",
+      "phase": 2
+    },
+    {
+      "id": "Q-050",
+      "source": "Pogonomyrmex laticeps",
+      "phase": 3
+    },
+    {
+      "id": "Q-051",
+      "source": "Temnothorax rugatulus",
+      "phase": 1
+    },
+    {
+      "id": "Q-051",
+      "source": "Temnothorax rugatulus",
+      "phase": 2
+    },
+    {
+      "id": "Q-051",
+      "source": "Temnothorax rugatulus",
+      "phase": 3
+    },
+    {
+      "id": "Q-052",
+      "source": "Formica difficilis 계열",
+      "phase": 1
+    },
+    {
+      "id": "Q-052",
+      "source": "Formica difficilis 계열",
+      "phase": 2
+    },
+    {
+      "id": "Q-052",
+      "source": "Formica difficilis 계열",
+      "phase": 3
+    },
+    {
+      "id": "Q-053",
+      "source": "Eciton burchellii",
+      "phase": 1
+    },
+    {
+      "id": "Q-053",
+      "source": "Eciton burchellii",
+      "phase": 2
+    },
+    {
+      "id": "Q-053",
+      "source": "Eciton burchellii",
+      "phase": 3
+    },
+    {
+      "id": "Q-054",
+      "source": "Myrmica rubra 소형 기생형",
+      "phase": 1
+    },
+    {
+      "id": "Q-054",
+      "source": "Myrmica rubra 소형 기생형",
+      "phase": 2
+    },
+    {
+      "id": "Q-054",
+      "source": "Myrmica rubra 소형 기생형",
+      "phase": 3
+    },
+    {
+      "id": "Q-055",
+      "source": "Anoplolepis gracilipes",
+      "phase": 1
+    },
+    {
+      "id": "Q-055",
+      "source": "Anoplolepis gracilipes",
+      "phase": 2
+    },
+    {
+      "id": "Q-055",
+      "source": "Anoplolepis gracilipes",
+      "phase": 3
+    },
+    {
+      "id": "Q-056",
+      "source": "Wasmannia auropunctata",
+      "phase": 1
+    },
+    {
+      "id": "Q-056",
+      "source": "Wasmannia auropunctata",
+      "phase": 2
+    },
+    {
+      "id": "Q-056",
+      "source": "Wasmannia auropunctata",
+      "phase": 3
+    },
+    {
+      "id": "Q-057",
+      "source": "Paratrechina longicornis",
+      "phase": 1
+    },
+    {
+      "id": "Q-057",
+      "source": "Paratrechina longicornis",
+      "phase": 2
+    },
+    {
+      "id": "Q-057",
+      "source": "Paratrechina longicornis",
+      "phase": 3
+    },
+    {
+      "id": "Q-059",
+      "source": "Pogonomyrmex 잡종 혈통",
+      "phase": 1
+    },
+    {
+      "id": "Q-059",
+      "source": "Pogonomyrmex 잡종 혈통",
+      "phase": 2
+    },
+    {
+      "id": "Q-059",
+      "source": "Pogonomyrmex 잡종 혈통",
+      "phase": 3
+    },
+    {
+      "id": "Q-060",
+      "source": "Cardiocondyla obscurior",
+      "phase": 1
+    },
+    {
+      "id": "Q-060",
+      "source": "Cardiocondyla obscurior",
+      "phase": 2
+    },
+    {
+      "id": "Q-060",
+      "source": "Cardiocondyla obscurior",
+      "phase": 3
+    },
+    {
+      "id": "Q-061",
+      "source": "Dinoponera quadriceps",
+      "phase": 1
+    },
+    {
+      "id": "Q-061",
+      "source": "Dinoponera quadriceps",
+      "phase": 2
+    },
+    {
+      "id": "Q-061",
+      "source": "Dinoponera quadriceps",
+      "phase": 3
+    },
+    {
+      "id": "Q-062",
+      "source": "Diacamma spp.",
+      "phase": 1
+    },
+    {
+      "id": "Q-062",
+      "source": "Diacamma spp.",
+      "phase": 2
+    },
+    {
+      "id": "Q-062",
+      "source": "Diacamma spp.",
+      "phase": 3
+    },
+    {
+      "id": "Q-064",
+      "source": "Formica selysi",
+      "phase": 1
+    },
+    {
+      "id": "Q-064",
+      "source": "Formica selysi",
+      "phase": 2
+    },
+    {
+      "id": "Q-064",
+      "source": "Formica selysi",
+      "phase": 3
+    },
+    {
+      "id": "Q-065",
+      "source": "Nothomyrmecia macrops",
+      "phase": 1
+    },
+    {
+      "id": "Q-065",
+      "source": "Nothomyrmecia macrops",
+      "phase": 2
+    },
+    {
+      "id": "Q-065",
+      "source": "Nothomyrmecia macrops",
+      "phase": 3
+    },
+    {
+      "id": "Q-066",
+      "source": "Mycocepurus castrator",
+      "phase": 1
+    },
+    {
+      "id": "Q-066",
+      "source": "Mycocepurus castrator",
+      "phase": 2
+    },
+    {
+      "id": "Q-066",
+      "source": "Mycocepurus castrator",
+      "phase": 3
+    },
+    {
+      "id": "Q-067",
+      "source": "Acromyrmex insinuator",
+      "phase": 1
+    },
+    {
+      "id": "Q-067",
+      "source": "Acromyrmex insinuator",
+      "phase": 2
+    },
+    {
+      "id": "Q-067",
+      "source": "Acromyrmex insinuator",
+      "phase": 3
+    },
+    {
+      "id": "Q-069",
+      "source": "Lasius niger",
+      "phase": 1
+    },
+    {
+      "id": "Q-069",
+      "source": "Lasius niger",
+      "phase": 2
+    },
+    {
+      "id": "Q-069",
+      "source": "Lasius niger",
+      "phase": 3
+    },
+    {
+      "id": "Q-070",
+      "source": "Camponotus floridanus",
+      "phase": 1
+    },
+    {
+      "id": "Q-070",
+      "source": "Camponotus floridanus",
+      "phase": 2
+    },
+    {
+      "id": "Q-070",
+      "source": "Camponotus floridanus",
+      "phase": 3
+    },
+    {
+      "id": "Q-071",
+      "source": "Pogonomyrmex californicus",
+      "phase": 1
+    },
+    {
+      "id": "Q-071",
+      "source": "Pogonomyrmex californicus",
+      "phase": 2
+    },
+    {
+      "id": "Q-071",
+      "source": "Pogonomyrmex californicus",
+      "phase": 3
+    },
+    {
+      "id": "Q-072",
+      "source": "Temnothorax kinomurai",
+      "phase": 1
+    },
+    {
+      "id": "Q-072",
+      "source": "Temnothorax kinomurai",
+      "phase": 2
+    },
+    {
+      "id": "Q-072",
+      "source": "Temnothorax kinomurai",
+      "phase": 3
+    },
+    {
+      "id": "Q-073",
+      "source": "Solenopsis phoretica",
+      "phase": 1
+    },
+    {
+      "id": "Q-073",
+      "source": "Solenopsis phoretica",
+      "phase": 2
+    },
+    {
+      "id": "Q-073",
+      "source": "Solenopsis phoretica",
+      "phase": 3
+    }
+  ]
+}

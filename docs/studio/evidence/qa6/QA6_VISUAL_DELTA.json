@@ -1,0 +1,18 @@
+{
+  "schema": "antzero-qa6-queen-visual-delta-v1",
+  "baseline": {
+    "build": "QA5",
+    "native_sha256": "45ea958767457aa62a839a1f2f89c8a9214f74e8691b980fcef060da4b05c0d3"
+  },
+  "candidate": {
+    "build": "QA6",
+    "native_sha256": "e3728c91812f2416839596ccade5f400e579e695e5ee8b0050083cbe1878e86a"
+  },
+  "changed_native_pixels": 15943,
+  "changed_box": [373, 162, 610, 303],
+  "allowed_change_box": [368, 157, 614, 307],
+  "queen_region_unique_rgb_colors": 229,
+  "scope": "static queen anatomy only",
+  "runtime_integrated": false,
+  "approval": "B1_PENDING"
+}

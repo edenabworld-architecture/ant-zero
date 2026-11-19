@@ -1,0 +1,35 @@
+{
+  "version": "30.59",
+  "base": "30.58",
+  "target": "Claude Hub H1 asymmetric organic cave approval candidate",
+  "gate": "implementation, static, Chrome and expert visual review passed; user manual approval pending",
+  "changes": [
+    "two distinct hand-authored asymmetric cave silhouettes",
+    "quadratic organic shell instead of radial ellipse",
+    "continuous decorative chamber ring removed",
+    "mycelium reduced from perimeter necklace to 36 pocket clusters",
+    "cached two-room rendering retained"
+  ],
+  "sourceFiles": [
+    "modules/hive_claude_slice_v359.js",
+    "PLAY_ANT_ZERO_DIRECTIONAL.html",
+    "tools/verify_v359_static.cjs",
+    "tools/verify_v359_chrome.cjs",
+    "tools/run_local.cjs",
+    "tools/run_local.py",
+    "modules/frame_fault_budget_v277.js",
+    "RUN_WINDOWS_STABLE.bat"
+  ],
+  "tests": {
+    "static": {"passed": true, "scripts": 186, "assets": 8291, "newGameImages": 0},
+    "chrome": {"passed": 13, "failed": 0, "pageErrors": 0},
+    "performance": {"frames": 324, "averageMs": 0.347, "p95Ms": 0.4, "worstMs": 23.9},
+    "cache": {"builds": 1, "fullWorldCopies": 0, "tileBytes": 1179648}
+  },
+  "screenshots": [
+    "docs/hub/H1_queen_v359.png",
+    "docs/hub/H1_sortie_v359.png"
+  ],
+  "manualPending": true,
+  "H2BlockedWithoutH1Approval": true
+}

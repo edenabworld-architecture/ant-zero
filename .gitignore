@@ -1,0 +1,22 @@
+# Operating-system and editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*.tmp
+
+# Local dependency and cache directories
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# Local packaging outputs
+*.zip
+dist/
+build/
+
+# Local runtime scratch data
+temp/
+tmp/
+

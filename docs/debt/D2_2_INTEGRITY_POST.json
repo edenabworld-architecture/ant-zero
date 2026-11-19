@@ -1,0 +1,19 @@
+{
+  "schema": "antzero-d2-2-protected-source-audit",
+  "inputZip": "ANT_ZERO_v30_61_QA7_D2_1_COMPATIBILITY_SAFE_PLAYABLE.zip",
+  "originalFileCount": 9111,
+  "sameOriginalFiles": 9104,
+  "modifiedOriginalFiles": [
+    "VERIFY_DEBT_D2.bat",
+    "docs/debt/D1_behavior_lock_results.json",
+    "docs/debt/D1_guard_results.json",
+    "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+    "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+    "tools/VERIFY_V361_BROWSER_REPORT.json",
+    "tools/verify_latest.cjs"
+  ],
+  "missingOriginalFiles": [],
+  "protectedFilesCompared": 235,
+  "protectedFilesChanged": [],
+  "status": "PASS"
+}

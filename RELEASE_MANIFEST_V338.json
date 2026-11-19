@@ -1,0 +1,14 @@
+{
+  "version": "30.38",
+  "title": "dynamic-destructible-ecology-and-render-certification",
+  "entry": "RUN_WINDOWS_STABLE.bat",
+  "core": "PLAY_ANT_ZERO_DIRECTIONAL.html",
+  "auto_verify": "VERIFY_ALL_V338.bat",
+  "new_module": "modules/dynamic_destructible_ecology_v338.js",
+  "generated_art": false,
+  "dynamic_destructible_types": 24,
+  "destruction_material_families": 7,
+  "monster_render_states": 6,
+  "browser_report": "tools/VERIFY_V338_BROWSER_REPORT.json",
+  "manual_windows_full_expedition": "pending"
+}

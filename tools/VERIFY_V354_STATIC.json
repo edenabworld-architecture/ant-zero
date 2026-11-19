@@ -1,0 +1,25 @@
+{
+  "version": "30.54",
+  "passed": true,
+  "checks": {
+    "scripts": 186,
+    "assets": 8291,
+    "png": 8157,
+    "assetDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+    "originalCodeAssetsUnmodified": true,
+    "codeNativeOnly": true,
+    "newPng": 0,
+    "rooms": 9,
+    "facilities": 4,
+    "h1ChangedRooms": [
+      "queen",
+      "exit"
+    ],
+    "h1SourceNative": true,
+    "snapshotPersistence": true,
+    "lockedRouteSafety": true,
+    "cachedCaveTopology": true,
+    "viewportSpriteCulling": true,
+    "preActorLightPass": true
+  }
+}

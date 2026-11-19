@@ -1,0 +1,91 @@
+{
+  "schema": "antzero-debt-d1-1-full-integration-v1",
+  "base_archive": "ANT_ZERO_v30_61_QA7_D1_BEHAVIOR_LOCK_PLAYABLE.zip",
+  "base_archive_sha256": "4c6acaf5737ca96c9b952c3fb9812ece2ecb9b4ab8a46d8ca0ecd02f5a7941de",
+  "runtime_art": {
+    "source_modified": false,
+    "module_modified": false,
+    "assets_modified": false,
+    "existing_file_count": 9073,
+    "existing_file_changed_count": 6,
+    "changed_existing_files": [
+      "docs/debt/D1_behavior_lock_results.json",
+      "docs/debt/D1_guard_results.json",
+      "docs/studio/evidence/logs/QA1_UNIFIED_VERIFICATION.json",
+      "docs/studio/evidence/logs/QA2_STABILITY_REPORT.json",
+      "tools/VERIFY_V361_BROWSER_REPORT.json",
+      "tools/test_b1_environment_morphology.py"
+    ]
+  },
+  "test_fix": {
+    "file": "tools/test_b1_environment_morphology.py",
+    "cause": "byte SHA-256 mismatch for PNGs containing exactly identical decoded RGBA pixels",
+    "fix": "compare full decoded RGBA bytes (640x360), preserving pixel-identity requirement and detecting transparent RGB changes",
+    "proof": "docs/debt/D1_1_pixel_contract_result.json",
+    "unchanged_visuals": "17 visual outputs reset byte-for-byte from D1 baseline after test regeneration"
+  },
+  "full_auto": {
+    "autoGate": "PASS",
+    "passed": 22,
+    "expectedBlocked": 1,
+    "failed": 0,
+    "total": 23,
+    "releaseReady": false
+  },
+  "full_elapsed_ms": 79526,
+  "d1_checks": {
+    "behaviorAssertions": 55,
+    "goldenObservations": 23,
+    "status": "PASS"
+  },
+  "limits": {
+    "B1": "PENDING/REJECTED",
+    "B2_plus": "BLOCKED",
+    "historical_user_saves_three_generations": "NOT_RUN - no actual samples",
+    "Windows_manual": "NOT_RUN",
+    "gameplay_improvements": "NONE",
+    "game_performance_improvements": "NONE"
+  },
+  "environment": {
+    "platform": "linux",
+    "release": "6.18.57",
+    "arch": "x64",
+    "node": "v22.16.0",
+    "python": "python3",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpus": 5,
+    "totalMemoryBytes": 6236844032
+  },
+  "measured": {
+    "headless_chromium_108_frames": {
+      "frames": 108,
+      "avgMs": 0.5564814814866555,
+      "p95Ms": 2.400000000372529,
+      "worstMs": 7.2999999998137355,
+      "cachePrewarmMs": 9.700000000186265,
+      "allRoomsCached": true,
+      "stats": {
+        "version": "30.61-shared-expedition-native-biome",
+        "source": "genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite",
+        "builds": 15,
+        "hits": 109,
+        "evictions": 0,
+        "topologyChanges": 3,
+        "visibleChunks": 0,
+        "newAssets": 0,
+        "nonNativeImages": 0,
+        "sourceBiomeBuilds": 4,
+        "sourceBiomeHits": 11,
+        "drawCalls": 0,
+        "buildMs": 298.0000000009313,
+        "worstBuildMs": 85,
+        "peakCacheBytes": 8294400,
+        "activeBytes": 8294400,
+        "queenOverlayReplaced": true,
+        "originalHubTilesSkipped": 0,
+        "nativeQueenFrames": 13
+      }
+    },
+    "native_route_1000seed_ms": 20491.690139
+  }
+}

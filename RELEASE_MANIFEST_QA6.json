@@ -1,0 +1,34 @@
+{
+  "schema": "antzero-release-manifest-qa6-v1",
+  "build": "v30.61 B1 QA6 queen anatomy rebuild",
+  "source": {
+    "zip": "ANT_ZERO_v30_61_B1_QA5_ORDERED_CHAMBER_PLAYABLE.zip",
+    "size_bytes": 102821056,
+    "sha256": "255a3a562718933b58edecd6af84ca354ee749ca18358d7bf6669f95e9a1bd8a"
+  },
+  "scope": "static code-authored queen anatomy rebuild",
+  "runtime": {
+    "modified": false,
+    "playable_launcher": "RUN_WINDOWS_STABLE.bat",
+    "protected_files_crc_checked": 8492,
+    "protected_files_changed": 0
+  },
+  "art": {
+    "method": "deterministic offline code-authored pixel art",
+    "runtime_integrated": false,
+    "approval": "NOT_APPROVED",
+    "gate": "B1_PENDING"
+  },
+  "verification": {
+    "automated_passed": 20,
+    "expected_blocked": 1,
+    "failed": 0,
+    "queen_anatomy_contract": "PASS",
+    "deterministic_art_outputs": 12,
+    "local_server_http": "200",
+    "served_html_bytes": 1199380,
+    "windows_manual_long_play": "NOT_RUN",
+    "real_save_three_generations": "NOT_RUN"
+  },
+  "release": "BLOCKED_BY_B1"
+}

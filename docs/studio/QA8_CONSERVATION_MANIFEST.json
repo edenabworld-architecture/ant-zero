@@ -1,0 +1,27 @@
+{
+  "schema": "antzero-b1-qa8-candidate-conservation-v1",
+  "baseline_zip_name": "ANT_ZERO_v30_61_QA7_D2_4_PIXEL_PARITY_PLAYABLE.zip",
+  "baseline_zip_sha256": "6cf797aea52e243f30e0b83fbae13639ccc84d2887135a669e1f9107406093f6",
+  "baseline_files_preserved_byte_identical": 9144,
+  "new_files": {
+    "README_B1_QA8_LIGHT_CANDIDATE.md": "eb4426f8b884c55484afd2d2d5dbbe8ff63ad86d3e1111e1798b220f95f78a9e",
+    "UPDATE_LIST_B1_QA8.md": "1edf466860f2247e9a718268b1b7e8d150195a47928255ce74b264da61a02493",
+    "docs/studio/QA8_B1_LIGHTING_TECHNICAL_REVIEW.md": "48fbc9018640c1119d57525a0be8124a24b45aea166de091189e4bb0dbbb051c",
+    "docs/studio/evidence/qa8/QA7_VS_QA8_LIGHT_640x360.png": "9d671d158e81eb05d1248704ea4e00e21ac18286e70f3cd48daceeefaf4c6cd6",
+    "docs/studio/evidence/qa8/QA8_BUILD_MANIFEST.json": "7beb291afdee715f6e23363b73eb19a291037ad19a1e46dd759fa760ef2fb439",
+    "docs/studio/evidence/qa8/QA8_LIGHT_CANDIDATE_REPORT.json": "8d42358af31001378cdba453910db0c0835c4a15feaaa39ff8ce3e2d7ed50324",
+    "docs/studio/evidence/qa8/QA8_LIGHT_FIELD_640x360.png": "671dc3048b36875d85c600ab18c2067481d5cb228626da37069867442891c43d",
+    "docs/studio/evidence/qa8/QA8_TECHNICAL_QA.json": "edf7947745f2c30c5cdbdaeeae7ca25385d71ae8b0b582cd02bc9a2c53ac86c0",
+    "docs/studio/evidence/qa8/QA8_VS_CLAUDE_EXPEDITION_640x360.png": "117c7436263655f0d599455dd449bfc5ca842f73aa09939cdc5ee991a369d807",
+    "production/art/b1_qa8_light_candidate/B1_QA8_LIT_CANDIDATE_1280x720.png": "1907d758012c3e97a1a58dada48f3ee56d675208444cd17850bf85e9db78a7bd",
+    "production/art/b1_qa8_light_candidate/B1_QA8_LIT_CANDIDATE_640x360.png": "439d3798b66398d749d0c9d5ea50a031cde28190c7e279e0cec4e15bd69b2517",
+    "tools/build_b1_qa8_light_candidate.py": "b0e3f5da8754dfc1aeaaf9d37fcaac9b6f9761494eedc92f8d05298ddbd9b274",
+    "tools/test_b1_qa8_light_candidate.py": "5cc21bc7a734c964c05edbd1033ba6425411fcf8b5f04df4b71e1434bdeea026"
+  },
+  "original_game_runtime_changed": false,
+  "candidate_adopted": false,
+  "B1": "PENDING",
+  "D2": "MANUAL_PENDING",
+  "integrated_verify_latest": "TIMEOUT_INCOMPLETE",
+  "qa8_technical": "18 PASS"
+}

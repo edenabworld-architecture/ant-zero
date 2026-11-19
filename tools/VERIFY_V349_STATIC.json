@@ -1,0 +1,15 @@
+{
+  "version": "30.49",
+  "passed": true,
+  "checks": {
+    "modules": 183,
+    "png": 8157,
+    "assetFiles": 8291,
+    "assetBytes": 93596937,
+    "originDigest": "052f243fb54be7dd90f712ad5cde76cb7d6bd84f4c04bbe26dfbc1d73755ded9",
+    "noNewGeneratedArt": true,
+    "enemyAndQueenAuthority": true,
+    "fullCanvasHitTint": false,
+    "biologicalRoyalTarget": true
+  }
+}

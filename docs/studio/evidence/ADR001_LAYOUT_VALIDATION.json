@@ -1,0 +1,58 @@
+{
+  "status": "STRUCTURAL_PROTOTYPE_NOT_ART",
+  "internal_resolution": [
+    640,
+    360
+  ],
+  "variant_A": {
+    "navigable": true,
+    "free_walk_area_px2": 82177,
+    "clearance_12px_area_px2": 59413,
+    "path_length_px": 86,
+    "note": "Calculated 4-neighbor route from demo player position to demo E target; actual game collision is NOT tested"
+  },
+  "variant_B": {
+    "navigable": null,
+    "note": "Side-view art study only; legacy 8-direction mover incompatible without redesign"
+  },
+  "evidence": [
+    {
+      "path": "docs/studio/evidence/ADR001_A_640x360.png",
+      "bytes": 23526,
+      "sha256": "d0595eb5a128812f80a61de91acbca308669c9782731ee35f1e1576b2ab4155a",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "path": "docs/studio/evidence/ADR001_B_640x360.png",
+      "bytes": 19973,
+      "sha256": "52b8788069e83df63db7f4453848b814add7ff5a9707e75bb019ee9fb9542954",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "path": "docs/studio/evidence/ADR001_SIDE_BY_SIDE.png",
+      "bytes": 38426,
+      "sha256": "7cdd4247d6d610b5fc70970f5406beb6e9d63a6e6f59acb58f759d47d68ab2a3",
+      "size": [
+        1286,
+        360
+      ]
+    },
+    {
+      "path": "docs/studio/evidence/ADR001_A_1280x720_NEAREST.png",
+      "bytes": 31905,
+      "sha256": "d0ce339e7fb4db6880d9230eb06f9024f6eb005de9ae785c27807edffc0445fc",
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "user_approval": "NOT REQUESTED/NOT RECORDED",
+  "art_approval": "REJECTED CURRENT ART; NEW KEYART NOT PRODUCED"
+}
