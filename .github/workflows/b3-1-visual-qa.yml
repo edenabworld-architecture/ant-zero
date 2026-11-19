@@ -1,0 +1,37 @@
+name: B3.1 Native Hive Visual QA
+on:
+  push:
+    branches:
+      - work/b3-1-interior-clarity
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  b3-visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check active renderer contract
+        run: |
+          node tools/studio_gate.cjs source
+          node tools/verify_b3_1_layout.cjs
+          node tools/verify_v361_static.cjs
+      - name: Capture nine in-game rooms
+        run: |
+          node tools/verify_v361_visual.cjs --b3
+      - name: Preserve approval evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-1-before-after-source-captures
+          path: |
+            tmp/b3-current/*.png
+            docs/studio/evidence/b3/B3_ORGANIC_*.png
+            tools/VERIFY_B3_BROWSER_REPORT.json
+          retention-days: 14
