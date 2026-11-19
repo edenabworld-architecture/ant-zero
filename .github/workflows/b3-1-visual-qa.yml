@@ -26,6 +26,23 @@ jobs:
         if: always()
         run: |
           node tools/verify_v361_visual.cjs --b3
+      - name: Package complete Windows game source
+        if: always()
+        run: |
+          git archive --format=zip --output=ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip HEAD
+          unzip -tq ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip > /dev/null
+          unzip -Z1 ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip | grep -qx 'RUN_WINDOWS_STABLE.bat'
+          unzip -Z1 ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip | grep -qx 'PLAY_ANT_ZERO_DIRECTIONAL.html'
+          sha256sum ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip > B3_1_PLAYABLE_SHA256.txt
+      - name: Preserve runnable project archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ant-zero-b3-1-full-playable
+          path: |
+            ANT_ZERO_v30_61_B3_1_GITHUB_PLAYABLE.zip
+            B3_1_PLAYABLE_SHA256.txt
+          retention-days: 14
       - name: Preserve approval evidence
         if: always()
         uses: actions/upload-artifact@v4
