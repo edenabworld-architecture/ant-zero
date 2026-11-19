@@ -33,6 +33,48 @@
         "ecological_identity": "PASS",
         "technical_integrity": "PASS"
       },
+      "user_approval": "APPROVED_2026-11-19"
+    },
+    {
+      "id": "B3-ORGANIC-CHAMBERS-20261119",
+      "stage": "B3",
+      "status": "INDEPENDENT_VISUAL_PASS_USER_APPROVAL_PENDING",
+      "reviewer": "Codex independent visual QA",
+      "reviewed_at": "2026-11-19",
+      "baseline": {
+        "path": "docs/studio/evidence/qa1/QA1_NATIVE_ARCHIVE_V361.png",
+        "sha256": "164acf92d27ba4adf3f556dd717bd869c74b58d3c2d00921039279b2d73ee8c4"
+      },
+      "candidate": {
+        "path": "docs/studio/evidence/b3/B3_ORGANIC_ARCHIVE_V361.png",
+        "sha256": "34bac0403fac201b41264dc1ed6e6c946a3447f7037d70845d85c451acf74624"
+      },
+      "evidence": [
+        "docs/studio/evidence/b3/B3_ORGANIC_WASTE_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_EXIT_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_EXPEDITION_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_DEPOT_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_QUEEN_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_RESEARCH_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_BROOD_V361.png",
+        "docs/studio/evidence/b3/B3_ORGANIC_NURSERY_V361.png",
+        "docs/studio/evidence/b3/B3_RUNTIME_HUD_QUEEN_V361.png",
+        "docs/studio/evidence/b3/B3_RUNTIME_HUD_ARCHIVE_V361.png",
+        "docs/studio/evidence/b3/B3_INDEPENDENT_VISUAL_REVIEW_20261119.md",
+        "tools/VERIFY_B3_BROWSER_REPORT.json"
+      ],
+      "criteria": {
+        "claude_source_fidelity": "PASS",
+        "functional_room_identity": "PASS",
+        "ordered_ecological_layout": "PASS",
+        "central_traversal_readability": "PASS",
+        "pixel_density": "PASS",
+        "material_and_lighting": "PASS",
+        "hud_and_minimap_readability": "PASS",
+        "camera_and_collision_integrity": "PASS",
+        "queen_and_exit_regression": "PASS",
+        "technical_integrity": "PASS"
+      },
       "user_approval": "PENDING"
     }
   ]

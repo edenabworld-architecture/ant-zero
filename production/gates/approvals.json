@@ -15,10 +15,10 @@
       "date": "2026-11-19"
     },
     "B2": {
-      "status": "PENDING",
-      "reviewer": "",
-      "review_evidence": "",
-      "date": ""
+      "status": "APPROVED",
+      "reviewer": "사용자(현재 대화에서 명시 승인)",
+      "review_evidence": "docs/studio/evidence/qa13/B2_USER_APPROVAL_20261119.md",
+      "date": "2026-11-19"
     },
     "B3": {
       "status": "PENDING",
@@ -57,5 +57,5 @@
       "date": ""
     }
   },
-  "notes": "B0 and B1 reflect explicit user approvals recorded in this chat; evidence files are transcriptions, not authenticated digital signatures. B2+ remain PENDING. QA12 is the approved B1 frame. QA13 applies that frame in runtime with Claude-source animation and interaction evidence, but does not self-approve B2. Gate output is recorded-evidence only."
+  "notes": "B0, B1 and B2 reflect explicit user approvals recorded in this chat; evidence files are transcriptions, not authenticated digital signatures. B3+ remain PENDING. QA12 is the approved B1 frame. QA13 applies that frame in runtime with Claude-source animation and interaction evidence. Gate output is recorded-evidence only."
 }

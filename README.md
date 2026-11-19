@@ -26,6 +26,8 @@
 - 통합 실행 목록: `docs/current/MASTER_EXECUTION_TODO.md`
 - 직접 미술 검수 규칙: `docs/current/VISUAL_ACCEPTANCE_PROTOCOL.md`
 - 시각 증거 검사: `node tools/visual_review_gate.cjs B2`
+- B3 본진 시각 증거 검사: `node tools/visual_review_gate.cjs B3`
+- B3 실제 브라우저 검사: `node tools/verify_v361_visual.cjs --b3`
 
 자동검사 통과는 미술·수동 플레이 승인과 구분합니다.
 

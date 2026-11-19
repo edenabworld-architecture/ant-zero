@@ -45,13 +45,15 @@ const suites=[
  {id:'source_inventory',group:'governance',...node('tools/studio_gate.cjs','inventory')},
  {id:'b0_recorded_approval',group:'governance',...node('tools/studio_gate.cjs','gate','B0')},
  {id:'b1_recorded_approval',group:'governance',...node('tools/studio_gate.cjs','gate','B1')},
- {id:'b2_expected_block',group:'governance',expect:'BLOCKED',...node('tools/studio_gate.cjs','gate','B2')},
+ {id:'b2_recorded_approval',group:'governance',...node('tools/studio_gate.cjs','gate','B2')},
+ {id:'b3_expected_block',group:'governance',expect:'BLOCKED',...node('tools/studio_gate.cjs','gate','B3')},
  {id:'master_standard_tamper_test',group:'governance',...node('tools/test_master_standard_gate.cjs')},
  {id:'b1_gate_bypass_test',group:'governance',...node('tools/test_studio_b1_gate.cjs')},
  {id:'b2_direct_visual_evidence',group:'b2_runtime_art',...node('tools/visual_review_gate.cjs','B2')},
+ {id:'b3_direct_visual_evidence',group:'b3_hive_space',...node('tools/visual_review_gate.cjs','B3')},
  {id:'qa2_isolated_save_and_memory',group:'stability',...node('tools/verify_qa2_stability.cjs'),timeout:120000},
  {id:'current_source_static',group:'current_build',...node('tools/verify_v361_static.cjs'),timeout:180000},
- {id:'current_windows_browser',group:'current_build',...node('tools/verify_v361_visual.cjs'),timeout:240000},
+ {id:'current_windows_browser',group:'current_build',...node('tools/verify_v361_visual.cjs','--b3'),timeout:240000},
  {id:'production_map_1000_seeds',group:'expedition',...node('tools/verify_v331_production_maps.cjs'),timeout:180000},
  {id:'native_route_1000_seeds',group:'expedition',...node('tools/verify_v342_native_route.cjs'),timeout:180000},
  {id:'rect_room_2048_seeds',group:'expedition',...node('tools/verify_v331_rect_rooms.cjs'),timeout:180000},
@@ -98,14 +100,14 @@ for(const suite of selected){
 let stabilityEvidence=null;
 try{stabilityEvidence=JSON.parse(fs.readFileSync(path.join(root,'docs/studio/evidence/logs/QA2_STABILITY_REPORT.json'),'utf8'))}catch{}
 let browserEvidence=null;
-const browserReport=path.join(root,'tools/VERIFY_V361_BROWSER_REPORT.json');
+const browserReport=path.join(root,'tools/VERIFY_B3_BROWSER_REPORT.json');
 try{browserEvidence=JSON.parse(fs.readFileSync(browserReport,'utf8'))}catch{}
 const failed=results.filter(r=>r.status==='FAIL');
 const finishedAt=new Date();
 const report={
  schema:'antzero-qa-orchestrator-v1',
  build:'30.61',
- axis:'P0 unified verification entrypoint',
+ axis:'B3 organic 3x3 hive chambers',
  mode,
  startedAt:startedAt.toISOString(),
  finishedAt:finishedAt.toISOString(),
@@ -113,7 +115,7 @@ const report={
  environment:{platform:process.platform,release:os.release(),arch:process.arch,node:process.version,python:python?`${python.program} ${python.prefix.join(' ')}`.trim():'MISSING',cpu:os.cpus()[0]?.model||'unknown',logicalCpus:os.cpus().length,totalMemoryBytes:os.totalmem()},
  source:{htmlSha256:hash('PLAY_ANT_ZERO_DIRECTIONAL.html'),agentsSha256:hash('AGENTS.md'),runnerSha256:hash('tools/verify_latest.cjs')},
  summary:{autoGate:failed.length?'FAIL':'PASS',passed:results.filter(r=>r.status==='PASS').length,expectedBlocked:results.filter(r=>r.status==='EXPECTED_BLOCK').length,failed:failed.length,total:results.length,releaseReady:false},
- classification:{art:'B1_APPROVED_RECORDED; B2_IMPLEMENTED_AUTOTEST_PASS_MANUAL_PENDING',gameplay:'QUEEN_E_INTERACTION_AUTOMATED_PASS; MANUAL_PLAY_PENDING',save:'SYNTHETIC_FIXTURES_ONLY; THREE_REAL_GENERATIONS_NOT_RUN',performance:'WORK_AUTOMATION_ONLY; LONG_PLAY_EXTERNAL_QA',windowsManualPlay:'OUT_OF_SCOPE_BY_DIRECTOR',release:'BLOCKED_BY_B2_USER_APPROVAL'},
+ classification:{art:'B1_APPROVED; B2_APPROVED; B3_INDEPENDENT_VISUAL_PASS_USER_PENDING',gameplay:'B3_3X3_NAVIGATION_CAMERA_MINIMAP_AUTOMATED_PASS',save:'SYNTHETIC_FIXTURES_ONLY; THREE_REAL_GENERATIONS_NOT_RUN',performance:'WORK_AUTOMATION_ONLY; LONG_PLAY_EXTERNAL_QA',windowsManualPlay:'OUT_OF_SCOPE_BY_DIRECTOR',release:'BLOCKED_BY_B3_USER_APPROVAL'},
  optimization:{duplicateHistoricalSuitesSkipped:true,obsoleteExactVersionSuitesSkipped:true,rejectedB1CandidateRebuildsSkipped:['QA9','QA10','QA11'],approvedQA12ComparedDirectlyByB2Suite:true,serialExecutionPreventsPortCollision:true,outputTailLimit:5000,gameRuntimeFilesModified:true,authorizedRuntimeFiles:['modules/hive_claude_slice_v359.js','modules/hive_native_parity_v361.js']},
  browserEvidence:browserEvidence?{passed:browserEvidence.passed,performance:browserEvidence.performance,failures:browserEvidence.failures,errors:browserEvidence.errors}:null,
  stabilityEvidence:stabilityEvidence?{passed:stabilityEvidence.passed,checks:stabilityEvidence.checks,acceleratedRenderFrames:stabilityEvidence.acceleratedRenderFrames,stats:stabilityEvidence.stats,classification:stabilityEvidence.classification}:null,

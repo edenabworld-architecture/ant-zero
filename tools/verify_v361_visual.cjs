@@ -3,6 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
 const {spawn}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),debugPort=9386;
+const b3Capture=process.argv.includes('--b3');
 const result={version:'30.61',checks:{},failures:[],errors:[],screenshots:[],performance:null};
 const sleep=ms=>new Promise(f=>setTimeout(f,ms));
 function browserExecutable(){
@@ -28,9 +29,14 @@ async function main(){let chrome,ws;const profile=fs.mkdtempSync(path.join(os.tm
   await run('document.open();document.write('+JSON.stringify(htmlInline())+');document.close();true');
   for(let i=0;i<100;i++){if(await run("!!window.__AZ_HIVE_NATIVE_PARITY361&&typeof Save!=='undefined'&&!!Save.data&&!!window.AZ"))break;if(i===99)throw Error('game boot failed');await sleep(100)}
   await run(`(()=>{__AZ_HUB_NEST260.setShowAll(true);Save.data.hive350=null;const h=new HubScene();h.enter();G.sc=h;UI.close();window.__AZV361H=h;return true})()`);
-  for(const id of ['queen','exit','depot','research','archive']){
+  const captureIds=b3Capture?['waste','exit','expedition','depot','queen','research','brood','nursery','archive']:['queen','exit','depot','research','archive'];
+  for(const id of captureIds){
    const data=await run(`(()=>{const h=__AZV361H,r=__AZ_HIVE_3X3_350.rooms.find(x=>x.id==='${id}');h._hive350.camX=Math.min(1280,Math.max(0,r.x-320));h._hive350.camY=Math.min(720,Math.max(0,r.y-180));const cv=document.createElement('canvas');cv.width=1280;cv.height=720;const c=cv.getContext('2d');c.scale(2,2);h.render(c);return cv.toDataURL('image/png')})()`);
-   const f='docs/studio/evidence/qa1/QA1_NATIVE_'+id.toUpperCase()+'_V361.png',target=path.join(root,f);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,Buffer.from(data.split(',')[1],'base64'));result.screenshots.push(f);
+   const f=b3Capture?'tmp/b3-current/B3_CURRENT_'+id.toUpperCase()+'.png':'docs/studio/evidence/qa1/QA1_NATIVE_'+id.toUpperCase()+'_V361.png',target=path.join(root,f);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,Buffer.from(data.split(',')[1],'base64'));result.screenshots.push(f);
+  }
+  if(b3Capture)for(const id of ['queen','archive']){
+   const data=await run(`(()=>{const h=__AZV361H,r=__AZ_HIVE_3X3_350.rooms.find(x=>x.id==='${id}');h.player.x=r.x;h.player.y=r.y+36;h._hive350.current=r.id;h._hive350.discovered.add(r.id);h._hive350.camX=Math.min(1280,Math.max(0,r.x-320));h._hive350.camY=Math.min(720,Math.max(0,r.y-180));const cv=document.createElement('canvas');cv.width=1280;cv.height=720;const c=cv.getContext('2d');c.save();c.scale(2,2);h.render(c);c.restore();h.hud(c);return cv.toDataURL('image/png')})()`);
+   const f='tmp/b3-current/B3_CURRENT_HUD_'+id.toUpperCase()+'.png',target=path.join(root,f);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,Buffer.from(data.split(',')[1],'base64'));result.screenshots.push(f);
   }
   const checks=await run(`(()=>{const h=__AZV361H,s=__AZ_HIVE_NATIVE_PARITY361,base=__AZ_HIVE_3X3_350,route=__AZ_HIVE_351,z={};z.bootErrors=(window.__AZ_BOOT_ERRORS||[]).length===0;z.hubInside=base.inside(960,540,8);z.hubRooms=base.rooms.length===9;z.nativeRenderer=s.audit().sourcePainter==='genRoom(combat)';z.noNewPng=s.audit().newPng===0;z.cacheLimit=s.audit().cacheSize<=9;z.oldH1NotRendered=s.stats.queenOverlayReplaced;z.saveRoute=route.audit(h).passed;z.h2Map=__AZ_HIVE_H2_360.audit().passed;z.facilities=h.npcs.filter(x=>x.id.startsWith('facility_')&&x.id!=='facility_depot').length===4;
   const room=base.rooms.find(r=>r.id==='queen');z.nativeCollisionSuperellipse=base.inside(room.x+190,room.y+88,6);
@@ -58,6 +64,6 @@ async function main(){let chrome,ws;const profile=fs.mkdtempSync(path.join(os.tm
   })()`);
   if(result.errors.length)result.failures.push('JS errors '+result.errors.slice(0,3).join(';'));
  }catch(e){result.failures.push(String(e?.stack||e))}finally{try{ws?.close()}catch{};try{chrome?.kill('SIGKILL')}catch{};try{fs.rmSync(profile,{recursive:true,force:true})}catch{}}
- result.passed=result.failures.length===0;fs.writeFileSync(path.join(root,'tools/VERIFY_V361_BROWSER_REPORT.json'),JSON.stringify(result,null,2));console.log('v361',result.passed,'checks',result.checks,'failures',result.failures,'performance',result.performance?.avgMs);process.exitCode=result.passed?0:1;
+ result.passed=result.failures.length===0;fs.writeFileSync(path.join(root,b3Capture?'tools/VERIFY_B3_BROWSER_REPORT.json':'tools/VERIFY_V361_BROWSER_REPORT.json'),JSON.stringify(result,null,2));console.log(b3Capture?'B3':'v361',result.passed,'checks',result.checks,'failures',result.failures,'performance',result.performance?.avgMs);process.exitCode=result.passed?0:1;
 }
 main();

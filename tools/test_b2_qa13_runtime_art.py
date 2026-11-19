@@ -41,7 +41,10 @@ def main() -> None:
     b1 = ledger["stages"]["B1"]
     check(b1["status"] == "APPROVED", "B1 user approval is not recorded")
     check((ROOT / b1["review_evidence"]).is_file(), "B1 approval evidence is missing")
-    check(ledger["stages"]["B2"]["status"] == "PENDING", "B2 approval was self-declared")
+    b2 = ledger["stages"]["B2"]
+    check(b2["status"] == "APPROVED", "B2 user approval is not recorded")
+    check("사용자" in b2["reviewer"], "B2 reviewer is not the user")
+    check((ROOT / b2["review_evidence"]).is_file(), "B2 approval evidence is missing")
 
     capture = json.loads(CAPTURE.read_text(encoding="utf-8"))
     check(capture["status"] == "AUTOTEST_PASS_MANUAL_PENDING", "capture status")
@@ -78,13 +81,13 @@ def main() -> None:
 
     result = {
         "schema": "antzero-b2-qa13-runtime-art-technical-v1",
-        "status": "AUTOTEST_PASS_MANUAL_PENDING",
+        "status": "AUTOTEST_PASS_USER_APPROVED",
         "checks": checks,
         "B1": "APPROVED_RECORDED",
-        "B2": "IMPLEMENTED_AUTOTEST_PASS_MANUAL_PENDING",
+        "B2": "APPROVED_RECORDED",
         "art": "CLAUDE_SOURCE_RUNTIME_ONLY",
         "gameplay": "QUEEN_E_INTERACTION_AUTOMATED_PASS",
-        "manual_art_approval": False,
+        "manual_art_approval": True,
     }
     (EVIDENCE / "QA13_TECHNICAL_QA.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))

@@ -1,0 +1,297 @@
+{
+  "version": "30.61",
+  "checks": {
+    "bootErrors": true,
+    "hubInside": true,
+    "hubRooms": true,
+    "nativeRenderer": true,
+    "noNewPng": true,
+    "cacheLimit": true,
+    "oldH1NotRendered": true,
+    "saveRoute": true,
+    "h2Map": true,
+    "facilities": true,
+    "nativeCollisionSuperellipse": true,
+    "lockedTopology": true
+  },
+  "failures": [],
+  "errors": [],
+  "screenshots": [
+    "tmp/b3-current/B3_CURRENT_WASTE.png",
+    "tmp/b3-current/B3_CURRENT_EXIT.png",
+    "tmp/b3-current/B3_CURRENT_EXPEDITION.png",
+    "tmp/b3-current/B3_CURRENT_DEPOT.png",
+    "tmp/b3-current/B3_CURRENT_QUEEN.png",
+    "tmp/b3-current/B3_CURRENT_RESEARCH.png",
+    "tmp/b3-current/B3_CURRENT_BROOD.png",
+    "tmp/b3-current/B3_CURRENT_NURSERY.png",
+    "tmp/b3-current/B3_CURRENT_ARCHIVE.png",
+    "tmp/b3-current/B3_CURRENT_HUD_QUEEN.png",
+    "tmp/b3-current/B3_CURRENT_HUD_ARCHIVE.png"
+  ],
+  "performance": {
+    "frames": 108,
+    "avgMs": 0.1861111109179479,
+    "p95Ms": 1,
+    "worstMs": 2,
+    "cachePrewarmMs": 5,
+    "allRoomsCached": true,
+    "stats": {
+      "version": "30.61-shared-expedition-native-biome",
+      "source": "genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite",
+      "builds": 19,
+      "hits": 111,
+      "evictions": 0,
+      "topologyChanges": 3,
+      "visibleChunks": 0,
+      "newAssets": 0,
+      "nonNativeImages": 0,
+      "sourceBiomeBuilds": 4,
+      "sourceBiomeHits": 15,
+      "drawCalls": 0,
+      "buildMs": 203.3999999910593,
+      "worstBuildMs": 61.400000005960464,
+      "peakCacheBytes": 8294400,
+      "activeBytes": 8294400,
+      "queenOverlayReplaced": true,
+      "originalHubTilesSkipped": 0,
+      "nativeQueenFrames": 14,
+      "nativeQueenSource": "Spr.ant(broodmother):4-source-poses/12-runtime-steps"
+    }
+  },
+  "measurements": {
+    "checks": {
+      "bootErrors": true,
+      "hubInside": true,
+      "hubRooms": true,
+      "nativeRenderer": true,
+      "noNewPng": true,
+      "cacheLimit": true,
+      "oldH1NotRendered": true,
+      "saveRoute": true,
+      "h2Map": true,
+      "facilities": true,
+      "nativeCollisionSuperellipse": true,
+      "lockedTopology": true
+    },
+    "audit": {
+      "version": "30.61-shared-expedition-native-biome",
+      "sourcePainter": "genRoom(combat)",
+      "pixelArtAuthority": "__AZ_PIXEL_ECO340.sprite",
+      "queenPixelAuthority": "Spr.ant(broodmother):4-source-poses/12-runtime-steps",
+      "queenFrameCount": 12,
+      "queenSourcePoseCount": 4,
+      "newPng": 0,
+      "topology": "waste|exit|expedition|depot|queen|research|brood|nursery|archive",
+      "cacheSize": 1,
+      "maxCached": 9,
+      "cacheBytes": 921600,
+      "sourceBiomeCount": 4,
+      "visualGate": "MANUAL_REVIEW_REQUIRED",
+      "performance": {
+        "avgBuildMs": 18.045454544099893,
+        "worstBuildMs": 61.400000005960464
+      }
+    },
+    "h2": {
+      "version": "30.60-claude-h2-large-hive",
+      "passed": true,
+      "world": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        640,
+        360
+      ],
+      "chunks": [
+        {
+          "id": "waste",
+          "x": 0,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "exit",
+          "x": 640,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "expedition",
+          "x": 1280,
+          "y": 0,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "depot",
+          "x": 0,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "queen",
+          "x": 640,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 0,
+          "unlockSource": "always"
+        },
+        {
+          "id": "research",
+          "x": 1280,
+          "y": 360,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 2,
+          "unlockSource": "research"
+        },
+        {
+          "id": "brood",
+          "x": 0,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 1,
+          "unlockSource": "nursery"
+        },
+        {
+          "id": "nursery",
+          "x": 640,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 1,
+          "unlockSource": "nursery"
+        },
+        {
+          "id": "archive",
+          "x": 1280,
+          "y": 720,
+          "w": 640,
+          "h": 360,
+          "unlockStage": 3,
+          "unlockSource": "archive"
+        }
+      ],
+      "visibleChunkBudget": 4,
+      "cache": {
+        "cached": 5,
+        "max": 6,
+        "bytes": 4608000,
+        "keys": [
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@0,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@2,1",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,0",
+          "waste|exit|expedition|depot|queen|research|brood|nursery|archive@1,2"
+        ]
+      },
+      "camera": {
+        "follow": true,
+        "clamped": true,
+        "maxStep": 0,
+        "violations": 0
+      },
+      "minimap": {
+        "regions": 9,
+        "lockedSilhouettes": true,
+        "facilityIcons": 9,
+        "sortieIcon": true,
+        "todoMarkers": true
+      },
+      "dash": {
+        "owner": "Player.update",
+        "keys": [
+          "Space",
+          "ShiftLeft"
+        ],
+        "observed": 0
+      },
+      "coreTravel": [
+        {
+          "id": "depot",
+          "distance": 640,
+          "seconds": 6.1,
+          "pass": true
+        },
+        {
+          "id": "nursery",
+          "distance": 360,
+          "seconds": 3.43,
+          "pass": true
+        },
+        {
+          "id": "exit",
+          "distance": 360,
+          "seconds": 3.43,
+          "pass": true
+        }
+      ],
+      "performance": {
+        "samples": 11,
+        "avgMs": 23.073,
+        "p95Ms": 0,
+        "worstMs": 69.4
+      },
+      "generatedImages": 0,
+      "failures": []
+    },
+    "h1": {
+      "version": "30.59-claude-h1-asymmetric-cave",
+      "passed": true,
+      "originalSource": true,
+      "sourceArtOnly": true,
+      "newPng": 0,
+      "changedRooms": [
+        "queen",
+        "exit"
+      ],
+      "cacheBuilds": 0,
+      "cacheHits": 0,
+      "lastBuildMs": 0,
+      "frames": 0,
+      "gradedTiles": 0,
+      "gradedPixels": 0,
+      "palettePassMs": 0,
+      "organicClusters": 0,
+      "organicChambers": 0,
+      "legacyRingsRemoved": 2,
+      "continuousRings": 0,
+      "asymmetricVertices": 0,
+      "soilFringePixels": 0,
+      "lightingPreActors": false,
+      "sourceCacheInvalidations": 0,
+      "queenFrameBuilds": 0,
+      "queenFramesDrawn": 0,
+      "tileDraws": 0,
+      "tileCulls": 0,
+      "transparentTileBytes": 1179648,
+      "fullWorldCopies": 0,
+      "sharedExpeditionGlowCalls": 0
+    },
+    "npcs": [
+      "entrance",
+      "facility_expedition",
+      "facility_depot",
+      "facility_research",
+      "home",
+      "facility_brood",
+      "facility_archive"
+    ]
+  },
+  "passed": true
+}
