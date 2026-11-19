@@ -33,6 +33,8 @@
    g.strokeStyle=['#130f18','#4e3840','#88725b'][l];g.lineWidth=[Math.min(4,w*.58),Math.min(2.5,w*.35),1][l];g.stroke();
   }
  }
+
+ const B3_ROOM_INTERIORS=Object.freeze({"depot":{"p":[["resin_cache",160,116,28],["resin_cache",201,124,24],["golden",184,98,18],["resin_cache",308,101,27],["golden",341,107,20],["resin_cache",440,124,24],["resin_cache",480,116,28],["golden",458,98,18],["rock",154,252,18],["rock",486,252,18]],"r":[[[139,86],[154,105],[176,116]],[[222,109],[237,97],[248,91]],[[392,91],[403,97],[418,109]],[[464,116],[486,105],[501,86]]],"l":[[184,118,"rgba(236,174,73,.30)"],[456,118,"rgba(236,174,73,.30)"]]},"research":{"p":[["ore",164,118,24],["spore_sac",205,137,22],["ore",172,224,23],["fungal_tower",210,248,23],["ore",476,118,24],["spore_sac",435,137,22],["ore",468,224,23],["fungal_tower",430,248,23],["spore_sac",320,102,30],["mushroom",285,97,18],["mushroom",355,97,18]],"r":[[[119,89],[137,108],[155,116]],[[225,118],[242,100],[257,92]],[[383,92],[398,100],[415,118]],[[485,116],[503,108],[521,89]]],"l":[[320,103,"rgba(101,206,190,.32)"]]},"brood":{"p":[["cocoon",169,111,28],["egg",209,125,19],["cocoon",471,111,28],["egg",431,125,19],["cocoon",169,249,28],["egg",209,235,19],["cocoon",471,249,28],["egg",431,235,19],["rock",134,182,19],["rock",506,182,19]],"r":[[[133,103],[151,87],[172,81]],[[468,81],[489,87],[507,103]],[[133,257],[151,273],[172,279]],[[468,279],[489,273],[507,257]]],"l":[[170,179,"rgba(126,190,138,.20)"],[470,179,"rgba(126,190,138,.20)"]]},"nursery":{"p":[["egg",164,120,18],["egg",201,120,20],["cocoon",217,145,27],["egg",163,241,18],["egg",201,240,20],["cocoon",216,216,27],["egg",476,120,18],["egg",439,120,20],["cocoon",423,145,27],["egg",477,241,18],["egg",439,240,20],["cocoon",424,216,27]],"r":[[[132,101],[151,88],[175,92]],[[230,108],[244,97],[255,95]],[[385,95],[396,97],[410,108]],[[465,92],[489,88],[508,101]],[[131,256],[149,270],[174,275]],[[466,275],[491,270],[509,256]]],"l":[[176,184,"rgba(214,181,151,.16)"],[464,184,"rgba(214,181,151,.16)"]]},"archive":{"p":[["cocoon",158,107,27],["ore",195,120,17],["cocoon",158,176,27],["ore",195,188,17],["cocoon",158,246,27],["ore",195,253,17],["cocoon",482,107,27],["ore",445,120,17],["cocoon",482,176,27],["ore",445,188,17],["cocoon",482,246,27],["ore",445,253,17],["ore",320,98,24]],"r":[[[129,92],[148,109],[161,128]],[[129,226],[148,244],[161,261]],[[511,92],[492,109],[479,128]],[[511,226],[492,244],[479,261]]],"l":[[158,177,"rgba(156,126,214,.18)"],[482,177,"rgba(156,126,214,.18)"]]},"waste":{"p":[["carcass",290,105,23],["rock",320,98,19],["carcass",350,105,23],["spore_sac",163,149,24],["fungal_tower",189,177,27],["mushroom",148,223,20],["spore_sac",477,149,24],["fungal_tower",451,177,27],["mushroom",492,223,20],["rock",176,257,17],["rock",464,257,17]],"r":[[[141,91],[158,110],[182,117]],[[220,117],[238,107],[250,102]],[[390,102],[402,107],[420,117]],[[458,117],[482,110],[499,91]]],"l":[[176,179,"rgba(112,174,116,.22)"],[464,179,"rgba(112,174,116,.22)"]]},"expedition":{"p":[["resin_cache",157,118,23],["cocoon",199,105,24],["rock",215,132,18],["resin_cache",483,118,23],["cocoon",441,105,24],["rock",425,132,18],["resin_cache",157,254,23],["egg",207,247,18],["resin_cache",483,254,23],["egg",433,247,18],["ore",175,180,16],["ore",465,180,16]],"r":[[[127,94],[147,109],[168,114]],[[225,108],[243,119],[254,132]],[[386,132],[397,119],[415,108]],[[472,114],[493,109],[513,94]],[[128,268],[149,280],[173,282]],[[467,282],[491,280],[512,268]]],"l":[[172,115,"rgba(226,184,104,.18)"],[468,115,"rgba(226,184,104,.18)"]]}});
  function colonyRoomProp(g,id,seed){const rnd=rng(seed^0x96f0);
   // Hand-authored focal groups are deliberately perimeter-weighted. They do
   // not replace geometry, obstruct entry or paint a standing podium underneath
@@ -41,6 +43,8 @@
   const fungus=(x,y,t=0)=>{const m=t===0?'mushroom':t===1?'spore_sac':'fungal_tower';prop(m,x,y,16+t*5)};
   const lamp=(x,y,color)=>{if(typeof glow!=='function')return;const im=glow(52,color);g.save();g.globalCompositeOperation='lighter';g.globalAlpha=.34;g.drawImage(im,Math.round(x-52),Math.round(y-52));g.restore()};
   const lineProps=(kind,points,size=21)=>points.forEach(([x,y],i)=>prop(Array.isArray(kind)?kind[i%kind.length]:kind,x,y,size+(i%3)*3));
+  // B1/B2 approval lock: the original queen/exit painter is untouched.
+  if(id==='queen'||id==='exit'){
   for(let i=0;i<9;i++){
    const a=i*2.39996+seed*.00014,rad=172+rnd()*41;
    const x=320+Math.cos(a)*rad,y=180+Math.sin(a)*(88+rnd()*8);
@@ -87,63 +91,16 @@
     if(Math.abs(x-320)<49&&y<246)continue;
     prop(i%5?'rock':'mushroom',x,y,11+i%3*5);
    }
-  }else if(id==='depot'){
-   // Ordered resin vaults: three root-braced storage bays, a clear carrying
-   // lane and two amber guide lamps. This replaces the former loose grid.
-   root(g,0,[[118,82],[145,112],[160,164]],7);root(g,0,[[522,82],[494,112],[479,164]],7);
-   for(const cx of [190,320,450]){
-    root(g,0,[[cx-43,91],[cx-31,118],[cx-35,151]],5);root(g,0,[[cx+43,91],[cx+31,118],[cx+35,151]],5);
-    lineProps(['resin_cache','golden'],[[cx-22,119],[cx+18,115],[cx-5,145]],22);
-   }
-   lineProps(['resin_cache','golden'],[[176,245],[221,258],[419,258],[464,245]],20);lamp(205,119,'rgba(236,174,73,.42)');lamp(435,119,'rgba(236,174,73,.42)');
-  }else if(id==='brood'){
-   // Soldier brood is held in four guarded wall pockets. The centre remains
-   // a readable muster lane instead of an egg carpet.
-   for(const [cx,cy] of [[176,119],[464,119],[176,244],[464,244]]){
-    root(g,0,[[cx-48,cy-24],[cx-31,cy-42],[cx,cy-47],[cx+31,cy-42],[cx+48,cy-24]],5);
-    lineProps(['cocoon','egg'],[[cx-26,cy],[cx,cy-8],[cx+26,cy]],22);
-   }
-   lineProps('rock',[[278,119],[362,119],[278,244],[362,244]],16);lamp(176,181,'rgba(126,190,138,.34)');lamp(464,181,'rgba(126,190,138,.34)');
-  }else if(id==='nursery'){
-   // Nursery cradles form two silk crescents around the central care path.
-   root(g,0,[[126,103],[165,82],[222,95]],6);root(g,0,[[514,103],[475,82],[418,95]],6);
-   const left=[],right=[];for(let i=0;i<10;i++){const a=-1.18+i*.265;left.push([214+Math.cos(a)*78,181+Math.sin(a)*92]);right.push([426-Math.cos(a)*78,181+Math.sin(a)*92])}
-   lineProps(['egg','egg','cocoon'],left,17);lineProps(['egg','egg','cocoon'],right,17);
-   lineProps('mushroom',[[147,151],[493,151],[155,226],[485,226]],18);lamp(220,181,'rgba(214,181,151,.30)');lamp(420,181,'rgba(214,181,151,.30)');
-  }else if(id==='research'){
-   // Mirrored specimen benches: ore/DNA samples on root shelves, fungal
-   // cultures at the rear, one luminous specimen as the visual focus.
-   root(g,0,[[118,88],[154,118],[158,251]],7);root(g,0,[[522,88],[486,118],[482,251]],7);
-   for(const y of [113,181,249]){
-    root(g,0,[[165,y],[217,y-9],[263,y]],4);root(g,0,[[475,y],[423,y-9],[377,y]],4);
-    lineProps(['ore','spore_sac'],[[190,y-13],[237,y-10],[450,y-13],[403,y-10]],20);
-   }
-   lineProps(['fungal_tower','mushroom'],[[287,102],[353,102],[287,257],[353,257]],22);prop('spore_sac',320,181,31);lamp(320,181,'rgba(101,206,190,.48)');
-  }else if(id==='waste'){
-   // Decomposition trench at the rear, fungal recycler colonies on its
-   // flanks and an unobstructed lower service lane.
-   root(g,0,[[119,87],[154,108],[191,118],[238,111]],7);root(g,0,[[521,87],[486,108],[449,118],[402,111]],7);
-   lineProps(['carcass','rock','carcass'],[[190,116],[245,128],[300,112],[356,126],[410,113],[455,132]],24);
-   lineProps(['mushroom','spore_sac','fungal_tower'],[[159,183],[203,207],[247,184],[393,184],[437,207],[481,183]],18);
-   lineProps(['ore','mushroom'],[[180,260],[238,247],[402,247],[460,260]],17);lamp(220,190,'rgba(112,174,116,.30)');lamp(420,190,'rgba(112,174,116,.30)');
-  }else if(id==='expedition'){
-   // A four-way organic marshalling chamber. Root rails point to physical
-   // exits, while provisions remain in ordered side bays.
-   root(g,0,[[137,82],[159,116],[213,157],[276,178]],7);root(g,0,[[503,82],[481,116],[427,157],[364,178]],7);
-   root(g,0,[[212,278],[238,239],[284,202]],5);root(g,0,[[428,278],[402,239],[356,202]],5);
-   lineProps(['cocoon','rock'],[[166,129],[205,105],[474,129],[435,105],[171,240],[213,263],[469,240],[427,263]],19);
-   lineProps(['resin_cache','egg'],[[268,124],[372,124],[268,238],[372,238]],18);lamp(320,181,'rgba(226,184,104,.30)');
-  }else if(id==='archive'){
-   // Memory cocoons hang in two root libraries. Alternating mineral markers
-   // encode lineage without human shelves, plaques or machine cabinets.
-   root(g,0,[[122,85],[158,106],[183,145],[177,262]],8);root(g,0,[[518,85],[482,106],[457,145],[463,262]],8);
-   for(const y of [111,174,237]){
-    root(g,0,[[187,y],[231,y-12],[277,y]],4);root(g,0,[[453,y],[409,y-12],[363,y]],4);
-    lineProps(['cocoon','ore','cocoon'],[[207,y-15],[240,y-22],[270,y-12],[433,y-15],[400,y-22],[370,y-12]],18);
-   }
-   lineProps(['fungal_tower','spore_sac'],[[292,107],[348,107],[292,254],[348,254]],20);prop('ore',320,181,29);lamp(320,181,'rgba(156,126,214,.44)');
   }
+  return;
  }
+  const layout=B3_ROOM_INTERIORS[id];if(!layout)return;
+  // Native ecology only. Strictly edge-anchored working niches, no centre clutter.
+  for(const points of layout.r)root(g,0,points,4);
+  for(const [kind,x,y,size] of layout.p)prop(kind,x,y,size);
+  for(const [x,y,color] of layout.l)lamp(x,y,color);
+ }
+
  function tunnel(g,side,seed,native){
   // Join native combat-floor pixels all the way to the seam. The earlier
   // diagnostic painter's horizontal hatch/grid read like machinery.
