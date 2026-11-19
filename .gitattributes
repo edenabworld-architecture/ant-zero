@@ -1,0 +1,4 @@
+
+# Preserve byte-locked royal art contracts; do not normalize CRLF to LF.
+assets/royal_adapted_species_v321/SPECIES_CONTRACT_V321.json -text
+assets/royal_adapted_species_motion_v322/MOTION_CONTRACT_V322.json -text

@@ -1,13 +1,13 @@
 {
-  "baseline_version": "v30.61+B3.1-interior-clarity-candidate",
+  "baseline_version": "v30.61+B3.2-claude-source-ecology-candidate",
   "sha256": {
     "PLAY_ANT_ZERO_DIRECTIONAL.html": "ce2aa9cfdb48991a1bb349befd46ab42eb3d70a55c8b0299fd50e05022642d9c",
-    "modules/hive_native_parity_v361.js": "63a46d15cf8f3f2b6fe19fbe2259cef6d5889cb1d083e5527d143dc18d6e0c87",
+    "modules/hive_native_parity_v361.js": "fd813719d5027601127766675c3e848fe0a0c130fe7279f01234ac18cf313a0a",
     "modules/hive_3x3_rebuild_v350.js": "03b99bb88549c90ca1a2558787a7c4142638eed1aff6b66031a4cab65c06cbe6",
     "modules/hive_claude_slice_v359.js": "aed6ba9874fee1bc86f7de6c654f4df8a5cb146c221738111465a90fb736425a",
     "modules/hub_nest_v260.js": "16e04ff1cef8cd88785ed13c7b7c00de9478dea5f212793a300072b7d583a456",
     "modules/hive_large_h2_v360.js": "d378537e61246fd03a2959dd99b1e8a894e6ad6399aa8dd7c6c7d0ec0bf65f47",
     "modules/hive_save_route_gate_v351.js": "fcc8fdc121fc79fb49e5fc1979151ac2528b1a11c385d232b213ff9d1e4a2059"
   },
-  "policy": "B1/B2 approved runtime unchanged; B3.1 modifies only the active native chamber decor owner; B3 still requires user visual approval"
+  "policy": "Original approved B1/B2 runtime + B3.2 source-native room art only; user B3 approval remains PENDING; QA asset JSON CRLF restored without semantic changes."
 }

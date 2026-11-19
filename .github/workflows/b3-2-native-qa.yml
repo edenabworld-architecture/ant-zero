@@ -1,0 +1,53 @@
+name: B3.2 Source-Native Chamber QA
+on:
+  push:
+    branches: [work/b3-2-source-ecology-identity]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  b3-2-engineering:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Source/standards/original asset lock
+        run: |
+          node tools/studio_gate.cjs standards
+          node tools/studio_gate.cjs source
+          node tools/verify_b3_2_layout.cjs
+          node tools/verify_v361_static.cjs
+      - name: Nine-room real Chromium runtime verification
+        run: node tools/verify_v361_visual.cjs --b3
+      - name: Keep B3 manual approval blocked
+        run: |
+          node -e "const a=require('./production/gates/approvals.json'); if(a.stages.B3.status!=='PENDING') process.exit(1); console.log('B3 pending: no B4 unlock')"
+      - name: Build Windows playable source ZIP
+        if: always()
+        run: |
+          git archive --format=zip --output=ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip HEAD
+          unzip -tq ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip > /dev/null
+          unzip -Z1 ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip | grep -qx 'RUN_WINDOWS_STABLE.bat'
+          unzip -Z1 ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip | grep -qx 'PLAY_ANT_ZERO_DIRECTIONAL.html'
+          sha256sum ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip > B3_2_PLAYABLE_SHA256.txt
+      - name: Upload runnable source ZIP
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ant-zero-b3-2-full-playable
+          path: |
+            ANT_ZERO_v30_61_B3_2_GITHUB_PLAYABLE.zip
+            B3_2_PLAYABLE_SHA256.txt
+          retention-days: 14
+      - name: Upload source-native 9-room QA screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ant-zero-b3-2-runtime-captures
+          path: |
+            tmp/b3-current/B3_CURRENT_*.png
+            tools/VERIFY_B3_BROWSER_REPORT.json
+          retention-days: 14
