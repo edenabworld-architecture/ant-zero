@@ -22,7 +22,8 @@ jobs:
           node tools/studio_gate.cjs source
           node tools/verify_b3_1_layout.cjs
           node tools/verify_v361_static.cjs
-      - name: Capture nine in-game rooms
+      - name: Capture nine in-game rooms (independent of baseline static)
+        if: always()
         run: |
           node tools/verify_v361_visual.cjs --b3
       - name: Preserve approval evidence
