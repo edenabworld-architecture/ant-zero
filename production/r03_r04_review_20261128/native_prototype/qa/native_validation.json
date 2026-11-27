@@ -1,0 +1,118 @@
+{
+  "sprites": [
+    {
+      "id": 0,
+      "sha256": "ad65e171da926e238407e27c5845ec4d7b1b76ec3189175ed4722cee7e4672c0",
+      "colors": 12,
+      "opaque_pixels": 932
+    },
+    {
+      "id": 1,
+      "sha256": "e834d4952c65b4722bd420bfb74fd95ec538f72b14486359378b2689906c5943",
+      "colors": 9,
+      "opaque_pixels": 945
+    },
+    {
+      "id": 2,
+      "sha256": "cce73b7480fcb16a9c8d8438a522942dbe9fd245478d80d6e3e513230f34f3c9",
+      "colors": 12,
+      "opaque_pixels": 946
+    },
+    {
+      "id": 3,
+      "sha256": "9917105ed985fce2eeb8698b16c0994d448147d5201d731ec0d8b60d5d4fea51",
+      "colors": 9,
+      "opaque_pixels": 736
+    },
+    {
+      "id": 4,
+      "sha256": "211c9cdf39145ff0989181c1c7edf252d03c23dadcfed690206ebd5ce3da42bc",
+      "colors": 12,
+      "opaque_pixels": 910
+    },
+    {
+      "id": 5,
+      "sha256": "4dc691f47d5686e302d5f453be3977a910a47e4f39c4198aa47e1c811179ff63",
+      "colors": 9,
+      "opaque_pixels": 962
+    },
+    {
+      "id": 6,
+      "sha256": "6d9251fbd1d9836e6245e26a745b18bb9209d836752c8f9049e3edfeb70d67c4",
+      "colors": 12,
+      "opaque_pixels": 988
+    },
+    {
+      "id": 7,
+      "sha256": "2af1327da9330cf68fa0738e279f76d54d5e7309972eda8f91faec17fb8551f1",
+      "colors": 9,
+      "opaque_pixels": 820
+    },
+    {
+      "id": 8,
+      "sha256": "96ec5d96ddda333614d456549d0919b6a3cc28b6494258a2cda83ff80945f63b",
+      "colors": 8,
+      "opaque_pixels": 241
+    },
+    {
+      "id": 9,
+      "sha256": "fda7bc1f2d9c7a9ed9a1c32a114c7540e8e2cf9a56bfffe09eba8cec3fca1940",
+      "colors": 12,
+      "opaque_pixels": 316
+    },
+    {
+      "id": 10,
+      "sha256": "7131c75148cd5b9faedffb789daa8fcc68dddf56d7b39a545e827f235cbf6c42",
+      "colors": 9,
+      "opaque_pixels": 240
+    },
+    {
+      "id": 11,
+      "sha256": "5bdd953313f780799d175f730cafdfdb3ff0d9df2e140e263193ce77b2e692ac",
+      "colors": 9,
+      "opaque_pixels": 413
+    }
+  ],
+  "tests": [
+    {
+      "name": "straight",
+      "placements": 148,
+      "clipped_sprites": 0,
+      "geometry": "visual fixture only; not collision or runtime approved"
+    },
+    {
+      "name": "curved",
+      "placements": 131,
+      "clipped_sprites": 0,
+      "geometry": "visual fixture only; not collision or runtime approved"
+    },
+    {
+      "name": "arena",
+      "placements": 123,
+      "clipped_sprites": 0,
+      "geometry": "visual fixture only; not collision or runtime approved"
+    },
+    {
+      "name": "actual_room_geometry",
+      "placements": 157,
+      "clipped_sprites": 43,
+      "geometry": "visual fixture only; not collision or runtime approved"
+    }
+  ],
+  "palette": [
+    "#17121e",
+    "#211b2c",
+    "#302a3d",
+    "#37384b",
+    "#42495b",
+    "#505e70",
+    "#48586c",
+    "#566779",
+    "#69848e",
+    "#8aa5ad",
+    "#203b46",
+    "#315861",
+    "#548c90"
+  ],
+  "scope": "Native PNG format and visual fixture validation only. No runtime integration."
+}

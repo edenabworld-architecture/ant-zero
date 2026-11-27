@@ -1,0 +1,5 @@
+{
+  "errors": [],
+  "http_errors": [],
+  "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39149/PLAY_ANT_ZERO_R03R04_REBUILD.html\nCall log:\n  - navigating to \"http://127.0.0.1:39149/PLAY_ANT_ZERO_R03R04_REBUILD.html\", waiting until \"domcontentloaded\"\n"
+}

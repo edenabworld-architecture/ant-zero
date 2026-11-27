@@ -1,0 +1,10 @@
+# ANT//ZERO R03/R04 — REBUILD candidate v30.66
+The user-selected golden cave was inspected visually at native crop scale against CUT and the new rendering. CUT has small tilted tops, thin and repetitive walls, vertical stripe-like details, gaps, and weak cap/face distinction. The new candidate uses eight explicit asymmetric rock cap profiles with three face rings and manually specified facet/ledge/cluster forms, two size classes, sparse mineral clusters, interlocking minor rocks, and native integer rasterization. 24 PNG variants per material (144 unique raw RGBA buffers, binary alpha). No imported image, scaling, or smoothing. The browser renderer uses the same generator as the exported PNGs. Existing terrain, collisions, ground textures, UI, and prior game entries are retained. The curved fixture is a QA-only shape, not a gameplay map. R05+ unchanged.
+
+## Observed visual gate
+Improved cap shapes and cap/side distinction, but not golden-equivalent: stylized surfaces still too flat, fine rock fracture density and natural clustering insufficient, repeated outlines and visible gaps in places. The 640×360 legacy view has restricted margins; smaller variants are used where possible, not proof of zero clipped artwork. Six themes retain palette and proportions but need more materially distinct meshes. Existing ground is darker than the golden reference; no ground texture recoloring was done. No independent 3D mesh file (the implementation uses explicit projected rings/pixel facets). No final art approval, no claim of completion.
+
+## Tests
+256 canonical masks; 47 types × 6 materials; 49 profiles × 6 materials; additional curved fixture. Checks: wall presence, no fully opaque wall pixel on collision interior, no fully opaque screen-edge pixels, mask matching. This is not a browser gameplay or visual acceptance test. QA fixture and previews use the actual JS pixel generator and existing ground tiles, not game screenshots.
+
+Browser: Chromium navigation blocked by administrator (ERR_BLOCKED_BY_ADMINISTRATOR); no live gameplay test.
