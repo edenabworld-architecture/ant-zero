@@ -70,7 +70,8 @@
  Player.prototype.heal=function(amount,quiet){return heal0.call(this,finite(amount)*effects(this).healing,quiet)};
  const attack0=Player.prototype.attack;
  Player.prototype.attack=function(w){const m=this.m;if(!m)return attack0.apply(this,arguments);const e=effects(this),old={dmg:m.dmg,range:m.range,crit:m.crit};
-  m.dmg*=e.damage;m.range+=e.range;m.crit=Math.max(0,m.crit+e.crit);
+  if(AZ_WEAPONS.get(this.weapon).part==='jaw')m.dmg*=e.damage;
+  m.range+=e.range;m.crit=Math.max(0,m.crit+e.crit);
   try{return attack0.apply(this,arguments)}finally{Object.assign(m,old)}
  };
  const update0=Player.prototype.update;

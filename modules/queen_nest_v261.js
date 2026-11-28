@@ -38,7 +38,7 @@ function hatchResource(){return window.__AZ_BROOD_LOOP?.state?.()}
 function foodStock(){try{return window.__AZ_HIVE_LOGISTICS_V42?.state?.().stock}catch(e){return null}}
 function atomic(change){
  const S=Save.data;if(!S)return{ok:false,why:'저장 상태가 없습니다'};
- const before=JSON.stringify({queenNest261:S.queenNest261,brood:S.brood,hiveOps:S.hiveOps,resin:S.resin,shards:S.shards});
+ const before=JSON.stringify({queenNest261:S.queenNest261,brood:S.brood,hiveOps:S.hiveOps,resin:S.resin,shards:S.shards,forgeGear:S.forgeGear,frontResearch:S.frontResearch});
  let out;try{out=change()}catch(e){out={ok:false,why:String(e?.message||e)}}
  if(!out?.ok||!Save.save()){
   const b=JSON.parse(before);for(const k of Object.keys(b))S[k]=b[k];
@@ -150,5 +150,5 @@ HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyB')){
  // The NEST scene is now the authoritative cutaway; never open the obsolete v7 illustration.
  Input.pressed.KeyB=false;openDig(this);return;
  }return update0.apply(this,arguments)};
-window.__AZ_QUEEN_NEST261={version:VERSION,ROOMS,FAMILIES,roomOpen,tierOpen,revision:()=>rev,state,normalize,donate,lay,excavate,openQueen,openOffer,openLay,openDig};
+window.__AZ_QUEEN_NEST261={version:VERSION,ROOMS,FAMILIES,roomOpen,tierOpen,revision:()=>rev,state,normalize,transaction:atomic,donate,lay,excavate,openQueen,openOffer,openLay,openDig};
 })();

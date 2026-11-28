@@ -154,7 +154,7 @@
   this.player.x=x;this.player.y=y;this.player.__h350x=x;this.player.__h350y=y;for(const [i,c] of (this.comps||[]).entries()){c.x=x-18+i*11;c.y=y+13;c.__h350x=c.x;c.__h350y=c.y}
   this._hive350.camX=clamp350(x-VW/2,0,WW-VW);this._hive350.camY=clamp350(y-VH/2,0,WH-VH);this._hive350.bg=buildBackground();this._hive350.key=topology();buildChunk(Math.floor(x/VW),Math.floor(y/VH));scheduleWarm(x,y);stats.entries++;
   document.documentElement.dataset.azHive3x3Audit=JSON.stringify(audit(this));
-  try{HUD.say('제0군체 · 연속 본진','#e2c897','9개 굴방을 직접 걸어 이동합니다 · F 시설 길안내')}catch(_){}return out;
+  return out;
  };
  const update0=HubScene.prototype.update;
  HubScene.prototype.update=function(dt){const h=this._hive350;if(!h)return update0.apply(this,arguments);installPhysics(this);const px=this.player.x,py=this.player.y,pressedF=!!Input.pressed.KeyF;Input.pressed.KeyF=false;let out;
@@ -164,9 +164,9 @@
   // Legacy source nest refreshes its own NPC array after tier changes. Restore
   // the 3x3 physical anchors whenever that source-owned refresh occurs.
   if(key!==h._npcKey||!this.npcs?.some(n=>n.id==='facility_expedition'&&n.room350)){setupNpcs(this);h._npcKey=key}
-  const room=currentRoom(this.player);if(room.id!==h.current){h.current=room.id;stats.roomChanges++;scheduleWarm(this.player.x,this.player.y);try{HUD.say(room.name,room.color,room.role)}catch(_){}}
+  const room=currentRoom(this.player);if(room.id!==h.current){h.current=room.id;stats.roomChanges++;scheduleWarm(this.player.x,this.player.y)}
   if(!h.discovered.has(room.id)){h.discovered.add(room.id);stats.discoveries++}
-  if(!UI.active&&pressedF){const ids=['expedition','research','brood','archive'].filter(id=>roomSourceOpen(FACILITY_ROOM[id]));h.routeIndex=(h.routeIndex+1)%ids.length;const id=ids[h.routeIndex],target=BY[FACILITY_ROOM[id]],path=routeRooms(room,target);h.route={id,target,points:routePoints(path)};stats.routeCycles++;try{HUD.say(target.name,target.color,'생체 표지선을 따라 직접 이동하십시오')}catch(_){}}
+  if(!UI.active&&pressedF){const ids=['expedition','research','brood','archive'].filter(id=>roomSourceOpen(FACILITY_ROOM[id]));if(ids.length){h.routeIndex=(h.routeIndex+1)%ids.length;const id=ids[h.routeIndex],target=BY[FACILITY_ROOM[id]],path=routeRooms(room,target);h.route=h.route?.id===id?null:{id,target,points:routePoints(path)};stats.routeCycles++}}
   if(h.route&&Math.hypot(this.player.x-h.route.target.x,this.player.y-h.route.target.y)<85)h.route=null;
   const tx=clamp350(this.player.x-VW/2,0,WW-VW),ty=clamp350(this.player.y-VH/2,0,WH-VH),k=Math.min(1,dt*5.5);h.camX+=(tx-h.camX)*k;h.camY+=(ty-h.camY)*k;stats.cameraFrames++;
   if(h.saveT>.75){h.saveT=0;Save.data.hive350={v:1,x:Math.round(this.player.x),y:Math.round(this.player.y),discovered:[...h.discovered]};stats.savePositions++}
@@ -216,12 +216,17 @@
   for(const n of this.npcs||[])if(n===this.near){c.globalAlpha=.7+.2*Math.sin(h.t*6);c.fillStyle=n.room350?.color||'#edcf91';c.fillRect(Math.round(n.x-5),Math.round(n.y-27),11,2)}
   c.globalAlpha=1;try{FX.draw(c);FX.drawText(c)}catch(_){}c.restore();
  };
- HubScene.prototype.hud=function(g){const h=this._hive350;if(!h)return;HUD.draw(g,{player:this.player,comps:this.comps,resinRun:Save.data.resin});
+ HubScene.prototype.hud=function(g){const h=this._hive350;if(!h)return;const p=this.player;
+  box(g,22,12,264,54,{cut:7,bd:'#b78f77',f1:'#171b22',f2:'#10151c'});
+  T(g,'제0군체',36,34,{s:14,c:'#e2c897'});HUD.bar(g,119,23,148,14,p.hp/p.maxhp,'#ff8a9a','#a02a40');T(g,`${Math.ceil(p.hp)}/${p.maxhp}`,193,35,{s:12,a:'center'});
   T(g,'보유 수액',1266,36,{s:14,a:'right',c:COL.dim});T(g,String(Save.data.resin),1266,64,{s:28,a:'right',c:COL.resin});
   const room=BY[h.current]||BY.queen;box(g,426,12,428,54,{cut:7,bd:room.color,f1:'#171118',f2:'#0d0a0e'});T(g,room.name,640,36,{s:19,a:'center',c:room.color});T(g,room.role,640,55,{s:12,a:'center',c:'#c4b8a5',b:false});
   const mx=28,my=90,cw=48,ch=31;g.save();for(const r of ROOMS){const seen=h.discovered.has(r.id),open=roomSourceOpen(r.id),x=mx+r.c*(cw+5),y=my+r.r*(ch+5);g.fillStyle=seen?(open?'#1e2927':'#251a20'):(open?'#0b090b':'#231820');g.fillRect(x,y,cw,ch);if(!open){g.strokeStyle='#493240';g.beginPath();g.moveTo(x+7,y+ch-7);g.lineTo(x+cw-7,y+7);g.stroke()}g.strokeStyle=r.id===h.current?r.color:seen?'#6f6558':open?'#2c2624':'#594053';g.lineWidth=r.id===h.current?2:1;g.strokeRect(x+.5,y+.5,cw-1,ch-1);if(seen){g.fillStyle=open?r.color:'#8d6370';g.fillRect(x+cw/2-2,y+ch/2-2,4,4)}}g.restore();T(g,'발견 굴 지도',mx,my-9,{s:11,c:'#b5a991',b:false});
   if(this.near){const x=(this.near.x-h.camX)*SC,y=(this.near.y-h.camY)*SC;T(g,this.near.label,x,y-52,{s:16,a:'center',c:this.near.room350?.color||COL.gold});box(g,520,640,240,42,{cut:6});T(g,this.near.id==='entrance'?'[E] 원정 준비':'[E] 시설 이용',640,668,{s:17,a:'center'})}
-  const guide=h.route?`${h.route.target.short} 안내 중`:'시설 길안내';T(g,`WASD 이동 · SPACE/SHIFT 대시 · E 이용 · F ${guide} · K 저장 · Esc 메뉴`,640,708,{s:13,a:'center',c:h.route?h.route.target.color:COL.dim,b:false});SaveUX.buttonDraw(g);
+  if(h.route){box(g,510,602,260,34,{cut:5,bd:h.route.target.color,f1:'#17232b',f2:'#0e171f'});T(g,`안내: ${h.route.target.short} · F 변경/해제`,640,625,{s:13,a:'center',c:h.route.target.color})}
+  const guide=h.route?`${h.route.target.short} 안내 (${h.routeIndex+1})`:'시설 길안내';T(g,`WASD 이동 · SPACE/SHIFT 대시 · E 이용 · F ${guide} · K 저장 · Esc 메뉴`,640,708,{s:13,a:'center',c:h.route?h.route.target.color:COL.dim,b:false});
+  const banner=HUD.banner;if(banner?.t>0&&!UI.active){box(g,22,614,470,56,{cut:6,bd:banner.col||COL.gold,f1:'#18212a',f2:'#0e141d'});T(g,String(banner.txt||'').slice(0,28),36,638,{s:15,c:banner.col||COL.gold});if(banner.sub)T(g,String(banner.sub).slice(0,58),36,657,{s:11,c:COL.dim,b:false})}
+  SaveUX.buttonDraw(g);
  };
  function audit(hub=G.sc){const h=hub?._hive350,open=ROOMS.filter(r=>roomSourceOpen(r.id));let failures=[];for(const r of open)if(!inside(r.x,r.y,8))failures.push(r.id+':center');for(const [a,b] of links())for(let i=0;i<=12;i++){const t=i/12;if(!inside(a.x+(b.x-a.x)*t,a.y+(b.y-a.y)*t,5))failures.push(a.id+'>'+b.id+':'+i)}
   const facilities=Object.entries(FACILITY_ROOM).map(([id,r])=>({id,room:r,open:roomSourceOpen(r),reachable:!roomSourceOpen(r)||routeRooms(BY.queen,BY[r]).length>0}));if(facilities.some(f=>!f.reachable))failures.push('facility-route');

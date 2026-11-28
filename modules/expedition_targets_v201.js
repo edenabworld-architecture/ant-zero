@@ -317,7 +317,7 @@
  // unbounded enemy summoning. One delayed sprout is visible and dodgeable.
  const kill0=RunScene.prototype.onKill;
  RunScene.prototype.onKill=function(e){const out=kill0?.apply(this,arguments);
-  if(this.target==='fungal_ossuary'&&e?.D?.targetColony===this.target&&this.node?.type==='combat'&&
+  if(this.target==='fungal_ossuary'&&!this.__az308&&e?.D?.targetColony===this.target&&this.node?.type==='combat'&&
      !this.cleared&&this.world.enemies.length<this.cap-3&&
      (this.azOssuaryReclaims||0)<2&&(this.roomKills||0)>0&&(this.roomKills||0)%17===0){
    this.azOssuaryReclaims=(this.azOssuaryReclaims||0)+1;

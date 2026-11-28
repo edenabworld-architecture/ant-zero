@@ -112,9 +112,15 @@ function inform(title,r,hub,message){try{if(r.ok){Sfx.play('buy');HUD.say(title,
  else{Sfx.play('deny');HUD.say('왕실 계승 불가','#efa8a8',r.why)}}catch(e){}return r}
 function openRegistry(hub,mode){const ids=names(),s=state(),type=mode==='research'?'연구':'산란';
  const rows=()=>ids.map(id=>{const d=detail(id),have=n(state().samples[id],99),learned=!!state().learned[id];
-  const ok=mode==='research'?!learned&&have>0:learned;
-  return{n:d.name,d:`${d.trait} · ${ROLES[d.specialism]}형 · ${d.family} 계통 · ${learned?'영구 계승':`표본 ${have}개`}`,
-   right:mode==='research'?learned?'계승 완료':have?`연구 -${Math.max(13,25-4*(window.__AZ_HIVE_PROGRESS263?.level?.('research')||0))}`:'미획득':learned?'부화 -26':'미계승',rc:ok?d.color:'#798188',off:!ok};
+  const researchCost=Math.max(13,25-4*(window.__AZ_HIVE_PROGRESS263?.level?.('research')||0));
+  const foodCost=Math.max(10,18-(window.__AZ_HIVE_PROGRESS263?.nutritionDiscount?.()||0));
+  const facility=mode==='research'?QUEEN.roomOpen('research'):QUEEN.roomOpen('nursery');
+  const enough=mode==='research'?(Save.data.resin||0)>=researchCost:(Save.data.resin||0)>=26&&(Save.data.hiveOps?.stock?.food||0)>=foodCost;
+  const eligible=mode==='research'?!learned&&have>0:learned;
+  const ready=eligible&&facility&&enough;
+  const status=mode==='research'?(learned?'계승 완료':!have?'승리 표본 필요':!facility?'연구실 굴착 필요':!enough?'수액 부족':`표본 1 · 수액 ${researchCost}`):(!learned?'연구 계승 필요':!facility?'보육실 굴착 필요':!enough?'식량·수액 부족':`식량 ${foodCost} · 수액 26`);
+  return{n:d.name,d:`${d.trait} · ${ROLES[d.specialism]}형 · ${d.family} 계통 · ${learned?'영구 계승':`표본 ${have}개`} · ${status}`,
+   right:status,rc:ready?d.color:'#798188',off:!eligible};
  }).concat([{n:'왕실 계승실로 돌아가기',d:'기존 여왕 산실도 계속 사용할 수 있습니다',right:'뒤로'}]);
  UI.open({type:'list',title:`군체 유전자 ${type} · 23개 군체`,line:`${statusText()} · ${type==='연구'?'연구실 필요':'보육실 필요'} · 계승하려는 종족을 선택하세요`,npc:'npc_nurse',
  currency:()=>`수액 ${Save.data?.resin||0} · 식량 ${Save.data?.hiveOps?.stock?.food||0}`,rows,count:()=>rows().length,

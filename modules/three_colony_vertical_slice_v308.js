@@ -55,9 +55,9 @@
  function pickRole(sc,r){const c=cfg(sc);if(!c)return null;const mix=c.mixes[stageOf(sc)],v=((clamp(r,0,.999999,0)+((sc.node?.seed||0)%97)/997)%1);
   for(const [role,edge] of mix)if(v<edge)return c.family+'_'+role;return c.family+'_worker';}
  const unit0=AZColonyRooms.unit,opening0=AZColonyRooms.opening,tactical0=AZColonyRooms.tactical;
- AZColonyRooms.unit=function(sc,r){return cfg(sc)?pickRole(sc,r):unit0.apply(this,arguments)};
- AZColonyRooms.opening=function(sc,r){return cfg(sc)?pickRole(sc,(r*.83+.071)%1):opening0.apply(this,arguments)};
- AZColonyRooms.tactical=function(sc,type,r){return cfg(sc)?pickRole(sc,(r*.71+.193)%1):tactical0.apply(this,arguments)};
+ AZColonyRooms.unit=function(sc,r){return cfg(sc)&&sc.roomFactionCurve===1?pickRole(sc,r):unit0.apply(this,arguments)};
+ AZColonyRooms.opening=function(sc,r){return cfg(sc)&&sc.roomFactionCurve===1?pickRole(sc,(r*.83+.071)%1):opening0.apply(this,arguments)};
+ AZColonyRooms.tactical=function(sc,type,r){return cfg(sc)&&sc.roomFactionCurve===1?pickRole(sc,(r*.71+.193)%1):tactical0.apply(this,arguments)};
  function fresh(sc){const c=cfg(sc),stage=stageOf(sc),t=now(sc);return{version:1,target:sc.target,room:sc.node?.id??-1,stage,
   nextAt:t+4.8+stage*.18,phase:1,seenDead:sc.__az282?.nodes?.filter(n=>n.dead).length||0,exposedUntil:0,
   tideDir:((sc.node?.seed||0)&1)?1:-1,tideHigh:false,corpse:0,reanimated:0,serial:0,last:'',world:sc.world};}
