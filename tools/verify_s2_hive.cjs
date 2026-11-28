@@ -1,0 +1,37 @@
+#!/usr/bin/env node
+'use strict';
+// Live-server visual check in an isolated browser profile; never touches player saves.
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const {spawn}=require('node:child_process');
+const chrome=[process.env.CHROME_BIN,path.join(process.env.PROGRAMFILES||'C:\\Program Files','Google','Chrome','Application','chrome.exe'),path.join(process.env.PROGRAMFILES||'C:\\Program Files','Microsoft','Edge','Application','msedge.exe')].find(p=>p&&fs.existsSync(p));
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const profile=fs.mkdtempSync(path.join(os.tmpdir(),'antzero-hive-'));
+let child,ws,seq=0;const pending=new Map();
+function call(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}))})}
+async function evaluate(expression){const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value}
+async function capture(name){await wait(450);const r=await call('Page.captureScreenshot',{format:'png'});const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(r.data,'base64'));return file}
+async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=spawn(chrome,['--headless=new','--disable-gpu','--disable-background-networking','--remote-debugging-port=0',`--user-data-dir=${profile}`,'--no-first-run','--no-default-browser-check','about:blank'],{stdio:'ignore',windowsHide:true});
+ let port=0;for(let i=0;i<120;i++){try{port=Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split(/\r?\n/)[0]);if(port)break}catch{}await wait(100)}if(!port)throw Error('Chrome debugger did not start');
+ const page=(await(await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(p=>p.type==='page');ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject});ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const q=pending.get(m.id);pending.delete(m.id);m.error?q.reject(m.error):q.resolve(m.result)}};
+ await call('Runtime.enable');await call('Page.enable');await call('Emulation.setDeviceMetricsOverride',{width:1280,height:720,deviceScaleFactor:1,mobile:false});await call('Page.navigate',{url:'http://127.0.0.1:8765/PLAY_ANT_ZERO_DIRECTIONAL.html?release=30.61'});
+ let ready=false;for(let i=0;i<160;i++){ready=await evaluate('typeof Save!=="undefined"&&!!Save.data&&typeof HubScene==="function"&&!!window.__AZ_HIVE_3X3_350');if(ready)break;await wait(100)}if(!ready)throw Error('Live game did not boot');
+ const boot=await evaluate('({title:document.title,version:window.AZ?.version,scene:G.sc?.constructor?.name,exception:document.documentElement.dataset.azFatal||null})');
+ const startShot=await capture('ANT_ZERO_S2_START_SCREEN.png');
+ const unlock=await evaluate(`(()=>{Save.data.resin=2000;let results=[];for(const id of ['medic','nursery','research','archive'])results.push({id,...window.__AZ_QUEEN_NEST261.excavate(id)});go(new HubScene());return{results}})()`);
+ for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof HubScene'))break;await wait(100)}
+ unlock.audit=await evaluate('window.__AZ_HIVE_3X3_350.audit(AZ.scene)');
+ if(!unlock.results.every(x=>x.ok)||!unlock.audit.passed||unlock.audit.facilities.some(x=>!x.open||!x.reachable))throw Error('Unlock or room route failed: '+JSON.stringify(unlock));
+ const facilities=[];
+ for(const [id,room] of [['research','research'],['brood','brood'],['archive','archive']]){
+  await evaluate(`(()=>{const h=AZ.scene,r=window.__AZ_HIVE_3X3_350.rooms.find(x=>x.id==='${room}');UI.close();h.player.x=r.x;h.player.y=r.y;h._hive350.camX=Math.max(0,Math.min(1280,r.x-320));h._hive350.camY=Math.max(0,Math.min(720,r.y-180));return true})()`);
+  await wait(320);
+  const near=await evaluate('AZ.scene.near?.id');
+  if(near!=='facility_'+id)throw Error('Facility proximity failed: '+id+' '+near);
+  await evaluate('Input.pressed.KeyE=true;true');await wait(180);
+  const state=await evaluate(`(()=>{const h=AZ.scene;const rows=typeof UI.modal?.rows==='function'?UI.modal.rows():UI.modal?.rows;return{room:h._hive350.current,menu:UI.modal?.title,rows:rows?.map(x=>x.n),near:h.near?.id}})()`);
+  if(state.room!==room||!state.menu||!Array.isArray(state.rows)||state.rows.length<3)throw Error('Facility screen failed: '+id+' '+JSON.stringify(state));
+  const shot=await capture('ANT_ZERO_S2_'+id.toUpperCase()+'_SCREEN.png');facilities.push({id,...state,shot});
+ }
+ console.log(JSON.stringify({boot,startShot,unlock:unlock.audit,facilities},null,2));
+}
+(async()=>{try{await main()}catch(e){console.error(e.stack||e);process.exitCode=1}finally{try{ws?.close()}catch{}if(child&&child.exitCode===null)child.kill();const base=path.resolve(os.tmpdir()),target=path.resolve(profile);if(target.startsWith(base+path.sep)&&path.basename(target).startsWith('antzero-hive-'))try{fs.rmSync(target,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}})();
