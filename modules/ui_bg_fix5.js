@@ -30,8 +30,32 @@
  function roomLight(g,kind,lights,clip){const im=ready('env32_light_'+(['acid','flood'].includes(kind)?kind:'warm'));if(!im||kind==='hub')return;
   const selected=[];for(const l of lights){if(selected.length===3)break;if(selected.some(p=>Math.hypot(p.x-l.x,p.y-l.y)<165))continue;selected.push(l)}
   g.save();clip();g.clip();g.imageSmoothingEnabled=false;for(const l of selected){g.drawImage(im,Math.round(l.x-64),Math.round(l.y-48));}g.restore();stats.lights32=(stats.lights32||0)+selected.length;}
- function tunnel(g,path,kind){const newWall=ready('env34_'+kind+'_wall'),native=newWall||ready('terrain31_'+kind);if(native){
+ function tunnel(g,path,kind){const newWall=ready('env34_'+kind+'_wall'),native=newWall||ready('terrain31_'+kind);
+  if(kind==='combat'&&typeof path.visualAt==='function'&&window.__AZ_WALL_R04?.renderCorridor){
+   const horizontal=path.orientation==='horizontal',length=horizontal?path.x1-path.x0:path.y1-path.y0,start=horizontal?path.x0:path.y0,poly=[];
+   for(let u=0;u<=length;u+=8){const a=Math.min(u,length),v=path.visualAt(a);poly.push(horizontal?[start+a,v.center-v.half]:[v.center-v.half,start+a])}
+   for(let u=length;u>=0;u-=8){const v=path.visualAt(u);poly.push(horizontal?[start+u,v.center+v.half]:[v.center+v.half,start+u])}
+   const mouth=horizontal?68:76;
+   g.save();g.beginPath();if(horizontal)g.rect(path.x0+mouth,path.y0-48,length-mouth*2,192);else g.rect(path.x0-48,path.y0+mouth,206,length-mouth-48);g.clip();
+   const started=performance.now(),painted=window.__AZ_WALL_R04.renderCorridor(g,poly);g.restore();
+   stats.s3CorridorBuildMs=(stats.s3CorridorBuildMs||0)+(performance.now()-started);
+   if(painted){stats.tunnels++;stats.s3CorridorR04=(stats.s3CorridorR04||0)+1;return true}
+  }
+  if(native){
   const horizontal=path.orientation==='horizontal',length=horizontal?path.x1-path.x0:path.y1-path.y0;
+  if(typeof path.visualAt==='function'){
+   g.save();g.imageSmoothingEnabled=false;
+   for(let u=18;u<length-18;u+=12){
+    const v=path.visualAt(u),span=Math.min(12,length-18-u),h=newWall?24:18,row=((Math.abs((path.x0+path.y0+u*3)|0)>>3)%3)*h;
+    g.globalAlpha=Math.min(1,(u-18)/14,(length-18-u)/14);
+    for(const sign of [-1,1]){
+     const edge=v.center+sign*v.half;
+     if(horizontal)g.drawImage(native,0,row,span,h,path.x0+u,Math.round(edge-h/2),span,h);
+     else{g.save();g.translate(Math.round(edge),path.y0+u);g.rotate(Math.PI/2);g.drawImage(native,0,row,span,h,0,-h/2,span,h);g.restore()}
+    }
+   }
+   g.restore();stats.tunnels++;return true;
+  }
   const sides=horizontal?[[path.x0,path.y0,0],[path.x1,path.y1,Math.PI]]:[[path.x0,path.y1,-Math.PI/2],[path.x1,path.y0,Math.PI/2]];
   for(const [x,y,a] of sides){g.save();g.translate(Math.round(x),Math.round(y));g.rotate(a);g.imageSmoothingEnabled=false;for(let u=0;u<length;u+=96){const w=Math.min(96,length-u),h=newWall?24:18,row=((Math.abs((x+y+u*3)|0)>>3)%3)*h;g.drawImage(native,0,row,w,h,u,-h/2,w,h)}g.restore()}stats.tunnels++;return true;
  }const im=ready('tunnel_edge');if(!im)return;const h=path.orientation==='horizontal';g.save();g.imageSmoothingEnabled=false;g.globalAlpha=.62;

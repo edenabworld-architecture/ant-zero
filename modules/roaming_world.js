@@ -87,30 +87,22 @@ const SliceRoamingWorld=(()=>{
   const liquidGround=(window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_ground')||kind==='acid'||kind==='flood')?mkCanvas(CW,CH):null;
   const cleanGround=liquidGround&&window.__AZ_UI_BG5?.ground?.(liquidGround.getContext('2d'),kind,seed)?liquidGround:null;
   function tunnel(path){
-   const horizontal=path.orientation==='horizontal',pad=7,palette=rooms[plan.start].bio.floor;
-   const nativeLip=!!window.__AZ_UI_BG5?.ready?.('terrain31_'+kind);if(!nativeLip){g.fillStyle='#110b17';g.fillRect(path.x0-pad,path.y0-pad,path.x1-path.x0+pad*2,path.y1-path.y0+pad*2);}
-   // Patch the tunnel's earthen floor with pixel-identical native material
-   // cropped from the parent genRoom; do not replace Claude art with flat boxes.
-   const source=cleanGround||rooms[plan.start].background;
-   const dw=path.x1-path.x0,dh=path.y1-path.y0;
-   if(horizontal)g.drawImage(source,320-Math.floor(dw/2),204-Math.floor(dh/2),dw,dh,path.x0,path.y0,dw,dh);
-   else for(let by=0;by<dh;by+=66){const h=Math.min(66,dh-by);
-     g.drawImage(source,320-Math.floor(dw/2),181,dw,h,path.x0,path.y0+by,dw,h)}
-   const T=rand(mix(seed,(path.x0*7+path.y0*19)|0));
-   for(let i=0;i<90;i++){
-    const x=path.x0+T()*(path.x1-path.x0),y=path.y0+T()*(path.y1-path.y0);
-    P(g,x,y,palette[(T()*palette.length)|0],1+(T()*2|0),1+(T()*2|0));
+   const horizontal=path.orientation==='horizontal',source=cleanGround||rooms[plan.start].background;
+   const start=horizontal?path.x0:path.y0,length=(horizontal?path.x1:path.y1)-start;
+   const center=horizontal?(path.y0+path.y1)/2:(path.x0+path.x1)/2;
+   const halfBase=horizontal?(path.y1-path.y0)/2:(path.x1-path.x0)/2;
+   const phase=((path.from*17+path.to*29+seed)%19)/3;
+   path.visualAt=u=>{const t=u/length,flare=7*(Math.abs(2*t-1)**2),bend=3*Math.sin(t*Math.PI*2+phase)*Math.sin(t*Math.PI);
+    return {center:Math.round(center+bend),half:Math.round(halfBase+7+flare+2*Math.sin(t*19+phase))}};
+   // Native expedition floor is copied in narrow slices so it follows the
+   // excavation rather than painting a second rectangular room over the join.
+   for(let u=0;u<length;u++){
+    const a=start+u,v=path.visualAt(u),lo=v.center-v.half,span=v.half*2;
+    g.globalAlpha=Math.min(1,u/16,(length-1-u)/16);
+    if(horizontal)g.drawImage(source,224+(u%160),158,1,94,a,lo,1,span);
+    else g.drawImage(source,253,132+(u%92),134,1,lo,a,span,1);
    }
-   if(nativeLip)return;
-   g.fillStyle=rooms[0].bio.edge;
-   if(horizontal){g.fillRect(path.x0,path.y0-2,path.x1-path.x0,2);g.fillRect(path.x0,path.y1,path.x1-path.x0,2)}
-   else{g.fillRect(path.x0-2,path.y0,2,path.y1-path.y0);g.fillRect(path.x1,path.y0,2,path.y1-path.y0)}
-   for(let i=0;i<8;i++){
-    const t=(i+.5)/8;
-    const x=horizontal?path.x0+(path.x1-path.x0)*t:path.x0+(i%2?6:-6),
-     y=horizontal?path.y0+(i%2?4:2):path.y0+(path.y1-path.y0)*t;
-    P(g,x,y,rooms[0].bio.edge,i%2?3:2,1);
-   }
+   g.globalAlpha=1;
   }
   paths.forEach(path=>{tunnel(path);window.__AZ_UI_BG5?.tunnel(g,path,kind)});
   const goalTile=tileAt(plan.goal,cols),start=tileAt(plan.start,cols);
