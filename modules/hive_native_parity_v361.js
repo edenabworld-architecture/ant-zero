@@ -16,9 +16,6 @@
  const byLoc=new Map(BASE.rooms.map(r=>[r.c+':'+r.r,r]));
  const sprites=window.__AZ_PIXEL_ECO340;
  const cache=new Map(),nativeBiomes=new Map(); let topologyKey='';
- const tunnelSoil=new Image();let tunnelSoilReady=false;
- tunnelSoil.onload=()=>{tunnelSoilReady=tunnelSoil.naturalWidth===128&&tunnelSoil.naturalHeight===128;cache.clear()};
- tunnelSoil.src='assets/hive_shared/tunnel_soil_pf128.png';
  const stats={version:'30.61-shared-expedition-native-biome',source:'genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite',builds:0,hits:0,evictions:0,topologyChanges:0,visibleChunks:0,
    newAssets:0,nonNativeImages:0,sourceBiomeBuilds:0,sourceBiomeHits:0,drawCalls:0,buildMs:0,worstBuildMs:0,peakCacheBytes:0,activeBytes:0,queenOverlayReplaced:true,originalHubTilesSkipped:0};
  const rng=(seed)=>{let a=seed>>>0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}};
@@ -102,25 +99,31 @@
   }
  }
  function tunnel(g,side,seed,native){
-  // PixelForge soil fills the excavated walking surface. The mouth dissolves
-  // into the native chamber floor instead of leaving a protruding outline.
+  // S3-02: geometry option B. The first expedition's R02 floor and R04 wall
+  // are the material owners; a separate smooth mud overlay is not used.
   const hor=side==='left'||side==='right';
   const length=hor?125:108,outer=side==='left'||side==='top';
   const axis=u=>outer?u:(length-1-u);
   const center=hor?180:320;
-  const half=u=>Math.round(30+13*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
-  const lo=u=>center-half(u),hi=u=>center+half(u);
+  const shift=u=>Math.round(3*Math.sin(Math.PI*u/(length-1))*Math.sin(u*.045+(seed%13)));
+  const half=u=>Math.round(31+12*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
+  const lo=u=>center+shift(u)-half(u),hi=u=>center+shift(u)+half(u);
   for(let u=0;u<length;u++){
    const a=axis(u),l=lo(u),h=hi(u),fade=Math.min(1,(length-1-u)/22);
    g.globalAlpha=fade;
    if(hor)g.drawImage(native,236+(a%120),145,1,90,a,l,1,h-l);
    else g.drawImage(native,266,130+(a%90),88,1,l,a,h-l,1);
-   if(!tunnelSoilReady)continue;
-   g.globalAlpha=fade*.22;
-   if(hor)g.drawImage(tunnelSoil,a%128,0,1,128,a,l,1,h-l);
-   else g.drawImage(tunnelSoil,0,a%128,128,1,l,a,h-l,1);
   }
   g.globalAlpha=1;
+  const wall=window.__AZ_WALL_R04;if(!wall?.renderCorridor)return;
+  const poly=[];
+  for(let u=0;u<length;u+=6){const a=axis(u);poly.push(hor?[a,lo(u)]:[lo(u),a])}
+  for(let u=length-1;u>=0;u-=6){const a=axis(u);poly.push(hor?[a,hi(u)]:[hi(u),a])}
+  g.save();g.beginPath();
+  if(hor)g.rect(outer?0:W-90,102,90,156);
+  else g.rect(238,outer?0:H-67,164,67);
+  g.clip();const built=wall.renderCorridor(g,poly);g.restore();
+  if(built){stats.tunnelR04=(stats.tunnelR04||0)+1;(stats.tunnelSides||(stats.tunnelSides={}))[side]=((stats.tunnelSides||{})[side]||0)+1}
  }
  function key(){return BASE.getTopology().key}
  function build(col,row){const started=performance.now(),room=byLoc.get(col+':'+row),isUnlocked=BASE.getTopology().unlocked.has(room.id),canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;

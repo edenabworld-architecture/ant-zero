@@ -11,6 +11,7 @@ function call(method,params={}){return new Promise((resolve,reject)=>{const id=+
 async function evaluate(expression){const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value}
 async function capture(name){await wait(450);const r=await call('Page.captureScreenshot',{format:'png'});const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(r.data,'base64'));return file}
 async function captureWorld(name){await wait(350);const data=await evaluate('worldCanvas.toDataURL("image/png")');const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(data.split(',')[1],'base64'));return file}
+async function captureHiveChunk(col,row,name){const data=await evaluate(`window.__AZ_HIVE_NATIVE_PARITY361.getChunk(${col},${row}).toDataURL("image/png")`);const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(data.split(',')[1],'base64'));return file}
 async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=spawn(chrome,['--headless=new','--disable-gpu','--disable-background-networking','--remote-debugging-port=0',`--user-data-dir=${profile}`,'--no-first-run','--no-default-browser-check','about:blank'],{stdio:'ignore',windowsHide:true});
  let port=0;for(let i=0;i<120;i++){try{port=Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split(/\r?\n/)[0]);if(port)break}catch{}await wait(100)}if(!port)throw Error('Chrome debugger did not start');
  const page=(await(await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(p=>p.type==='page');ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject});ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')exceptions.push(m.params?.exceptionDetails?.exception?.description||m.params?.exceptionDetails?.text||'unknown');if(m.id&&pending.has(m.id)){const q=pending.get(m.id);pending.delete(m.id);m.error?q.reject(m.error):q.resolve(m.result)}};
@@ -20,8 +21,8 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  const startShot=await capture('ANT_ZERO_S2_START_SCREEN.png');
  await evaluate('go(new HubScene());true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof HubScene'))break;await wait(100)}
  const queenShot=await captureWorld('ANT_ZERO_HIVE_QUEEN_WORLD_640x360.png');
- const hubTerrain=await evaluate('({ground:window.__AZ_RANDOM_GROUND_R02?.stats.last?.theme,groundDraws:window.__AZ_RANDOM_GROUND_R02?.stats.draws,wallDraws:window.__AZ_WALL_R04?.stats.draws})');
- if(hubTerrain.ground!=='sand'||hubTerrain.groundDraws<1||hubTerrain.wallDraws<1)throw Error('Hub did not use first-expedition terrain: '+JSON.stringify(hubTerrain));
+ const hubTerrain=await evaluate('({ground:window.__AZ_RANDOM_GROUND_R02?.stats.last?.theme,groundDraws:window.__AZ_RANDOM_GROUND_R02?.stats.draws,wallDraws:window.__AZ_WALL_R04?.stats.draws,tunnelR04:window.__AZ_HIVE_NATIVE_PARITY361?.stats.tunnelR04||0})');
+ if(hubTerrain.ground!=='sand'||hubTerrain.groundDraws<1||hubTerrain.wallDraws<1||hubTerrain.tunnelR04<1)throw Error('Hub did not use first-expedition terrain: '+JSON.stringify(hubTerrain));
  const queenSprite=await evaluate('({width:Spr.ant("broodmother",0,0,false,true).c.width,height:Spr.ant("broodmother",0,0,false,true).c.height})');
  const queenArt=await evaluate('window.__AZ_HIVE_NATIVE_PARITY361.audit().queenPixelAuthority');
  if(!queenArt.startsWith('PixelForge:'))throw Error('PixelForge queen was not active: '+queenArt);
@@ -38,6 +39,9 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof HubScene'))break;await wait(100)}
  unlock.audit=await evaluate('window.__AZ_HIVE_3X3_350.audit(AZ.scene)');
  if(!unlock.results.every(x=>x.ok)||unlock.refreshed.locked||unlock.refreshed.target!=='research'||!unlock.audit.passed||unlock.audit.facilities.some(x=>!x.open||!x.reachable))throw Error('Unlock or room route failed: '+JSON.stringify(unlock));
+ const unlockedQueenShot=await captureHiveChunk(1,1,'ANT_ZERO_HIVE_UNLOCKED_QUEEN_CHUNK_640x360.png');
+ const tunnelSides=await evaluate('window.__AZ_HIVE_NATIVE_PARITY361.stats.tunnelSides||{}');
+ if(['left','right','top','bottom'].some(side=>!tunnelSides[side]))throw Error('Missing R04 hive tunnel side: '+JSON.stringify(tunnelSides));
  const facilities=[];
  for(const [id,room] of [['research','research'],['brood','brood'],['archive','archive']]){
   await evaluate(`(()=>{const h=AZ.scene,r=window.__AZ_HIVE_3X3_350.rooms.find(x=>x.id==='${room}');UI.close();h.player.x=r.x;h.player.y=r.y;h._hive350.camX=Math.max(0,Math.min(1280,r.x-320));h._hive350.camY=Math.max(0,Math.min(720,r.y-180));return true})()`);
@@ -57,6 +61,6 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  const corridorGeometry=await evaluate(`(()=>{const paths=AZ.scene.world?.__roam?.paths||[];return{count:paths.length,visual:paths.filter(p=>typeof p.visualAt==='function').length,minMargin:Math.min(...paths.flatMap(p=>{const hor=p.orientation==='horizontal',len=hor?p.x1-p.x0:p.y1-p.y0,half=hor?(p.y1-p.y0)/2:(p.x1-p.x0)/2,center=hor?(p.y0+p.y1)/2:(p.x0+p.x1)/2;return [0,.25,.5,.75,1].map(t=>{const v=p.visualAt(len*t);return v.half-Math.abs(v.center-center)-half})}))}})()`);
  if(firstExpedition.target!=='thorn_savanna'||firstExpedition.node!=='combat'||firstExpedition.ground?.last?.theme!=='sand'||firstExpedition.wall?.draws<1||firstExpedition.corridorR04<1||corridorGeometry.count<1||corridorGeometry.visual!==corridorGeometry.count||corridorGeometry.minMargin<0)throw Error('First expedition terrain failed: '+JSON.stringify({firstExpedition,corridorGeometry}));
  if(exceptions.length)throw Error('Browser exceptions: '+JSON.stringify(exceptions));
- console.log(JSON.stringify({boot,startShot,queenShot,hubTerrain,queenSprite,queenArt,expeditionShot,firstExpeditionShot,firstExpedition,corridorGeometry,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,facilities,exceptions},null,2));
+ console.log(JSON.stringify({boot,startShot,queenShot,hubTerrain,queenSprite,queenArt,expeditionShot,firstExpeditionShot,firstExpedition,corridorGeometry,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,unlockedQueenShot,tunnelSides,facilities,exceptions},null,2));
 }
 (async()=>{try{await main()}catch(e){console.error(e.stack||e);process.exitCode=1}finally{try{ws?.close()}catch{}if(child&&child.exitCode===null)child.kill();const base=path.resolve(os.tmpdir()),target=path.resolve(profile);if(target.startsWith(base+path.sep)&&path.basename(target).startsWith('antzero-hive-'))try{fs.rmSync(target,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}})();
