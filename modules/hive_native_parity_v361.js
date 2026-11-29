@@ -136,7 +136,8 @@
   // main thread during exploration for no visible benefit.
   const biome=(col+row*2)%4;
   let native=nativeBiomes.get(biome);
-  if(!native){native=genRoom('combat',361000+biome*227).bg;nativeBiomes.set(biome,native);stats.sourceBiomeBuilds++}
+  if(!native){const ground=window.__AZ_RANDOM_GROUND_R02,theme=ground.themeFor('thorn_savanna',0);
+   native=ground.withTheme(theme,()=>genRoom('combat',361000+biome*227).bg);nativeBiomes.set(biome,native);stats.sourceBiomeBuilds++}
   else stats.sourceBiomeHits++;
   g.fillStyle='#0b0710';g.fillRect(0,0,W,H);
   g.save();if((row+col)%2){g.translate(W,0);g.scale(-1,1)}

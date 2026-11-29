@@ -20,6 +20,8 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  const startShot=await capture('ANT_ZERO_S2_START_SCREEN.png');
  await evaluate('go(new HubScene());true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof HubScene'))break;await wait(100)}
  const queenShot=await captureWorld('ANT_ZERO_HIVE_QUEEN_WORLD_640x360.png');
+ const hubTerrain=await evaluate('({ground:window.__AZ_RANDOM_GROUND_R02?.stats.last?.theme,groundDraws:window.__AZ_RANDOM_GROUND_R02?.stats.draws,wallDraws:window.__AZ_WALL_R04?.stats.draws})');
+ if(hubTerrain.ground!=='sand'||hubTerrain.groundDraws<1||hubTerrain.wallDraws<1)throw Error('Hub did not use first-expedition terrain: '+JSON.stringify(hubTerrain));
  const queenSprite=await evaluate('({width:Spr.ant("broodmother",0,0,false,true).c.width,height:Spr.ant("broodmother",0,0,false,true).c.height})');
  const queenArt=await evaluate('window.__AZ_HIVE_NATIVE_PARITY361.audit().queenPixelAuthority');
  if(!queenArt.startsWith('PixelForge:'))throw Error('PixelForge queen was not active: '+queenArt);
@@ -48,8 +50,12 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
   const shot=await capture('ANT_ZERO_S2_'+id.toUpperCase()+'_SCREEN.png');facilities.push({id,...state,shot});
  }
  await evaluate('UI.close();go(new RunScene({training:true,weapon:"jaw",hard:false,contract:"none",seed:511,campaign:"origin"}));true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof RunScene'))break;await wait(100)}
- const expeditionShot=await captureWorld('ANT_ZERO_EXPEDITION_WORLD_640x360.png');
+ const expeditionShot=await captureWorld('ANT_ZERO_TRAINING_WORLD_640x360.png');
+ await evaluate('UI.close();Save.data.nextTarget="thorn_savanna";go(new RunScene({weapon:"jaw",hard:false,contract:"none",seed:511,campaign:"origin",target:"thorn_savanna"}));true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof RunScene&&AZ.scene.target==="thorn_savanna"'))break;await wait(100)}
+ const firstExpeditionShot=await captureWorld('ANT_ZERO_FIRST_EXPEDITION_WORLD_640x360.png');
+ const firstExpedition=await evaluate('({target:AZ.scene.target,node:AZ.scene.node?.type,ground:window.__AZ_RANDOM_GROUND_R02?.stats,wall:window.__AZ_WALL_R04?.stats})');
+ if(firstExpedition.target!=='thorn_savanna'||firstExpedition.node!=='combat'||firstExpedition.ground?.last?.theme!=='sand'||firstExpedition.wall?.draws<1)throw Error('First expedition terrain failed: '+JSON.stringify(firstExpedition));
  if(exceptions.length)throw Error('Browser exceptions: '+JSON.stringify(exceptions));
- console.log(JSON.stringify({boot,startShot,queenShot,queenSprite,queenArt,expeditionShot,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,facilities,exceptions},null,2));
+ console.log(JSON.stringify({boot,startShot,queenShot,hubTerrain,queenSprite,queenArt,expeditionShot,firstExpeditionShot,firstExpedition,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,facilities,exceptions},null,2));
 }
 (async()=>{try{await main()}catch(e){console.error(e.stack||e);process.exitCode=1}finally{try{ws?.close()}catch{}if(child&&child.exitCode===null)child.kill();const base=path.resolve(os.tmpdir()),target=path.resolve(profile);if(target.startsWith(base+path.sep)&&path.basename(target).startsWith('antzero-hive-'))try{fs.rmSync(target,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}})();

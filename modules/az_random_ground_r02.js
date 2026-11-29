@@ -17,5 +17,5 @@
   g.restore();stats.draws++;stats.byTheme[t]=(stats.byTheme[t]||0)+1;stats.last={theme:t,kind,seed};return true;
  };
  const beforeBoot=boot;boot=async function(){await Promise.all(names.map(t=>new Promise(resolve=>{let im=images[t]=new Image();im.onload=()=>{stats.loaded++;resolve()};im.onerror=()=>{stats.failed.push(t);resolve()};im.src='assets/az_random_ground_r02/'+t+'_ground.png'})));return beforeBoot.apply(this,arguments)};
- window.__AZ_RANDOM_GROUND_R02={stats,themeFor,layout,drawPreview(g,t,seed){let old=context;context=t;try{return api.ground(g,'combat',seed)}finally{context=old}}};
+ window.__AZ_RANDOM_GROUND_R02={stats,themeFor,layout,withTheme(t,fn){const old=context;context=t;try{return fn()}finally{context=old}},drawPreview(g,t,seed){let old=context;context=t;try{return api.ground(g,'combat',seed)}finally{context=old}}};
 })();
