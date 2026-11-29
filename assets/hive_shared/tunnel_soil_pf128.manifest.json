@@ -1,0 +1,11 @@
+{
+    "contract":  "AZ-HIVE-TUNNEL-SOIL-V1",
+    "source":  "art_sources/hive/tunnel_soil_source.png",
+    "sourceSha256":  "F8A9AEF02E88B6FD6059731EB1E7504256087C7D0DDBF0FAC118FA7374668D0B",
+    "converterSha256":  "C00B3D0A99256B48E02B9AC9A294674B2F5D32F3829E2DDAA4CD583119D5DBB0",
+    "command":  "PixelForge --width 128 --height 128 --strength 100 --cell 2 --colors 12 --fit cover --alpha 110 --brightness 0 --contrast 16 --saturation 55",
+    "output":  "assets/hive_shared/tunnel_soil_pf128.png",
+    "outputSha256":  "B507C20E88BC631497E94FFE4407A3D541F72907D5A77A84B40BA2F0FC865607",
+    "runtimeUse":  "22% blend over native expedition floor in hub tunnel mask",
+    "approval":  "MANUAL_PENDING"
+}

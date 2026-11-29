@@ -16,6 +16,9 @@
  const byLoc=new Map(BASE.rooms.map(r=>[r.c+':'+r.r,r]));
  const sprites=window.__AZ_PIXEL_ECO340;
  const cache=new Map(),nativeBiomes=new Map(); let topologyKey='';
+ const tunnelSoil=new Image();let tunnelSoilReady=false;
+ tunnelSoil.onload=()=>{tunnelSoilReady=tunnelSoil.naturalWidth===128&&tunnelSoil.naturalHeight===128;cache.clear()};
+ tunnelSoil.src='assets/hive_shared/tunnel_soil_pf128.png';
  const stats={version:'30.61-shared-expedition-native-biome',source:'genRoom(combat, seed) + __AZ_PIXEL_ECO340.sprite',builds:0,hits:0,evictions:0,topologyChanges:0,visibleChunks:0,
    newAssets:0,nonNativeImages:0,sourceBiomeBuilds:0,sourceBiomeHits:0,drawCalls:0,buildMs:0,worstBuildMs:0,peakCacheBytes:0,activeBytes:0,queenOverlayReplaced:true,originalHubTilesSkipped:0};
  const rng=(seed)=>{let a=seed>>>0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}};
@@ -99,39 +102,25 @@
   }
  }
  function tunnel(g,side,seed,native){
-  // Excavated earth joins the chamber with a flared mouth. Its perimeter is
-  // a thin exposed-soil cut, never a rectangular border around a second map.
-  const rnd=rng(seed^0x5aeee),hor=side==='left'||side==='right';
+  // PixelForge soil fills the excavated walking surface. The mouth dissolves
+  // into the native chamber floor instead of leaving a protruding outline.
+  const hor=side==='left'||side==='right';
   const length=hor?125:108,outer=side==='left'||side==='top';
   const axis=u=>outer?u:(length-1-u);
   const center=hor?180:320;
-  const half=u=>Math.round(29+15*Math.pow(u/(length-1),2)+2*Math.sin(u*.12));
-  const lo=u=>center-half(u)-Math.round(2*Math.sin(u*.19));
-  const hi=u=>center+half(u)+Math.round(2*Math.sin(u*.14+1));
-  // Soil strata stay outside the walkable hollow and broaden into the wall.
+  const half=u=>Math.round(30+13*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
+  const lo=u=>center-half(u),hi=u=>center+half(u);
   for(let u=0;u<length;u++){
-   const a=axis(u),l=lo(u),h=hi(u),rim=4+(u%17<5?1:0);
-   if(hor){
-    px(g,a,l-rim,1,rim,'#4c3b36');px(g,a,l-2,1,2,'#826953');
-    px(g,a,h+1,1,rim,'#342a2e');px(g,a,h+1,1,1,'#675348');
-   }else{
-    px(g,l-rim,a,rim,1,'#4c3b36');px(g,l-2,a,2,1,'#826953');
-    px(g,h+1,a,rim,1,'#342a2e');px(g,h+1,a,1,1,'#675348');
-   }
+   const a=axis(u),l=lo(u),h=hi(u),fade=Math.min(1,(length-1-u)/22);
+   g.globalAlpha=fade;
+   if(hor)g.drawImage(native,236+(a%120),145,1,90,a,l,1,h-l);
+   else g.drawImage(native,266,130+(a%90),88,1,l,a,h-l,1);
+   if(!tunnelSoilReady)continue;
+   g.globalAlpha=fade*.22;
+   if(hor)g.drawImage(tunnelSoil,a%128,0,1,128,a,l,1,h-l);
+   else g.drawImage(tunnelSoil,0,a%128,128,1,l,a,h-l,1);
   }
-  g.save();g.beginPath();
-  for(let u=0;u<length;u++){const a=axis(u);if(u===0)g.moveTo(...(hor?[a,lo(u)]:[lo(u),a]));else g.lineTo(...(hor?[a,lo(u)]:[lo(u),a]))}
-  for(let u=length-1;u>=0;u--){const a=axis(u);g.lineTo(...(hor?[a,hi(u)]:[hi(u),a]))}
-  g.closePath();g.clip();
-  if(hor)g.drawImage(native,238,148,160,96,0,126,640,108);
-  else g.drawImage(native,234,137,172,107,273,0,94,360);
-  // A few compacted-earth grains distinguish a dug ant passage from a map rim.
-  for(let i=0;i<45;i++){
-   const u=Math.floor(rnd()*length),a=axis(u),cross=center+(rnd()-.5)*half(u)*1.45;
-   if(hor)px(g,a,cross,1+i%3,1,i%6?'#493832':'#79604b');
-   else px(g,cross,a,1,1+i%3,i%6?'#493832':'#79604b');
-  }
-  g.restore();
+  g.globalAlpha=1;
  }
  function key(){return BASE.getTopology().key}
  function build(col,row){const started=performance.now(),room=byLoc.get(col+':'+row),isUnlocked=BASE.getTopology().unlocked.has(room.id),canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;
