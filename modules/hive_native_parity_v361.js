@@ -99,31 +99,39 @@
   }
  }
  function tunnel(g,side,seed,native){
-  // Join native combat-floor pixels all the way to the seam. The earlier
-  // diagnostic painter's horizontal hatch/grid read like machinery.
+  // Excavated earth joins the chamber with a flared mouth. Its perimeter is
+  // a thin exposed-soil cut, never a rectangular border around a second map.
   const rnd=rng(seed^0x5aeee),hor=side==='left'||side==='right';
-  if(hor){
-   const left=side==='right'?522:0,right=side==='right'?640:118,w=right-left;
-   px(g,left,148,w,64,'#0b0811');
-   // Deterministic, seamless slice of the exact original expedition floor.
-   g.drawImage(native,236,167,128,70,left,154,w,52);
-   for(let i=0;i<80;i++){
-    const x=Math.round(left+rnd()*w),edge=rnd()<.5?151:206,y=Math.round(edge+(rnd()-.5)*4);
-    px(g,x,y,1+(i%3),1,i%4===0?'#493248':'#291f2d');
-   }
-   for(let i=0;i<12;i++){
-    const x=left+rnd()*w,y=165+rnd()*27;
-    px(g,x,y,1+i%2,1,i%5===0?'#745674':'#392d40');
-   }
-  }else{
-   const top=side==='top',a=top?0:261,b=top?100:360;
-   px(g,279,a,82,b-a,'#0b0811');
-   g.drawImage(native,256,146,110,99,284,a,72,b-a);
-   for(let i=0;i<80;i++){
-    const y=Math.round(a+rnd()*(b-a)),edge=rnd()<.5?281:359,x=Math.round(edge+(rnd()-.5)*5);
-    px(g,x,y,1,1+i%3,i%4===0?'#514158':'#2a2032');
+  const length=hor?125:108,outer=side==='left'||side==='top';
+  const axis=u=>outer?u:(length-1-u);
+  const center=hor?180:320;
+  const half=u=>Math.round(29+15*Math.pow(u/(length-1),2)+2*Math.sin(u*.12));
+  const lo=u=>center-half(u)-Math.round(2*Math.sin(u*.19));
+  const hi=u=>center+half(u)+Math.round(2*Math.sin(u*.14+1));
+  // Soil strata stay outside the walkable hollow and broaden into the wall.
+  for(let u=0;u<length;u++){
+   const a=axis(u),l=lo(u),h=hi(u),rim=4+(u%17<5?1:0);
+   if(hor){
+    px(g,a,l-rim,1,rim,'#4c3b36');px(g,a,l-2,1,2,'#826953');
+    px(g,a,h+1,1,rim,'#342a2e');px(g,a,h+1,1,1,'#675348');
+   }else{
+    px(g,l-rim,a,rim,1,'#4c3b36');px(g,l-2,a,2,1,'#826953');
+    px(g,h+1,a,rim,1,'#342a2e');px(g,h+1,a,1,1,'#675348');
    }
   }
+  g.save();g.beginPath();
+  for(let u=0;u<length;u++){const a=axis(u);if(u===0)g.moveTo(...(hor?[a,lo(u)]:[lo(u),a]));else g.lineTo(...(hor?[a,lo(u)]:[lo(u),a]))}
+  for(let u=length-1;u>=0;u--){const a=axis(u);g.lineTo(...(hor?[a,hi(u)]:[hi(u),a]))}
+  g.closePath();g.clip();
+  if(hor)g.drawImage(native,238,148,160,96,0,126,640,108);
+  else g.drawImage(native,234,137,172,107,273,0,94,360);
+  // A few compacted-earth grains distinguish a dug ant passage from a map rim.
+  for(let i=0;i<45;i++){
+   const u=Math.floor(rnd()*length),a=axis(u),cross=center+(rnd()-.5)*half(u)*1.45;
+   if(hor)px(g,a,cross,1+i%3,1,i%6?'#493832':'#79604b');
+   else px(g,cross,a,1,1+i%3,i%6?'#493832':'#79604b');
+  }
+  g.restore();
  }
  function key(){return BASE.getTopology().key}
  function build(col,row){const started=performance.now(),room=byLoc.get(col+':'+row),isUnlocked=BASE.getTopology().unlocked.has(room.id),canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;
