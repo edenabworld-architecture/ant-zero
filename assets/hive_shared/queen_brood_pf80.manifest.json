@@ -1,0 +1,13 @@
+{
+    "contract":  "AZ-HIVE-EXPEDITION-ART-V1",
+    "source":  "art_sources/hive/queen_brood_source.png",
+    "sourceSha256":  "D61210195ADA253C8847269B705B1F06355A809B30F20CC14119071ABDFD123F",
+    "converterSha256":  "C00B3D0A99256B48E02B9AC9A294674B2F5D32F3829E2DDAA4CD583119D5DBB0",
+    "command":  "PixelForge --width 80 --height 64 --strength 100 --cell 3 --colors 12 --fit contain --alpha 110 --brightness -10 --contrast 8 --saturation 80",
+    "output":  "assets/hive_shared/queen_brood_pf80.png",
+    "outputSha256":  "5DF123A83EC0A59A2D90C15368A679FF1AABF48BAE94DDA93AF43AB12CF65C71",
+    "opaquePixels":  1602,
+    "opaqueRgbColors":  12,
+    "gameAnchor":  "queen room center, top-left (-40,-32) at native 640x360",
+    "approval":  "MANUAL_PENDING"
+}

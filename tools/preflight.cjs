@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'PLAY_ANT_ZERO_DIRECTIONAL.html'), 'utf8');
 const missing = [], invalid = [];
@@ -28,6 +29,16 @@ for (const theme of ['soil','sand','mud','gravel','rock','mixed']) {
 }
 for (const dir of ['az_wall_r04_depth','az_wall_r04_side_faces','az_wall_r04_strata']) {
   if (!fs.existsSync(path.join(root, 'assets', dir))) missing.push('assets/' + dir);
+}
+const queenRel='assets/hive_shared/queen_brood_pf80.png';
+const queenFile=path.join(root,queenRel),queenManifest=path.join(root,'assets/hive_shared/queen_brood_pf80.manifest.json');
+if(!fs.existsSync(queenFile))missing.push(queenRel);
+if(!fs.existsSync(queenManifest))missing.push('assets/hive_shared/queen_brood_pf80.manifest.json');
+if(fs.existsSync(queenFile)&&fs.existsSync(queenManifest)){
+  try{const raw=fs.readFileSync(queenFile),m=JSON.parse(fs.readFileSync(queenManifest,'utf8'));
+    if(!raw.subarray(0,8).equals(png)||raw.readUInt32BE(16)!==80||raw.readUInt32BE(20)!==64)invalid.push(queenRel+': invalid dimensions/PNG');
+    if(m.outputSha256!==crypto.createHash('sha256').update(raw).digest('hex').toUpperCase())invalid.push(queenRel+': manifest hash mismatch');
+  }catch(error){invalid.push(queenRel+': '+error.message)}
 }
 if (missing.length || invalid.length) {
   console.error('ANT//ZERO package failed preflight.');

@@ -164,6 +164,9 @@
  // living ant animation and field ecology lighting, remove only the old art.
  HubScene.prototype._hiveH1BackdropPass=function(){};
  const queen=BASE.rooms.find(r=>r.id==='queen');
+ const queenPixel=new Image();let queenPixelReady=false;
+ queenPixel.onload=()=>{queenPixelReady=queenPixel.naturalWidth===80&&queenPixel.naturalHeight===64};
+ queenPixel.src='assets/hive_shared/queen_brood_pf80.png';
  const oldLight=HubScene.prototype._hiveH1LightPass;
  HubScene.prototype._hiveH1LightPass=function(c,h,cx,cy){
    // Light and silhouette both source-owned. Draw before player/companions.
@@ -177,22 +180,20 @@
    }
    c.restore();
    if(visible(queen)){
-     // Preserve the B1-approved Claude broodmother sprite at frame zero.
-     // Twelve deterministic runtime steps reuse its four native source poses;
-     // the remaining steps are one-pixel breathing/weight shifts, not newly
-     // drawn replacement frames. Nearest-neighbour density and palette stay
-     // identical to the approved static composition.
+     // PixelForge queen uses the shared game-scale contract. Preserve the
+     // Claude broodmother as a loading/error fallback. Twelve runtime steps
+     // shift one pixel; the imported asset has one authored pose.
      const step=Math.floor(t*6)%12,pose=step%4;
      const ox=step>=8?1:0,oy=step>=4&&step<8?1:0;
-     const ant=Spr.ant('broodmother',0,pose,false,true);
      Spr.shadow(c,queen.x+9+ox,queen.y+50+oy,34,7,.32);
-     Spr.draw(c,ant,queen.x+10+ox,queen.y+29+oy,1.12,1.08);
+     if(queenPixelReady){c.imageSmoothingEnabled=false;c.drawImage(queenPixel,queen.x-40+ox,queen.y-32+oy);}
+     else{const ant=Spr.ant('broodmother',0,pose,false,true);Spr.draw(c,ant,queen.x+10+ox,queen.y+29+oy,1.12,1.08)}
      stats.nativeQueenFrames=(stats.nativeQueenFrames||0)+1;
-     stats.nativeQueenSource='Spr.ant(broodmother):4-source-poses/12-runtime-steps';
+     stats.nativeQueenSource=queenPixelReady?'PixelForge:queen_brood_pf80:12-runtime-steps':'Spr.ant(broodmother):4-source-poses/12-runtime-steps';
    }
  };
 
- window.__AZ_HIVE_NATIVE_PARITY361=Object.freeze({stats,getChunk,audit:()=>({version:stats.version,sourcePainter:'genRoom(combat)',pixelArtAuthority:'__AZ_PIXEL_ECO340.sprite',queenPixelAuthority:stats.nativeQueenSource||'Spr.ant(broodmother)',queenFrameCount:12,queenSourcePoseCount:4,newPng:0,topology:key(),cacheSize:cache.size,maxCached:MAX,cacheBytes:stats.activeBytes,sourceBiomeCount:nativeBiomes.size,visualGate:'MANUAL_REVIEW_REQUIRED',performance:{avgBuildMs:stats.builds?stats.buildMs/stats.builds:0,worstBuildMs:stats.worstBuildMs}})});
+ window.__AZ_HIVE_NATIVE_PARITY361=Object.freeze({stats,getChunk,audit:()=>({version:stats.version,sourcePainter:'genRoom(combat)',pixelArtAuthority:'__AZ_PIXEL_ECO340.sprite',queenPixelAuthority:stats.nativeQueenSource||'Spr.ant(broodmother)',queenFrameCount:12,queenSourcePoseCount:queenPixelReady?1:4,newPng:queenPixelReady?1:0,topology:key(),cacheSize:cache.size,maxCached:MAX,cacheBytes:stats.activeBytes,sourceBiomeCount:nativeBiomes.size,visualGate:'MANUAL_REVIEW_REQUIRED',performance:{avgBuildMs:stats.builds?stats.buildMs/stats.builds:0,worstBuildMs:stats.worstBuildMs}})});
  document.documentElement.dataset.azHiveVisual='30.61-expedition-native';
  if(window.AZ)window.AZ.version='30.61-expedition-native-colony';
 })();

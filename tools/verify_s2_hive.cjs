@@ -6,18 +6,23 @@ const {spawn}=require('node:child_process');
 const chrome=[process.env.CHROME_BIN,path.join(process.env.PROGRAMFILES||'C:\\Program Files','Google','Chrome','Application','chrome.exe'),path.join(process.env.PROGRAMFILES||'C:\\Program Files','Microsoft','Edge','Application','msedge.exe')].find(p=>p&&fs.existsSync(p));
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'antzero-hive-'));
-let child,ws,seq=0;const pending=new Map();
+let child,ws,seq=0;const pending=new Map(),exceptions=[];
 function call(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}))})}
 async function evaluate(expression){const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value}
 async function capture(name){await wait(450);const r=await call('Page.captureScreenshot',{format:'png'});const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(r.data,'base64'));return file}
+async function captureWorld(name){await wait(350);const data=await evaluate('worldCanvas.toDataURL("image/png")');const file=path.resolve(__dirname,'..',name);fs.writeFileSync(file,Buffer.from(data.split(',')[1],'base64'));return file}
 async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=spawn(chrome,['--headless=new','--disable-gpu','--disable-background-networking','--remote-debugging-port=0',`--user-data-dir=${profile}`,'--no-first-run','--no-default-browser-check','about:blank'],{stdio:'ignore',windowsHide:true});
  let port=0;for(let i=0;i<120;i++){try{port=Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split(/\r?\n/)[0]);if(port)break}catch{}await wait(100)}if(!port)throw Error('Chrome debugger did not start');
- const page=(await(await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(p=>p.type==='page');ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject});ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const q=pending.get(m.id);pending.delete(m.id);m.error?q.reject(m.error):q.resolve(m.result)}};
+ const page=(await(await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(p=>p.type==='page');ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject});ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')exceptions.push(m.params?.exceptionDetails?.exception?.description||m.params?.exceptionDetails?.text||'unknown');if(m.id&&pending.has(m.id)){const q=pending.get(m.id);pending.delete(m.id);m.error?q.reject(m.error):q.resolve(m.result)}};
  await call('Runtime.enable');await call('Page.enable');await call('Emulation.setDeviceMetricsOverride',{width:1280,height:720,deviceScaleFactor:1,mobile:false});await call('Page.navigate',{url:'http://127.0.0.1:8765/PLAY_ANT_ZERO_DIRECTIONAL.html?release=30.61'});
  let ready=false;for(let i=0;i<160;i++){ready=await evaluate('typeof Save!=="undefined"&&!!Save.data&&typeof HubScene==="function"&&!!window.__AZ_HIVE_3X3_350');if(ready)break;await wait(100)}if(!ready)throw Error('Live game did not boot');
  const boot=await evaluate('({title:document.title,version:window.AZ?.version,scene:G.sc?.constructor?.name,exception:document.documentElement.dataset.azFatal||null})');
  const startShot=await capture('ANT_ZERO_S2_START_SCREEN.png');
  await evaluate('go(new HubScene());true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof HubScene'))break;await wait(100)}
+ const queenShot=await captureWorld('ANT_ZERO_HIVE_QUEEN_WORLD_640x360.png');
+ const queenSprite=await evaluate('({width:Spr.ant("broodmother",0,0,false,true).c.width,height:Spr.ant("broodmother",0,0,false,true).c.height})');
+ const queenArt=await evaluate('window.__AZ_HIVE_NATIVE_PARITY361.audit().queenPixelAuthority');
+ if(!queenArt.startsWith('PixelForge:'))throw Error('PixelForge queen was not active: '+queenArt);
  await evaluate('Input.pressed.KeyF=true;true');await wait(150);await evaluate('Input.pressed.KeyF=true;true');await wait(150);
  const lockedRoute=await evaluate('({id:AZ.scene._hive350.route?.id,locked:AZ.scene._hive350.route?.locked,target:AZ.scene._hive350.route?.target?.id,points:AZ.scene._hive350.route?.points?.length})');
  if(lockedRoute.id!=='research'||!lockedRoute.locked||lockedRoute.target!=='queen'||!lockedRoute.points)throw Error('Locked facility route failed: '+JSON.stringify(lockedRoute));
@@ -42,6 +47,9 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
   if(state.room!==room||!state.menu||!Array.isArray(state.rows)||state.rows.length<3)throw Error('Facility screen failed: '+id+' '+JSON.stringify(state));
   const shot=await capture('ANT_ZERO_S2_'+id.toUpperCase()+'_SCREEN.png');facilities.push({id,...state,shot});
  }
- console.log(JSON.stringify({boot,startShot,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,facilities},null,2));
+ await evaluate('UI.close();go(new RunScene({training:true,weapon:"jaw",hard:false,contract:"none",seed:511,campaign:"origin"}));true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof RunScene'))break;await wait(100)}
+ const expeditionShot=await captureWorld('ANT_ZERO_EXPEDITION_WORLD_640x360.png');
+ if(exceptions.length)throw Error('Browser exceptions: '+JSON.stringify(exceptions));
+ console.log(JSON.stringify({boot,startShot,queenShot,queenSprite,queenArt,expeditionShot,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,facilities,exceptions},null,2));
 }
 (async()=>{try{await main()}catch(e){console.error(e.stack||e);process.exitCode=1}finally{try{ws?.close()}catch{}if(child&&child.exitCode===null)child.kill();const base=path.resolve(os.tmpdir()),target=path.resolve(profile);if(target.startsWith(base+path.sep)&&path.basename(target).startsWith('antzero-hive-'))try{fs.rmSync(target,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}})();
