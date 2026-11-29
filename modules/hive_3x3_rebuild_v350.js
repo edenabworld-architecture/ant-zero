@@ -135,7 +135,7 @@
   for(const [c,r] of order){if(c<0||r<0||c>=COLS||r>=ROWS)continue;const key=chunkKey(c,r);if(chunkCache.has(key)||warmPending.has(key))continue;warmPending.add(key);warmJobs.push({col:c,row:r,key});stats.chunkWarmRequests++}
   if(warmJobs.length&&!warmScheduled){warmScheduled=true;(window.requestIdleCallback||((fn)=>setTimeout(fn,24)))(pumpWarm,{timeout:240})}
  }
- function makeNpc(id,room,label,type='worker',ox=0){const e=new Enemy(type,room.x+ox,room.y+42,1);Object.assign(e,{spawnT:0,state:'chase',flash:0,invul:0,dead:false,walk:0});return{id,x:e.x,y:e.y,r:36,label,room350:room,actor:e};}
+ function makeNpc(id,room,label,type='worker',ox=0){const e=new Enemy(type,room.x+ox,room.y+(id==='entrance'?-78:42),1);Object.assign(e,{spawnT:0,state:'chase',flash:0,invul:0,dead:false,walk:0});return{id,x:e.x,y:e.y,r:36,label,room350:room,actor:e};}
  function setupNpcs(h){h.npcs=[
   makeNpc('entrance',BY.exit,'[E] 지표 원정 굴목','worker'),makeNpc('facility_expedition',BY.expedition,'[E] 원정 작전실','soldier'),
   makeNpc('facility_depot',BY.depot,'[E] 원정 수액고','worker'),makeNpc('facility_research',BY.research,'[E] 형질 연구실','spitter'),

@@ -1,12 +1,12 @@
 {
     "contract":  "AZ-HIVE-FRAIL-PRIESTESS-V1",
     "source":  "art_sources/hive/queen_frail_priestess_source.png",
-    "sourceSha256":  "5E46A785E896F71685D127566F21BCA71048910F946DA1304E064E09691922A5",
+    "sourceSha256":  "AB3D2754765F3D723EC50920958925E87BEFF2F2E3E4E8A7C7D3F9905EE4A15C",
     "converterSha256":  "C00B3D0A99256B48E02B9AC9A294674B2F5D32F3829E2DDAA4CD583119D5DBB0",
     "command":  "PixelForge --width 80 --height 64 --strength 100 --cell 2 --colors 10 --fit contain --alpha 110 --brightness 0 --contrast 8 --saturation 70",
     "output":  "assets/hive_shared/queen_frail_priestess_pf80.png",
-    "outputSha256":  "DF40541359B35938A619BD6F54740E1E7FF2892C6E12879AED61BEFAD7AEB026",
-    "opaquePixels":  586,
+    "outputSha256":  "0EFE35215455716FCA7613DC68903DE0D247BEABE78E128A5258D16EA8DCC321",
+    "opaquePixels":  918,
     "opaqueRgbColors":  10,
     "approval":  "MANUAL_PENDING"
 }

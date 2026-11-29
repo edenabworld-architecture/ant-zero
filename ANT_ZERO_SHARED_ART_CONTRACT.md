@@ -19,12 +19,12 @@
 | 변환기 | PixelForge.exe SHA-256 `C00B3D0A99256B48E02B9AC9A294674B2F5D32F3829E2DDAA4CD583119D5DBB0` |
 | 출력 | `assets/hive_shared/queen_frail_priestess_pf80.png`, 80×64 RGBA |
 | PixelForge | strength 100, cell 2, colors 10, fit contain, alpha 110, brightness 0, contrast 8, saturation 70, dither 끔 |
-| 불투명 픽셀 | 120~900, 실제 586 |
+| 불투명 픽셀 | 120~1,400, 실제 918 |
 | 실제 불투명 RGB 색 | 최대 10, 실제 10 |
 | 월드 앵커 | 여왕실 중심 기준 왼쪽 -40, 위 -32; 12단계 1px 호흡/무게 이동 |
 | 검증 | `powershell -NoProfile -ExecutionPolicy Bypass -File tools/build_frail_queen_art.ps1`, `node tools/preflight.cjs`, `node tools/verify_s2_hive.cjs` |
 
-작고 야윈 체형과 흰색을 유지하되, 일개미와 구별되도록 가슴을 조금 넓히고 날개 흔적 두 점, 가슴보다 넓은 복부를 넣었다. 여섯 다리와 두 더듬이를 별도로 저작했다. 광륜·의복·인간형 장식은 사용하지 않았다. 생물학적 식별 기준은 [ASU Ant Anatomy](https://askabiologist.asu.edu/explore/ant-anatomy)와 [Utah ant taxonomy](https://ants.biology.utah.edu/genera/crematogaster/home.html)를 참고했다. `queen_frail_priestess_pf80.manifest.json`은 원화·변환기·결과 해시를 묶는다. 이전 `queen_brood_pf80.png`는 비교용으로 보존하며 현재 런타임에는 사용하지 않는다.
+창백한 색과 가느다란 다리를 유지하되, 사용자의 교정에 따라 복부를 **가슴보다 확실히 크게**, 머리를 조금 길게 만들었다. 가슴에는 날개 흔적 두 점을 두고, 여섯 다리와 두 더듬이를 별도로 저작했다. 둥지는 여왕보다 아래인 본진 방 배경 레이어에 뿌리·작은 알 무리로 표현한다. 광륜·의복·인간형 장식·단상은 사용하지 않았다. 생물학적 식별 기준은 [ASU Ant Anatomy](https://askabiologist.asu.edu/explore/ant-anatomy)와 [Utah ant taxonomy](https://ants.biology.utah.edu/genera/crematogaster/home.html)를 참고했다. `queen_frail_priestess_pf80.manifest.json`은 원화·변환기·결과 해시를 묶는다. 이전 `queen_brood_pf80.png`는 비교용으로 보존하며 현재 런타임에는 사용하지 않는다.
 
 ## 검수 결과와 남은 조건
 

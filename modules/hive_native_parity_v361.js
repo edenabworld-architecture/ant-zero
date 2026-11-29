@@ -55,6 +55,13 @@
   if(id==='queen'){
    // Architectural emphasis comes from biological root spans and brood, not
    // an alien console, glowing circle or arbitrary machine-like platform.
+   // Brood roots and eggs live in the background chunk, beneath the queen.
+   // Keep the original expedition floor visible instead of painting a dais.
+   root(g,0,[[253,177],[267,151],[291,141],[310,145]],5);
+   root(g,0,[[387,178],[373,152],[348,141],[330,145]],5);
+   root(g,0,[[269,193],[289,207],[307,207]],3);
+   root(g,0,[[371,193],[350,207],[333,207]],3);
+   for(const [x,y] of [[258,158],[270,146],[379,157],[367,145]])prop('egg',x,y,13);
    root(g,0,[[118,118],[140,77],[183,68],[221,80]],8);
    root(g,0,[[521,133],[494,83],[452,69],[420,88]],9);
    root(g,0,[[167,284],[190,263],[215,262]],5);
@@ -64,23 +71,11 @@
                          [475,118,'egg'],[496,132,'egg'],[486,147,'cocoon']])prop(t,x,y,21);
    for(const [x,y] of [[123,222],[516,220]])prop('mushroom',x,y,19);
   }else if(id==='exit'){
-   // A genuine descending excavated passage, connected to the top soil and
-   // broken by roots: no round portal disk / concentric painted glow.
-   for(let y=94;y<247;y++){
-    const t=(y-94)/153,half=Math.round(13+48*Math.min(1,t*2.1)+5*Math.sin(y*.074)),xx=320+Math.round(Math.sin(y*.052)*3);
-    px(g,xx-half-6,y,half*2+12,1,y%7===0?'#342935':'#211924');
-    px(g,xx-half,y,2*half,1,y<156?'#080b14':y<210?'#10101b':'#1b1720');
-    px(g,xx-half-5,y,4,1,y%11<3?'#8e7765':'#554456');
-    px(g,xx+half+1,y,4,1,y%11<3?'#86715b':'#4d404d');
-    if(y%16===0&&y>155){px(g,xx-half+7,y,half*2-14,1,'#37303d');px(g,xx-half+11,y,half*2-22,1,'#796856')}
-   }
-   root(g,0,[[224,83],[252,112],[266,172],[262,247]],9);
-   root(g,0,[[419,75],[395,106],[384,169],[390,254]],8);
-   for(let i=0;i<18;i++){
-    const x=243+Math.round(rnd()*154),y=237+Math.round(rnd()*24);
-    if(Math.abs(x-320)<49&&y<246)continue;
-    prop(i%5?'rock':'mushroom',x,y,11+i%3*5);
-   }
+   // The outward passage now continues through the TOP wall. Keep the floor
+   // clear so the entrance NPC and E interaction sit at its mouth.
+   root(g,0,[[239,101],[258,73],[281,66]],6);
+   root(g,0,[[400,102],[382,72],[359,66]],6);
+   for(const [x,y] of [[244,119],[263,139],[398,120],[378,138]])prop('rock',x,y,13);
   }else if(id==='depot'){
    root(g,0,[[127,95],[159,133],[183,172]],6);
    for(let i=0;i<13;i++)prop(i%3===0?'golden':'resin_cache',176+(i%5)*72,113+Math.floor(i/5)*61,21+i%3*5);
@@ -150,6 +145,7 @@
   for(const [side,dx,dy] of [['left',-1,0],['right',1,0],['top',0,-1],['bottom',0,1]]){
    const adj=byLoc.get((col+dx)+':'+(row+dy));if(adj&&BASE.getTopology().unlocked.has(adj.id))tunnel(g,side,361000+row*413+col*71+dx*7+dy*37,native);
   }
+  if(room.id==='exit')tunnel(g,'top',361900+row*413+col*71,native);
   colonyRoomProp(g,room.id,361000+row*413+col*71);
   stats.builds++;const ms=performance.now()-started;stats.buildMs+=ms;stats.worstBuildMs=Math.max(stats.worstBuildMs,ms);
   return canvas;

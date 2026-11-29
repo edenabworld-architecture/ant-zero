@@ -47,12 +47,20 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
   await evaluate(`(()=>{const h=AZ.scene,r=window.__AZ_HIVE_3X3_350.rooms.find(x=>x.id==='${room}');UI.close();h.player.x=r.x;h.player.y=r.y;h._hive350.camX=Math.max(0,Math.min(1280,r.x-320));h._hive350.camY=Math.max(0,Math.min(720,r.y-180));return true})()`);
   await wait(320);
   const near=await evaluate('AZ.scene.near?.id');
-  if(near!=='facility_'+id)throw Error('Facility proximity failed: '+id+' '+near);
+  if(near!=='facility_'+id)throw Error('Facility proximity failed: '+id+' '+near+' '+JSON.stringify(await evaluate('({room:AZ.scene._hive350.current,player:{x:AZ.scene.player.x,y:AZ.scene.player.y},near:AZ.scene.near?.id,locked:AZ.scene._hive350.lockedNear?.room?.id,topology:window.__AZ_HIVE_3X3_350.getTopology().key})')));
   await evaluate('Input.pressed.KeyE=true;true');await wait(180);
   const state=await evaluate(`(()=>{const h=AZ.scene;const rows=typeof UI.modal?.rows==='function'?UI.modal.rows():UI.modal?.rows;return{room:h._hive350.current,menu:UI.modal?.title,rows:rows?.map(x=>x.n),near:h.near?.id}})()`);
   if(state.room!==room||!state.menu||!Array.isArray(state.rows)||state.rows.length<3)throw Error('Facility screen failed: '+id+' '+JSON.stringify(state));
   const shot=await capture('ANT_ZERO_S2_'+id.toUpperCase()+'_SCREEN.png');facilities.push({id,...state,shot});
  }
+ await evaluate('(()=>{UI.close();const h=AZ.scene,n=h.npcs.find(x=>x.id==="entrance");h.player.x=n.x;h.player.y=n.y;h._hive350.camX=Math.max(0,Math.min(1280,n.x-320));h._hive350.camY=0;return true})()');await wait(380);
+ const exitNear=await evaluate('({near:AZ.scene.near?.id,y:AZ.scene.npcs.find(x=>x.id==="entrance")?.y,roomY:window.__AZ_HIVE_3X3_350.rooms.find(x=>x.id==="exit")?.y})');
+ if(exitNear.near!=='entrance'||exitNear.y>=exitNear.roomY)throw Error('Top expedition exit interaction failed: '+JSON.stringify(exitNear));
+ const exitShot=await captureWorld('ANT_ZERO_HIVE_EXPEDITION_EXIT_WORLD_640x360.png');
+ await evaluate('Input.pressed.KeyE=true;true');await wait(180);
+ const exitAction=await evaluate('({menu:UI.modal?.title,active:UI.active,scene:AZ.scene.constructor.name})');
+ if(!exitAction.active&&!exitAction.menu)throw Error('Top expedition exit E failed: '+JSON.stringify(exitAction));
+ await evaluate('UI.close();true');
  await evaluate('UI.close();go(new RunScene({training:true,weapon:"jaw",hard:false,contract:"none",seed:511,campaign:"origin"}));true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof RunScene'))break;await wait(100)}
  const expeditionShot=await captureWorld('ANT_ZERO_TRAINING_WORLD_640x360.png');
  await evaluate('UI.close();Save.data.nextTarget="thorn_savanna";go(new RunScene({weapon:"jaw",hard:false,contract:"none",seed:511,campaign:"origin",target:"thorn_savanna"}));true');for(let i=0;i<30;i++){if(await evaluate('AZ.scene instanceof RunScene&&AZ.scene.target==="thorn_savanna"'))break;await wait(100)}
@@ -61,6 +69,6 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  const corridorGeometry=await evaluate(`(()=>{const paths=AZ.scene.world?.__roam?.paths||[];return{count:paths.length,visual:paths.filter(p=>typeof p.visualAt==='function').length,minMargin:Math.min(...paths.flatMap(p=>{const hor=p.orientation==='horizontal',len=hor?p.x1-p.x0:p.y1-p.y0,half=hor?(p.y1-p.y0)/2:(p.x1-p.x0)/2,center=hor?(p.y0+p.y1)/2:(p.x0+p.x1)/2;return [0,.25,.5,.75,1].map(t=>{const v=p.visualAt(len*t);return v.half-Math.abs(v.center-center)-half})}))}})()`);
  if(firstExpedition.target!=='thorn_savanna'||firstExpedition.node!=='combat'||firstExpedition.ground?.last?.theme!=='sand'||firstExpedition.wall?.draws<1||firstExpedition.corridorR04<1||corridorGeometry.count<1||corridorGeometry.visual!==corridorGeometry.count||corridorGeometry.minMargin<0)throw Error('First expedition terrain failed: '+JSON.stringify({firstExpedition,corridorGeometry}));
  if(exceptions.length)throw Error('Browser exceptions: '+JSON.stringify(exceptions));
- console.log(JSON.stringify({boot,startShot,queenShot,hubTerrain,queenSprite,queenArt,expeditionShot,firstExpeditionShot,firstExpedition,corridorGeometry,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,unlockedQueenShot,tunnelSides,facilities,exceptions},null,2));
+ console.log(JSON.stringify({boot,startShot,queenShot,hubTerrain,queenSprite,queenArt,expeditionShot,firstExpeditionShot,firstExpedition,corridorGeometry,lockedRoute,routeCycle,lockedNear,lockedShot,digMenu,unlock:unlock.audit,unlockedQueenShot,tunnelSides,facilities,exitNear,exitShot,exitAction,exceptions},null,2));
 }
 (async()=>{try{await main()}catch(e){console.error(e.stack||e);process.exitCode=1}finally{try{ws?.close()}catch{}if(child&&child.exitCode===null)child.kill();const base=path.resolve(os.tmpdir()),target=path.resolve(profile);if(target.startsWith(base+path.sep)&&path.basename(target).startsWith('antzero-hive-'))try{fs.rmSync(target,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}})();

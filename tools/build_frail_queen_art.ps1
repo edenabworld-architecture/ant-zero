@@ -25,15 +25,15 @@ public static class FrailQueenArt {
   foreach(var l in legs){Stroke(g,dark,2.4f,l);Stroke(g,ivory,1.3f,l);}
   Stroke(g,dark,2.0f,P(24,29),P(17,22),P(13,18));Stroke(g,light,1.0f,P(24,29),P(17,22),P(13,18));
   Stroke(g,dark,2.0f,P(24,35),P(17,42),P(13,46));Stroke(g,light,1.0f,P(24,35),P(17,42),P(13,46));
-  Oval(g,dark,ivory,22,26,10,12);Oval(g,dark,shade,35,27,14,10);
-  using(var b=new SolidBrush(light)){g.FillRectangle(b,25,29,5,2);g.FillRectangle(b,38,29,7,2);}
+  Oval(g,dark,ivory,18,27,15,10);Oval(g,dark,shade,35,27,14,10);
+  using(var b=new SolidBrush(light)){g.FillRectangle(b,21,29,7,2);g.FillRectangle(b,38,29,7,2);}
   Stroke(g,dark,2.4f,P(48,32),P(52,32));Stroke(g,ivory,1.3f,P(48,32),P(52,32));
-  // Modestly enlarged gaster and mesosoma distinguish her from a worker;
-  // the small pair of dorsal wing scars identifies a dealate queen.
-  Oval(g,dark,ivory,51,25,21,14);
-  using(var b=new SolidBrush(light)){g.FillRectangle(b,55,28,11,2);g.FillRectangle(b,61,27,6,1);}
-  using(var b=new SolidBrush(shade)){g.FillRectangle(b,55,37,13,1);g.FillRectangle(b,69,31,2,2);g.FillRectangle(b,39,31,2,1);g.FillRectangle(b,44,31,2,1);}
-  using(var b=new SolidBrush(dark)){g.FillRectangle(b,25,31,1,1);g.FillRectangle(b,62,26,1,10);g.FillRectangle(b,67,28,1,7);}
+  // A conspicuously large but pale gaster; a longer head and dorsal scars
+  // keep the caste recognizable while fine legs retain physical frailty.
+  Oval(g,dark,ivory,50,20,35,24);
+  using(var b=new SolidBrush(light)){g.FillRectangle(b,55,24,20,3);g.FillRectangle(b,61,23,10,1);}
+  using(var b=new SolidBrush(shade)){g.FillRectangle(b,55,40,22,2);g.FillRectangle(b,78,31,4,3);g.FillRectangle(b,39,31,2,1);g.FillRectangle(b,44,31,2,1);}
+  using(var b=new SolidBrush(dark)){g.FillRectangle(b,22,31,1,1);g.FillRectangle(b,62,21,1,21);g.FillRectangle(b,72,23,1,17);g.FillRectangle(b,79,27,1,11);}
  }bmp.Save(path,System.Drawing.Imaging.ImageFormat.Png);}}
 }
 '@
@@ -45,7 +45,7 @@ try {
  if ($bitmap.Width -ne 80 -or $bitmap.Height -ne 64) { throw 'Output dimensions differ.' }
  $colors=[Collections.Generic.HashSet[int]]::new();$opaque=0
  for($y=0;$y -lt 64;$y++){for($x=0;$x -lt 80;$x++){$p=$bitmap.GetPixel($x,$y);if($p.A -ge 128){$opaque++;[void]$colors.Add($p.ToArgb() -band 0xFFFFFF)}}}
- if($colors.Count -gt 10 -or $opaque -lt 120 -or $opaque -gt 900){throw "Queen pixel contract failed: $opaque pixels, $($colors.Count) colors."}
+ if($colors.Count -gt 10 -or $opaque -lt 120 -or $opaque -gt 1400){throw "Queen pixel contract failed: $opaque pixels, $($colors.Count) colors."}
 } finally {$bitmap.Dispose()}
 $data=[ordered]@{contract='AZ-HIVE-FRAIL-PRIESTESS-V1';source='art_sources/hive/queen_frail_priestess_source.png';sourceSha256=(Get-FileHash $source -Algorithm SHA256).Hash;converterSha256=$expectedExe;command='PixelForge --width 80 --height 64 --strength 100 --cell 2 --colors 10 --fit contain --alpha 110 --brightness 0 --contrast 8 --saturation 70';output='assets/hive_shared/queen_frail_priestess_pf80.png';outputSha256=(Get-FileHash $output -Algorithm SHA256).Hash;opaquePixels=$opaque;opaqueRgbColors=$colors.Count;approval='MANUAL_PENDING'}
 [IO.File]::WriteAllText($manifest,($data|ConvertTo-Json -Depth 3),[Text.UTF8Encoding]::new($false))
