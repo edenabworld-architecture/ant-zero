@@ -11,23 +11,23 @@
 5. **우선순위:** 플레이어·적·여왕 실루엣 > 공격 예고·상호작용 > 알·공물·소품 > 배경 잡음. 실제 침공 전투에서 이 우선순위를 다시 검증한다.
 6. **변환 공정:** 투명 PNG 원화 → 고정 PixelForge 버전/설정 → PNG 규격·색 수·해시 검사 → 실제 본진과 원정 640×360 화면 비교 → 사용자 미술 판정. 변환 성공만으로 채택·승인하지 않는다.
 
-## 여왕 대표 자산 고정값
+## 여왕 대표 자산 고정값 — 가녀린 여왕 시안
 
 | 항목 | 값 |
 | --- | --- |
-| 원화 | `art_sources/hive/queen_brood_source.png`, 투명 1536×1024 |
+| 원화 | `art_sources/hive/queen_frail_priestess_source.png`, 투명 1536×1024. `queen_frail_concepts.png`의 1번 형태를 기준으로 생물학적 여왕 특징을 보강 |
 | 변환기 | PixelForge.exe SHA-256 `C00B3D0A99256B48E02B9AC9A294674B2F5D32F3829E2DDAA4CD583119D5DBB0` |
-| 출력 | `assets/hive_shared/queen_brood_pf80.png`, 80×64 RGBA |
-| PixelForge | strength 100, cell 3, colors 12, fit contain, alpha 110, brightness -10, contrast 8, saturation 80, dither 끔 |
-| 불투명 픽셀 | 1,200~2,200, 실제 1,602 |
-| 실제 불투명 RGB 색 | 최대 12, 실제 12 |
+| 출력 | `assets/hive_shared/queen_frail_priestess_pf80.png`, 80×64 RGBA |
+| PixelForge | strength 100, cell 2, colors 10, fit contain, alpha 110, brightness 0, contrast 8, saturation 70, dither 끔 |
+| 불투명 픽셀 | 120~900, 실제 586 |
+| 실제 불투명 RGB 색 | 최대 10, 실제 10 |
 | 월드 앵커 | 여왕실 중심 기준 왼쪽 -40, 위 -32; 12단계 1px 호흡/무게 이동 |
-| 검증 | `powershell -NoProfile -ExecutionPolicy Bypass -File tools/build_hive_queen_art.ps1`, `node tools/preflight.cjs`, `node tools/verify_s2_hive.cjs` |
+| 검증 | `powershell -NoProfile -ExecutionPolicy Bypass -File tools/build_frail_queen_art.ps1`, `node tools/preflight.cjs`, `node tools/verify_s2_hive.cjs` |
 
-여왕의 고유한 큰 체적은 유지하되 원정의 개체·알·균류보다 묘사 밀도와 광택이 두드러지지 않도록 12색으로 제한했다. `queen_brood_pf80.manifest.json`은 원화·변환기·결과 해시를 묶는다. 같은 숫자를 모든 개체에 강제하지 않는다. 다음 자산은 **원정 실게임의 동일 역할 자산**을 먼저 재고, 그 표시 크기와 색군을 따라 정한다.
+작고 야윈 체형과 흰색을 유지하되, 일개미와 구별되도록 가슴을 조금 넓히고 날개 흔적 두 점, 가슴보다 넓은 복부를 넣었다. 여섯 다리와 두 더듬이를 별도로 저작했다. 광륜·의복·인간형 장식은 사용하지 않았다. 생물학적 식별 기준은 [ASU Ant Anatomy](https://askabiologist.asu.edu/explore/ant-anatomy)와 [Utah ant taxonomy](https://ants.biology.utah.edu/genera/crematogaster/home.html)를 참고했다. `queen_frail_priestess_pf80.manifest.json`은 원화·변환기·결과 해시를 묶는다. 이전 `queen_brood_pf80.png`는 비교용으로 보존하며 현재 런타임에는 사용하지 않는다.
 
 ## 검수 결과와 남은 조건
 
-- 기준 비교는 `ANT_ZERO_FIRST_EXPEDITION_WORLD_640x360.png`(가시초원 첫 전투방, `sand` R02/R04)와 `ANT_ZERO_HIVE_QUEEN_WORLD_640x360.png`(본진 여왕실)이다. 실제 브라우저 계측에서 본진의 sand 지면·R04 벽 렌더 호출을 확인했다. 신규 여왕은 실제 본진 월드에서 보인다. 다만 원정 개체와 미술 수준이 완전히 같다는 최종 판정은 사용자 검토가 필요하다. 원정 보스나 침공군에 이 여왕 PNG를 재사용했다는 뜻도 아니다.
+- 기준 비교는 `ANT_ZERO_FIRST_EXPEDITION_WORLD_640x360.png`(가시초원 첫 전투방, `sand` R02/R04)와 `ANT_ZERO_HIVE_QUEEN_WORLD_640x360.png`(본진 여왕실)이다. 실제 브라우저 계측에서 본진의 sand 지면·R04 벽 렌더 호출을 확인했다. 가녀린 여왕 시안은 실제 본진 월드에서 보인다. 다만 원정 개체와 미술 수준이 완전히 같다는 최종 판정은 사용자 검토가 필요하다. 원정 보스나 침공군에 이 여왕 PNG를 재사용했다는 뜻도 아니다.
 - 사용자 제공 가이드는 참고 이미지 모음이며, 일부는 현재 시점과 다르다. 이미지 파일을 게임 자산으로 복제하지 않았다.
 - 알·일개미·공물의 개별 자산 변환, 침공 시스템, 모든 종족의 미술 동등성, 사용자 최종 미술 승인 및 장시간 성능은 아직 남아 있다.

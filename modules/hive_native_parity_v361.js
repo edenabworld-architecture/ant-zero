@@ -167,7 +167,7 @@
  const queen=BASE.rooms.find(r=>r.id==='queen');
  const queenPixel=new Image();let queenPixelReady=false;
  queenPixel.onload=()=>{queenPixelReady=queenPixel.naturalWidth===80&&queenPixel.naturalHeight===64};
- queenPixel.src='assets/hive_shared/queen_brood_pf80.png';
+ queenPixel.src='assets/hive_shared/queen_frail_priestess_pf80.png';
  const oldLight=HubScene.prototype._hiveH1LightPass;
  HubScene.prototype._hiveH1LightPass=function(c,h,cx,cy){
    // Light and silhouette both source-owned. Draw before player/companions.
@@ -186,11 +186,11 @@
      // shift one pixel; the imported asset has one authored pose.
      const step=Math.floor(t*6)%12,pose=step%4;
      const ox=step>=8?1:0,oy=step>=4&&step<8?1:0;
-     Spr.shadow(c,queen.x+9+ox,queen.y+50+oy,34,7,.32);
+     Spr.shadow(c,queen.x+3+ox,queen.y+40+oy,22,5,.24);
      if(queenPixelReady){c.imageSmoothingEnabled=false;c.drawImage(queenPixel,queen.x-40+ox,queen.y-32+oy);}
      else{const ant=Spr.ant('broodmother',0,pose,false,true);Spr.draw(c,ant,queen.x+10+ox,queen.y+29+oy,1.12,1.08)}
      stats.nativeQueenFrames=(stats.nativeQueenFrames||0)+1;
-     stats.nativeQueenSource=queenPixelReady?'PixelForge:queen_brood_pf80:12-runtime-steps':'Spr.ant(broodmother):4-source-poses/12-runtime-steps';
+     stats.nativeQueenSource=queenPixelReady?'PixelForge:queen_frail_priestess_pf80:12-runtime-steps':'Spr.ant(broodmother):4-source-poses/12-runtime-steps';
    }
  };
 

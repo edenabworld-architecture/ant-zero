@@ -25,7 +25,7 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  if(hubTerrain.ground!=='sand'||hubTerrain.groundDraws<1||hubTerrain.wallDraws<1||hubTerrain.tunnelR04<1)throw Error('Hub did not use first-expedition terrain: '+JSON.stringify(hubTerrain));
  const queenSprite=await evaluate('({width:Spr.ant("broodmother",0,0,false,true).c.width,height:Spr.ant("broodmother",0,0,false,true).c.height})');
  const queenArt=await evaluate('window.__AZ_HIVE_NATIVE_PARITY361.audit().queenPixelAuthority');
- if(!queenArt.startsWith('PixelForge:'))throw Error('PixelForge queen was not active: '+queenArt);
+ if(!queenArt.startsWith('PixelForge:queen_frail_priestess_pf80:'))throw Error('Frail PixelForge queen was not active: '+queenArt);
  await evaluate('Input.pressed.KeyF=true;true');await wait(150);await evaluate('Input.pressed.KeyF=true;true');await wait(150);
  const lockedRoute=await evaluate('({id:AZ.scene._hive350.route?.id,locked:AZ.scene._hive350.route?.locked,target:AZ.scene._hive350.route?.target?.id,points:AZ.scene._hive350.route?.points?.length})');
  if(lockedRoute.id!=='research'||!lockedRoute.locked||lockedRoute.target!=='queen'||!lockedRoute.points)throw Error('Locked facility route failed: '+JSON.stringify(lockedRoute));
