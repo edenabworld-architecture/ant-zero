@@ -39,7 +39,7 @@
   // the player's shadow. Pixel-ecology props are code sprites, not a new PNG.
   const prop=(t,x,y,s)=>item(g,t,x,y,s);
   const fungus=(x,y,t=0)=>{const m=t===0?'mushroom':t===1?'spore_sac':'fungal_tower';prop(m,x,y,16+t*5)};
-  for(let i=0;i<9;i++){
+  for(let i=0;i<(id==='queen'?4:9);i++){
    const a=i*2.39996+seed*.00014,rad=172+rnd()*41;
    const x=320+Math.cos(a)*rad,y=180+Math.sin(a)*(88+rnd()*8);
    if((x<110||x>530)||y<81||y>277)continue;
@@ -47,7 +47,7 @@
    prop(type,x,y,14+(i%4)*4);
   }
   // Bioluminescent colonies and fallen twigs reuse source ant-world colours.
-  for(let i=0;i<8;i++){
+  for(let i=0;i<(id==='queen'?4:8);i++){
    const x=115+rnd()*410,top=i%2===0;
    const y=top?75+rnd()*23:274-rnd()*14;
    fungus(x,y,i%5===0?2:0);
@@ -58,11 +58,11 @@
    root(g,0,[[118,118],[140,77],[183,68],[221,80]],8);
    root(g,0,[[521,133],[494,83],[452,69],[420,88]],9);
    root(g,0,[[167,284],[190,263],[215,262]],5);
-   for(let k=0;k<10;k++){
-    const x=210+(k%5)*52+Math.round(rnd()*5),y=k<5?258+Math.round(rnd()*10):107+Math.round(rnd()*9);
-    prop(k%5===0?'cocoon':'egg',x,y,18+(k%3)*4);
-   }
-   for(const [x,y] of [[159,207],[476,200],[191,127],[453,120]])prop('mushroom',x,y,21);
+   // Two brood nests read as deliberate colonies. Keep the queen's centre,
+   // player approach and combat telegraphs free of small bright silhouettes.
+   for(const [x,y,t] of [[157,119,'egg'],[177,132,'egg'],[148,139,'cocoon'],
+                         [475,118,'egg'],[496,132,'egg'],[486,147,'cocoon']])prop(t,x,y,21);
+   for(const [x,y] of [[123,222],[516,220]])prop('mushroom',x,y,19);
   }else if(id==='exit'){
    // A genuine descending excavated passage, connected to the top soil and
    // broken by roots: no round portal disk / concentric painted glow.
