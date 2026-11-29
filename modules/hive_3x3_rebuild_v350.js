@@ -147,6 +147,9 @@
  }
  function routePoints(list){const out=[];for(let i=0;i<list.length-1;i++){const a=list[i],b=list[i+1],n=Math.ceil(Math.hypot(b.x-a.x,b.y-a.y)/42);for(let j=0;j<n;j++){const t=j/n;out.push({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t})}}if(list.length)out.push({x:list.at(-1).x,y:list.at(-1).y});return out}
  function currentRoom(p){let best=BY.queen,bd=Infinity;for(const r of graph().rooms){const d=Math.hypot(p.x-r.x,p.y-r.y);if(d<bd){bd=d;best=r}}return best}
+ function lockedPortal(p){let nearest=null,distance=78;const active=graph();for(const open of active.rooms)for(const locked of ROOMS){if(active.unlocked.has(locked.id)||!adjacent(open,locked))continue;
+  const dx=Math.sign(locked.c-open.c),dy=Math.sign(locked.r-open.r),x=open.x+dx*(open.rx+19),y=open.y+dy*(open.ry+19),d=Math.hypot(p.x-x,p.y-y);
+  if(d<distance){distance=d;nearest={room:locked,from:open,x,y}}}return nearest}
  const enter0=HubScene.prototype.enter;
  HubScene.prototype.enter=function(){const out=enter0.apply(this,arguments),saved=Save.data.hive350;this._hive350={camX:0,camY:0,current:'queen',discovered:new Set(['queen']),route:null,routeIndex:-1,t:0,saveT:0,bg:null,key:''};
   setupNpcs(this);installPhysics(this);let x=BY.queen.x,y=BY.queen.y+36;
@@ -157,17 +160,18 @@
   return out;
  };
  const update0=HubScene.prototype.update;
- HubScene.prototype.update=function(dt){const h=this._hive350;if(!h)return update0.apply(this,arguments);installPhysics(this);const px=this.player.x,py=this.player.y,pressedF=!!Input.pressed.KeyF;Input.pressed.KeyF=false;let out;
+ HubScene.prototype.update=function(dt){const h=this._hive350;if(!h)return update0.apply(this,arguments);installPhysics(this);const px=this.player.x,py=this.player.y,pressedF=!!Input.pressed.KeyF;Input.pressed.KeyF=false;const portal=!UI.active&&lockedPortal(this.player);if(portal&&Input.pressed.KeyE){Input.pressed.KeyE=false;window.__AZ_QUEEN_NEST261.openDig(this)}let out;
   try{out=update0.apply(this,arguments)}finally{if(pressedF)Input.pressed.KeyF=true}
   installPhysics(this);if(Math.hypot(this.player.x-px,this.player.y-py)>120&&inside(px,py,7)){this.player.x=px;this.player.y=py}
-  h.t+=dt;h.saveT+=dt;const key=topology();if(key!==h.key){h.key=key;h.bg=buildBackground();scheduleWarm(this.player.x,this.player.y)}
+  h.t+=dt;h.saveT+=dt;const key=topology();if(key!==h.key){h.key=key;h.bg=buildBackground();scheduleWarm(this.player.x,this.player.y);if(h.route){const desired=h.route.desired,locked=!roomSourceOpen(desired.id),target=locked?BY.queen:desired;h.route={...h.route,locked,target,points:routePoints(routeRooms(currentRoom(this.player),target))}}}
   // Legacy source nest refreshes its own NPC array after tier changes. Restore
   // the 3x3 physical anchors whenever that source-owned refresh occurs.
   if(key!==h._npcKey||!this.npcs?.some(n=>n.id==='facility_expedition'&&n.room350)){setupNpcs(this);h._npcKey=key}
   const room=currentRoom(this.player);if(room.id!==h.current){h.current=room.id;stats.roomChanges++;scheduleWarm(this.player.x,this.player.y)}
   if(!h.discovered.has(room.id)){h.discovered.add(room.id);stats.discoveries++}
-  if(!UI.active&&pressedF){const ids=['expedition','research','brood','archive'].filter(id=>roomSourceOpen(FACILITY_ROOM[id]));if(ids.length){h.routeIndex=(h.routeIndex+1)%ids.length;const id=ids[h.routeIndex],target=BY[FACILITY_ROOM[id]],path=routeRooms(room,target);h.route=h.route?.id===id?null:{id,target,points:routePoints(path)};stats.routeCycles++}}
-  if(h.route&&Math.hypot(this.player.x-h.route.target.x,this.player.y-h.route.target.y)<85)h.route=null;
+  if(!UI.active&&pressedF){const ids=['expedition','research','brood','archive'];h.routeIndex=(h.routeIndex+1)%ids.length;const id=ids[h.routeIndex],desired=BY[FACILITY_ROOM[id]],locked=!roomSourceOpen(desired.id),target=locked?BY.queen:desired,path=routeRooms(room,target);h.route=h.route?.id===id?null:{id,desired,locked,target,points:routePoints(path)};stats.routeCycles++}
+  if(h.route&&!h.route.locked&&Math.hypot(this.player.x-h.route.target.x,this.player.y-h.route.target.y)<85)h.route=null;
+  h.lockedNear=!UI.active?lockedPortal(this.player):null;
   const tx=clamp350(this.player.x-VW/2,0,WW-VW),ty=clamp350(this.player.y-VH/2,0,WH-VH),k=Math.min(1,dt*5.5);h.camX+=(tx-h.camX)*k;h.camY+=(ty-h.camY)*k;stats.cameraFrames++;
   if(h.saveT>.75){h.saveT=0;Save.data.hive350={v:1,x:Math.round(this.player.x),y:Math.round(this.player.y),discovered:[...h.discovered]};stats.savePositions++}
   return out;
@@ -222,9 +226,10 @@
   T(g,'보유 수액',1266,36,{s:14,a:'right',c:COL.dim});T(g,String(Save.data.resin),1266,64,{s:28,a:'right',c:COL.resin});
   const room=BY[h.current]||BY.queen;box(g,426,12,428,54,{cut:7,bd:room.color,f1:'#171118',f2:'#0d0a0e'});T(g,room.name,640,36,{s:19,a:'center',c:room.color});T(g,room.role,640,55,{s:12,a:'center',c:'#c4b8a5',b:false});
   const mx=28,my=90,cw=48,ch=31;g.save();for(const r of ROOMS){const seen=h.discovered.has(r.id),open=roomSourceOpen(r.id),x=mx+r.c*(cw+5),y=my+r.r*(ch+5);g.fillStyle=seen?(open?'#1e2927':'#251a20'):(open?'#0b090b':'#231820');g.fillRect(x,y,cw,ch);if(!open){g.strokeStyle='#493240';g.beginPath();g.moveTo(x+7,y+ch-7);g.lineTo(x+cw-7,y+7);g.stroke()}g.strokeStyle=r.id===h.current?r.color:seen?'#6f6558':open?'#2c2624':'#594053';g.lineWidth=r.id===h.current?2:1;g.strokeRect(x+.5,y+.5,cw-1,ch-1);if(seen){g.fillStyle=open?r.color:'#8d6370';g.fillRect(x+cw/2-2,y+ch/2-2,4,4)}}g.restore();T(g,'발견 굴 지도',mx,my-9,{s:11,c:'#b5a991',b:false});
-  if(this.near){const x=(this.near.x-h.camX)*SC,y=(this.near.y-h.camY)*SC;T(g,this.near.label,x,y-52,{s:16,a:'center',c:this.near.room350?.color||COL.gold});box(g,520,640,240,42,{cut:6});T(g,this.near.id==='entrance'?'[E] 원정 준비':'[E] 시설 이용',640,668,{s:17,a:'center'})}
-  if(h.route){box(g,510,602,260,34,{cut:5,bd:h.route.target.color,f1:'#17232b',f2:'#0e171f'});T(g,`안내: ${h.route.target.short} · F 변경/해제`,640,625,{s:13,a:'center',c:h.route.target.color})}
-  const guide=h.route?`${h.route.target.short} 안내 (${h.routeIndex+1})`:'시설 길안내';T(g,`WASD 이동 · SPACE/SHIFT 대시 · E 이용 · F ${guide} · K 저장 · Esc 메뉴`,640,708,{s:13,a:'center',c:h.route?h.route.target.color:COL.dim,b:false});
+  if(h.lockedNear){box(g,500,637,360,43,{cut:6,bd:h.lockedNear.room.color,f1:'#251820',f2:'#140e14'});T(g,`[E] ${h.lockedNear.room.short} 잠김 · 굴착`,680,665,{s:16,a:'center',c:h.lockedNear.room.color})}
+  else if(this.near){const x=(this.near.x-h.camX)*SC,y=(this.near.y-h.camY)*SC;T(g,this.near.label,x,y-52,{s:16,a:'center',c:this.near.room350?.color||COL.gold});box(g,520,640,240,42,{cut:6});T(g,this.near.id==='entrance'?'[E] 원정 준비':'[E] 시설 이용',640,668,{s:17,a:'center'})}
+  if(h.route){box(g,500,580,400,34,{cut:5,bd:h.route.desired.color,f1:'#17232b',f2:'#0e171f'});T(g,h.route.locked?`안내: ${h.route.desired.short} 잠김 · 여왕실 굴착`:`안내: ${h.route.target.short} · F 변경/해제`,700,603,{s:13,a:'center',c:h.route.desired.color})}
+  const guide=h.route?`${h.route.desired.short} (${h.routeIndex+1}/4)`:'시설 순환';T(g,`WASD 이동 · SPACE/SHIFT 대시 · E 이용 · F ${guide} · B 굴착 · K 저장 · Esc 메뉴`,640,708,{s:13,a:'center',c:h.route?h.route.desired.color:COL.dim,b:false});
   const banner=HUD.banner;if(banner?.t>0&&!UI.active){box(g,22,614,470,56,{cut:6,bd:banner.col||COL.gold,f1:'#18212a',f2:'#0e141d'});T(g,String(banner.txt||'').slice(0,28),36,638,{s:15,c:banner.col||COL.gold});if(banner.sub)T(g,String(banner.sub).slice(0,58),36,657,{s:11,c:COL.dim,b:false})}
   SaveUX.buttonDraw(g);
  };
