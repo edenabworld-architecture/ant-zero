@@ -71,10 +71,8 @@
                          [475,118,'egg'],[496,132,'egg'],[486,147,'cocoon']])prop(t,x,y,21);
    for(const [x,y] of [[123,222],[516,220]])prop('mushroom',x,y,19);
   }else if(id==='exit'){
-   // The outward passage now continues through the TOP wall. Keep the floor
-   // clear so the entrance NPC and E interaction sit at its mouth.
-   root(g,0,[[239,101],[258,73],[281,66]],6);
-   root(g,0,[[400,102],[382,72],[359,66]],6);
+   // The rising passage is painted by tunnel(); keep its mouth free of
+   // decorative strokes that read as detached straight lines.
    for(const [x,y] of [[244,119],[263,139],[398,120],[378,138]])prop('rock',x,y,13);
   }else if(id==='depot'){
    root(g,0,[[127,95],[159,133],[183,172]],6);
@@ -93,21 +91,22 @@
    for(let i=0;i<12;i++){const x=157+i%6*65,y=119+(i/6|0)*130;prop(i%3===0?'ore':i%2?'cocoon':'mushroom',x,y,24)}
   }
  }
- function tunnel(g,side,seed,native){
+ function tunnel(g,side,seed,native,surface=false){
   // S3-02: geometry option B. The first expedition's R02 floor and R04 wall
   // are the material owners; a separate smooth mud overlay is not used.
   const hor=side==='left'||side==='right';
   const length=hor?125:108,outer=side==='left'||side==='top';
   const axis=u=>outer?u:(length-1-u);
   const center=hor?180:320;
-  const shift=u=>Math.round(3*Math.sin(Math.PI*u/(length-1))*Math.sin(u*.045+(seed%13)));
-  const half=u=>Math.round(31+12*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
+  const shift=u=>Math.round((surface?5:3)*Math.sin(Math.PI*u/(length-1))*Math.sin(u*.045+(seed%13)));
+  const half=u=>surface?Math.round(19+25*Math.pow(u/(length-1),1.35)+2*Math.sin(u*.105)):Math.round(31+12*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
   const lo=u=>center+shift(u)-half(u),hi=u=>center+shift(u)+half(u);
   for(let u=0;u<length;u++){
    const a=axis(u),l=lo(u),h=hi(u),fade=Math.min(1,(length-1-u)/22);
    g.globalAlpha=fade;
    if(hor)g.drawImage(native,236+(a%120),145,1,90,a,l,1,h-l);
    else g.drawImage(native,266,130+(a%90),88,1,l,a,h-l,1);
+   if(surface){g.fillStyle='rgba(145,116,77,'+(0.18*Math.pow(1-u/(length-1),1.4)).toFixed(3)+')';g.fillRect(l,a,h-l,1)}
   }
   g.globalAlpha=1;
   const wall=window.__AZ_WALL_R04;if(!wall?.renderCorridor)return;
@@ -116,6 +115,7 @@
   for(let u=length-1;u>=0;u-=6){const a=axis(u);poly.push(hor?[a,hi(u)]:[hi(u),a])}
   g.save();g.beginPath();
   if(hor)g.rect(outer?0:W-90,102,90,156);
+  else if(surface){g.moveTo(238,0);g.lineTo(402,0);for(let x=402;x>=238;x-=8)g.lineTo(x,48+Math.round(4*Math.sin(x*.21)));g.closePath()}
   else g.rect(238,outer?0:H-67,164,67);
   g.clip();const built=wall.renderCorridor(g,poly);g.restore();
   if(built){stats.tunnelR04=(stats.tunnelR04||0)+1;(stats.tunnelSides||(stats.tunnelSides={}))[side]=((stats.tunnelSides||{})[side]||0)+1}
@@ -145,7 +145,7 @@
   for(const [side,dx,dy] of [['left',-1,0],['right',1,0],['top',0,-1],['bottom',0,1]]){
    const adj=byLoc.get((col+dx)+':'+(row+dy));if(adj&&BASE.getTopology().unlocked.has(adj.id))tunnel(g,side,361000+row*413+col*71+dx*7+dy*37,native);
   }
-  if(room.id==='exit')tunnel(g,'top',361900+row*413+col*71,native);
+  if(room.id==='exit')tunnel(g,'top',361900+row*413+col*71,native,true);
   colonyRoomProp(g,room.id,361000+row*413+col*71);
   stats.builds++;const ms=performance.now()-started;stats.buildMs+=ms;stats.worstBuildMs=Math.max(stats.worstBuildMs,ms);
   return canvas;
