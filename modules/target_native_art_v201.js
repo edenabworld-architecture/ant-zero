@@ -19,10 +19,11 @@
  const shipped=new Set(['thorn20','tide20','ossuary20']);
  // User-rejected source designs: retire every pose of these actor roles so
  // idle/movement/attack/hurt cannot switch between rejected and fallback art.
- const retired=new Set(['thorn20_worker','tide20_worker','ossuary20_worker','thorn20_soldier','ossuary20_soldier']);
+ const retired=new Set(['tide20_worker','ossuary20_worker','ossuary20_soldier']);
+ const golden202=new Set(roles.map(role=>'thorn20_'+role));
  for(const {f} of Object.values(api.COLONIES)){
   if(!shipped.has(f))continue;
-  for(const role of roles)if(!retired.has(f+'_'+role))bySpr.set(f+'_'+role,{family:f,role});
+  for(const role of roles)if(!retired.has(f+'_'+role))bySpr.set(f+'_'+role,{family:f,role,version:golden202.has(f+'_'+role)?202:201});
  }
  const imageCache=new Map(),rotated=new Map(),busy=new Set();
  const maxRotated=192,failed=new Set();
@@ -35,7 +36,7 @@
   im.onload=()=>{busy.delete(k);if(im.naturalWidth!==96||im.naturalHeight!==96){failed.add(k);metrics.failed++;return;}
    imageCache.set(k,im);metrics.loaded++};
   im.onerror=()=>{busy.delete(k);failed.add(k);metrics.failed++};
-  im.src=`assets/targets_v201/${desc.family}/${desc.role}/${pose}.png`;
+  im.src=`assets/targets_v${desc.version}/${desc.family}/${desc.role}/${pose}.png`;
  }
  function preloadAll(){for(const name of bySpr.keys())for(const pose of poses)load(name,pose);}
  function poseFor(e,open,moving){if(e?.flash>0.02||e?.state==='hurt')return 'hurt';
@@ -45,7 +46,7 @@
   const dir=((Math.round(((Number.isFinite(angle)?angle:0)/Math.PI/2)*16)%16)+16)%16;
   const ck=k+'|'+dir;let s=rotated.get(ck);
   if(s){rotated.delete(ck);rotated.set(ck,s);return s;}
-  const role=bySpr.get(name)?.role||'worker';const scale={worker:.54,soldier:.62,commander:.75,elite:.81,midboss:1.01,queen:1.14}[role]||.6;
+  const desc=bySpr.get(name),role=desc?.role||'worker';const scale=desc?.version===202?1:({worker:.54,soldier:.62,commander:.75,elite:.81,midboss:1.01,queen:1.14}[role]||.6);
   const full=Math.ceil(96*scale*Math.SQRT2)+8;const cv=mkCanvas(full,full),ctx=cv.getContext('2d');
   ctx.imageSmoothingEnabled=false;ctx.translate(full/2,full/2);ctx.rotate(dir*Math.PI*2/16);
   const size=96*scale;ctx.drawImage(im,-size/2,-size/2,size,size);
@@ -68,7 +69,16 @@
   if(!imageCache.get(key(name,pose)))missing.push(key(name,pose));
   return{enabled,uniqueActors:bySpr.size,expected:bySpr.size*poses.length,loaded:metrics.loaded,
    missing:missing.slice(0,90),metrics:{...metrics},drawCache:rotated.size};}
- window.__AZ_TARGET_ART201={version:'20.1',enabled,preloadAll,verify,metrics,actors:[...bySpr.keys()]};
+ function directionAudit(){let checked=0,clipped=0,missing=0;
+  for(const [name,desc] of bySpr)if(desc.version===202)for(const pose of poses)for(let dir=0;dir<16;dir++){
+   const s=compose(name,pose,dir*Math.PI*2/16);if(!s){missing++;continue}checked++;
+   const cv=s.c,w=cv.width,h=cv.height,data=cv.getContext('2d').getImageData(0,0,w,h).data;
+   for(let x=0;x<w;x++)if(data[x*4+3]||data[((h-1)*w+x)*4+3]){clipped++;break}
+   for(let y=0;y<h;y++)if(data[(y*w)*4+3]||data[(y*w+w-1)*4+3]){clipped++;break}
+  }
+  return{checked,missing,clipped};
+ }
+ window.__AZ_TARGET_ART201={version:'20.1+22.0',enabled,preloadAll,verify,directionAudit,metrics,actors:[...bySpr.keys()]};
  // Start asynchronous requests after all module globals are ready.
  preloadAll();
 })();

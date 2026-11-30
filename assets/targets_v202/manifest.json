@@ -1,0 +1,192 @@
+{
+  "version": "22.0-golden-topdown",
+  "status": "pending-user-visual-approval",
+  "size": [
+    96,
+    96
+  ],
+  "ranks": [
+    "worker",
+    "soldier",
+    "commander",
+    "elite",
+    "midboss",
+    "queen"
+  ],
+  "poses": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt"
+  ],
+  "sprites": [
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/worker/idle.png",
+      "sha256": "7907bd014a97c29ef3d04e6e92a7cf59226c121f25451f06d06f52ea660ede08"
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/worker/walk.png",
+      "sha256": "ab8d64d3ad48bd5a273bc04d158201742ffadaff1076b1c5c2a1fa94f29ddf8b"
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/worker/attack.png",
+      "sha256": "0e6ea4507768e5b8e333d2f0f6fa24fe0f7a339643c1ba75dcf8cbae9745c7ef"
+    },
+    {
+      "family": "thorn20",
+      "rank": "worker",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/worker/hurt.png",
+      "sha256": "43ec32f98cf052a238843cb13536182beb86e118026cbec52d4ee5969da2b822"
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/soldier/idle.png",
+      "sha256": "cd9a6860fa9554424beb755d611816defcac60661b07cdbd052300d11ea064a5"
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/soldier/walk.png",
+      "sha256": "94345e8a294614776a80a4fcf2678d0c8720f629ef94f544ec3dc411daad3ff2"
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/soldier/attack.png",
+      "sha256": "bac9630656f141773bd9ad7eb46f523c3d6de0f04288f8da15e8da44f53d590f"
+    },
+    {
+      "family": "thorn20",
+      "rank": "soldier",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/soldier/hurt.png",
+      "sha256": "342c389b3547d049269a5fcd735cb38c8d4695b2c86312fbc5f3db0e26959514"
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/commander/idle.png",
+      "sha256": "30e0115e977e76d9af6093465aa61f9564d916496ff01c1f762561833660c7c8"
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/commander/walk.png",
+      "sha256": "1d86ce6c7451e80bd9aed781f45f45c3c5cd63fe243c1ae636de7e6b6a5fb4f0"
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/commander/attack.png",
+      "sha256": "27f510eb6cd36b5a9b3398bbecf57dc4085b8d3c703b8db6f97a363177e4cc5b"
+    },
+    {
+      "family": "thorn20",
+      "rank": "commander",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/commander/hurt.png",
+      "sha256": "4f9fea449037ff13b44ca1e48815168474cc9a03637e3be7d13d17ba83f43f49"
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/elite/idle.png",
+      "sha256": "4a00c734d9fe8883bf0e5c8763907bc43327368bd9d04ec1516b8d2e4b298240"
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/elite/walk.png",
+      "sha256": "0d41727aacb9f1d298885e46ce23f72ecfaf078d36a169042905b1b41db2c50d"
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/elite/attack.png",
+      "sha256": "0f35d1782fe6796ac42114a53ff53a746bffe386a3e5e832b6358b4f75171f58"
+    },
+    {
+      "family": "thorn20",
+      "rank": "elite",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/elite/hurt.png",
+      "sha256": "32f6cc45273c41677641a3b2d7f51555c51a5cccff75c26ea3c27f56a5875566"
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/midboss/idle.png",
+      "sha256": "3823ca8402f873fc2d98c188a3f45723151e40139eae5ce3519af48d573f4134"
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/midboss/walk.png",
+      "sha256": "f94fcef7b4f18b572183811fe3386c76b70a34bfef54164f6ea27d799f37e9ce"
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/midboss/attack.png",
+      "sha256": "0f823ec4729e188b414938e309ecfee6e3f194ce870a1d6a318be2d95e2633ee"
+    },
+    {
+      "family": "thorn20",
+      "rank": "midboss",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/midboss/hurt.png",
+      "sha256": "06de303324cf939684157e10a416f5f347354fc3697ca491f2c7aec45404e6e7"
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/queen/idle.png",
+      "sha256": "62afcdd135903e528ad8b8ac41bff3ce0d0d79a0b37228b30fb473137a8eeaa5"
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/queen/walk.png",
+      "sha256": "be158c4b809112ff2508b1d2104b3c644025f5145a68e507268818a5ec815148"
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/queen/attack.png",
+      "sha256": "2cbd50ef13e12fe36e2d14504b9e1584c60b523c94641ed590674f21cc8de31d"
+    },
+    {
+      "family": "thorn20",
+      "rank": "queen",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/queen/hurt.png",
+      "sha256": "b2da7000eb0d87a7750da17329fcd7187f195467a05be7d2cb9b5a607c240523"
+    }
+  ]
+}
