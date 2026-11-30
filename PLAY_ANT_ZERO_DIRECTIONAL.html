@@ -2256,7 +2256,7 @@ class Companion{
  revive(frac=0.38){this.down=false;this.downT=0;this.hp=Math.max(1,Math.round(this.maxHp*frac));this.inv=1.3;FX.ring(this.x,this.y,24,'#8affcf',0.4,2);Sfx.play('heal')}
 
  update(dt,w,p,mode){
-  this.inv=Math.max(0,this.inv-dt);if(this.down){this.downT-=dt;if(this.downT<=0&&mode==='run')this.revive();else return}
+  this.inv=Math.max(0,this.inv-dt);if(this.down){this.downT=Math.max(0,this.downT-dt);const medic=mode==='run'&&(G.sc.comps||[]).some(c=>c!==this&&!c.down&&c.role==='medic'&&Math.hypot(c.x-this.x,c.y-this.y)<100);if(this.downT<=0&&medic)this.revive();else return}
   const az279=mode==='run'?window.__AZ_FIELD_COMMAND279?.context?.(G.sc,this,w,p):null;
   const order=az279?.baseOrder||(mode==='run'?(G.sc.command||'follow'):'follow');
   const anchor=order==='rally'&&G.sc.rallyPoint?G.sc.rallyPoint:p;

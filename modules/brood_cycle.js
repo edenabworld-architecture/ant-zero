@@ -174,6 +174,7 @@ const AZBroodCycle=(()=>{
  function open(hub){
   const rows=()=>{
    const s=state(),a=[{n:'기본 친위대 편성 · 기존 시스템',d:'기존 수호병·사수·의무병 등 구매/교체 메뉴',right:'편성',kind:'old'}];
+   const q=window.__AZ_COMPANION_RULE306?.quote?.();if(q?.count)a.push({n:`부상 친위대 치료·충원 · ${q.count}개체`,d:`다음 출정 전 편성 회복 · 식량 ${q.food}, 수액 ${q.resin}`,right:'치료',kind:'replenish'});
    for(const k of Object.keys(KIND)){
     const n=s.stock.filter(v=>v.kind===k).length;
     a.push({n:`노획 ${KIND[k].name} · ${n}개`,d:`먹이 저장고 식량 ${KIND[k].food}으로 보육 시작 · 자동 진행은 전투방 클리어`,right:n?`부화 ${KIND[k].food}식량`:'미보유',off:!n,kind:'start',k});
@@ -185,6 +186,7 @@ const AZBroodCycle=(()=>{
    onPick:i=>{
     const r=rows()[i];if(!r||r.kind==='exit'){UI.close();return}
     if(r.kind==='old'){originalNursery(hub);const modal=UI.modal;if(modal?.onPick){const pick=modal.onPick;modal.onPick=function(){const v=pick.apply(this,arguments);hubSync(hub);return v}}return}
+    if(r.kind==='replenish'){msg(window.__AZ_COMPANION_RULE306.replenish(),hub,'부상 친위대를 치료하고 다음 원정 편성을 복구했습니다');open(hub);return}
     if(r.kind==='start'){msg(incubate(r.k),hub,'새로운 알·고치를 보육실에 입고했습니다');open(hub);return}
     if(r.kind==='unit')return openUnit(hub,r.id);
    },esc:()=>UI.close()});
