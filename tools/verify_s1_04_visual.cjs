@@ -1,0 +1,42 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),zlib=require('node:zlib'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p));
+const source=read('modules/target_native_art_v201.js').toString(),ecology=read('modules/faction_ecology_encounters_v282.js').toString();
+const block=ecology.split('const DATA={')[1]?.split('\n };')[0]||'';
+const factions=[...block.matchAll(/^  ([a-z_]+):\[/gm)].map(m=>m[1]);
+assert.equal(factions.length,23,'target colony roster changed');
+const shipped=['thorn20','tide20','ossuary20'],roles=['worker','soldier','commander','elite','midboss','queen'],poses=['idle','walk','attack','hurt'];
+assert(source.includes("const shipped=new Set(['thorn20','tide20','ossuary20'])"),'actual sprite ownership changed');
+const retired=new Set(['thorn20_worker','tide20_worker','ossuary20_worker','thorn20_soldier','ossuary20_soldier']);
+const retiredBlock=source.match(/const retired=new Set\(\[([^\]]+)\]\)/)?.[1]||'';
+for(const id of retired){assert(retiredBlock.includes("'"+id+"'"),'rejected actor was re-enabled: '+id);
+ const [family,role]=id.split('_');for(const pose of poses)assert(!fs.existsSync(path.join(root,'assets/targets_v201',family,role,pose+'.png')),'rejected sprite file returned: '+id+'/'+pose);}
+function alphaBounds(b){
+ const w=b.readUInt32BE(16),h=b.readUInt32BE(20),stride=w*4;assert.equal(b[24],8);assert.equal(b[25],6,'sprite must be RGBA');
+ const chunks=[];for(let p=8;p+12<=b.length;){const n=b.readUInt32BE(p),tag=b.toString('ascii',p+4,p+8);if(tag==='IDAT')chunks.push(b.subarray(p+8,p+8+n));p+=n+12;if(tag==='IEND')break}
+ const raw=zlib.inflateSync(Buffer.concat(chunks)),out=Buffer.alloc(stride*h);let count=0;
+ for(let y=0;y<h;y++){const base=y*(stride+1),filter=raw[base],off=y*stride;assert(filter>=0&&filter<=4);
+  for(let x=0;x<stride;x++){const a=x>=4?out[off+x-4]:0,b=y?out[off-stride+x]:0,c=y&&x>=4?out[off-stride+x-4]:0;
+   const p=a+b-c,pa=Math.abs(p-a),pb=Math.abs(p-b),pc=Math.abs(p-c);
+   const prior=filter===1?a:filter===2?b:filter===3?((a+b)>>1):filter===4?(pa<=pb&&pa<=pc?a:pb<=pc?b:c):0;
+   out[off+x]=(raw[base+x+1]+prior)&255;
+  }
+  for(let x=3;x<stride;x+=4)if(out[off+x])count++;
+ }
+ assert.equal(out[3],0,'top-left must be transparent');assert.equal(out[(w*h-1)*4+3],0,'bottom-right must be transparent');
+ return count;
+}
+const hashes=new Set();
+for(const family of shipped)for(const role of roles)if(!retired.has(family+'_'+role))for(const pose of poses){
+ const file=`assets/targets_v201/${family}/${role}/${pose}.png`,b=read(file);
+ assert.equal(b.toString('hex',0,8),'89504e470d0a1a0a',file+' signature');
+ assert.equal(b.readUInt32BE(16),96,file+' width');assert.equal(b.readUInt32BE(20),96,file+' height');
+ const pixels=alphaBounds(b);assert(pixels>30&&pixels<96*96*.8,file+' transparent cutout');
+ hashes.add(crypto.createHash('sha256').update(b).digest('hex'));
+}
+assert.equal(hashes.size,52,'duplicate or retired native target sprite content');
+const manifest=JSON.parse(read('assets/targets_v201/manifest.json').toString());
+assert.equal(manifest.sprites.length,52,'rejected entries remain in manifest');
+for(const item of manifest.sprites)assert(!retired.has(item.family+'_'+item.rank),'rejected manifest entry: '+item.path);
+assert(source.includes('return prior.apply(this,arguments)'),'non-shipped actor fallback missing');
+console.log('S1-04 art coverage: 23 factions; 5 rejected actor roles retired, 52 surviving PNG poses, 20 procedural families');

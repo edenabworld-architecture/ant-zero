@@ -49,4 +49,5 @@ if (missing.length || invalid.length) {
 require('./verify_s3_art_contract.cjs');
 require('./verify_s1_01_species.cjs');
 require('./verify_s1_02_03_hierarchy.cjs');
+require('./verify_s1_04_visual.cjs');
 console.log('ANT//ZERO package preflight OK');

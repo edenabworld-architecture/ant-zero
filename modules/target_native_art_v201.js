@@ -17,9 +17,12 @@
  // The v20.3 families deliberately use the original palette/SPEC renderer;
  // do not request nonexistent PNGs or manufacture replacement images.
  const shipped=new Set(['thorn20','tide20','ossuary20']);
+ // User-rejected source designs: retire every pose of these actor roles so
+ // idle/movement/attack/hurt cannot switch between rejected and fallback art.
+ const retired=new Set(['thorn20_worker','tide20_worker','ossuary20_worker','thorn20_soldier','ossuary20_soldier']);
  for(const {f} of Object.values(api.COLONIES)){
   if(!shipped.has(f))continue;
-  for(const role of roles)bySpr.set(f+'_'+role,{family:f,role});
+  for(const role of roles)if(!retired.has(f+'_'+role))bySpr.set(f+'_'+role,{family:f,role});
  }
  const imageCache=new Map(),rotated=new Map(),busy=new Set();
  const maxRotated=192,failed=new Set();
