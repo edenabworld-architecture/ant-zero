@@ -1,0 +1,18 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..');let saves=0;
+const registry={names:()=>['origin','fungal','war'],state:()=>({learned:{origin:1,fungal:1}}),detail:id=>({id,name:id.toUpperCase()})};
+const ctx={Save:{data:{resin:40},save(){saves++;return true}},window:{__AZ_QUEEN_GENOME262:registry},crypto:{randomUUID:(()=>{let n=0;return()=>`dna-${++n}`})()},Math,Date,JSON};
+vm.runInNewContext(fs.readFileSync(path.join(root,'modules/individual_continuity_v1.js'),'utf8'),ctx);const I=ctx.window.__AZ_INDIVIDUAL;
+assert.deepEqual(Array.from(I.availableLineages()),['origin','fungal']);
+const a=I.ensure();I.capture({lvl:4,hp:80,maxhp:100,dna:0,geneSamples:{},equip:{},picks:{},relics:[]},'return');
+assert.equal(I.choose('new',40,['origin','war']).ok,false);assert.equal(I.ensure().id,a.id);
+assert.equal(I.choose('new',40,['origin','origin']).ok,false);assert.equal(I.ensure().id,a.id);
+assert.equal(I.choose('new',40,['origin','fungal']).ok,true);const b=I.ensure();assert.notEqual(b.id,a.id);assert.equal(b.blueprint.lineages.length,2);
+for(const row of b.blueprint.lineages)assert(row.expression>=1&&row.expression<=3);
+const stored=JSON.stringify(b.blueprint);I.ensure();assert.equal(JSON.stringify(I.ensure().blueprint),stored);
+I.capture({lvl:1,hp:100,maxhp:100,dna:0,geneSamples:{},equip:{},picks:{},relics:[]},'return');assert.equal(I.choose('new',40,[]).ok,true);assert.equal(I.ensure().blueprint.lineages.length,0);
+ctx.Save.data.queenGenome262=undefined;registry.state=()=>({learned:{origin:1,fungal:1,war:1}});I.capture({lvl:1,hp:100,maxhp:100,dna:0,geneSamples:{},equip:{},picks:{},relics:[]},'return');assert.equal(I.choose('new',40,['origin','fungal','war']).ok,true);assert.equal(I.ensure().blueprint.lineages.length,3);
+ctx.Save.data.individual={version:1,id:'legacy',variant:0,birth:I.rollBirth(),status:'active',state:null};assert.equal(I.ensure().blueprint.lineages.length,0);
+ctx.Save.data.individual.blueprint={version:1,lineages:[{id:'war',expression:99}]};assert.equal(I.ensure().blueprint.lineages.length,0);
+console.log('DNA blueprint OK: researched-only, unique, bounded, persisted, base birth');
