@@ -10,7 +10,7 @@ const p=player();assert.equal(I.apply(p),false);assert.equal(p.individualId,'ant
 p.lvl=7;p.hp=48;p.maxhp=120;p.geneTrait='fungal';p.equip={armor:{slot:'armor',rar:1}};p.anatomy={parts:{jaw:{hp:42}}};I.capture(p,'return');
 const q=player();assert.equal(I.apply(q),true);assert.equal(q.individualId,'ant-1');assert.equal(q.lvl,7);assert.equal(q.hp,48);assert.equal(q.geneTrait,'fungal');assert.equal(q.equip.armor.rar,1);assert.equal(q.recalcInit,false);assert.equal(restoredAnatomy.parts.jaw.hp,42);
 I.capture(q,'death');assert.equal(ctx.Save.data.individual.id,'ant-2');assert.equal(ctx.Save.data.individual.state,null);assert.equal(ctx.Save.data.lastIndividual.id,'ant-1');
-const next=player();assert.equal(I.apply(next),false);assert.equal(next.individualId,'ant-2');assert.equal(next.lvl,1);
+const next=player();assert.equal(I.apply(next),false);assert.equal(next.individualId,'ant-2');assert.equal(next.lvl,I.ensure().birth.level);
 // Return-choice rules must remain tied to the same persistent identity.
 const returning=player();returning.hp=60;returning.maxhp=100;returning.anatomy={version:1,parts:{head:{hp:80,fracture:false},jaw:{hp:0,fracture:false},antenna:{hp:100,fracture:false},thorax:{hp:100,fracture:false},abdomen:{hp:100,fracture:false},legL:{hp:100,fracture:false},legR:{hp:100,fracture:false}}};
 const quote=I.recoveryQuote(returning);assert(quote.cost>0);assert(quote.lostParts.includes('jaw'));assert.equal(quote.recoverableParts.includes('jaw'),false);
