@@ -38,7 +38,8 @@
   for(const k of Object.keys(TABLE))d.rankTrophies[k]=clamp(Math.floor(Number(src[k])||0),0,99999);
   d.rankDropHistory=Array.isArray(d.rankDropHistory)?d.rankDropHistory.filter(x=>x&&TABLE[x.tier]&&typeof x.name==='string').slice(-12):[];return r;
  };
- function award(s,e,key){const row=TABLE[key];if(!row||!s?.world||s.training)return false;
+ function award(s,e,key){const row=TABLE[key];if(!row||!s?.world||s.training||e.__rankLoot110Awarded)return false;
+  e.__rankLoot110Awarded=true;
   const room=Math.max(0,s.layer||0),resin=row.resin+Math.floor(room*.6),shards=row.shards+(s.hard&&key==='emperor'?1:0);
   if(s.world.pickups.length<450)s.world.pickups.push(new Pickup('resin',e.x,e.y,resin));
   for(let i=0;i<shards&&s.world.pickups.length<455;i++)s.world.pickups.push(new Pickup('shard',e.x+(i-1)*4,e.y,1));
