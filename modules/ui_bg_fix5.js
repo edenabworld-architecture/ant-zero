@@ -31,10 +31,8 @@
   const selected=[];for(const l of lights){if(selected.length===3)break;if(selected.some(p=>Math.hypot(p.x-l.x,p.y-l.y)<165))continue;selected.push(l)}
   g.save();clip();g.clip();g.imageSmoothingEnabled=false;for(const l of selected){g.drawImage(im,Math.round(l.x-64),Math.round(l.y-48));}g.restore();stats.lights32=(stats.lights32||0)+selected.length;}
  function tunnel(g,path,kind){const newWall=ready('env34_'+kind+'_wall'),native=newWall||ready('terrain31_'+kind);
-  if(kind==='combat'&&typeof path.visualAt==='function'&&window.__AZ_WALL_R04?.renderCorridor){
-   const horizontal=path.orientation==='horizontal',length=horizontal?path.x1-path.x0:path.y1-path.y0,start=horizontal?path.x0:path.y0,poly=[];
-   for(let u=0;u<=length;u+=8){const a=Math.min(u,length),v=path.visualAt(a);poly.push(horizontal?[start+a,v.center-v.half]:[v.center-v.half,start+a])}
-   for(let u=length;u>=0;u-=8){const v=path.visualAt(u);poly.push(horizontal?[start+u,v.center+v.half]:[v.center+v.half,start+u])}
+  if(kind==='combat'&&path.tunnelProfile?.polygon&&window.__AZ_WALL_R04?.renderCorridor){
+   const horizontal=path.orientation==='horizontal',length=horizontal?path.x1-path.x0:path.y1-path.y0,poly=path.tunnelProfile?.polygon(8);
    const mouth=horizontal?68:76;
    g.save();g.beginPath();if(horizontal)g.rect(path.x0+mouth,path.y0-48,length-mouth*2,192);else g.rect(path.x0-48,path.y0+mouth,206,length-mouth-48);g.clip();
    const started=performance.now(),painted=window.__AZ_WALL_R04.renderCorridor(g,poly);g.restore();

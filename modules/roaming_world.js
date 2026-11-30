@@ -91,13 +91,12 @@ const SliceRoamingWorld=(()=>{
    const start=horizontal?path.x0:path.y0,length=(horizontal?path.x1:path.y1)-start;
    const center=horizontal?(path.y0+path.y1)/2:(path.x0+path.x1)/2;
    const halfBase=horizontal?(path.y1-path.y0)/2:(path.x1-path.x0)/2;
-   const phase=((path.from*17+path.to*29+seed)%19)/3;
-   path.visualAt=u=>{const t=u/length,flare=7*(Math.abs(2*t-1)**2),bend=3*Math.sin(t*Math.PI*2+phase)*Math.sin(t*Math.PI);
-    return {center:Math.round(center+bend),half:Math.round(halfBase+7+flare+2*Math.sin(t*19+phase))}};
+   const profile=window.__AZ_TUNNEL_GEOMETRY362.profile({length,center,widths:[halfBase+14,halfBase+7,halfBase+14],seed:seed+path.from*17+path.to*29,origin:start,orientation:path.orientation});
+   path.visualAt=profile.sample;path.tunnelProfile=profile;
    // Native expedition floor is copied in narrow slices so it follows the
    // excavation rather than painting a second rectangular room over the join.
    for(let u=0;u<length;u++){
-    const a=start+u,v=path.visualAt(u),lo=v.center-v.half,span=v.half*2;
+    const a=profile.axis(u),v=profile.sample(u),lo=v.center-v.half,span=v.half*2;
     g.globalAlpha=Math.min(1,u/16,(length-1-u)/16);
     if(horizontal)g.drawImage(source,224+(u%160),158,1,94,a,lo,1,span);
     else g.drawImage(source,253,132+(u%92),134,1,lo,a,span,1);

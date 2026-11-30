@@ -282,7 +282,9 @@
  const oldFront=RunScene.prototype.drawFront;
  RunScene.prototype.drawFront=function(c){const out=oldFront?.apply(this,arguments),w=this.world;
   if(!w||!c||UI.active||this.training)return out;
-  let near=null,distance=70;
+  // Keep prop hints out of the combat focal area while an enemy is engaging.
+  const engaged=!this.cleared&&(w.enemies||[]).some(e=>!e.dead&&e.spawnT<=0&&dist(this.player.x,this.player.y,e)<95);
+  let near=null,distance=engaged||this.player.moving?0:36;
   for(const p of w.props||[]){if(p.dead){if((p.az328EffectT||0)>0||(p.az328FieldT||0)>0){
     const r=p.kind==='spore_sac'?58:39;
     c.save();c.strokeStyle=p.kind==='acid_sac'?'#97f978':p.kind==='spore_sac'?'#cfaaed':'#bedf95';

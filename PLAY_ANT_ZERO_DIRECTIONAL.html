@@ -644,7 +644,10 @@ function genRoom(kind,seed){
  /* biome decor */
  const decorN=kind==='hub'?34:30;
  for(let i=0;i<decorN;i++){const t=rng()*TAU,r=B.R(t)*R(0.78,0.93),x=B.cx+Math.cos(t)*B.rx*r,y=B.cy+Math.sin(t)*B.ry*r;if(!inside(x,y,8))continue;
-  const n=rndSeed(rng,3,6),native=kind!=='hub'&&window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_objects');if(native&&i%2===0)window.__AZ_UI_BG5.object(c,kind,'decor',x,y,34+(i%4)*4);for(let k=0;k<n;k++){const mx=x+R(-9,9),my=y+R(-5,5),s=rndSeed(rng,2,5);if(!native)drawMushroom(c,mx,my,s,bio.mush)}lights.push({x,y:y-4,r:R(34,56),col:bio.glow,a:0.55,fl:rng()*6})}
+  const n=rndSeed(rng,3,6),native=kind!=='hub'&&window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_objects'),visible=['hub','rest','relic'].includes(kind)||i<16;
+  if(visible&&native&&i%2===0)window.__AZ_UI_BG5.object(c,kind,'decor',x,y,34+(i%4)*4);
+  for(let k=0;k<n;k++){const mx=x+R(-9,9),my=y+R(-5,5),s=rndSeed(rng,2,5);if(visible&&!native)drawMushroom(c,mx,my,s,bio.mush)}
+  const light={x,y:y-4,r:R(34,56),col:bio.glow,a:0.55,fl:rng()*6};if(visible)lights.push(light)}
  /* resin puddles + husks */
  for(let i=0;i<4;i++){const x=R(80,560),y=R(90,320);if(!inside(x,y,16))continue;const rx=R(8,16),ry=R(4,8);if(kind==='hub'||!window.__AZ_UI_BG5?.object?.(c,kind,'resin',x,y,Math.round(rx*2.7)))pEll(c,x,y,rx,ry,pal('rgba(232,150,44,.55)','rgba(120,60,10,.6)','rgba(255,230,140,.7)'),true)}
  for(let i=0;i<5;i++){const x=R(70,570),y=R(90,330);if(!inside(x,y,12))continue;if(kind!=='hub'&&window.__AZ_UI_BG5?.object?.(c,kind,'husk',x,y,25+(i%3)*4))continue;const s=SPEC.worker;c.globalAlpha=0.5;drawAnt(c,x,y,{...s,pal:pal('#3a2a34','#24181e','#4a3a44',{acc:'#4a3a44',eye:'#24181e',glint:'#24181e'}),f:[]},0,false,false);c.globalAlpha=1}
@@ -1898,7 +1901,9 @@ class Player{
  draw(c){
   Spr.shadow(c,this.x,this.y+7,8,3.5,0.45);
   for(const t of this.trail){const s=(window.__AZ_DIRECTIONAL?.get(this.sprite,t.a,'walk',0))||Spr.ant(this.sprite,t.a,0,false,false);c.globalAlpha=t.t/0.18*0.35;Spr.draw(c,Spr.tint(s,'#ffd96a'),t.x,t.y);c.globalAlpha=1}
-  c.globalCompositeOperation='lighter';c.drawImage(glow(26,'rgba(255,200,90,0.35)'),Math.round(this.x-26),Math.round(this.y-24));c.globalCompositeOperation='source-over';
+  // S3-04: a compact ground cue stays readable without washing nearby enemy
+  // telegraphs and pickups in a broad yellow glow.
+  if(G.sc instanceof RunScene){c.save();const x=Math.round(this.x),y=Math.round(this.y+5);c.beginPath();c.ellipse(x,y,12,7,0,0,TAU);c.strokeStyle='#17121c';c.lineWidth=3;c.stroke();c.strokeStyle='#f1dfb7';c.lineWidth=1;c.stroke();c.fillStyle='#fff0cb';c.fillRect(x-1,y+7,3,1);c.restore()}
   const blink=this.inv>0&&(this.hurtAnimT||0)<=0&&((G.time*24)|0)%2===0;
   let s=(window.__AZ_DIRECTIONAL?.sprite(this,window.__AZ_DIRECTIONAL.getPose(this)))||Spr.ant(this.sprite,this.face,this.walk,this.openT>0,this.moving);s=AZ_WEAPON_ART.playerSprite(s,this);if(this.flash>0)s=Spr.flash(s);
   const lg=this.lunge*3,ox=Math.cos(this.face)*lg,oy=Math.sin(this.face)*lg;
@@ -2314,7 +2319,8 @@ Enemy.prototype.draw=function(c){
  }
  if(this.dnaCarrier&&(this.type==='elite'||this.D.eliteGate)){const pu=0.5+0.5*Math.sin(G.time*5),bx=this.x-Math.cos(this.face)*this.r*0.9,by=this.y-Math.sin(this.face)*this.r*0.9;c.globalCompositeOperation='lighter';c.drawImage(glow(14,`rgba(185,255,114,${0.4+0.4*pu})`),Math.round(bx-14),Math.round(by-14));c.globalCompositeOperation='source-over'}
  if(this.stun>0){for(let i=0;i<3;i++){const a=G.time*6+i*2.1;P(c,this.x+Math.cos(a)*7,this.y-this.r-4+Math.sin(a)*2,'#fff25c',2,2)}}
- if(this.type!=='queen'&&this.hp<this.maxhp&&this.spawnT<=0){const w=this.type==='elite'||this.D.eliteGate?30:14,x=Math.round(this.x-w/2),y=Math.round(this.y-this.r-8);P(c,x-1,y-1,'#0a0610',w+2,4);P(c,x,y,'#3a1822',w,2);P(c,x,y,this.type==='elite'?'#ffd96a':'#ff6a7a',Math.max(1,Math.round(w*this.hp/this.maxhp)),2)}
+ const hero=G.sc?.player,focus=!hero||Math.hypot(this.x-hero.x,this.y-hero.y)<145;
+ if(this.type!=='queen'&&this.hp<this.maxhp&&this.spawnT<=0&&(focus||this.type==='elite'||this.D.eliteGate)){const w=this.type==='elite'||this.D.eliteGate?30:14,x=Math.round(this.x-w/2),y=Math.round(this.y-this.r-8);P(c,x-1,y-1,'#0a0610',w+2,4);P(c,x,y,'#3a1822',w,2);P(c,x,y,this.type==='elite'?'#ffd96a':'#ff6a7a',Math.max(1,Math.round(w*this.hp/this.maxhp)),2)}
 };
 
 Enemy.prototype.ai_guardian=Enemy.prototype.ai_elite;
@@ -9167,6 +9173,7 @@ async function boot(){
 <script src="modules/hive_save_route_gate_v351.js"></script>
 <script src="modules/hive_claude_slice_v359.js"></script>
 <script src="modules/hive_large_h2_v360.js"></script>
+<script src="modules/shared_tunnel_geometry_v362.js"></script>
 <script src="modules/hive_native_parity_v361.js"></script>
 <script src="modules/roaming_world.js"></script>
 <script src="modules/roaming_game_integration.js"></script>

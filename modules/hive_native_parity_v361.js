@@ -96,13 +96,10 @@
   // are the material owners; a separate smooth mud overlay is not used.
   const hor=side==='left'||side==='right';
   const length=hor?125:108,outer=side==='left'||side==='top';
-  const axis=u=>outer?u:(length-1-u);
   const center=hor?180:320;
-  const shift=u=>Math.round((surface?5:3)*Math.sin(Math.PI*u/(length-1))*Math.sin(u*.045+(seed%13)));
-  const half=u=>surface?Math.round(19+25*Math.pow(u/(length-1),1.35)+2*Math.sin(u*.105)):Math.round(31+12*Math.pow(u/(length-1),2)+1.5*Math.sin(u*.105));
-  const lo=u=>center+shift(u)-half(u),hi=u=>center+shift(u)+half(u);
+  const profile=window.__AZ_TUNNEL_GEOMETRY362.profile({length,center,widths:surface?[19,27,44]:[31,34,43],seed,origin:0,orientation:hor?'horizontal':'vertical',reverse:!outer});
   for(let u=0;u<length;u++){
-   const a=axis(u),l=lo(u),h=hi(u),fade=Math.min(1,(length-1-u)/22);
+   const a=profile.axis(u),v=profile.sample(u),l=v.center-v.half,h=v.center+v.half,fade=Math.min(1,(length-1-u)/22);
    g.globalAlpha=fade;
    if(hor)g.drawImage(native,236+(a%120),145,1,90,a,l,1,h-l);
    else g.drawImage(native,266,130+(a%90),88,1,l,a,h-l,1);
@@ -110,9 +107,7 @@
   }
   g.globalAlpha=1;
   const wall=window.__AZ_WALL_R04;if(!wall?.renderCorridor)return;
-  const poly=[];
-  for(let u=0;u<length;u+=6){const a=axis(u);poly.push(hor?[a,lo(u)]:[lo(u),a])}
-  for(let u=length-1;u>=0;u-=6){const a=axis(u);poly.push(hor?[a,hi(u)]:[hi(u),a])}
+  const poly=profile.polygon(6);
   g.save();g.beginPath();
   if(hor)g.rect(outer?0:W-90,102,90,156);
   else if(surface){g.moveTo(238,0);g.lineTo(402,0);for(let x=402;x>=238;x-=8)g.lineTo(x,48+Math.round(4*Math.sin(x*.21)));g.closePath()}

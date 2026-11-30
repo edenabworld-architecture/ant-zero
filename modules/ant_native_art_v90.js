@@ -87,7 +87,8 @@
     c.beginPath();c.arc(e.x,e.y,e.r+11,-Math.PI/2,-Math.PI/2+2*Math.PI*(1-Math.min(1,Math.max(0,e.st/1.1))));c.stroke();
    }
   }else{
-   if(e.hp<e.maxhp&&e.spawnT<=0){
+   const hero=G.sc?.player;
+   if(e.hp<e.maxhp&&e.spawnT<=0&&(!hero||Math.hypot(e.x-hero.x,e.y-hero.y)<145)){
     const x=Math.round(e.x-12),y=Math.round(e.y-e.r-8);
     c.fillStyle='#0c0d16';c.fillRect(x-1,y-1,26,5);
     c.fillStyle='#51333e';c.fillRect(x,y,24,3);
