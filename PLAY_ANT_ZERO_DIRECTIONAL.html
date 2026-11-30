@@ -2375,13 +2375,13 @@ const AZ_COMBAT_BALANCE12=Object.freeze({
 /* G1.15 active-campaign/economy contract.
  * The save format and seven-layer world stay authoritative; M1-M4 in the
  * separate three-floor GAME_BIBLE are production milestones, not this run mode.
- * Preserve the prior 60% loss/withdrawal settlement and avoid corrupted
+ * Apply separate victory, withdrawal and death outcomes and avoid corrupted
  * checkpoint values subtracting lifetime resources or generating NaN. */
 const AZ_CAMPAIGN_ECONOMY_G115=Object.freeze({
  floors:7,model:'7-floor-live',threeFloorReference:'separate-design-only',
- winRate:1,deathRate:0.6,withdrawRate:0.6,
+ winRate:1,deathRate:0,withdrawRate:0.9,
  cleanLoot(v){const n=Number(v);return Number.isFinite(n)?Math.max(0,Math.min(99999999,Math.floor(n))):0},
- rate(win,quit){return win?1:quit?0.6:0.6}
+ rate(win,quit){return win?1:quit?0.9:0}
 });
 /* ---- manual mouse aim + four distinctive biological weapons ---- */
 Player.prototype.aimAngle=function(w){
@@ -3984,7 +3984,7 @@ class RunScene{
    UI.open({type:'cards',title:'친위대 전술 지휘',sub:roster,cw:270,footer:'TAB · 클릭/1~4로 전술 변경 · Esc 복귀',cards:orders.map(c=>({...c,note:this.command===c.key?'● 현재 명령':'전술 변경',noteC:this.command===c.key?COL.green:COL.gold})),onPick:i=>{this.command=orders[i].key;if(this.command==='rally'&&!this.rallyPoint)this.rallyPoint={x:this.player.x,y:this.player.y};UI.close();Sfx.play('click');HUD.say('군체 전술 변경',COL.cyan,orders[i].title);if(!this.training&&Save.data.run){Save.data.run.command=this.command;Save.data.run.rallyPoint=this.rallyPoint;Save.save()}},esc:()=>UI.close()});
  }
  finishTraining(win){if(this.done)return;this.done=true;Music.stop();UI.open({type:'info',title:win?'훈련 완료':'훈련 종료',lines:[`훈련 처치: ${this.roomKills||0} / ${this.quota}`,`전투기관: ${{jaw:'탄성 큰턱',spit:'산성 분비낭',ram:'방패머리 충각',lance:'신경독 바늘턱'}[this.player.weapon]}`, '원정 보상·전투 기록·재화는 변경되지 않습니다.'],btn:'군체 허브로 귀환',count:()=>1,onPick:()=>{UI.close();go(new HubScene())},esc:()=>{UI.close();go(new HubScene())}})}
- finish(win,quit){if(this.training){this.finishTraining(win);return}if(this.done)return;this.done=true;const S=Save.data,p=this.player;S.run=null;S.tutorial=false;const R=AZ_CAMPAIGN_ECONOMY_G115,bonus=win?(60+(this.hard?40:0)):0,mul=R.rate(win,quit),hm=this.hard?1.6:1;const cm=this.contract==='nightmare'?1.8:this.contract&&this.contract!=='none'?1.35:1;const earned=R.cleanLoot((R.cleanLoot(this.resinRun)*mul*hm*cm+bonus*hm*cm)*campaignReward(this.campaign));
+ finish(win,quit){if(this.training){this.finishTraining(win);return}if(this.done)return;this.done=true;const S=Save.data,p=this.player;const retreatLoss=quit?(p.__azRetreatLossOnce||(p.__azRetreatLossOnce=window.__AZ_INDIVIDUAL?.retreatLoss(p))):null;S.run=null;S.tutorial=false;const R=AZ_CAMPAIGN_ECONOMY_G115,bonus=win?(60+(this.hard?40:0)):0,mul=R.rate(win,quit),hm=this.hard?1.6:1;const cm=this.contract==='nightmare'?1.8:this.contract&&this.contract!=='none'?1.35:1;const earned=R.cleanLoot((R.cleanLoot(this.resinRun)*mul*hm*cm+bonus*hm*cm)*campaignReward(this.campaign));
   const unlockBefore=CAMPAIGN_ORDER.filter(k=>campaignUnlocked(S,k));S.resin=R.cleanLoot(R.cleanLoot(S.resin)+earned);const earnedShards=R.cleanLoot((R.cleanLoot(this.shardsRun)*mul+(win?5:0))*campaignReward(this.campaign));S.shards=R.cleanLoot(R.cleanLoot(S.shards)+earnedShards);S.stats.runs++;S.stats.kills+=p.kills;S.stats.bestRooms=Math.max(S.stats.bestRooms,this.rooms);if(win){S.campaignWins=Object.assign({origin:0,fungal:0,war:0,flood:0,ancient:0},S.campaignWins||{});const firstClear=S.campaignWins[this.campaign]===0;
    S.campaignWins[this.campaign]=(S.campaignWins[this.campaign]||0)+1;
    if(firstClear&&this.campaign!=='origin'){

@@ -11,5 +11,16 @@ p.lvl=7;p.hp=48;p.maxhp=120;p.geneTrait='fungal';p.equip={armor:{slot:'armor',ra
 const q=player();assert.equal(I.apply(q),true);assert.equal(q.individualId,'ant-1');assert.equal(q.lvl,7);assert.equal(q.hp,48);assert.equal(q.geneTrait,'fungal');assert.equal(q.equip.armor.rar,1);assert.equal(q.recalcInit,false);assert.equal(restoredAnatomy.parts.jaw.hp,42);
 I.capture(q,'death');assert.equal(ctx.Save.data.individual.id,'ant-2');assert.equal(ctx.Save.data.individual.state,null);assert.equal(ctx.Save.data.lastIndividual.id,'ant-1');
 const next=player();assert.equal(I.apply(next),false);assert.equal(next.individualId,'ant-2');assert.equal(next.lvl,1);
+// Return-choice rules must remain tied to the same persistent identity.
+const returning=player();returning.hp=60;returning.maxhp=100;returning.anatomy={version:1,parts:{head:{hp:80,fracture:false},jaw:{hp:0,fracture:false},antenna:{hp:100,fracture:false},thorax:{hp:100,fracture:false},abdomen:{hp:100,fracture:false},legL:{hp:100,fracture:false},legR:{hp:100,fracture:false}}};
+const quote=I.recoveryQuote(returning);assert(quote.cost>0);assert(quote.lostParts.includes('jaw'));assert.equal(quote.recoverableParts.includes('jaw'),false);
+const oldId=I.ensure().id;I.capture(returning,'return');assert.equal(I.ensure().pendingChoice,true);assert.equal(I.ensure().id,oldId);
+assert.equal(I.choose('continue',0).ok,true);assert.equal(I.ensure().id,oldId);assert.equal(I.ensure().state.hp,60);
+I.capture(returning,'return');assert.equal(I.choose('new',0).ok,true);assert.notEqual(I.ensure().id,oldId);
+ctx.Save.data.resin=100;I.capture(returning,'return');const paidQuote=I.recoveryQuote(I.ensure().state),paid=I.choose('continue',100);assert.equal(paid.ok,true);assert.equal(paid.paid,paidQuote.cost);assert.equal(ctx.Save.data.resin,100-paidQuote.cost);assert.equal(I.ensure().state.hp,100);assert.equal(I.ensure().state.anatomy335.parts.head.hp,100);assert.equal(I.ensure().state.anatomy335.parts.jaw.hp,0);
+I.capture(returning,'return');const beforeFailure=JSON.stringify(ctx.Save.data);ctx.Save.save=()=>false;assert.equal(I.choose('new',0).ok,false);assert.equal(JSON.stringify(ctx.Save.data),beforeFailure);ctx.Save.save=()=>true;
+const cargo={dna:19,geneSamples:{origin:9,fungal:4}};const loss=I.retreatLoss(cargo);assert.equal(cargo.dna,17);assert.equal(loss.dna,2);assert.equal(Object.values(cargo.geneSamples).reduce((a,b)=>a+b,0),12);
 const html=fs.readFileSync(path.join(root,'PLAY_ANT_ZERO_DIRECTIONAL.html'),'utf8');assert.match(html,/modules\/individual_continuity_v1\.js/);assert.match(html,/__AZ_INDIVIDUAL\?\.capture\(p,!win&&!quit\?'death':'return'\)/);
+const economySource=html.match(/const AZ_CAMPAIGN_ECONOMY_G115=Object\.freeze\(\{[\s\S]*?\n\}\);/)?.[0];assert(economySource);
+const economy=vm.runInNewContext(`${economySource}; AZ_CAMPAIGN_ECONOMY_G115`);assert.equal(economy.rate(true,false),1);assert.equal(economy.rate(false,true),.9);assert.equal(economy.rate(false,false),0);
 console.log('individual continuity OK: birth, return, anatomy, death, next birth');
