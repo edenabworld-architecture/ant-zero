@@ -46,4 +46,5 @@ if (missing.length || invalid.length) {
   for (const item of invalid) console.error('INVALID', item);
   process.exit(1);
 }
+require('./verify_s3_art_contract.cjs');
 console.log('ANT//ZERO package preflight OK');

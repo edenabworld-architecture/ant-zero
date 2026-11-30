@@ -1,0 +1,25 @@
+{
+  "version": "S3-06-2026-11-30",
+  "world": {"width": 640, "height": 360},
+  "display": {"scale": 2, "filter": "nearest"},
+  "baseline": "thorn_savanna first combat room; hive follows expedition R02/R04",
+  "assets": {
+    "ground": {"path": "assets/az_random_ground_r02/sand_ground.png", "width": 512, "height": 128, "sha256": "39A6AD8E15B45CAB6EE88861D2FC90B0BD5E607AAE70CBC4520331943CE6C7D7"},
+    "wallNorth": {"path": "assets/az_wall_r04_depth/sand_N.png", "width": 51, "height": 28, "sha256": "16C8D5B0AD2B6BA54D0EB5B968843226086C067BDB54C6645791A8743C0D3B89"},
+    "wallEast": {"path": "assets/az_wall_r04_depth/sand_E.png", "width": 22, "height": 37, "sha256": "72AD1B7EEF0769167315661C57A2F85AD675BA3AAB8A63BCD234D065DABC1E49"},
+    "queen": {"path": "assets/hive_shared/queen_frail_priestess_pf80.png", "width": 80, "height": 64, "sha256": "0EFE35215455716FCA7613DC68903DE0D247BEABE78E128A5258D16EA8DCC321"}
+  },
+  "roles": {
+    "terrain": {"floorTile": 128, "wallNativeSize": true, "priority": 4},
+    "queen": {"worldWidth": 80, "worldHeight": 64, "maxOpaqueColors": 10, "priority": 1},
+    "player": {"currentSourceL": 26, "target": "W1 directional art review pending", "priority": 1},
+    "workerEnemy": {"currentSourceL": 19, "target": "S3-15 readability review pending", "priority": 2},
+    "soldierEnemy": {"currentSourceL": 26, "target": "S3-15 readability review pending", "priority": 2},
+    "warning": {"priority": 1, "colorFamily": "warm red/pink", "aboveTerrainBelowActors": true},
+    "pickup": {"priority": 3, "colorFamily": "warm amber or DNA cyan"},
+    "decoration": {"priority": 4, "colorFamily": "desaturated soil/fungus"}
+  },
+  "pixel": {"clusterPixels": [1, 3], "baseShadeSteps": 3, "transparentCutout": true, "softHaloOnCharacters": false},
+  "light": {"direction": "upper-left", "terrainBrightnessBelowActors": true},
+  "manualApproval": "PENDING"
+}

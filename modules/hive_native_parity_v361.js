@@ -70,6 +70,9 @@
    for(const [x,y,t] of [[157,119,'egg'],[177,132,'egg'],[148,139,'cocoon'],
                          [475,118,'egg'],[496,132,'egg'],[486,147,'cocoon']])prop(t,x,y,21);
    for(const [x,y] of [[123,222],[516,220]])prop('mushroom',x,y,19);
+   // Resin offerings form one small warm cluster away from the queen's pale
+   // body and the central approach. They are background art, not pickups.
+   for(const [x,y,s] of [[421,238,27],[442,246,24],[459,231,21]])prop('resin_cache',x,y,s);
   }else if(id==='exit'){
    // The rising passage is painted by tunnel(); keep its mouth free of
    // decorative strokes that read as detached straight lines.
