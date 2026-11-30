@@ -8,6 +8,7 @@ const AZIndividual=(()=>{
  const plain=v=>v&&typeof v==='object'&&!Array.isArray(v);
  const PARTS=['head','jaw','antenna','thorax','abdomen','legL','legR'];
  const GRADES={common:'보통',uncommon:'희소',rare:'특이'};
+ const EXPRESSION={assault:{part:'jaw',stat:'dmg',name:'턱 · 공격'},bulwark:{part:'thorax',stat:'dr',name:'가슴 · 방어'},toxin:{part:'abdomen',stat:'poison',name:'배 · 분비'},dash:{part:'legL',stat:'spd',name:'다리 · 기동'},scout:{part:'antenna',stat:'crit',name:'더듬이 · 탐지'},sustain:{part:'head',stat:'regenRoom',name:'머리 · 회복'}};
  function rollBirth(){const r=Math.random(),grade=r<.76?'common':r<.96?'uncommon':'rare',bonus=grade==='rare'?.02:grade==='uncommon'?.01:0;
   const stat=()=>Math.round((.94+Math.random()*.10+bonus)*1000)/1000;
   return {grade,level:Math.random()<.78?1:Math.random()<.91?2:3,stats:{hp:stat(),dmg:stat(),spd:stat()}}}
@@ -16,6 +17,9 @@ const AZIndividual=(()=>{
  function validSelection(ids){return Array.isArray(ids)&&ids.length<=3&&new Set(ids).size===ids.length&&ids.every(id=>typeof id==='string'&&availableLineages().includes(id))}
  function blueprint(ids=[]){return {version:1,lineages:ids.map(id=>({id,expression:1+Math.floor(Math.random()*3)}))}}
  function validBlueprint(b){return plain(b)&&b.version===1&&Array.isArray(b.lineages)&&b.lineages.length<=3&&new Set(b.lineages.map(x=>x?.id)).size===b.lineages.length&&b.lineages.every(x=>plain(x)&&availableLineages().includes(x.id)&&Number.isInteger(x.expression)&&x.expression>=1&&x.expression<=3)}
+ function expressionEffects(p){const rows=p?.birthBlueprint?.lineages;if(!Array.isArray(rows))return [];const Q=window.__AZ_QUEEN_GENOME262;
+  return rows.slice(0,3).flatMap(row=>{const d=Q?.detail?.(row?.id),e=EXPRESSION[d?.specialism];if(!e||!Number.isInteger(row.expression)||row.expression<1||row.expression>3)return [];
+   const lost=p?.lostParts?.includes(e.part)||p?.__azAnatomy335?.parts?.[e.part]?.hp===0;return [{id:row.id,expression:row.expression,...e,active:!lost}]})}
  function fresh(ids=[]){if(!validSelection(ids))throw Error('Unresearched or duplicate DNA lineage');return {version:1,id:uid(),variant:Math.floor(Math.random()*3),birth:rollBirth(),blueprint:blueprint(ids),status:'active',createdAt:Date.now(),state:null,birthAnnounced:false}}
  function ensure(){const S=Save.data;if(!S)return null;const a=S.individual;if(!plain(a)||a.version!==1||typeof a.id!=='string'||a.id.length>80||!['active','retired'].includes(a.status)){S.individual=fresh();Save.save()}
   else if(!validBirth(a.birth)){a.birth=rollBirth();a.birthAnnounced=false;Save.save()}
@@ -47,13 +51,14 @@ const AZIndividual=(()=>{
   if(Save.save()!==true){Save.data=prior;return {ok:false,reason:'save-failed'}}
   return {ok:true,kind,paid,oldId,id:Save.data.individual.id}}
  function newIndividual(ids=[]){if(!validSelection(ids))return null;const prior=copy(Save.data),a=fresh(ids);Save.data.individual=a;if(Save.save()!==true){Save.data=prior;return null}return a}
- return {fresh,ensure,collect,apply,capture,newIndividual,recoveryQuote,retreatLoss,choose,enforceLoss,rollBirth,validBirth,availableLineages,validSelection,GRADES};
+ return {fresh,ensure,collect,apply,capture,newIndividual,recoveryQuote,retreatLoss,choose,enforceLoss,rollBirth,validBirth,availableLineages,validSelection,expressionEffects,GRADES};
 })();
 window.__AZ_INDIVIDUAL=AZIndividual;
 if(window.__AZ_ANATOMY335?.repair){const A=window.__AZ_ANATOMY335,repair=A.repair;A.repair=function(p){AZIndividual.enforceLoss(p);const out=repair.apply(this,arguments);AZIndividual.enforceLoss(p);return out}}
 if(typeof Player==='function'){
  const recalc=Player.prototype.recalc;
- Player.prototype.recalc=function(init){const out=recalc.apply(this,arguments),b=this.birthStats;if(b&&this.m){this.m.dmg*=b.dmg;this.m.spd*=b.spd;this.m.maxhp=Math.round(this.m.maxhp*b.hp);this.maxhp=this.m.maxhp;this.hp=init?this.maxhp:Math.min(this.maxhp,Math.max(1,Math.round(this.hp*b.hp)))}return out};
+ Player.prototype.recalc=function(init){const ratio=init?1:this.hp/Math.max(1,this.maxhp),out=recalc.apply(this,arguments),b=this.birthStats;if(b&&this.m){this.m.dmg*=b.dmg;this.m.spd*=b.spd;this.m.maxhp=Math.round(this.m.maxhp*b.hp);this.maxhp=this.m.maxhp;this.hp=init?this.maxhp:Math.min(this.maxhp,Math.max(1,Math.round(ratio*this.maxhp)))}applyBirthExpression(this);return out};
+ function applyBirthExpression(p){const effects=AZIndividual.expressionEffects(p);for(const e of effects){if(!e.active)continue;const v=e.expression;if(e.stat==='dmg')p.m.dmg*=1+.012*v;else if(e.stat==='spd')p.m.spd*=1+.008*v;else if(e.stat==='dr')p.m.dr=Math.min(.7,p.m.dr+.006*v);else if(e.stat==='poison')p.m.poison+=.18*v;else if(e.stat==='crit')p.m.crit+=.006*v;else if(e.stat==='regenRoom')p.m.regenRoom+=.5*v}}
  const update=Player.prototype.update;Player.prototype.update=function(){AZIndividual.enforceLoss(this);const out=update.apply(this,arguments);AZIndividual.enforceLoss(this);return out}
 }
 if(typeof RunScene==='function'){
@@ -83,6 +88,6 @@ if(typeof HubScene==='function'){
     const result=AZIndividual.choose('new',Save.data.resin,selected);if(!result.ok){HUD.say('개체 생산 저장 실패','#ff8d9d','선택과 저장을 확인하세요');return}UI.close();go(new HubScene())},
    esc:()=>openChoice(scene)});}
  const update=HubScene.prototype.update;
- HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyI')){const a=AZIndividual.ensure(),Q=window.__AZ_QUEEN_GENOME262,b=a.birth,lines=[`개체 ${a.id.slice(0,12)} · ${AZIndividual.GRADES[b.grade]} · Lv${this.player.lvl}`,`출생 체력 ${Math.round(b.stats.hp*100)}% · 공격 ${Math.round(b.stats.dmg*100)}% · 이동 ${Math.round(b.stats.spd*100)}%`,`몸체 변이 ${a.variant+1}/3`,...(a.blueprint?.lineages||[]).map(x=>`${Q?.detail?.(x.id)?.name||x.id} · 발현 ${x.expression}/3`)];
+ HubScene.prototype.update=function(dt){if(!UI.active&&Input.hit('KeyI')){const a=AZIndividual.ensure(),Q=window.__AZ_QUEEN_GENOME262,b=a.birth,lines=[`개체 ${a.id.slice(0,12)} · ${AZIndividual.GRADES[b.grade]} · Lv${this.player.lvl}`,`출생 체력 ${Math.round(b.stats.hp*100)}% · 공격 ${Math.round(b.stats.dmg*100)}% · 이동 ${Math.round(b.stats.spd*100)}%`,`몸체 변이 ${a.variant+1}/3`,...AZIndividual.expressionEffects(this.player).map(x=>`${Q?.detail?.(x.id)?.name||x.id} · 발현 ${x.expression}/3 · ${x.name}${x.active?'':' · 결손으로 비활성'}`)];
    if(!a.blueprint?.lineages?.length)lines.push('DNA 조합 없음');UI.open({type:'info',title:'현재 개체',lines,btn:'닫기',count:()=>1,onPick:()=>UI.close(),esc:()=>UI.close()});return}return update.apply(this,arguments)};
 }
