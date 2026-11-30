@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+let saves=0,restoredAnatomy=null;
+const ctx={Save:{data:{},save(){saves++;return true}},window:{__AZ_ANATOMY335:{serialize:p=>p.anatomy,deserialize:(p,a)=>{restoredAnatomy=a;p.anatomy=a}}},crypto:{randomUUID:(()=>{let i=0;return()=>`ant-${++i}`})()},Math,Date,JSON};
+vm.runInNewContext(fs.readFileSync(path.join(root,'modules/individual_continuity_v1.js'),'utf8'),ctx);
+const I=ctx.window.__AZ_INDIVIDUAL;
+const player=()=>({lvl:1,xp:0,xpNext:10,hp:100,maxhp:100,dna:0,equip:{},relics:[],picks:{},geneSamples:{},anatomy:{parts:{jaw:{hp:100}}},recalc(init){this.recalcInit=init}});
+const p=player();assert.equal(I.apply(p),false);assert.equal(p.individualId,'ant-1');assert.equal(saves,1);
+p.lvl=7;p.hp=48;p.maxhp=120;p.geneTrait='fungal';p.equip={armor:{slot:'armor',rar:1}};p.anatomy={parts:{jaw:{hp:42}}};I.capture(p,'return');
+const q=player();assert.equal(I.apply(q),true);assert.equal(q.individualId,'ant-1');assert.equal(q.lvl,7);assert.equal(q.hp,48);assert.equal(q.geneTrait,'fungal');assert.equal(q.equip.armor.rar,1);assert.equal(q.recalcInit,false);assert.equal(restoredAnatomy.parts.jaw.hp,42);
+I.capture(q,'death');assert.equal(ctx.Save.data.individual.id,'ant-2');assert.equal(ctx.Save.data.individual.state,null);assert.equal(ctx.Save.data.lastIndividual.id,'ant-1');
+const next=player();assert.equal(I.apply(next),false);assert.equal(next.individualId,'ant-2');assert.equal(next.lvl,1);
+const html=fs.readFileSync(path.join(root,'PLAY_ANT_ZERO_DIRECTIONAL.html'),'utf8');assert.match(html,/modules\/individual_continuity_v1\.js/);assert.match(html,/__AZ_INDIVIDUAL\?\.capture\(p,!win&&!quit\?'death':'return'\)/);
+console.log('individual continuity OK: birth, return, anatomy, death, next birth');

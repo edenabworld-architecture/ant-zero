@@ -3648,7 +3648,7 @@ function openCodex(back){
 
 /* ---------------- Hub ---------------- */
 class HubScene{
- enter(){G.sc=this;FX.reset();this.world=new World('hub',777);this.player=new Player();this.player.x=320;this.player.y=196;this.player.recalc(true);this.ambient=0.28;this.resinRun=0;this.comps=[];this.world.comps=this.comps;
+ enter(){G.sc=this;FX.reset();this.world=new World('hub',777);this.player=new Player();window.__AZ_INDIVIDUAL?.apply(this.player);this.player.x=320;this.player.y=196;this.player.recalc(!this.player.individualRestored);this.ambient=0.28;this.resinRun=0;this.comps=[];this.world.comps=this.comps;
   Save.data.loadout.slice(0,this.slots()).forEach((r,i)=>this.comps.push(new Companion(r,i,this.player)));
   this.world.lights.push({x:320,y:70,r:110,col:'rgba(176,112,255,1)',a:0.7,fl:0},{x:150,y:150,r:60,col:'rgba(140,255,160,1)',a:0.5,fl:1},{x:330,y:300,r:70,col:'rgba(111,242,255,1)',a:0.5,fl:2},{x:90,y:240,r:50,col:'rgba(255,200,120,1)',a:0.5,fl:3});
   this.npcs=[{id:'entrance',x:320,y:92,r:40,label:'던전 입구',spr:null},{id:'research',x:300,y:268,r:34,label:'연구 개미 아르카',spr:'npc_research'},{id:'medic',x:170,y:150,r:34,label:'의무 개미 메디',spr:'npc_medic'},{id:'merchant',x:480,y:152,r:34,label:'상인 개미 보르',spr:'npc_merchant'},{id:'nursery',x:112,y:252,r:34,label:'보육실 · 동료 편성',spr:'npc_nurse'},{id:'archive',x:526,y:262,r:34,label:'기록 보관소',spr:'npc_archive'},{id:'forge',x:416,y:266,r:32,label:'갑각 대장간 · 브락',spr:'npc_forge'},{id:'board',x:435,y:96,r:26,label:'원정 게시판 · 계약',spr:'npc_merchant'},{id:'training',x:215,y:271,r:25,label:'훈련장 · 전투 연습',spr:'npc_research'}];
@@ -3750,11 +3750,11 @@ const RunHud=(()=>{
 })();
 class RunScene{
  constructor(o){this.o=o}
- enter(){G.sc=this;FX.reset();const S=Save.data,o=this.o;this.training=!!o.training;if(o.resume){if(Save.validRun(o.resume)){this.enterResume(o.resume);return}Save.data.run=null;go(new HubScene());return}this.player=new Player();const p=this.player;p.frontCampaign=campaignKey(this.training?'origin':o.campaign);p.weapon=AZ_WEAPONS.has(o.weapon)?o.weapon:'jaw';p.revive=this.training?0:S.revive;if(!this.training)S.revive=0;
+ enter(){G.sc=this;FX.reset();const S=Save.data,o=this.o;this.training=!!o.training;if(o.resume){if(Save.validRun(o.resume)){this.enterResume(o.resume);return}Save.data.run=null;go(new HubScene());return}this.player=new Player();const p=this.player;if(!this.training)window.__AZ_INDIVIDUAL?.apply(p);p.frontCampaign=campaignKey(this.training?'origin':o.campaign);p.weapon=AZ_WEAPONS.has(o.weapon)?o.weapon:'jaw';p.revive=this.training?0:S.revive;if(!this.training)S.revive=0;
   if(!this.training&&S.startRelic){const k=pick(availableRelics(S));p.relics.push(k);S.startRelic=0}if(!this.training&&S.startDna){p.dna=2;S.startDna=0}if(!this.training)Save.save();
   if(S.forge.starter){const starter=EQ.gen(0,0.4);starter.slot='armor';starter.rar=Math.max(1,starter.rar);p.equip.armor=starter}
   const drafted=ForgeService.copyForRun(S);if(drafted)p.equip[drafted.slot]=drafted;
-  p.recalc(true);
+  p.recalc(!p.individualRestored);
   this.roomMastery={};this.pendingEquip=[];this.hard=o.hard;this.campaign=campaignKey(this.training?'origin':o.campaign);this.campaignKills={};this.diffMul=(o.hard?1.6:1)*CAMPAIGNS[this.campaign].pressure;this.contract=o.contract||'none';this.diffName=(o.hard?'깊은 둥지':'군체 외곽')+(this.contract!=='none'?' · '+CONTRACTS[this.contract].n:'');this.resinRun=0;this.shardsRun=0;this.elapsed=0;this.comps=[];this.command='follow';this.rallyPoint=null;this.revived=false;this.pendingLv=0;this.map=genMap(o.hard,o.seed);this.node=null;this.noHurt=false;this.timeScale=1;this.rooms=0;this.state='boot';this.bossRef=null;
   const slots=Math.min(4,2+S.upg.slot);S.loadout.slice(0,slots).forEach((k,i)=>this.comps.push(new Companion(k,i,p)));p.compLvl=0;
   this.rankCurve=2;this.roomFactionCurve=1;this.secretClues=0;this.autosaveClock=0;this.enterNode(this.map.layers[0][0]);if(!this.training&&this.campaign!=='origin')HUD.say(CAMPAIGNS[this.campaign].name,CAMPAIGNS[this.campaign].color,CAMPAIGNS[this.campaign].desc);if(this.training){this.quota=20;this.cap=22;this.diffName='훈련장 · 수액 보상 없음';HUD.say('전투 훈련','#6ff2ff','20개체를 처치하면 자동 종료됩니다')}}
@@ -3846,7 +3846,7 @@ class RunScene{
   const bought=new Set();UI.open({type:'cards',tc:'#ffb04a',title:'상점 둥지',sub:'수액으로 구매 (구매 후에도 계속 둘러볼 수 있습니다)',skip:'상점을 떠난다',count:()=>offers.length+1,cards:offers.map((o,i)=>({...o,note:bought.has(i)?'구매 완료':`${o.price} 수액`,noteC:bought.has(i)?COL.green:(this.resinRun>=o.price?COL.resin:COL.red),off:bought.has(i)})),
    onPick:(i)=>{if(i>=offers.length){UI.close();cb&&cb();return}const o=offers[i];if(bought.has(i))return;if(this.resinRun<o.price){Sfx.play('deny');return}this.resinRun-=o.price;bought.add(i);o.f();p.recalc();Sfx.play('buy');UI.modal.cards.forEach((c,j)=>{c.note=bought.has(j)?'구매 완료':`${offers[j].price} 수액`;c.off=bought.has(j);c.noteC=bought.has(j)?COL.green:(this.resinRun>=offers[j].price?COL.resin:COL.red)})},esc:()=>{UI.close();cb&&cb()}})}
  enterResume(r){
-  const p=this.player=new Player();p.frontCampaign=campaignKey(r.campaign);p.weapon=r.p.weapon;
+  const p=this.player=new Player();p.individualId=r.individualId||Save.data?.individual?.id||null;p.frontCampaign=campaignKey(r.campaign);p.weapon=r.p.weapon;
   Object.assign(p,{lvl:r.p.lvl,xp:r.p.xp,xpNext:r.p.xpNext,dna:r.p.dna,evo:r.p.evo,evo2:r.p.evo2,evo3:r.p.evo3,equip:r.p.equip||{},
     evoStage:r.p.evoStage,relics:r.p.relics.slice(),picks:{...r.p.picks},kills:r.p.kills,revive:r.p.revive,neuroHits:clamp(Math.floor(Number(r.p.neuroHits)||0),0,999999)});
   const genes=normalizeGeneData(r.p);p.geneTrait=genes.trait;p.geneLevel=genes.level;p.geneSamples=genes.samples;p.recalc(true);p.hp=Math.min(r.p.hp,p.maxhp);this.geneReady=geneChoices(p).length>0;
@@ -4002,7 +4002,7 @@ class RunScene{
    row.attempts=Math.min(999999,(row.attempts||0)+1);if(win)row.wins=Math.min(row.attempts,(row.wins||0)+1);
   }
   const unlockedNow=CAMPAIGN_ORDER.filter(k=>!unlockBefore.includes(k)&&campaignUnlocked(S,k));
-  Save.save();Music.stop();if(!quit)Sfx.play(win?'win':'lose');
+  window.__AZ_INDIVIDUAL?.capture(p,!win&&!quit?'death':'return');Save.save();Music.stop();if(!quit)Sfx.play(win?'win':'lose');
   const t=this.elapsed|0;UI.open({type:'result',win,quit:!!quit,rows:()=>[...(defeatSource?[['마지막 타격',defeatSource,COL.red]]:[]),['전선',CAMPAIGNS[this.campaign].short,CAMPAIGNS[this.campaign].color],['표적',window.__AZ_TARGET200?.nameOf(this.target)||'기본 군체',COL.cyan],['표적 토벌 보너스',this.azTargetBounty?'+전용 수액·갑각 조각':'해당 없음',COL.gold],['도달 층',reachedFloor===null?'기록 없음':String(reachedFloor)+'층'],['완주 규칙',`${R.floors}층 · ${win?'승리':'원정 종료'}`,COL.cyan],['도달한 방',`${this.rooms}개`],['처치',String(p.kills)],['레벨',`LV ${p.lvl}  ·  ${p.evo?EVO[p.evo].n:'기본형'}`],['무기 숙련',`${p.weaponMastery||0}/3 · ${AZ_WEAPONS.get(p.weapon).name}`,COL.cyan],['유물',`${p.relics.length}개`],['시간',`${String(t/60|0).padStart(2,'0')}:${String(t%60).padStart(2,'0')}`],['전투 평가',`S ${grades[0]} · A ${grades[1]} · B ${grades[2]}`,COL.gold],['정산 보존율',`${Math.round(mul*100)}% · ${win?'승리':quit?'철수':'사망'}`,COL.gold],['획득 수액',`+${earned}`,COL.resin],['갑각 조각',`+${earnedShards}`,COL.gold],['보유 수액',String(S.resin),COL.resin],...(win&&S.stats.queenKills===1?[['해금','깊은 둥지',COL.red]]:[]),...(this.firstClearShards?[['최초 정복 보너스',`갑각 조각 +${this.firstClearShards}`,COL.gold]]:[]),...unlockedNow.map(k=>['신규 전선 해금',CAMPAIGNS[k].short,CAMPAIGNS[k].color])],count:()=>1,get rows2(){return 0},onPick:()=>{UI.close();go(new HubScene())}});UI.modal.rows=UI.modal.rows()}
  render(c){renderWorld(c,this.world,this.player,this)}
  hud(g){return RunHud.draw(this,g)}
@@ -9180,4 +9180,5 @@ async function boot(){
 <script src="modules/economy_save_integrity_v27.js"></script>
 <script src="modules/az_random_ground_r02.js"></script>
 <script src="modules/az_wall_r03r04_strata.js"></script>
+<script src="modules/individual_continuity_v1.js"></script>
 <script>window.__AZ_ECONOMY_SAVE27.install();boot().then(()=>{window.__AZ_BOOT_READY=true;document.getElementById('az-boot-fault')?.remove();if(window.AZ)window.AZ.version='30.61-expedition-native-colony'}).catch(err=>{try{if(!Array.isArray(window.__AZ_BOOT_ERRORS))window.__AZ_BOOT_ERRORS=[];window.__AZ_BOOT_ERRORS.push(String((err&&err.stack)||err));const panel=document.createElement('div');panel.style.cssText='position:fixed;inset:20%;z-index:10000;background:#111827;color:#ffe5b0;padding:35px;font:18px "AZ KR UI","AZ Pixel Latin",system-ui;border:2px solid #d8a869';panel.textContent='게임 시작에 실패했습니다. 브라우저를 새로고침해주세요. (기존 저장은 유지됩니다.)';const a=document.createElement('button');a.textContent='재시작';a.onclick=()=>location.reload();if(typeof panel.appendChild==='function')panel.appendChild(a);if(document.body&&typeof document.body.appendChild==='function')document.body.appendChild(panel);}catch(fallbackError){try{console.error('ANT//ZERO boot fallback',fallbackError)}catch(_){}}});</script>
