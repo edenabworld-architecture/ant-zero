@@ -133,8 +133,13 @@
   const before=p.hp,ok=p.hurt(dmg,mark.x,mark.y);if(!ok||p.hp>=before)return;
   stats.ventHits++;if(cfg.status==='root')p.tangleT=Math.max(p.tangleT||0,.80);
   if(cfg.status==='slow')p.tangleT=Math.max(p.tangleT||0,.46);
+  if(cfg.status==='pin')p.tangleT=Math.max(p.tangleT||0,.22);
   if(cfg.status==='venom')p.venomT=Math.max(p.venomT||0,.48);
-  if(cfg.status==='burn'){try{FX.ring(p.x,p.y,18,cfg.color,.24,2);}catch(_){}}
+  if(cfg.status==='burn'){
+   p.__burnT=Math.max(p.__burnT||0,1.0);
+   p.__burnD=Math.max(p.__burnD||0,1);
+   try{FX.ring(p.x,p.y,18,cfg.color,.24,2);}catch(_){}
+  }
  }
  function cast(sc,forced=false){if(!active(sc))return false;const cfg=ROSTER[sc.target],z=sc.__az282;if(!inRoom(sc,z)||!enabled(z))return false;
   const t=clamp(sc.elapsed,0,1e7),w=sc.world;

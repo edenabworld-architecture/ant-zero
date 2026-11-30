@@ -8,7 +8,7 @@
 
 | # | 문서 아이디어 | 판정 | 근거와 남은 일 |
 |---|---|---|---|
-| 1 | 다양한 개미 종·환경·특징을 공격으로 연결 | 부분 | `expedition_data.js`, `claude_species_tactics_v76.js`, `faction_ecology_encounters_v282.js`에 군체별 데이터/전술. 23군체 전체의 실제 차별화는 검수 필요. |
+| 1 | 다양한 개미 종·환경·특징을 공격으로 연결 | **구현·자동검증 완료 / 23군체 체감·미술 검수 대기** | 23군체 고유 생태 공격 패턴 23개를 전투 예고→피해→상태 효과→진지 파괴 차단까지 격리 런타임에서 검증했다. 누락된 `pin` 이동 저하와 `burn` 지속 화상 연결을 교정했다. 첫 원정 Chromium 예외 0건, 저장 회귀 184/184. `docs/S1_01_SPECIES_ATTACK_TODO.md`, `tools/verify_s1_01_species.cjs`. |
 | 2 | 일반~황제·왕실·여왕 계급, 확률 출현 | 구현 | `hierarchy_dominion_v180.js:7-17,55-60`의 17계급, 확률 순찰, 표시. 모든 군체·방에서 균형 검증 필요. |
 | 3 | 계급별 스탯·드롭·외형 식별 | 부분 | `hierarchy_dominion_v180.js:22-29,60`, `rank_loot_v110.js:24-55`. 차등 코드 존재, 게임 화면에서 즉시 식별되는지 미검증. |
 | 4 | 군체별 뚜렷한 실루엣·팔레트·크기·턱·장갑 | 부분 | `caste_silhouettes_v170.js`, `source_visual_authority_v349.js`, `ant_native_art_v90.js`. 미술 품질·통일성 승인 없음. |
