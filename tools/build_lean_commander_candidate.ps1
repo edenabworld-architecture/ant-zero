@@ -12,7 +12,7 @@ $pal=@(
  [System.Drawing.Color]::FromArgb(255,242,187)
 )
 $poses=@('idle','walk','attack','hurt')
-$cellW=[int]($source.Width/2);$cellH=[int]($source.Height/2)
+$cellW=[int][Math]::Floor($source.Width/2);$cellH=[int][Math]::Floor($source.Height/2)
 for($i=0;$i -lt 4;$i++){
  $sx=($i%2)*$cellW;$sy=[int][Math]::Floor($i/2)*$cellH
  $minX=$cellW;$minY=$cellH;$maxX=-1;$maxY=-1

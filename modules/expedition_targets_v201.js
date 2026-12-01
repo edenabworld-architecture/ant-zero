@@ -182,6 +182,9 @@
   return true;
  }
  function attack(e,dt,p,w,k,rank){if(targetWindUpdate(e,dt))return;
+  // The worker's signature is a close mandible bite. The old locked circle
+  // could damage the player from far outside its visible jaw reach.
+  if(k==='thorn_savanna'&&rank==='worker'){e.melee(dt,p,e.r+p.r+3,e.spd);return}
   const c=COLONIES[k],d=dist(e,p);e.cd=Math.max(-2,(e.cd||0)-dt);e.cd2=Math.max(-2,(e.cd2||0)-dt);
   const boss=rank==='queen'||rank==='midboss',elite=rank==='elite',leader=rank==='commander';
   if(boss){const desired=e.hp<e.maxhp*.33?3:e.hp<e.maxhp*.66?2:1;

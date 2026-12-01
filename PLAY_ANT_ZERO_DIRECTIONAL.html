@@ -2307,7 +2307,7 @@ Enemy.prototype.draw=function(c){
  const winding=this.state==='wind'||this.state==='aim'||this.state==='slam'||this.state==='call'||this.state==='roar'||this.state==='jump_wind'||this.state==='pounce_wind'||this.wind>0;
  const moving=!['wind','aim','jump_wind','pounce_wind','recover'].includes(this.state)&&this.stun<=0;
  let s=window.__AZ_TARGET_ART201?.commanderFrame?.(this,winding,moving)||Spr.ant(D.spr,this.face,this.walk,winding,moving);
- if(this.flash>0)s=Spr.flash(s);else if(winding&&((G.time*14)|0)%2===0)s=Spr.tint(s,'#ff2a3a');else if(this.pois>0)s=Spr.tint(s,'#6aff5a');
+ if(this.flash>0)s=Spr.flash(s);else if(winding&&((G.time*14)|0)%2===0)s=Spr.tint(s,this.type==='spitter'&&this.state==='aim'?'#a5df85':'#ff2a3a');else if(this.pois>0)s=Spr.tint(s,'#6aff5a');
  const lg=this.lunge*(this.type==='queen'?5:3),ox=Math.cos(this.face)*lg,oy=Math.sin(this.face)*lg-(1-k)*6;
  if(this.invul>0)c.globalAlpha=0.80+0.20*Math.sin(G.time*40);
  Spr.draw(c,s,this.x+ox,this.y+oy);c.globalAlpha=1;
@@ -9188,4 +9188,5 @@ async function boot(){
 <script src="modules/az_random_ground_r02.js"></script>
 <script src="modules/az_wall_r03r04_strata.js"></script>
 <script src="modules/individual_continuity_v1.js"></script>
+<script src="modules/enemy_attack_body_motion_v363.js"></script>
 <script>window.__AZ_ECONOMY_SAVE27.install();boot().then(()=>{window.__AZ_BOOT_READY=true;document.getElementById('az-boot-fault')?.remove();if(window.AZ)window.AZ.version='30.61-expedition-native-colony'}).catch(err=>{try{if(!Array.isArray(window.__AZ_BOOT_ERRORS))window.__AZ_BOOT_ERRORS=[];window.__AZ_BOOT_ERRORS.push(String((err&&err.stack)||err));const panel=document.createElement('div');panel.style.cssText='position:fixed;inset:20%;z-index:10000;background:#111827;color:#ffe5b0;padding:35px;font:18px "AZ KR UI","AZ Pixel Latin",system-ui;border:2px solid #d8a869';panel.textContent='게임 시작에 실패했습니다. 브라우저를 새로고침해주세요. (기존 저장은 유지됩니다.)';const a=document.createElement('button');a.textContent='재시작';a.onclick=()=>location.reload();if(typeof panel.appendChild==='function')panel.appendChild(a);if(document.body&&typeof document.body.appendChild==='function')document.body.appendChild(panel);}catch(fallbackError){try{console.error('ANT//ZERO boot fallback',fallbackError)}catch(_){}}});</script>
