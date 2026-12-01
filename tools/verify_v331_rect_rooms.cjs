@@ -56,6 +56,13 @@ const arts=['assets/player/atlases/player.png',
  'assets/ant_art_v90/fire_drone/idle.png','assets/ant_art_v90/army_drone/idle.png',
  'assets/ant_art_v90/weave_drone/idle.png'];
 for(const name of arts)assert.ok(fs.statSync(path.join(root,name)).size>1000,'original art missing: '+name);
+const hiveBody=fs.readFileSync(path.join(root,'assets/player/base/hive_base_a1.png'));
+assert.equal(hiveBody.readUInt32BE(16),64,'shared hive body width');
+assert.equal(hiveBody.readUInt32BE(20),64,'shared hive body height');
+const playerPath=fs.readFileSync(path.join(root,'modules/player_directional.js'),'utf8');
+assert.ok(playerPath.includes('assets/player/base/hive_base_a1.png'),'hive body not connected to directional renderer');
+const html=fs.readFileSync(path.join(root,'PLAY_ANT_ZERO_DIRECTIONAL.html'),'utf8');
+assert.ok(html.includes('modules/player_hive_base_parity_v364.js')&&html.includes("get sprite(){return 'player'}"),'shared hive player runtime missing');
 const sizes=fs.readFileSync(path.join(root,'modules/combat_visual_harmony_v294.js'),'utf8');
 assert.ok(sizes.includes('heroMultiplier:1.32')&&sizes.includes("name.startsWith('thorn20_')"),'readable hero or golden thorn size not applied');
 const integrity=fs.readFileSync(path.join(root,'modules/entity_visual_integrity_v331.js'),'utf8');

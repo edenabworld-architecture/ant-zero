@@ -17,7 +17,7 @@
  const growth=p=>{const q=window.__AZ_GROWTH_MORPH307?.ranks?.(p)||{};return{jaw:q.jaw||0,fast:q.fast||0,reach:q.reach||0,wide:q.wide||0,chitin:q.chitin||0,crit:q.crit||0}};
  function injury(p,k){try{return window.__AZ_ANATOMY335?.state?.(p,k)||{hp:100,t:0,label:'정상'}}catch(_){return{hp:100,t:0,label:'정상'}}}
  const organ=p=>BIO[p?.weapon]||BIO.jaw;
- const profile=p=>{const d=AZ_WEAPONS.get(p?.weapon);return {...(BIO[d.base]||BIO.jaw),name:d.name,color:d.color,part:d.part||'jaw',base:d.base}};
+ const profile=p=>{const d=AZ_WEAPONS.get(p?.weapon||'jaw')||AZ_WEAPONS.get('jaw');return {...(BIO[d.base]||BIO.jaw),name:d.name,color:d.color,part:d.part||'jaw',base:d.base}};
  function line(c,x1,y1,x2,y2,col,w=1){c.beginPath();c.moveTo(Math.round(x1)+.5,Math.round(y1)+.5);c.lineTo(Math.round(x2)+.5,Math.round(y2)+.5);c.strokeStyle=col;c.lineWidth=w;c.stroke()}
  function ell(c,x,y,rx,ry,fill,stroke=null,w=1){c.beginPath();c.ellipse(x,y,Math.max(.5,rx),Math.max(.5,ry),0,0,TA);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=w;c.stroke()}}
  function poly(c,pts,fill,stroke,w=1){c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)c.lineTo(pts[i][0],pts[i][1]);c.closePath();if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=w;c.stroke()}}
@@ -49,7 +49,12 @@
   for(const s of[-1,1]){if(z.t===3&&s===1){ell(c,5,s*1.5,1.5,1.1,'#662b39','#de7580');continue}poly(c,[[4,s],[8,s*spread],[7+len,s*(1.2+spread*.18)],[9,s*.5]],z.t>1?'#57949a':'#74d7dc','#183b44');line(c,9,s*(spread-.35),6+len,s*(1.2+spread*.18),'#d6ffff');ell(c,6+len,s*(1.2+spread*.18),1.2,.8,'#e8ffff')}
   for(let i=0;i<Math.min(4,g.crit);i++)ell(c,8+i*3,-4,1,1,'#b9ffff');
  }
- function drawOrgan(c,p,t=G.time||0){if(!p||!Number.isFinite(p.x)||!Number.isFinite(p.y))return;const g=growth(p),w=profile(p).base;c.save();c.translate(Math.round(p.x),Math.round(p.y));c.rotate(+p.face||0);c.lineCap='round';c.lineJoin='round';c.globalAlpha=.94;wounds(c,p);feelers(c,p,g);if(w==='spit')spitArt(c,p,g,t);else if(w==='ram')ramArt(c,p,g);else if(w==='lance')lanceArt(c,p,g);else jawArt(c,p,g);c.restore();stats.draws++}
+ function drawOrgan(c,p,t=G.time||0){if(!p||!Number.isFinite(p.x)||!Number.isFinite(p.y))return;const g=growth(p),w=profile(p).base;
+  // The starting body's jaws and antennae are already part of its pixel art.
+  const expressed=Object.values(p.picks||{}).some(v=>Number(v)>0)||p.geneLevel>0||p.evoStage>0||w!=='jaw';
+  const injured=Object.values(p.__azAnatomy335?.parts||{}).some(v=>Number(v?.hp)<100||v?.fracture);
+  if(!expressed&&!injured)return;
+  c.save();c.translate(Math.round(p.x),Math.round(p.y));c.rotate(+p.face||0);c.lineCap='round';c.lineJoin='round';c.globalAlpha=.94;wounds(c,p);feelers(c,p,g);if(w==='spit')spitArt(c,p,g,t);else if(w==='ram')ramArt(c,p,g);else if(w==='lance')lanceArt(c,p,g);else jawArt(c,p,g);c.restore();stats.draws++}
  function inStrike(pr,p,a,w,range,arc){const dx=pr.x-p.x,dy=pr.y-p.y,d=Math.hypot(dx,dy);if(d>range)return false;if(w==='ram')return true;const along=dx*Math.cos(a)+dy*Math.sin(a),cross=Math.abs(-dx*Math.sin(a)+dy*Math.cos(a));if(w==='lance')return along>0&&cross<5;return along>-3&&Math.abs(angDiff(a,Math.atan2(dy,dx)))<arc*.5}
  function counterProjectiles(p,w,a,weapon,g,z){if(weapon==='spit'||!w?.projs||z.hp<20)return 0;const range=weapon==='ram'?32+g.chitin*2:weapon==='lance'?44+g.reach*5:28+g.reach*3,arc=weapon==='jaw'?1.45+g.wide*.16:.25;let n=0,ref=0;
   for(const pr of [...w.projs]){if(pr.dead||pr.team!=='e'||!inStrike(pr,p,a,weapon,range,arc))continue;pr.dead=true;n++;if(weapon==='jaw'&&g.jaw>=2&&ref<Math.min(3,1+(g.jaw>>1))&&w.projs.length<180){const q=new Projectile(p.x+Math.cos(a)*8,p.y+Math.sin(a)*8,a,205+g.fast*7,{team:'p',dmg:(6+g.jaw*2)*p.m.dmg,col:'#ffd89a',life:.72+.04*g.reach,r:2});q.azBio337='reflected-venom';w.projs.push(q);ref++;stats.reflections++}if(n>=8)break}

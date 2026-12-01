@@ -1848,7 +1848,8 @@ class Player{
   for(const k of this.relics)RELICS[k].ap(m);EQ.applyAll(this.equip,m);
   if(this.evo&&EVO[this.evo]){EVO[this.evo].ap(m);if(this.evoStage>=2&&this.evo2){if(this.evo2.startsWith('hybrid_')){const h=HYBRIDS[this.evo]?.[this.evo2.slice(7)];if(h)h.ap(m)}else EVO[this.evo].s2.find(s=>s.id===this.evo2)?.ap(m)}if(this.evoStage>=3&&this.evo3){if(this.evo3==='hybrid_final'&&this.evo2?.startsWith('hybrid_'))HYBRID_FINISH.ap(m);else EVO[this.evo].s3.find(s=>s.id===this.evo3)?.ap(m)}}
   applyGeneTrait(m,this);applyGeneSet(m,this);applyWeaponMastery(m,this);applyFrontResearch(m,this,S);m.maxhp=Math.round((100+m.hp)*m.hpMul);this.m=m;const ratio=init?1:this.hp/this.maxhp;this.maxhp=m.maxhp;if(init)this.hp=this.maxhp;else this.hp=Math.min(this.maxhp,Math.max(this.hp,Math.round(ratio*this.maxhp)))}
- get sprite(){return this.evo?'player_'+this.evo:'player'}
+ // Evolution adds organs to the colony body; it does not replace the ant.
+ get sprite(){return 'player'}
  get atkInt(){const profile=AZ_WEAPONS.get(this.weapon);let a=profile.cooldown/(this.m.atk*(this.frenzyT>0?1.3:1));if(this.weapon!=='spit'&&this.m.rage&&this.hp<this.maxhp*.5)a/=1.45;return Math.max(profile.min,a)}
  addXp(v){
   const expected=playerXpRequirement(this.lvl||1);
@@ -9189,4 +9190,5 @@ async function boot(){
 <script src="modules/az_wall_r03r04_strata.js"></script>
 <script src="modules/individual_continuity_v1.js"></script>
 <script src="modules/enemy_attack_body_motion_v363.js"></script>
+<script src="modules/player_hive_base_parity_v364.js"></script>
 <script>window.__AZ_ECONOMY_SAVE27.install();boot().then(()=>{window.__AZ_BOOT_READY=true;document.getElementById('az-boot-fault')?.remove();if(window.AZ)window.AZ.version='30.61-expedition-native-colony'}).catch(err=>{try{if(!Array.isArray(window.__AZ_BOOT_ERRORS))window.__AZ_BOOT_ERRORS=[];window.__AZ_BOOT_ERRORS.push(String((err&&err.stack)||err));const panel=document.createElement('div');panel.style.cssText='position:fixed;inset:20%;z-index:10000;background:#111827;color:#ffe5b0;padding:35px;font:18px "AZ KR UI","AZ Pixel Latin",system-ui;border:2px solid #d8a869';panel.textContent='게임 시작에 실패했습니다. 브라우저를 새로고침해주세요. (기존 저장은 유지됩니다.)';const a=document.createElement('button');a.textContent='재시작';a.onclick=()=>location.reload();if(typeof panel.appendChild==='function')panel.appendChild(a);if(document.body&&typeof document.body.appendChild==='function')document.body.appendChild(panel);}catch(fallbackError){try{console.error('ANT//ZERO boot fallback',fallbackError)}catch(_){}}});</script>

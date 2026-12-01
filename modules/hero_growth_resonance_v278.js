@@ -77,7 +77,7 @@
   p.maxhp=adjustedHP;p.hp=LIMIT(oldHP/Math.max(1,beforeMax)*adjustedHP,0,adjustedHP);
   m.dr=LIMIT(m.dr,0,.68);m.crit=LIMIT(m.crit,0,.75);m.atk=LIMIT(m.atk,.4,9);
   m.comp=LIMIT(m.comp,.5,12);m.dmg=LIMIT(m.dmg,.3,15);
-  p.__az278={...s,synergies:names,signature:squadSignature(sc),visual:LIMIT(.86+s.progress*.16+s.evo*.045,.86,1.15)};
+  p.__az278={...s,synergies:names,signature:squadSignature(sc),visual:LIMIT(1+s.progress*.12+s.evo*.035,1,1.15)};
   stats.recalcs++;
   return p.__az278;
  }

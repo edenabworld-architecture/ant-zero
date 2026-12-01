@@ -131,6 +131,11 @@
  function wrap(proto,isPlayer=false){
   const draw0=proto.draw;if(typeof draw0!=='function')return;
   proto.draw=function(ctx){
+   // Player uses a separate directional atlas plus scene camera transforms.
+   // The small world-space diff window flags a healthy hive body as invisible
+   // and replaces it with a procedural ant. Spr.draw and the entity compositor
+   // already guard sprite and draw errors for this actor.
+   if(isPlayer)return draw0.apply(this,arguments);
    const now=Number(G.time)||performance.now()/1000,key=`${this.state||''}|${this.azPhase||this.phase||''}|${this.flash>0?'flash':''}`,
     old=entityChecks.get(this),eligible=ctx?.getImageData&&!(this.spawnT>0)&&!this.dead&&Number.isFinite(this.x)&&Number.isFinite(this.y)&&
      !(this.hp<=0)&&(!old||old.key!==key||now-old.at>=SAMPLE_EVERY)&&budget();
