@@ -6,6 +6,12 @@
  */
 (function(){
  const stats={jawWind:0,jawSnap:0,acidAim:0,acidShot:0,transforms:0};
+ const spawn0=RunScene.prototype.spawnEnemy;
+ RunScene.prototype.spawnEnemy=function(type,x,y){
+  const e=spawn0.apply(this,arguments);
+  if(e?.D?.targetColony==='thorn_savanna'&&e.D.caste==='commander')e.azLeanCommander=Math.random()<.25;
+  return e;
+ };
  const cache=new WeakMap();let drawing=null;
  const isThorn=e=>e?.D?.targetColony==='thorn_savanna';
  const bite0=Enemy.prototype.melee;
@@ -44,7 +50,8 @@
   if(e?.dead||e?.spawnT>0||e?.stun>0)return null;
   const release=e?.__azAttackRelease;
   if(release?.t>0)return {kind:release.kind,phase:'release'};
-  if(isThorn(e)&&(e.wind>0||e.state==='colony_wind'))return {kind:'jaw',phase:'wind'};
+  if(isThorn(e)&&e.wind>0)return {kind:'jaw',phase:'wind'};
+  if(isThorn(e)&&e.state==='colony_wind')return {kind:e.__azThornPattern||'spear',phase:'wind'};
   if(e?.type==='spitter'&&e.state==='aim'){stats.acidAim++;return {kind:'acid',phase:'wind'}}
   return null;
  }
@@ -57,7 +64,13 @@
   const c=cv.getContext('2d');c.imageSmoothingEnabled=false;
   const cx=s.ox+8,cy=s.oy+8,rad=dir*Math.PI/8;
   const acid=kind==='acid',wind=phase==='wind';
-  const pull=wind?(acid?-1:-2):(acid?2:3),sx=wind?(acid?0.95:0.86):(acid?1.03:1.08),sy=wind?(acid?1:1.04):0.98;
+  const form={
+   jaw:[-2,.86,1.04,3,1.08,.98],acid:[-1,.95,1,2,1.03,.98],
+   spear:[-2,.89,1.06,4,1.13,.95],command:[-2,.91,1.12,4,1.09,.92],
+   dash:[-3,.78,.92,6,1.18,.88],crush:[-2,.90,1.15,2,1.10,.87],
+   royal:[-3,.82,1.12,3,1.15,.90]
+  }[kind]||[-2,.88,1.05,3,1.08,.96];
+  const pull=wind?form[0]:form[3],sx=wind?form[1]:form[4],sy=wind?form[2]:form[5];
   c.translate(cx+Math.cos(rad)*pull,cy+Math.sin(rad)*pull);
   c.rotate(rad);c.scale(sx,sy);c.rotate(-rad);
   c.drawImage(s.c,-s.ox,-s.oy);

@@ -40,7 +40,7 @@ const manifest=JSON.parse(read('assets/targets_v201/manifest.json').toString());
 assert.equal(manifest.sprites.length,36,'rejected entries remain in legacy manifest');
 for(const item of manifest.sprites)assert(!retired.has(item.family+'_'+item.rank),'rejected manifest entry: '+item.path);
 const next=JSON.parse(read('assets/targets_v202/manifest.json').toString());
-assert.equal(next.sprites.length,24,'thorn20 rank/pose set incomplete');
+assert.equal(next.sprites.length,28,'thorn20 rank/pose plus lean variant set incomplete');
 assert(source.includes('desc?.version===202?1'),'new art scale owner missing');
 for(const role of roles)for(const pose of poses){
  const file=`assets/targets_v202/thorn20/${role}/${pose}.png`,b=read(file),item=next.sprites.find(x=>x.rank===role&&x.pose===pose);
@@ -53,13 +53,15 @@ for(const role of roles)for(const pose of poses){
 assert.equal(hashes.size,60,'duplicate target pose content');
 const leanHashes=new Set();
 for(const pose of poses){
- const file=`assets/target_candidates/thorn20_lean_commander/${pose}.png`,b=read(file);
+ const file=`assets/targets_v202/thorn20/lean_commander/${pose}.png`,b=read(file),item=next.sprites.find(x=>x.rank==='lean_commander'&&x.pose===pose);
+ assert(item&&item.path===file,'variant manifest missing '+file);
  assert.equal(b.readUInt32BE(16),96,file+' width');assert.equal(b.readUInt32BE(20),96,file+' height');
  const p=alphaBounds(b);assert(p.count>100&&p.count<96*96*.8,file+' opaque coverage');
  assert(p.colors<=5,file+' exceeds golden palette');assert(p.alphas.every(a=>a===0||a===255),file+' soft alpha');
- leanHashes.add(crypto.createHash('sha256').update(b).digest('hex'));
+ const hash=crypto.createHash('sha256').update(b).digest('hex');assert.equal(item.sha256,hash,file+' hash');leanHashes.add(hash);
 }
 assert.equal(leanHashes.size,4,'duplicate lean commander pose content');
-assert(!next.sprites.some(x=>x.rank==='lean_commander'),'candidate must remain outside runtime manifest');
+assert.equal(next.variants?.[0]?.rank,'lean_commander','lean variant runtime rule missing');
+assert(source.includes("bySpr.set('thorn20_lean_commander'"),'lean variant art is not registered');
 assert(source.includes('return prior.apply(this,arguments)'),'non-shipped actor fallback missing');
-console.log('S1-04 art coverage: 23 factions; thorn20 6 ranks/24 golden-palette poses, 4 lean-commander candidate poses, 36 legacy poses, 20 procedural families');
+console.log('S1-04 art coverage: 23 factions; thorn20 6 ranks/24 golden-palette poses plus 4 live lean-commander poses, 36 legacy poses, 20 procedural families');

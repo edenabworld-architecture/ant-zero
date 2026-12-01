@@ -9,10 +9,10 @@ $g.DrawImage($bg,[System.Drawing.Rectangle]::new(0,0,640,360),[System.Drawing.Re
 $bg.Dispose()
 $items=@(
  @('assets/targets_v202/thorn20/commander/idle.png',72),
- @('assets/target_candidates/thorn20_lean_commander/idle.png',196),
- @('assets/target_candidates/thorn20_lean_commander/walk.png',320),
- @('assets/target_candidates/thorn20_lean_commander/attack.png',444),
- @('assets/target_candidates/thorn20_lean_commander/hurt.png',568)
+ @('assets/targets_v202/thorn20/lean_commander/idle.png',196),
+ @('assets/targets_v202/thorn20/lean_commander/walk.png',320),
+ @('assets/targets_v202/thorn20/lean_commander/attack.png',444),
+ @('assets/targets_v202/thorn20/lean_commander/hurt.png',568)
 )
 foreach($v in $items){
  $bmp=[System.Drawing.Bitmap]::new((Join-Path $repo $v[0]))

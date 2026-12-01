@@ -25,6 +25,8 @@
   if(!shipped.has(f))continue;
   for(const role of roles)if(!retired.has(f+'_'+role))bySpr.set(f+'_'+role,{family:f,role,version:golden202.has(f+'_'+role)?202:201});
  }
+ // Same commander gameplay role, separate top-down body variant.
+ bySpr.set('thorn20_lean_commander',{family:'thorn20',role:'lean_commander',version:202});
  const imageCache=new Map(),rotated=new Map(),busy=new Set();
  const maxRotated=192,failed=new Set();
  const metrics={requested:0,loaded:0,failed:0,rendered:0,rotated:0,fallback:0,cacheEvicts:0};
@@ -40,6 +42,7 @@
  }
  function preloadAll(){for(const name of bySpr.keys())for(const pose of poses)load(name,pose);}
  function poseFor(e,open,moving){if(e?.flash>0.02||e?.state==='hurt')return 'hurt';
+  if(e?.__azAttackRelease?.kind==='jaw'&&e.__azAttackRelease.t>0)return 'idle';
   if(open||e?.state?.includes('wind')||e?.lunge>.38)return 'attack';
   if(moving&&e&&e.walk>.15)return 'walk';return 'idle';}
  function compose(name,pose,angle){const k=key(name,pose);const im=imageCache.get(k);if(!im)return null;
@@ -54,9 +57,12 @@
   while(rotated.size>maxRotated){rotated.delete(rotated.keys().next().value);metrics.cacheEvicts++}return s;
  }
  const prior=Spr.ant;
- Spr.ant=function(name,angle,frame,open,moving){if(!enabled||!bySpr.has(name))return prior.apply(this,arguments);
-  const ps=poseFor(drawing,open,moving);let out=compose(name,ps,angle);
-  if(!out){load(name,ps);out=compose(name,'idle',angle)}
+ Spr.ant=function(name,angle,frame,open,moving){
+  const selected=drawing?.azLeanCommander&&name==='thorn20_commander'?'thorn20_lean_commander':name;
+  if(!enabled||!bySpr.has(selected))return prior.apply(this,arguments);
+  const ps=poseFor(drawing,open,moving);let out=compose(selected,ps,angle);
+  if(!out){load(selected,ps);out=compose(selected,'idle',angle)}
+  if(!out&&selected!==name)out=compose(name,ps,angle)||compose(name,'idle',angle);
   if(out){metrics.rendered++;return out}
   metrics.fallback++;return prior.apply(this,arguments);
  };

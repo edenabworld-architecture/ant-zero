@@ -2,7 +2,7 @@ $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
 $repo=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $source=[System.Drawing.Bitmap]::new((Join-Path $repo 'art_sources/thorn20_v2/lean_commander_pose_source.png'))
-$outDir=Join-Path $repo 'assets/target_candidates/thorn20_lean_commander'
+$outDir=Join-Path $repo 'assets/targets_v202/thorn20/lean_commander'
 New-Item -ItemType Directory -Path $outDir -Force | Out-Null
 $pal=@(
  [System.Drawing.Color]::FromArgb(42,26,16),

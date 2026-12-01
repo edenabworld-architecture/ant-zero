@@ -127,9 +127,13 @@
    fn:()=>{if(!sameWorld(e,w))return;FX.ring(locked.x,locked.y,rad+6,color,.35,2);if(Math.hypot(p.x-locked.x,p.y-locked.y)<rad+p.r&&p.dashT<=0)effect(p,source);stats.individualAttacks++;}});return true;
  }
  function spear(e,p,w,range,delay,color,scale=1.2){if(!canAttack(w)||!w.los(e.x,e.y,p.x,p.y))return false;
-  const a=dx(p,e),origin={x:e.x,y:e.y};e.cx=a;e.state='colony_wind';e.st=delay;e.lunge=.3;Sfx.play('warn');
+  const a=dx(p,e),origin={x:e.x,y:e.y};e.cx=a;e.state='colony_wind';e.st=delay;e.lunge=.3;
+  if(e.D?.targetColony==='thorn_savanna')e.__azThornPattern=({soldier:'spear',commander:'command',elite:'dash',midboss:'crush',queen:'royal'})[e.D.caste]||'spear';
+  Sfx.play('warn');
   w.tele.push({kind:'line',owner:null,x:origin.x,y:origin.y,a,len:range,w:15,t:0,dur:delay,col:color,
-   fn:()=>{if(!sameWorld(e,w))return;FX.dir(origin.x,origin.y,a,15,[color,'#fff9d8'],105,.3,.2);
+   fn:()=>{if(!sameWorld(e,w)||(e.D?.targetColony==='thorn_savanna'&&e.stun>0))return;
+    if(e.D?.targetColony==='thorn_savanna')e.__azAttackRelease={kind:e.__azThornPattern,t:.18};
+    FX.dir(origin.x,origin.y,a,15,[color,'#fff9d8'],105,.3,.2);
     const xx=p.x-origin.x,yy=p.y-origin.y,along=xx*Math.cos(a)+yy*Math.sin(a),cross=Math.abs(-xx*Math.sin(a)+yy*Math.cos(a));
     if(along>0&&along<range&&cross<p.r+9&&p.dashT<=0&&w.los(origin.x,origin.y,p.x,p.y))p.hurt(e.dmg*scale,origin.x,origin.y);
     Sfx.play('slam');stats.individualAttacks++;
@@ -147,14 +151,14 @@
  function signature(e,p,w,k,phase,c){
   if(w.tele.length>6||w.projs.length>75)return false;
   const a=dx(p,e),ox=e.x,oy=e.y,lx=p.x,ly=p.y;
-  const dur=phase===3?.92:1.05,blocked=()=>!sameWorld(e,w),col=c.color;
-  const arm=()=>{e.state='colony_wind';e.st=dur;e.lunge=.55;Sfx.play('warn');stats.signatureAttacks++};
+  const dur=phase===3?.92:1.05,blocked=()=>!sameWorld(e,w)||(k==='thorn_savanna'&&e.stun>0),col=c.color;
+  const arm=()=>{e.state='colony_wind';e.st=dur;e.lunge=.55;if(k==='thorn_savanna')e.__azThornPattern=e.D.caste==='queen'?'royal':'crush';Sfx.play('warn');stats.signatureAttacks++};
   if(k==='thorn_savanna'){
    arm();const count=phase===3?3:2;
    for(let j=0;j<count;j++){
     const ang=a+(j-(count-1)/2)*.27;
     w.tele.push({kind:'line',owner:null,x:ox,y:oy,a:ang,len:215,w:13,t:0,dur,col,
-     fn:()=>{if(blocked())return;FX.dir(ox,oy,ang,10,[col,'#fff4ce'],110,.3,.2);
+     fn:()=>{if(blocked())return;if(j===0)e.__azAttackRelease={kind:e.__azThornPattern,t:.22};FX.dir(ox,oy,ang,10,[col,'#fff4ce'],110,.3,.2);
       const vx=p.x-ox,vy=p.y-oy,along=vx*Math.cos(ang)+vy*Math.sin(ang),cross=Math.abs(vx*Math.sin(ang)-vy*Math.cos(ang));
       if(along>0&&along<215&&cross<10+p.r&&p.dashT<=0&&w.los(ox,oy,p.x,p.y))p.hurt(e.dmg*.78,ox,oy);
      }});

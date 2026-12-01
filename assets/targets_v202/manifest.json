@@ -19,6 +19,14 @@
     "attack",
     "hurt"
   ],
+  "variants": [
+    {
+      "rank": "lean_commander",
+      "base": "commander",
+      "spawnChance": 0.25,
+      "stats": "commander"
+    }
+  ],
   "sprites": [
     {
       "family": "thorn20",
@@ -187,6 +195,34 @@
       "pose": "hurt",
       "path": "assets/targets_v202/thorn20/queen/hurt.png",
       "sha256": "b2da7000eb0d87a7750da17329fcd7187f195467a05be7d2cb9b5a607c240523"
+    },
+    {
+      "family": "thorn20",
+      "rank": "lean_commander",
+      "pose": "idle",
+      "path": "assets/targets_v202/thorn20/lean_commander/idle.png",
+      "sha256": "4366647d72de6eee9c2ed1ed7fa1dfa932b2290b27a5e1da887265245ce3a6cc"
+    },
+    {
+      "family": "thorn20",
+      "rank": "lean_commander",
+      "pose": "walk",
+      "path": "assets/targets_v202/thorn20/lean_commander/walk.png",
+      "sha256": "e7300e837e21b8ca6e900b79303ddf7508740856c7084837eed84c914a6ae081"
+    },
+    {
+      "family": "thorn20",
+      "rank": "lean_commander",
+      "pose": "attack",
+      "path": "assets/targets_v202/thorn20/lean_commander/attack.png",
+      "sha256": "6ca129dd72dcfdfe1579305d2688b75f4a6158a40293ca9c3353cb7398a90a24"
+    },
+    {
+      "family": "thorn20",
+      "rank": "lean_commander",
+      "pose": "hurt",
+      "path": "assets/targets_v202/thorn20/lean_commander/hurt.png",
+      "sha256": "695d7244c3bcf46903822e674bab1b21ce450eb5f6c76e24db7aa62665aef05f"
     }
   ]
 }
