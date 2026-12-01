@@ -51,5 +51,15 @@ for(const role of roles)for(const pose of poses){
  const hash=crypto.createHash('sha256').update(b).digest('hex');assert.equal(item.sha256,hash,file+' hash');hashes.add(hash);
 }
 assert.equal(hashes.size,60,'duplicate target pose content');
+const leanHashes=new Set();
+for(const pose of poses){
+ const file=`assets/target_candidates/thorn20_lean_commander/${pose}.png`,b=read(file);
+ assert.equal(b.readUInt32BE(16),96,file+' width');assert.equal(b.readUInt32BE(20),96,file+' height');
+ const p=alphaBounds(b);assert(p.count>100&&p.count<96*96*.8,file+' opaque coverage');
+ assert(p.colors<=5,file+' exceeds golden palette');assert(p.alphas.every(a=>a===0||a===255),file+' soft alpha');
+ leanHashes.add(crypto.createHash('sha256').update(b).digest('hex'));
+}
+assert.equal(leanHashes.size,4,'duplicate lean commander pose content');
+assert(!next.sprites.some(x=>x.rank==='lean_commander'),'candidate must remain outside runtime manifest');
 assert(source.includes('return prior.apply(this,arguments)'),'non-shipped actor fallback missing');
-console.log('S1-04 art coverage: 23 factions; thorn20 6 ranks/24 golden-palette poses, 36 legacy poses, 20 procedural families');
+console.log('S1-04 art coverage: 23 factions; thorn20 6 ranks/24 golden-palette poses, 4 lean-commander candidate poses, 36 legacy poses, 20 procedural families');

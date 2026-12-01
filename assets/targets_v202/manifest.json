@@ -1,6 +1,6 @@
 {
   "version": "22.0-golden-topdown",
-  "status": "pending-user-visual-approval",
+  "status": "approved-game-scale-baseline",
   "size": [
     96,
     96
@@ -32,7 +32,7 @@
       "rank": "worker",
       "pose": "walk",
       "path": "assets/targets_v202/thorn20/worker/walk.png",
-      "sha256": "ab8d64d3ad48bd5a273bc04d158201742ffadaff1076b1c5c2a1fa94f29ddf8b"
+      "sha256": "fee723409f82fdbab1d38a10adb0a56e7b06b1ba742b94bd6f84cc5f0b76d200"
     },
     {
       "family": "thorn20",
@@ -46,7 +46,7 @@
       "rank": "worker",
       "pose": "hurt",
       "path": "assets/targets_v202/thorn20/worker/hurt.png",
-      "sha256": "43ec32f98cf052a238843cb13536182beb86e118026cbec52d4ee5969da2b822"
+      "sha256": "e0ebf200e7982ce0594ea78c8522a95773211b54279964003778b2e1fcc36f30"
     },
     {
       "family": "thorn20",
@@ -88,7 +88,7 @@
       "rank": "commander",
       "pose": "walk",
       "path": "assets/targets_v202/thorn20/commander/walk.png",
-      "sha256": "1d86ce6c7451e80bd9aed781f45f45c3c5cd63fe243c1ae636de7e6b6a5fb4f0"
+      "sha256": "03d348c9cfdb87412a7a858a65d3a44c799a7d92c5ebc5e509dc57cd38b0d307"
     },
     {
       "family": "thorn20",
@@ -102,7 +102,7 @@
       "rank": "commander",
       "pose": "hurt",
       "path": "assets/targets_v202/thorn20/commander/hurt.png",
-      "sha256": "4f9fea449037ff13b44ca1e48815168474cc9a03637e3be7d13d17ba83f43f49"
+      "sha256": "9c52fb88161a9179cb2b2446688403f33b3c61a719a335f12bf186d03f038f50"
     },
     {
       "family": "thorn20",
