@@ -1904,10 +1904,10 @@ class Player{
   // S3-04: a compact ground cue stays readable without washing nearby enemy
   // telegraphs and pickups in a broad yellow glow.
   if(G.sc instanceof RunScene){c.save();const x=Math.round(this.x),y=Math.round(this.y+5);c.beginPath();c.ellipse(x,y,12,7,0,0,TAU);c.strokeStyle='#17121c';c.lineWidth=3;c.stroke();c.strokeStyle='#f1dfb7';c.lineWidth=1;c.stroke();c.fillStyle='#fff0cb';c.fillRect(x-1,y+7,3,1);c.restore()}
-  const blink=this.inv>0&&(this.hurtAnimT||0)<=0&&((G.time*24)|0)%2===0;
   let s=(window.__AZ_DIRECTIONAL?.sprite(this,window.__AZ_DIRECTIONAL.getPose(this)))||Spr.ant(this.sprite,this.face,this.walk,this.openT>0,this.moving);s=AZ_WEAPON_ART.playerSprite(s,this);if(this.flash>0)s=Spr.flash(s);
   const lg=this.lunge*3,ox=Math.cos(this.face)*lg,oy=Math.sin(this.face)*lg;
-  {const prevAlpha=c.globalAlpha;if(blink&&this.flash<=0)c.globalAlpha=prevAlpha*0.56;try{Spr.draw(c,s,this.x+ox,this.y+oy-(this.dashT>0?2:0))}finally{c.globalAlpha=prevAlpha}}
+  // Invulnerability is gameplay state; the actor body stays fully legible.
+  Spr.draw(c,s,this.x+ox,this.y+oy-(this.dashT>0?2:0));
   if(this.evoStage>=2&&this.evo2?.startsWith('hybrid_')){const other=this.evo2.slice(7),cc=EVO[other]?.c||'#fff';const pulse=0.6+0.2*Math.sin(G.time*6);c.strokeStyle=hexA(cc,pulse);c.lineWidth=1;const q=this.face;for(let i=-1;i<=1;i++){const px=this.x-Math.cos(q)*i*4,py=this.y-Math.sin(q)*i*4;c.fillStyle=cc;c.fillRect(Math.round(px-1),Math.round(py-2),2,3)}c.beginPath();c.ellipse(Math.round(this.x),Math.round(this.y+1),this.evoStage===3?16:13,9,0,Math.PI*0.07,Math.PI*0.93);c.stroke()}
   if(this.ward>0){c.strokeStyle='rgba(232,246,255,.7)';c.lineWidth=1;c.beginPath();c.ellipse(Math.round(this.x),Math.round(this.y),13,10,0,0,TAU);c.stroke()}
   if(!window.__AZ_COMBAT_NO_HALO&&this.evo&&Math.random()<0.12)FX.p(this.x+rnd(-8,8),this.y+rnd(-6,6),0,-14,0.7,EVO[this.evo].c,1)}

@@ -77,6 +77,7 @@
   if(!Number.isFinite(this.x)||!Number.isFinite(this.y))return oldPlayer.apply(this,arguments);
   stats.heroDraws++;
   ctx.save();try{
+   ctx.globalAlpha=1;
    ctx.imageSmoothingEnabled=false;
    ctx.translate(Math.round(this.x),Math.round(this.y));
    ctx.scale(stats.heroMultiplier,stats.heroMultiplier);
