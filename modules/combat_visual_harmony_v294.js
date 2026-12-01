@@ -1,8 +1,8 @@
 'use strict';
 /* ANT//ZERO v29.4 H03 — native pixel visual scale standardization.
  * One presentation-only layer: alpha-bound sizes for target/faction ranks,
- * Isaac-scale 25px hero footprint, and 23 DNA brood sprite silhouettes.
- * Never mutates source PNGs, AI, collision radii, health, hitboxes or saves.
+ * Native-size thorn actors, a readable hero footprint, and 23 DNA brood silhouettes.
+ * Source PNGs and saves remain untouched; thorn collision radii are defined with their ranks.
  * Can A/B compare with ?visual294=off. Bounded sprite raster cache.
  */
 (()=>{
@@ -14,7 +14,7 @@
   broodmother:44,brooder:25,beetle:29,bomber:20,spider:29});
  const stats={version:'29.4',enabled:!disabled,rendered:0,normalized:0,unchanged:0,cacheHits:0,
   cacheEvictions:0,alphaChecks:0,missed:0,broodDraws:0,broodFallback:0,
-  originalDraws:0,heroDraws:0,heroMultiplier:.62,registered:0};
+  originalDraws:0,heroDraws:0,heroMultiplier:1.2,registered:0};
  const bounded=(v,a,b)=>Math.max(a,Math.min(b,Number.isFinite(v)?v:a));
  const sizeFor=(role,r)=>{
   if(ROLE_DIM[role])return ROLE_DIM[role];
@@ -44,6 +44,9 @@
  }
  function normalize(name,s){
   if(disabled||!s?.c||!roster.has(name))return s;
+  // Golden thorn sprites are sized in the native-art compositor. The legacy
+  // role caps here would shrink the worker back to 19px after composition.
+  if(name.startsWith('thorn20_')){stats.unchanged++;return s;}
   const cached=cache.get(s.c);
   if(cached){cache.delete(s.c);cache.set(s.c,cached);stats.cacheHits++;return cached.sprite;}
   const original=s.c,bb=bounds(original);
@@ -67,8 +70,7 @@
  Spr.ant=function(name,angle,frame,open,moving){
   const s=oldAnt.apply(this,arguments);stats.rendered++;return normalize(name,s);
  };
- // Preserve the native v27.8 progression multiplier, then fit the entire
- // player art layer to a 25px target at its 42px native alpha footprint without changing any attack range.
+ // Keep the 42px native player body legible at the same 640x360 game scale.
  const oldPlayer=Player.prototype.draw;
  Player.prototype.draw=function(ctx){
   if(disabled)return oldPlayer.apply(this,arguments);

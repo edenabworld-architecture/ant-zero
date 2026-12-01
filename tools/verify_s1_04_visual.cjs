@@ -41,7 +41,8 @@ assert.equal(manifest.sprites.length,36,'rejected entries remain in legacy manif
 for(const item of manifest.sprites)assert(!retired.has(item.family+'_'+item.rank),'rejected manifest entry: '+item.path);
 const next=JSON.parse(read('assets/targets_v202/manifest.json').toString());
 assert.equal(next.sprites.length,28,'thorn20 rank/pose plus lean variant set incomplete');
-assert(source.includes('desc?.version===202?1'),'new art scale owner missing');
+for(const marker of ['worker:1.21','soldier:1.17','commander:1.19','lean_commander:1.25','elite:1.30','midboss:1.17','queen:1.16'])
+ assert(source.includes(marker),'golden thorn display scale missing: '+marker);
 for(const role of roles)for(const pose of poses){
  const file=`assets/targets_v202/thorn20/${role}/${pose}.png`,b=read(file),item=next.sprites.find(x=>x.rank===role&&x.pose===pose);
  assert(item&&item.path===file,'manifest missing '+file);
