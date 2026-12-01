@@ -57,7 +57,7 @@ const arts=['assets/player/atlases/player.png',
  'assets/ant_art_v90/weave_drone/idle.png'];
 for(const name of arts)assert.ok(fs.statSync(path.join(root,name)).size>1000,'original art missing: '+name);
 const sizes=fs.readFileSync(path.join(root,'modules/combat_visual_harmony_v294.js'),'utf8');
-assert.ok(sizes.includes('heroMultiplier:1.2')&&sizes.includes("name.startsWith('thorn20_')"),'readable hero or golden thorn size not applied');
+assert.ok(sizes.includes('heroMultiplier:1.32')&&sizes.includes("name.startsWith('thorn20_')"),'readable hero or golden thorn size not applied');
 const integrity=fs.readFileSync(path.join(root,'modules/entity_visual_integrity_v331.js'),'utf8');
 for(const feature of ['quarantinedFrames','nativeFallbackDraws','approvedRoots','SAMPLE_EVERY=0.95','kind===\'white-box\''])
  assert.ok(integrity.includes(feature),'visual integrity feature not installed: '+feature);

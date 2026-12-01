@@ -55,7 +55,7 @@
     pal:colorPal,head:(sp.head||1)*([1,1.35,1.15,1.13,1.25,1.07][index]),abd:(sp.abd||1)*([1,1.05,1.1,1.25,1.33,1.56][index]),
     mand:(sp.mand||1)*([.95,1.45,1.3,1.62,1.8,1.7][index]),out:'#14181a',f:[...new Set([...sp.f,...specFlags]) ]};
    const hp=[30,91,250,390,1050,2050][index],dmg=[5.5,12.5,16,20,23,27][index];
-   const r=(f==='thorn20'?[16,18,21,23,27,32]:[5.7,8.1,11,12,17,23])[index];
+   const r=(f==='thorn20'?[14.4,16.2,18.9,20.7,24.3,28.8]:[5.7,8.1,11,12,17,23])[index];
    ENEMY[id]={...base,name:c.ranks[rank],family:f,caste:rank,targetColony:key,skill:f,
     hp,spd:[55,46,38,73,33,29][index],dmg,xp:[7,16,55,86,205,390][index],r,
     res:rank==='worker'?[0,1]:rank==='soldier'?[1,3]:rank==='commander'?[3,5]:rank==='elite'?[5,9]:rank==='midboss'?[11,17]:[17,23],

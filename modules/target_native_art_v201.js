@@ -50,7 +50,7 @@
   const ck=k+'|'+dir;let s=rotated.get(ck);
   if(s){rotated.delete(ck);rotated.set(ck,s);return s;}
   const desc=bySpr.get(name),role=desc?.role||'worker';
-  const thornScale={worker:1.21,soldier:1.17,commander:1.19,lean_commander:1.25,elite:1.30,midboss:1.17,queen:1.16};
+  const thornScale={worker:1.089,soldier:1.053,commander:1.071,lean_commander:1.125,elite:1.17,midboss:1.053,queen:1.044};
   const scale=desc?.version===202?(thornScale[role]||1):({worker:.54,soldier:.62,commander:.75,elite:.81,midboss:1.01,queen:1.14}[role]||.6);
   const full=Math.ceil(96*scale*Math.SQRT2)+8;const cv=mkCanvas(full,full),ctx=cv.getContext('2d');
   ctx.imageSmoothingEnabled=false;ctx.translate(full/2,full/2);ctx.rotate(dir*Math.PI*2/16);

@@ -14,7 +14,7 @@
   broodmother:44,brooder:25,beetle:29,bomber:20,spider:29});
  const stats={version:'29.4',enabled:!disabled,rendered:0,normalized:0,unchanged:0,cacheHits:0,
   cacheEvictions:0,alphaChecks:0,missed:0,broodDraws:0,broodFallback:0,
-  originalDraws:0,heroDraws:0,heroMultiplier:1.2,registered:0};
+  originalDraws:0,heroDraws:0,heroMultiplier:1.32,registered:0};
  const bounded=(v,a,b)=>Math.max(a,Math.min(b,Number.isFinite(v)?v:a));
  const sizeFor=(role,r)=>{
   if(ROLE_DIM[role])return ROLE_DIM[role];
