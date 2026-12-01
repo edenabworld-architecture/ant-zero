@@ -25,7 +25,7 @@
       "rank": "worker",
       "pose": "idle",
       "path": "assets/targets_v202/thorn20/worker/idle.png",
-      "sha256": "7907bd014a97c29ef3d04e6e92a7cf59226c121f25451f06d06f52ea660ede08"
+      "sha256": "2df9b149cb48b2eb753c21a2bea3d86a91036186594de075f9fe19a9c59c7c65"
     },
     {
       "family": "thorn20",
@@ -39,7 +39,7 @@
       "rank": "worker",
       "pose": "attack",
       "path": "assets/targets_v202/thorn20/worker/attack.png",
-      "sha256": "0e6ea4507768e5b8e333d2f0f6fa24fe0f7a339643c1ba75dcf8cbae9745c7ef"
+      "sha256": "f5d81ecb57354f7606471e31a3dae7da0f212735c54558a799e7c330bc2a2afe"
     },
     {
       "family": "thorn20",
@@ -81,7 +81,7 @@
       "rank": "commander",
       "pose": "idle",
       "path": "assets/targets_v202/thorn20/commander/idle.png",
-      "sha256": "30e0115e977e76d9af6093465aa61f9564d916496ff01c1f762561833660c7c8"
+      "sha256": "15acafdd8d45976936cb5c24c2cfbb97ae6804727581cf701a3e629d2447128b"
     },
     {
       "family": "thorn20",
@@ -95,7 +95,7 @@
       "rank": "commander",
       "pose": "attack",
       "path": "assets/targets_v202/thorn20/commander/attack.png",
-      "sha256": "27f510eb6cd36b5a9b3398bbecf57dc4085b8d3c703b8db6f97a363177e4cc5b"
+      "sha256": "f69f2d8c08c82cbd6e486e5e2f958c12132ae2d96d630ca8770b64eb2320704a"
     },
     {
       "family": "thorn20",
