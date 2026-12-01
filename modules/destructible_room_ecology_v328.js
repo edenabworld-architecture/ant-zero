@@ -60,7 +60,7 @@
   const R=random((seed^0x328bbf31)|0),theme=kind==='boss'||kind==='heart'?'boss':kind==='relic'?'relic':kind==='rest'?'rest':kind==='elite'?'elite':'combat';
   // V30.33: Isaac-style open arena readability. Keep 24 species in the cross-room
   // ecology pool, but never clutter a single room with 16-20 fixtures.
-  const pool=roomKinds[theme],goal=theme==='boss'?2:theme==='rest'?3:3+(R()*3|0),current=bag.props;
+  const pool=roomKinds[theme],goal=theme==='boss'?1:theme==='rest'?1:1+(R()*2|0),current=bag.props;
   for(let i=0,tries=0;i<goal&&tries<300;tries++){
    const kind=pool[(R()*pool.length)|0],model=MODEL[kind],x=Math.round(88+R()*464),y=Math.round(100+R()*212);
    if(!safe(inside,obstacles,hazards,current,x,y,model.r,!!model.solid))continue;
@@ -89,6 +89,14 @@
    case 'sap_pillar':add('resin',4+(R()*4|0));break;
   }
   return d;
+ };
+ // Sparse rooms still reward breaking ecology props. Every original pickup has
+ // an independent seeded 20% chance to yield one additional identical item.
+ const normalDrops=propDrops;
+ propDrops=function(p){
+  const drops=normalDrops.apply(this,arguments),R=random(((p.lootSeed||0)^0x20b0a72d)|0),out=[];
+  for(const item of drops){out.push(item);if(R()<.20)out.push({...item});}
+  return out;
  };
  function explode(sc,p){const w=sc.world,r=58;
   FX.ring(p.x,p.y,r,'#d3aff1',.32,2);FX.burst(p.x,p.y,14,['#f8defd','#ab8adb','#604e82'],77,.43,2);

@@ -642,15 +642,15 @@ function genRoom(kind,seed){
  const lights=[],obstacles=[],hazards=[];let props=[],roomTheme='';
  const inside=(x,y,m=0)=>{const nx=(x-B.cx)/B.rx,ny=(y-B.cy)/B.ry,t=Math.atan2(ny,nx),sc=Math.hypot(B.rx*Math.cos(t),B.ry*Math.sin(t));return Math.hypot(nx,ny)<B.R(t)-m/sc};
  /* biome decor */
- const decorN=kind==='hub'?34:30;
+ const decorN=kind==='hub'?34:12;
  for(let i=0;i<decorN;i++){const t=rng()*TAU,r=B.R(t)*R(0.78,0.93),x=B.cx+Math.cos(t)*B.rx*r,y=B.cy+Math.sin(t)*B.ry*r;if(!inside(x,y,8))continue;
-  const n=rndSeed(rng,3,6),native=kind!=='hub'&&window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_objects'),visible=['hub','rest','relic'].includes(kind)||i<16;
+  const n=kind==='hub'?rndSeed(rng,3,6):rndSeed(rng,1,3),native=kind!=='hub'&&window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_objects'),visible=kind==='hub'||i<6;
   if(visible&&native&&i%2===0)window.__AZ_UI_BG5.object(c,kind,'decor',x,y,34+(i%4)*4);
   for(let k=0;k<n;k++){const mx=x+R(-9,9),my=y+R(-5,5),s=rndSeed(rng,2,5);if(visible&&!native)drawMushroom(c,mx,my,s,bio.mush)}
   const light={x,y:y-4,r:R(34,56),col:bio.glow,a:0.55,fl:rng()*6};if(visible)lights.push(light)}
  /* resin puddles + husks */
- for(let i=0;i<4;i++){const x=R(80,560),y=R(90,320);if(!inside(x,y,16))continue;const rx=R(8,16),ry=R(4,8);if(kind==='hub'||!window.__AZ_UI_BG5?.object?.(c,kind,'resin',x,y,Math.round(rx*2.7)))pEll(c,x,y,rx,ry,pal('rgba(232,150,44,.55)','rgba(120,60,10,.6)','rgba(255,230,140,.7)'),true)}
- for(let i=0;i<5;i++){const x=R(70,570),y=R(90,330);if(!inside(x,y,12))continue;if(kind!=='hub'&&window.__AZ_UI_BG5?.object?.(c,kind,'husk',x,y,25+(i%3)*4))continue;const s=SPEC.worker;c.globalAlpha=0.5;drawAnt(c,x,y,{...s,pal:pal('#3a2a34','#24181e','#4a3a44',{acc:'#4a3a44',eye:'#24181e',glint:'#24181e'}),f:[]},0,false,false);c.globalAlpha=1}
+ for(let i=0;i<(kind==='hub'?4:2);i++){const x=R(80,560),y=R(90,320);if(!inside(x,y,16))continue;const rx=R(8,16),ry=R(4,8);if(kind==='hub'||!window.__AZ_UI_BG5?.object?.(c,kind,'resin',x,y,Math.round(rx*2.7)))pEll(c,x,y,rx,ry,pal('rgba(232,150,44,.55)','rgba(120,60,10,.6)','rgba(255,230,140,.7)'),true)}
+ for(let i=0;i<(kind==='hub'?5:2);i++){const x=R(70,570),y=R(90,330);if(!inside(x,y,12))continue;if(kind!=='hub'&&window.__AZ_UI_BG5?.object?.(c,kind,'husk',x,y,25+(i%3)*4))continue;const s=SPEC.worker;c.globalAlpha=0.5;drawAnt(c,x,y,{...s,pal:pal('#3a2a34','#24181e','#4a3a44',{acc:'#4a3a44',eye:'#24181e',glint:'#24181e'}),f:[]},0,false,false);c.globalAlpha=1}
  /* kind-specific */
  if(kind==='boss'||kind==='heart'){for(let i=0;i<14;i++){const t=rng()*TAU,r=B.R(t)*R(0.6,0.88),x=B.cx+Math.cos(t)*B.rx*r,y=B.cy+Math.sin(t)*B.ry*r;if(!inside(x,y,10))continue;c.globalAlpha=0.9;if(!window.__AZ_UI_BG5?.object?.(c,kind,'egg',x,y,26+(i%3)*4))c.drawImage(Spr.icon('egg'),Math.round(x-6),Math.round(y-6));c.globalAlpha=1}
   c.save();c.globalAlpha=window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_ground')?0:0.35;for(let k=0;k<3;k++){c.strokeStyle='#ff3a6a';c.lineWidth=1;c.beginPath();c.ellipse(B.cx,B.cy+4,60+k*24,42+k*16,0,0,TAU);c.stroke()}c.restore()}
@@ -661,7 +661,7 @@ function genRoom(kind,seed){
  if(kind==='hub'){drawHubStructures(c,B,rng)}
  /* pillars */
  const reserve=kind==='hub'?[]:[[B.cx,B.cy+40,70]];
- const nP=kind==='hub'?0:(kind==='relic'||kind==='rest'?2:(kind==='boss'||kind==='heart')?4:rndSeed(rng,3,5));
+ const nP=kind==='hub'?0:(kind==='relic'||kind==='rest'?1:(kind==='boss'||kind==='heart')?2:rndSeed(rng,1,2));
  for(let tries=0,n=0;n<nP&&tries<80;tries++){const x=R(100,540),y=R(100,310),r=R(9,15);if(!inside(x,y,r+14))continue;if(reserve.some(q=>Math.hypot(x-q[0],y-q[1])<q[2]+r))continue;
   if((kind==='boss'||kind==='heart')&&Math.hypot(x-B.cx,y-B.cy)<95)continue;if(obstacles.some(o=>Math.hypot(o.x-x,o.y-y)<o.r+r+30))continue;
   obstacles.push({x,y,r:r*0.85});if(!window.__AZ_UI_BG5?.object?.(c,kind,'rock',x,y,Math.round(r*(2.7+(n%3)*.25))))drawPillar(c,x,y,r*.8,bio);n++}
@@ -794,8 +794,8 @@ function buildBreakableProps(kind,seed,inside,obstacles,hazards){
    add('golden',x,y);break;
   }
  }
- let target=kind==='boss'||kind==='heart'?2:kind==='rest'?6:kind==='relic'?5:4+((rng()*4)|0);
- if(theme==='brood_nest')target+=2; else if(theme==='fungal_larder'||theme==='larder')target+=1;
+ let target=kind==='boss'||kind==='heart'?1:kind==='rest'?2:kind==='relic'?2:2+((rng()*2)|0);
+ if(theme==='brood_nest'||theme==='fungal_larder'||theme==='larder')target+=1;
  for(let tries=0;props.length<target&&tries<420;tries++){
   const k=choosePropKind(theme,rng),rad=(BREAKABLE_PROP_DATA[k]||BREAKABLE_PROP_DATA.rock).r+2;
   const x=72+rng()*496,y=92+rng()*224;

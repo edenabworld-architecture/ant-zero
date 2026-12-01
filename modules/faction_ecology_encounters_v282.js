@@ -230,12 +230,13 @@
   const cfg=ROSTER[this.target];c.save();try{
    c.globalCompositeOperation='source-over';for(const p of z.nodes){if(p.dead)continue;
     const x=Math.round(p.x),y=Math.round(p.y),v=clamp(p.hp/p.maxhp,0,1);
-    c.fillStyle='#141613';c.fillRect(x-12,y-8,24,18);
-    c.fillStyle=cfg.color;c.globalAlpha=.68;c.fillRect(x-9,y-6,18,12);
-    c.globalAlpha=1;c.fillStyle='#212a27';c.fillRect(x-6,y-3,12,6);
-    c.fillStyle='#e9f8d6';c.fillRect(x-3,y-2,6,4);
-    c.fillStyle='#192320';c.fillRect(x-12,y+12,24,3);
-    c.fillStyle=v<.3?'#f3af7d':'#9df4cb';c.fillRect(x-11,y+13,Math.round(22*v),1);
+    // Irregular root and shell silhouette replaces the rejected square core.
+    c.fillStyle='#29211d';c.beginPath();c.moveTo(x-13,y+4);c.lineTo(x-9,y-5);c.lineTo(x-3,y-10);c.lineTo(x+6,y-8);c.lineTo(x+12,y-2);c.lineTo(x+10,y+7);c.lineTo(x+3,y+11);c.lineTo(x-8,y+9);c.closePath();c.fill();
+    c.fillStyle='#6d5136';c.beginPath();c.moveTo(x-9,y+3);c.lineTo(x-6,y-5);c.lineTo(x+2,y-8);c.lineTo(x+9,y-2);c.lineTo(x+7,y+5);c.lineTo(x,y+8);c.closePath();c.fill();
+    c.fillStyle='#ad8651';c.beginPath();c.moveTo(x-6,y-4);c.lineTo(x-1,y-7);c.lineTo(x+5,y-5);c.lineTo(x+8,y-1);c.lineTo(x+2,y-3);c.closePath();c.fill();
+    c.fillStyle='#292b21';c.beginPath();c.ellipse(x+1,y+2,4,3,0,0,Math.PI*2);c.fill();
+    c.globalAlpha=.35+.55*v;c.fillStyle=v<.3?'#e9a66d':cfg.color;c.beginPath();c.ellipse(x+1,y+1,2.4,1.8,0,0,Math.PI*2);c.fill();c.globalAlpha=1;
+    c.strokeStyle='#4e392a';c.lineWidth=2;for(const side of [-1,1]){c.beginPath();c.moveTo(x+side*8,y+6);c.lineTo(x+side*13,y+11);c.lineTo(x+side*16,y+11);c.stroke()}
     stats.draws++;
    }}finally{c.restore();}return ret;};
  const inspect=sc=>({active:active(sc),target:sc?.target,profile:ROSTER[sc?.target]||null,

@@ -45,7 +45,7 @@
   const w=sc.world,existing=w.props;if(existing.some(p=>p.az339Native)){return{added:0,restored:true};}
   const p=profile(sc),main=pool(sc),theme=sc.target||'origin',id=sc.node.id|0,layer=sc.node.layer|0;
   const R=random((w.seed^mix(theme)^Math.imul(id+1,0x27d4eb2d)^0x39092026)>>>0);
-  const budget=Math.min(Math.max(0,23-existing.length),roomType(sc)==='boss'?2:roomType(sc)==='rest'?2:roomType(sc)==='relic'||roomType(sc)==='secret'?3:4+Math.min(2,(layer/2)|0));
+  const budget=Math.min(Math.max(0,23-existing.length),roomType(sc)==='boss'?1:roomType(sc)==='rest'?1:roomType(sc)==='relic'||roomType(sc)==='secret'?2:2+Math.min(1,(layer/2)|0));
   let added=0,signature=0;
   const possible=window.__AZ_DESTRUCTIBLE328.safe;
   const tryPlace=(kind,i)=>{const d=BREAKABLE_PROP_DATA[kind];if(!d)return false;
