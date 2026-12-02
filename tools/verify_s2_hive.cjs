@@ -92,6 +92,8 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  const firstExpeditionShot=await captureWorld('ANT_ZERO_FIRST_EXPEDITION_WORLD_640x360.png');
  const roomGallery=await evaluate(`(()=>{const cv=document.createElement('canvas');cv.width=1280;cv.height=360;const c=cv.getContext('2d');c.imageSmoothingEnabled=false;for(let i=0;i<8;i++){const room=genRoom('combat',i),x=(i%4)*320,y=Math.floor(i/4)*180;c.drawImage(room.bg,x,y,320,180)}return cv.toDataURL('image/png')})()`);
  fs.writeFileSync(path.resolve(__dirname,'../ANT_ZERO_S3_09_ROOM_GALLERY_1280x360.png'),Buffer.from(roomGallery.split(',')[1],'base64'));
+ const ecologyGallery=await evaluate(`(()=>{const cv=document.createElement('canvas');cv.width=1280;cv.height=360;const c=cv.getContext('2d');for(const [i,seed] of [101,202].entries()){const room=__AZ_RANDOM_GROUND_R02.withTheme('sand',()=>genRoom('combat',seed));c.drawImage(room.bg,i*640,0)}return cv.toDataURL('image/png')})()`);
+ fs.writeFileSync(path.resolve(__dirname,'../ANT_ZERO_S3_14_ECOLOGY_SEEDS_1280x360.png'),Buffer.from(ecologyGallery.split(',')[1],'base64'));
  const combatHudShot=await capture('ANT_ZERO_S3_23_COMBAT_HUD_1280x720.png');
  const rankCue=await evaluate(`(()=>{const cv=document.createElement('canvas');cv.width=640;cv.height=360;const c=cv.getContext('2d'),original=c.ellipse,radii=[];c.ellipse=function(x,y,rx,ry,...rest){radii.push(Math.max(rx,ry));return original.call(this,x,y,rx,ry,...rest)};const e=new Enemy('thorn20_commander',320,180,1);e.spawnT=0;e.draw(c);return{maxRadius:Math.max(0,...radii),ellipses:radii.length}})()`);
  if(rankCue.maxRadius>60)throw Error('Oversized rank circle obscures combat: '+JSON.stringify(rankCue));
