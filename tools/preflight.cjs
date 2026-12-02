@@ -50,4 +50,7 @@ require('./verify_s3_art_contract.cjs');
 require('./verify_s1_01_species.cjs');
 require('./verify_s1_02_03_hierarchy.cjs');
 require('./verify_s1_04_visual.cjs');
+const pixelGate=require('./check_pixel_art.cjs').approved();
+if(pixelGate.errors.length)throw Error('Approved pixel art failed: '+pixelGate.errors.join('; '));
+console.log('Pixel art gate OK: '+pixelGate.frames.length+' approved frames');
 console.log('ANT//ZERO package preflight OK');
