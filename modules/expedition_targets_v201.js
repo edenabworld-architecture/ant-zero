@@ -124,14 +124,14 @@
  function circle(e,p,w,rad,delay,color,effect){if(!canAttack(w))return false;
   const locked={x:p.x,y:p.y},source={x:e.x,y:e.y};
   e.state='colony_wind';e.st=delay;e.lunge=.4;Sfx.play('warn');
-  w.tele.push({kind:'circle',owner:null,x:locked.x,y:locked.y,r:rad,t:0,dur:delay,col:color,
+  w.tele.push({kind:'circle',owner:e,x:locked.x,y:locked.y,r:rad,t:0,dur:delay,col:color,
    fn:()=>{if(!sameWorld(e,w))return;FX.ring(locked.x,locked.y,rad+6,color,.35,2);if(Math.hypot(p.x-locked.x,p.y-locked.y)<rad+p.r&&p.dashT<=0)effect(p,source);stats.individualAttacks++;}});return true;
  }
  function spear(e,p,w,range,delay,color,scale=1.2){if(!canAttack(w)||!w.los(e.x,e.y,p.x,p.y))return false;
   const a=dx(p,e),origin={x:e.x,y:e.y};e.cx=a;e.state='colony_wind';e.st=delay;e.lunge=.3;
   if(e.D?.targetColony==='thorn_savanna')e.__azThornPattern=({soldier:'spear',commander:'command',elite:'dash',midboss:'crush',queen:'royal'})[e.D.caste]||'spear';
   Sfx.play('warn');
-  w.tele.push({kind:'line',owner:null,x:origin.x,y:origin.y,a,len:range,w:15,t:0,dur:delay,col:color,
+  w.tele.push({kind:'line',owner:e,x:origin.x,y:origin.y,a,len:range,w:15,t:0,dur:delay,col:color,
    fn:()=>{if(!sameWorld(e,w)||(e.D?.targetColony==='thorn_savanna'&&e.stun>0))return;
     if(e.D?.targetColony==='thorn_savanna')e.__azAttackRelease={kind:e.__azThornPattern,t:.18};
     FX.dir(origin.x,origin.y,a,15,[color,'#fff9d8'],105,.3,.2);
@@ -152,13 +152,13 @@
  function signature(e,p,w,k,phase,c){
   if(w.tele.length>6||w.projs.length>75)return false;
   const a=dx(p,e),ox=e.x,oy=e.y,lx=p.x,ly=p.y;
-  const dur=phase===3?.92:1.05,blocked=()=>!sameWorld(e,w)||(k==='thorn_savanna'&&e.stun>0),col=c.color;
+  const dur=phase===3?.92:1.05,blocked=()=>!sameWorld(e,w)||(e.D?.caste==='queen'&&(e.azPhase||1)!==phase)||(k==='thorn_savanna'&&e.stun>0),col=c.color;
   const arm=()=>{e.state='colony_wind';e.st=dur;e.lunge=.55;if(k==='thorn_savanna')e.__azThornPattern=e.D.caste==='queen'?'royal':'crush';Sfx.play('warn');stats.signatureAttacks++};
   if(k==='thorn_savanna'){
    arm();const count=phase===3?3:2;
    for(let j=0;j<count;j++){
     const ang=a+(j-(count-1)/2)*.27;
-    w.tele.push({kind:'line',owner:null,x:ox,y:oy,a:ang,len:215,w:13,t:0,dur,col,
+    w.tele.push({kind:'line',owner:e,x:ox,y:oy,a:ang,len:215,w:13,t:0,dur,col,
      fn:()=>{if(blocked())return;if(j===0)e.__azAttackRelease={kind:e.__azThornPattern,t:.22};FX.dir(ox,oy,ang,10,[col,'#fff4ce'],110,.3,.2);
       const vx=p.x-ox,vy=p.y-oy,along=vx*Math.cos(ang)+vy*Math.sin(ang),cross=Math.abs(vx*Math.sin(ang)-vy*Math.cos(ang));
       if(along>0&&along<215&&cross<10+p.r&&p.dashT<=0&&w.los(ox,oy,p.x,p.y))p.hurt(e.dmg*.78,ox,oy);
@@ -166,7 +166,7 @@
    }
   }else if(k==='tideglass_littoral'){
    arm();const radius=phase===3?49:39;
-   w.tele.push({kind:'circle',owner:null,x:lx,y:ly,r:radius,t:0,dur,col,
+   w.tele.push({kind:'circle',owner:e,x:lx,y:ly,r:radius,t:0,dur,col,
     fn:()=>{if(blocked())return;FX.ring(lx,ly,radius+5,col,.42,2);
      if(Math.hypot(p.x-lx,p.y-ly)<radius+p.r&&p.dashT<=0){if(p.hurt(e.dmg*.62,lx,ly))p.tangleT=Math.max(p.tangleT||0,.85)}
      const n=phase===3?10:7;for(let j=0;j<n&&w.projs.length<96;j++)w.projs.push(new Projectile(lx,ly,(j+.5)*TAU/n,118,
@@ -178,7 +178,7 @@
    arm();const count=phase===3?3:2;
    for(let j=0;j<count;j++){
     const x=clamp(lx+(j-(count-1)/2)*49,64,576),y=clamp(ly+(j%2?16:-14),66,290);
-    w.tele.push({kind:'circle',owner:null,x,y,r:25,t:0,dur,col,
+    w.tele.push({kind:'circle',owner:e,x,y,r:25,t:0,dur,col,
      fn:()=>{if(blocked())return;FX.ring(x,y,28,col,.4,2);
       if(Math.hypot(p.x-x,p.y-y)<25+p.r&&p.dashT<=0&&p.hurt(e.dmg*.49,x,y))p.venomT=Math.max(p.venomT||0,1.6);
      }});
@@ -194,7 +194,7 @@
   const boss=rank==='queen'||rank==='midboss',elite=rank==='elite',leader=rank==='commander';
   if(boss){const desired=e.hp<e.maxhp*.33?3:e.hp<e.maxhp*.66?2:1;
    // Never regress a phase after a HP gate. Using `!==` here kept resetting phase 2 to 1 at the ceil(66%) threshold, making the boss immortal.
-   if(rank==='queen'&&desired>(e.azPhase||1)){e.azPhase=desired;e.phase=desired}
+   if(rank==='queen'&&desired>(e.azPhase||1)){w.tele=w.tele.filter(t=>t.owner!==e);e.azPhase=desired;e.phase=desired}
   }
   if(e.cd<=0&&d<(boss?265:rank==='worker'?158:210)&&canAttack(w)){
    let used=false;const phase=e.azPhase||1;
@@ -215,7 +215,7 @@
      // Distinct attack from the push wave: a visibly warned, refracted saline volley.
      used=circle(e,p,w,16,.7,c.color,()=>{});
      if(used)w.tele[w.tele.length-1].fn=()=>{
-      if(!sameWorld(e,w))return;fire(e,p,w,rank==='queen'?Math.min(7,3+phase*2):elite?3:2,c.color,0,rank==='worker'?.28:.55,.18,132);
+      if(!sameWorld(e,w)||(rank==='queen'&&(e.azPhase||1)!==phase))return;fire(e,p,w,rank==='queen'?Math.min(7,3+phase*2):elite?3:2,c.color,0,rank==='worker'?.28:.55,.18,132);
      };
     }
    }else if(window.__AZ_TARGET203?.supports(k)){
@@ -231,7 +231,7 @@
    if(used){if(boss&&phase>=2){e.azTargetPatternStep=(e.azTargetPatternStep||0)+1;if(special)e.azTargetForceSignature=false}
     e.cd=rank==='worker'?5.8:rank==='soldier'?4.3:leader?4.6:elite?3.3:rank==='midboss'?3.1:phase===3?2.8:3.6;
     e.azTargetRecovery=e.cd;
-    if(boss&&!special&&w.projs.length<70&&w.tele.length){const warning=w.tele[w.tele.length-1],previous=warning.fn;warning.fn=()=>{previous?.();if(sameWorld(e,w))fire(e,p,w,phase===3?5:3,c.color,k==='fungal_ossuary'?1.2:0,k==='tideglass_littoral'?.4:0,.25,100)}}
+    if(boss&&!special&&w.projs.length<70&&w.tele.length){const warning=w.tele[w.tele.length-1],previous=warning.fn;warning.fn=()=>{if(rank==='queen'&&(e.azPhase||1)!==phase)return;previous?.();if(sameWorld(e,w))fire(e,p,w,phase===3?5:3,c.color,k==='fungal_ossuary'?1.2:0,k==='tideglass_littoral'?.4:0,.25,100)}}
    }
   }
   if(e.state==='colony_wind'){e.face+=angDiff(e.face,dx(p,e))*Math.min(1,dt*5);return;}
@@ -276,10 +276,10 @@
  const hurt0=Enemy.prototype.hurt;
  Enemy.prototype.hurt=function(d,a,kb,o){if(this.D?.targetColony&&this.D.caste==='queen'&&!this.dead&&this.spawnT<=0){
    if((this.invul||0)>0)return;let phase=this.azPhase||1,gate=phase===1?Math.ceil(this.maxhp*.66):phase===2?Math.ceil(this.maxhp*.33):0;
-   if(gate){d=Math.min(d,Math.max(0,this.hp-gate));if(d<=0){this.azPhase=phase+1;this.phase=this.azPhase;
+   if(gate){d=Math.min(d,Math.max(0,this.hp-gate));if(d<=0){const w=G.sc?.world;if(w?.tele)w.tele=w.tele.filter(t=>t.owner!==this);this.azPhase=phase+1;this.phase=this.azPhase;
      this.invul=1.2;this.cd=0;this.azTargetForceSignature=true;stats.bossPhases++;HUD.say('표적 군체 · 단계 '+this.azPhase,COLONIES[this.D.targetColony].color,'군체 전술이 변화합니다');Sfx.play('roar');return;}}
    const old=this.hp;const ret=hurt0.call(this,d,a,kb,o);
-   if(!this.dead&&this.hp<=gate&&phase<3){this.azPhase=phase+1;this.phase=this.azPhase;this.cd=0;this.invul=1.2;this.azTargetForceSignature=true;
+   if(!this.dead&&this.hp<=gate&&phase<3){const w=G.sc?.world;if(w?.tele)w.tele=w.tele.filter(t=>t.owner!==this);this.azPhase=phase+1;this.phase=this.azPhase;this.cd=0;this.invul=1.2;this.azTargetForceSignature=true;
     stats.bossPhases++;HUD.say('표적 군체 · 단계 '+this.azPhase,COLONIES[this.D.targetColony].color,'군체 전술이 변화합니다');Sfx.play('roar');}
    return ret;
   }return hurt0.apply(this,arguments);

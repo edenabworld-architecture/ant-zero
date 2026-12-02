@@ -42,9 +42,9 @@
   if(w.tele.length>12||w.projs.length>100||w.enemies.length>35){z.cd=.8;return;}
   if(window.__AZ_ROYAL_FLOW316&&!window.__AZ_ROYAL_FLOW316.reserve(sc,e,'native',1.14)){z.cd=.48;return;}
   const phase=e.phase||1,serial=++z.casts,w0=w,node=sc.node,px=p.x,py=p.y,a=Math.atan2(py-e.y,px-e.x),sx=e.x,sy=e.y;
-  const valid=()=>isLive(sc,b,e)&&sc.world===w0&&sc.node===node&&e.__f10?.casts===serial;
+  const valid=()=>isLive(sc,b,e)&&sc.world===w0&&sc.node===node&&e.__f10?.casts===serial&&e.phase===phase&&e.breakT<=0;
   const hit=(x,y,rad)=>{if(!valid()||p.dashT>0)return;const dx=(p.x-x),dy=(p.y-y)*1.39;if(Math.hypot(dx,dy)>rad+(p.r||0))return;
-   p.hurt(Math.max(2,Math.round(e.dmg*(.38+.07*phase))),x,y);stats.hits++;if(['toxin','tide'].includes(b.role))p.venomT=Math.max(p.venomT||0,1.4);};
+   if(p.hurt(Math.max(2,Math.round(e.dmg*(.38+.07*phase))),x,y)){stats.hits++;if(['toxin','tide'].includes(b.role))p.venomT=Math.max(p.venomT||0,1.4);}};
   const circle=(x,y,r,delay,fn)=>w.tele.push({kind:'circle',owner:e,x,y,r,t:0,dur:delay,col:b.color,fn:()=>{if(!valid())return;hit(x,y,r);fn?.();FX.ring(x,y,r+3,b.color,.28,2);}});
   const beam=(x,y,angle,length,width,delay,fn)=>w.tele.push({kind:'line',owner:e,x,y,a:angle,len:length,w:width,t:0,dur:delay,col:b.color,fn:()=>{if(!valid())return;const dx=p.x-x,dy=p.y-y,along=dx*Math.cos(angle)+dy*Math.sin(angle),perp=-dx*Math.sin(angle)+dy*Math.cos(angle);if(along>=-(p.r||0)&&along<=length+(p.r||0)&&Math.abs(perp)<=width/2+(p.r||0))p.hurt(Math.round(e.dmg*(.48+.07*phase)),x,y);fn?.();}});
   const delay=Math.max(.65,1.12-.09*(phase-1)),r=22+phase*7+(b.index%4)*4;

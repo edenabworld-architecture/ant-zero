@@ -16,14 +16,14 @@
  const within=(p,x,y,r)=>Math.hypot(p.x-x,p.y-y)<r+(p.r||0)&&p.dashT<=0;
  const ring=(w,owner,x,y,r,delay,color,resolve)=>{
   if(w.tele.length>=9)return false;
-  w.tele.push({kind:'circle',owner:null,x,y,r,t:0,dur:delay,col:color,
+  w.tele.push({kind:'circle',owner,x,y,r,t:0,dur:delay,col:color,
    fn:()=>{if(owner&&!alive(owner,w))return;if(G.sc?.world!==w)return;
     FX.ring(x,y,r+3,color,.34,1);resolve?.();}});
   metrics.warnings++;return true;
  };
  const lane=(w,owner,x,y,a,len,width,delay,color,resolve)=>{
   if(w.tele.length>=9)return false;
-  w.tele.push({kind:'line',owner:null,x,y,a,len,w:width,t:0,dur:delay,col:color,
+  w.tele.push({kind:'line',owner,x,y,a,len,w:width,t:0,dur:delay,col:color,
    fn:()=>{if(owner&&!alive(owner,w))return;if(G.sc?.world!==w)return;
     FX.dir(x,y,a,width,[color,'#f9f4df'],95,.24,.13);resolve?.();}});
   metrics.warnings++;return true;
@@ -51,12 +51,14 @@
    for(let i=0;i<count;i++){
     const angle=a+(i-(count-1)/2)*.34;
     lane(w,e,ox,oy,angle,235,13,dur,col,()=>{
+     if(blocked())return;
      if(laneHit(p,ox,oy,angle,235,8)&&w.los(ox,oy,p.x,p.y))p.hurt(e.dmg*.65,ox,oy);
     });
    }
   }else if(k==='abyssal_gravecurrent'){
    const r=phase===3?62:49;
    ring(w,e,px,py,r,dur,col,()=>{
+    if(blocked())return;
     if(within(p,px,py,r)){
      if(p.hurt(e.dmg*.55,px,py)){
       const a=Math.atan2(p.y-py,p.x-px);p.x+=Math.cos(a)*22;p.y+=Math.sin(a)*18;w.constrain(p);
@@ -72,6 +74,7 @@
    for(let i=0;i<n;i++){
     const x=clamp(px+(i-(n-1)/2)*53,75,565),y=clamp(py+((i&1)?17:-17),74,284);
     ring(w,e,x,y,25,dur,col,()=>{
+     if(blocked())return;
      if(within(p,x,y,25)&&p.hurt(e.dmg*.48,x,y))p.tangleT=Math.max(p.tangleT||0,1.25);
     });
    }

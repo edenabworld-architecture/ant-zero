@@ -51,6 +51,7 @@ const AZMidboss = (()=>{
  function phase(e){
   if(!e.mbPhase)e.mbPhase=1;
   if(e.hp<e.maxhp*.49&&e.mbPhase===1){
+   const w=G.sc?.world;if(w?.tele)w.tele=w.tele.filter(t=>t.owner!==e);
    e.mbPhase=2;e.mbCd=Math.max(.4,(e.mbCd||0)*.55);
    FX.ring(e.x,e.y,52,ANT_COLONIES[e.D.family].color,.6,3);
    Sfx.play('roar');HUD.say(e.D.name+' · 격노',ANT_COLONIES[e.D.family].color,'후반 패턴이 강화됩니다');

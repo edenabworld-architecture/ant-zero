@@ -48,8 +48,10 @@
   return colonySpawn(e,w,type,count)||0;
  }
  function warning(w,e,kind,x,y,props,fn,tag){
-  const t={kind,owner:null,x,y,t:0,dur:props.dur||.92,col:props.col||'#fff',royal150:tag||true,
-   fn:()=>{if(validCombat(e,w))fn&&fn()}};
+  const phase=tag==='midboss'?e.mbRoyalPhase:tag==='guardian'?e.royalStage:null;
+  const t={kind,owner:e,x,y,t:0,dur:props.dur||.92,col:props.col||'#fff',royal150:tag||true,
+   fn:()=>{if(validCombat(e,w)&&liveScene()?.world===w&&liveScene()?.bossRef===e&&
+    (phase===null||(tag==='midboss'?e.mbRoyalPhase:e.royalStage)===phase))fn&&fn()}};
   Object.assign(t,props);w.tele.push(t);Sfx.play('warn');return t;
  }
  function stageOf(e){const r=e.hp/Math.max(1,e.maxhp);return r<=.33?3:r<=.66?2:1}
@@ -144,12 +146,19 @@
  const midIds=window.__AZ_MIDBOSS?.ids||[];
  for(const id of midIds){const base=Enemy.prototype['ai_'+id];if(typeof base!=='function')continue;
   Enemy.prototype['ai_'+id]=function(dt,p,w){
+   // Selected royal hunts use the shared F10 pacing director; their native
+   // archetype still runs, but this extra legacy pattern cannot double-cast.
+   if(window.__AZ_ROYAL_TACTICS302?.activeBoss?.(G.sc,this))return base.call(this,dt,p,w);
+   const phaseNow=this.hp<=this.maxhp*.25?3:(this.hp<=this.maxhp*.58?2:1);
+   if(this.state==='royal150_mid_warn'&&phaseNow!==(this.mbRoyalPhase||1)){
+    w.tele=w.tele.filter(t=>t.owner!==this||t.royal150!=='midboss');this.state='chase';this.st=0;
+   }
    if(this.state==='royal150_mid_warn'){
     this.st-=dt;this.lunge=.48;if(this.st<=0){this.state='chase';this.st=0;this.mbRoyalCd=this.mbRoyalPhase===3?3.8:6.2}return;
    }
    if(!this.mbRoyalPhase)this.mbRoyalPhase=1;
    const wanted=this.hp<=this.maxhp*.25?3:(this.hp<=this.maxhp*.58?2:1);
-   if(wanted!==this.mbRoyalPhase){this.mbRoyalPhase=wanted;announceStage(this,wanted,ANT_COLONIES[this.D.family].color);this.mbRoyalCd=Math.min(this.mbRoyalCd??2,1.35)}
+   if(wanted!==this.mbRoyalPhase){w.tele=w.tele.filter(t=>t.owner!==this||t.royal150!=='midboss');this.mbRoyalPhase=wanted;announceStage(this,wanted,ANT_COLONIES[this.D.family].color);this.mbRoyalCd=Math.min(this.mbRoyalCd??2,1.35)}
    base.call(this,dt,p,w);
    if(this.dead||this.spawnT>0||this.stun>0)return;
    this.mbRoyalCd=(this.mbRoyalCd??3.4)-dt;
@@ -210,6 +219,7 @@
  const update0=RunScene.prototype.update;
  RunScene.prototype.update=function(dt){const before=this.clock||0,out=update0.apply(this,arguments),adv=Math.min(.06,Math.max(0,(this.clock||0)-before)),z=this.queenRoyal150;
   if(!z||this.node?.type!=='boss'||this.done||this.cleared||adv<=0||UI.active)return out;
+  if(window.__AZ_ROYAL_TACTICS302?.activeBoss?.(this,this.bossRef)){if(z.pending||z.zones.length){cancelQueen(this);z.zones=[];}return out;}
   const q=this.bossRef,p=this.player;if(!q||q.dead||q.type!=='queen')return out;
   if(z.phase!==q.phase){z.phase=q.phase;z.cd=2.6;z.zones=[];cancelQueen(this);stats.phaseChanges++;}
   for(let i=z.zones.length-1;i>=0;i--){const a=z.zones[i];a.life-=adv;a.cd=Math.max(0,a.cd-adv);if(a.life<=0){z.zones.splice(i,1);continue}
