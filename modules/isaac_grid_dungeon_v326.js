@@ -115,6 +115,18 @@
    placed.push(p);return {...p,id:n.id,word:d.word,dx:d.dx,dy:d.dy,visited:!!n.visited,type:n.type,kind:window.__AZ_CAVE330?.choose(sc,n)}});
   sc.__azDoorsNode=sc.node.id;return sc.__azDoors;
  }
+ // One source of truth for the HUD, full map and physical passage prompts.
+ // Unrevealed secret rooms stay hidden; a cleared room is not traversable until
+ // its native mouths have actually been placed and the clear delay expires.
+ function miniModel(sc){if(!spatial(sc?.map)||!sc.node)return[];
+  const placed=sc.cleared?doors(sc):[];
+  return adj(sc.map,sc.node).filter(n=>!n.secret||sc.secretClues>=4).map(n=>{
+   const d=dir(sc.node,n),mouth=placed.find(p=>p.id===n.id);
+   return{id:n.id,dx:d.dx,dy:d.dy,word:d.word,visited:!!n.visited,
+    marked:sc.__azMarkedRoom===n.id,open:!!mouth&&sc.clearT>=.4,
+    mouth:mouth?{x:mouth.x,y:mouth.y}:null};
+  });
+ }
  function propState(sc){const w=sc.world;if(!w)return null;
   return {props:(w.props||[]).slice(0,72).map(p=>RunState.obj(p.kind,p)),
    pickups:(w.pickups||[]).slice(0,480).map(p=>RunState.obj(p.type,p)),worldT:w.t||0};
@@ -236,16 +248,6 @@
    window.__AZ_CAVE330?.drawLabel(c,this,d,near,n);
   }return out;
  };
- // Keep the immutable map viewport and bounds cached across 60 FPS HUD draws.
- const mapFrames=new WeakMap();
- function frame(m){const cached=mapFrames.get(m);if(cached)return cached;
-  const ns=all(m),minX=Math.min(...ns.map(n=>n.gridX)),maxX=Math.max(...ns.map(n=>n.gridX)),
-   minY=Math.min(...ns.map(n=>n.gridY)),maxY=Math.max(...ns.map(n=>n.gridY));
-  const step=Math.min(83,680/(maxX-minX+1),400/(maxY-minY+1));
-  const result={xy:n=>({x:625+(n.gridX-(minX+maxX)/2)*step,
-    y:345+(n.gridY-(minY+maxY)/2)*step}),step,ns,minX,maxX,minY,maxY};
-  mapFrames.set(m,result);return result;
- }
  // A map whose undiscovered rooms are fogged should zoom to the explored
  // neighborhood, not leave the player squinting at two tiny glyphs in a huge void.
  function mapViewFrame(m,cur){
@@ -264,12 +266,13 @@
   box(g,32,20,1216,675,{bd:'#9c926e',f1:'#121e2b',cut:13});
   T(g,'굴 탐사 · 2D 공간 지도',65,63,{s:31,c:COL.gold});
   T(g,`방 ${nodes.filter(n=>n.visited).length}/${nodes.length} 탐사 · 굴목을 직접 통해 이동 · Enter 목적지 표시 · Esc 복귀`,65,91,{s:15,c:'#b0c8c9',b:false});
-  const adjacent=new Set(adj(map,cur).map(n=>n.id));
+  const adjacent=new Set(adj(map,cur).map(n=>n.id)),routes=m.routeState?.()||[];
   const visible=n=>n.visited||n.id===cur.id||adjacent.has(n.id);
   for(const n of nodes)for(const dest of adj(map,n))if(n.id<dest.id){if((n.secret||dest.secret)&&!m.secretUnlocked)continue;
    if(!visible(n)||!visible(dest))continue;
-   const a=f.xy(n),b=f.xy(dest),glow=n.visited&&dest.visited;
-   g.strokeStyle=glow?'#94d5c2':'#647c89';g.lineWidth=glow?5:3;g.setLineDash(glow?[]:[5,6]);
+   const a=f.xy(n),b=f.xy(dest),route=n.id===cur.id?routes.find(v=>v.id===dest.id):dest.id===cur.id?routes.find(v=>v.id===n.id):null;
+   const open=route?.open,glow=n.visited&&dest.visited;
+   g.strokeStyle=route?(open?'#94d5c2':'#756d69'):glow?'#94d5c2':'#647c89';g.lineWidth=glow?5:3;g.setLineDash(route&&!open?[5,6]:glow?[]:[5,6]);
    g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();g.setLineDash([]);
   }
   this.rects=possible.map(n=>{const a=f.xy(n),sz=Math.min(58,f.step*.77);return{x:a.x-sz/2,y:a.y-sz/2,w:sz,h:sz,node:n}});
@@ -288,15 +291,15 @@
   }
   box(g,59,596,1162,80,{bd:'#758d9c',f1:'#142535',cut:8});
   const n=possible[this.sel];const labels={combat:'전투',elite:'정예',relic:'유물',rest:'회복',shop:'상점',event:'사건',secret:'비밀',midboss:'수호자',boss:'여왕'};
-  if(n){const d=dir(cur,n);T(g,`${d.word}쪽 · ${labels[n.type]||n.type} ${n.visited?'· 재방문':'· 미탐사'}`,82,630,{s:23,c:runeCol(n.type)});
-   T(g,n.visited?'기존 상태 복원 · 추가 전투/보상 없음':'미탐사 방 · 방을 통과하여 새 전투/보상 진행',83,656,{s:16,c:'#bed1ce',b:false});
+  if(n){const d=dir(cur,n),route=routes.find(v=>v.id===n.id);T(g,`${d.word}쪽 · ${labels[n.type]||n.type} ${n.visited?'· 재방문':'· 미탐사'}`,82,630,{s:23,c:runeCol(n.type)});
+   T(g,route?.open?(n.visited?'굴목 열림 · 기존 상태 복원 · 추가 보상 없음':'굴목 열림 · 직접 이동해 새 방 진입'):'굴목 잠김 · 현재 방 전투를 마치면 개방',83,656,{s:16,c:'#bed1ce',b:false});
   }else T(g,'인접한 방이 없습니다',83,635,{s:20,c:'#bbbec5'});
   T(g,'M · 지도  /  E · 굴목 진입',1191,649,{s:14,c:'#d9d1b2',a:'right'});
  };
  const mapOpen0=RunScene.prototype.openMap;
  RunScene.prototype.openMap=function(){if(!spatial(this.map))return mapOpen0.apply(this,arguments);
   const sc=this,reach=()=>destinations(sc);this.snapshot('live');
-  UI.open({type:'map',map:this.map,cur:this.node,reach,count:()=>reach().length,
+  UI.open({type:'map',map:this.map,cur:this.node,reach,count:()=>reach().length,routeState:()=>miniModel(sc),
    secretUnlocked:this.secretClues>=4,marked:()=>this.__azMarkedRoom,esc:()=>UI.close(),
    onPick:(i,r)=>{const n=r?.node;if(!n||!reach().some(q=>q.id===n.id))return;
     this.__azMarkedRoom=n.id;UI.close();HUD.say('목적지 표시','#b5e7d7',`${dir(this.node,n).word}쪽 굴목으로 이동하세요`);
@@ -304,18 +307,19 @@
  };
  const hud0=RunScene.prototype.hud;
  RunScene.prototype.hud=function(g){const out=hud0.apply(this,arguments);if(!spatial(this.map)||!this.node)return out;
-  const f=frame(this.map),ns=f.ns,nearby=new Set(adj(this.map,this.node).map(n=>n.id)),origin=f.xy(this.node),x0=1141,y0=123,k=Math.min(0.32,92/Math.max(1,(f.maxX-f.minX+1)*f.step));
+  const routes=miniModel(this),cx=1165,cy=104;
   box(g,1065,14,199,165,{bd:'#547d81',f1:'#10222c',cut:8});T(g,'굴 미니맵 [M]',1081,39,{s:15,c:'#b5dedd'});
-  for(const n of ns){if(n.secret&&this.secretClues<4)continue;
-   if(!n.visited&&n.id!==this.node.id&&!nearby.has(n.id))continue;
-   const p=f.xy(n),x=x0+(p.x-origin.x)*k,y=y0+(p.y-origin.y)*k;
-   if(x<1081||x>1246||y<56||y>160)continue;
-   g.fillStyle=n.id===this.node.id?'#ffe0a0':n.visited?'#83d6b9':runeCol(n.type);
-   g.fillRect(Math.round(x-5),Math.round(y-5),10,10);
+  g.fillStyle='#ffe0a0';g.fillRect(cx-6,cy-6,12,12);
+  for(const route of routes){const x=cx+route.dx*35,y=cy+route.dy*35,col=route.open?'#8bd8bd':'#847a72';
+   g.strokeStyle=col;g.lineWidth=route.open?3:2;g.setLineDash(route.open?[]:[3,3]);
+   g.beginPath();g.moveTo(cx+route.dx*8,cy+route.dy*8);g.lineTo(x-route.dx*6,y-route.dy*6);g.stroke();g.setLineDash([]);
+   g.fillStyle=col;g.fillRect(x-5,y-5,10,10);
+   if(route.visited){g.fillStyle='#e8e2c8';g.fillRect(x-1,y-1,3,3)}
+   if(route.marked){g.strokeStyle='#ffe2a4';g.lineWidth=1;g.strokeRect(x-8,y-8,16,16)}
   }
-  T(g,this.cleared?'굴목 열림 · E 진입':'전투 종료 후 굴목 개방',1081,167,{s:12,c:this.cleared?'#8bd8bd':'#c6ac95',b:false});
+  T(g,this.cleared&&routes.some(r=>r.open)?'실선: 열린 굴목 · E 진입':'점선: 전투 후 개방',1081,167,{s:12,c:'#b8c8bf',b:false});
   return out;
  };
- window.__AZ_GRID326={version:V,stat,layout,verify,spatial,adj,destinations,dir,doors,store,restore};
+ window.__AZ_GRID326={version:V,stat,layout,verify,spatial,adj,destinations,dir,doors,miniModel,store,restore};
  if(window.AZ)window.AZ.version=V;
 })();
