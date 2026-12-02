@@ -79,19 +79,19 @@
    for(const [x,y] of [[244,119],[263,139],[398,120],[378,138]])prop('rock',x,y,13);
   }else if(id==='depot'){
    root(g,0,[[127,95],[159,133],[183,172]],6);
-   for(let i=0;i<13;i++)prop(i%3===0?'golden':'resin_cache',176+(i%5)*72,113+Math.floor(i/5)*61,21+i%3*5);
+   for(const [x,y,t] of [[157,121,'golden'],[183,135,'resin_cache'],[208,150,'resin_cache'],[441,120,'golden'],[466,136,'resin_cache'],[487,151,'resin_cache'],[169,244,'resin_cache'],[468,242,'golden']])prop(t,x,y,23);
   }else if(id==='brood'||id==='nursery'){
-   for(let i=0;i<28;i++){const x=146+(i%9)*41+(Math.floor(i/9)%2)*8,y=110+Math.floor(i/9)*74;prop(i%4?'egg':'cocoon',x,y,16+i%3*6)}
+   for(const [x,y,t] of [[148,119,'cocoon'],[167,112,'egg'],[181,132,'egg'],[152,148,'egg'],[458,115,'cocoon'],[478,125,'egg'],[490,149,'egg'],[459,151,'egg'],[166,246,'cocoon'],[187,258,'egg'],[458,245,'cocoon'],[478,258,'egg']])prop(t,x,y,19);
   }else if(id==='research'){
-   for(let i=0;i<13;i++){const x=148+i%7*53,y=112+(i/7|0)*125;prop(i%3===0?'ore':i%2?'spore_sac':'fungal_tower',x,y,21+i%4*5)}
+   for(const [x,y,t] of [[148,112,'ore'],[171,130,'spore_sac'],[189,154,'fungal_tower'],[473,111,'ore'],[453,139,'spore_sac'],[482,161,'fungal_tower'],[170,244,'ore'],[467,246,'ore']])prop(t,x,y,23);
   }else if(id==='waste'){
-   for(let i=0;i<21;i++){const x=159+i%7*46,y=112+(i/7|0)*76;prop(i%3?'mushroom':'carcass',x,y,19+(i%3)*5)}
+   for(const [x,y,t] of [[152,117,'carcass'],[174,132,'mushroom'],[194,151,'mushroom'],[461,113,'carcass'],[481,132,'mushroom'],[492,153,'mushroom'],[149,241,'carcass'],[169,255,'mushroom'],[192,267,'mushroom'],[450,238,'carcass'],[470,252,'mushroom'],[492,265,'mushroom']])prop(t,x,y,21);
   }else if(id==='expedition'){
    root(g,0,[[137,82],[159,116],[180,161]],7);
    root(g,0,[[509,86],[479,112],[454,166]],7);
-   for(let i=0;i<14;i++){const x=156+(i%7)*50,y=125+(i/7|0)*125;prop(i%4===0?'cocoon':'rock',x,y,18+i%4*3)}
+   for(const [x,y,t] of [[153,121,'cocoon'],[175,141,'rock'],[201,157,'rock'],[473,120,'cocoon'],[455,141,'rock'],[430,158,'rock'],[159,255,'rock'],[473,255,'rock']])prop(t,x,y,21);
   }else if(id==='archive'){
-   for(let i=0;i<12;i++){const x=157+i%6*65,y=119+(i/6|0)*130;prop(i%3===0?'ore':i%2?'cocoon':'mushroom',x,y,24)}
+   for(const [x,y,t] of [[151,118,'ore'],[174,135,'cocoon'],[195,155,'mushroom'],[471,117,'ore'],[452,137,'cocoon'],[431,158,'mushroom'],[167,252,'ore'],[470,252,'cocoon']])prop(t,x,y,24);
   }
  }
  function tunnel(g,side,seed,native,surface=false){

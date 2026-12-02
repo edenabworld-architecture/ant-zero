@@ -51,8 +51,14 @@ function adaptivePlan(w,h,poly,ims,overlap=.30,inset=0,policy=0){
  const near=(t)=>{let best=Infinity,found=null;for(const c of cells){if(!(t.key.includes('_')?c.corners:c.edges).includes(t.key))continue;const d=(c.x*GRID+GRID/2-(t.px-t.nx*GRID/2))**2+(c.y*GRID+GRID/2-(t.py-t.ny*GRID/2))**2;if(d<best){best=d;found=c}}return found&&best<GRID*GRID*9?found.mask:null};
  const add=t=>{const mask=near(t);out.push({...t,inset,mask,matched:mask!==null,variant:(t.variant^Math.imul(mask||0,2654435761))>>>0})};
  for(let i=0;i<poly.length;i++){const [x,y]=poly[i],[u,v]=poly[(i+1)%poly.length],dx=u-x,dy=v-y,l=Math.hypot(dx,dy);if(l<.001)continue;const nx=sign*dy/l,ny=-sign*dx/l,key=Math.abs(nx)>Math.abs(ny)?(nx>0?'E':'W'):(ny>0?'S':'N');const dims=size(key);if(!dims)continue;
- const span=(key==='N'||key==='S'?dims[0]:dims[1]);const stride=Math.max(12,span*(1-overlap)*Math.max(.76,Math.max(Math.abs(dx),Math.abs(dy))/l));const n=Math.max(1,Math.ceil(l/stride));
- for(let j=0;j<n;j++){const a=(j+.5)/n,px=x+dx*a,py=y+dy*a;add({px,py,nx,ny,key,variant:(Math.imul(Math.round(px),73856093)^Math.imul(Math.round(py),19349663))>>>0});}}
+  const previous=poly[(i+poly.length-1)%poly.length],following=poly[(i+2)%poly.length],inX=x-previous[0],inY=y-previous[1],outX=following[0]-u,outY=following[1]-v;
+  const inL=Math.hypot(inX,inY),outL=Math.hypot(outX,outY),sharpStart=inL>0&&(inX*dx+inY*dy)/(inL*l)<.35,sharpEnd=outL>0&&(dx*outX+dy*outY)/(l*outL)<.35;
+  // Native straight tiles extend past their anchor. Reserve the actual right
+  // angle for its authored corner tile; otherwise the two strokes form a cross.
+  const span=(key==='N'||key==='S'?dims[0]:dims[1]),cut=Math.min(12,Math.round(span*.24)),begin=sharpStart?cut:0,end=sharpEnd?cut:0,usable=l-begin-end;
+  if(usable<8)continue;
+  const stride=Math.max(12,span*(1-overlap)*Math.max(.76,Math.max(Math.abs(dx),Math.abs(dy))/l)),n=Math.max(1,Math.ceil(usable/stride));
+  for(let j=0;j<n;j++){const a=(begin+(j+.5)*usable/n)/l,px=x+dx*a,py=y+dy*a;add({px,py,nx,ny,key,variant:(Math.imul(Math.round(px),73856093)^Math.imul(Math.round(py),19349663))>>>0});}}
  // Dedicated authored corner modules at sharp turns, painted after straight runs.
  for(const t of contourPlan(poly,1e9))if(t.key.includes('_')&&size(t.key))add(t);
  let previous=null;

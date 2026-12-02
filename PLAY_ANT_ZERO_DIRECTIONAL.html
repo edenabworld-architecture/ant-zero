@@ -915,6 +915,15 @@ function moveCombatActor(w,e,dx,dy,slide=true){
  for(let i=0;i<n;i++){
   if(clear(e.x+sx,e.y+sy)){e.x+=sx;e.y+=sy;continue}
   blocked=true;if(!slide)break;
+  // A circular obstacle can block both axis probes at its shoulder. Project
+  // the step onto its tangent so the actor glides around without shrinking
+  // its collision radius or snapping through the obstacle.
+  let nearest=null,overlap=0;
+  for(const o of w.obstacles||[]){const ax=e.x+sx-o.x,ay=e.y+sy-o.y,d=Math.hypot(ax,ay),depth=o.r+r-d;
+   if(depth>overlap){overlap=depth;nearest=o}}
+  if(nearest){const ax=e.x-nearest.x,ay=e.y-nearest.y,d=Math.hypot(ax,ay)||1,nx=ax/d,ny=ay/d,into=sx*nx+sy*ny;
+   if(into<0){const tx=sx-into*nx,ty=sy-into*ny;
+    if((tx*tx+ty*ty)>1e-5&&clear(e.x+tx,e.y+ty)){e.x+=tx;e.y+=ty;continue}}}
   if(Math.abs(sx)>=Math.abs(sy)){if(sx&&clear(e.x+sx,e.y))e.x+=sx;if(sy&&clear(e.x,e.y+sy))e.y+=sy}
   else{if(sy&&clear(e.x,e.y+sy))e.y+=sy;if(sx&&clear(e.x+sx,e.y))e.x+=sx}
  }
