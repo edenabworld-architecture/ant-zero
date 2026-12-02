@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 101,
+    "walls": 19,
+    "ecology": 5,
+    "shape": "gallery",
+    "ground": "sand",
+    "legacyFloorDraws": 0,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15_live\\S3_15_GAME_ROOM_101_640x360.png"
+  },
+  {
+    "seed": 202,
+    "walls": 19,
+    "ecology": 5,
+    "shape": "wide",
+    "ground": "sand",
+    "legacyFloorDraws": 0,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15_live\\S3_15_GAME_ROOM_202_640x360.png"
+  },
+  {
+    "seed": 303,
+    "walls": 20,
+    "ecology": 5,
+    "shape": "royal",
+    "ground": "sand",
+    "legacyFloorDraws": 0,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15_live\\S3_15_GAME_ROOM_303_640x360.png"
+  }
+]

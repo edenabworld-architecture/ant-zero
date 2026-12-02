@@ -615,9 +615,9 @@ function genRoom(kind,seed){
  const fc=mkCanvas(W,H),f=fc.getContext('2d');f.fillStyle=bio.floor[2];f.fillRect(0,0,W,H);
  for(let y=0;y<H;y+=2)for(let x=0;x<W;x+=2){const n=rng();if(n<0.55)P(f,x,y,bio.floor[(rng()*4)|0],2,2)}
  // Preserve seeded RNG draws above; the authored static ground replaces only their visual output.
- if(kind!=='hub')window.__AZ_UI_BG5?.ground?.(f,kind,seed);
+ const authoredGround=kind!=='hub'&&!!window.__AZ_UI_BG5?.ground?.(f,kind,seed);
  /* soil plates */
- for(let i=0;i<46;i++){const x=rng()*W,y=rng()*H,rx=R(10,26),ry=rx*R(0.5,0.8);if(kind==='hub'||!window.__AZ_UI_BG5?.ready?.('env34_'+kind+'_ground')&&kind!=='acid'&&kind!=='flood'){for(let j=-ry;j<=ry;j++){const w=rx*Math.sqrt(1-(j/ry)**2);P(f,x-w,y+j,bio.floor[1],w*2,1)}
+ for(let i=0;i<46;i++){const x=rng()*W,y=rng()*H,rx=R(10,26),ry=rx*R(0.5,0.8);if(kind==='hub'||!authoredGround&&kind!=='acid'&&kind!=='flood'){for(let j=-ry;j<=ry;j++){const w=rx*Math.sqrt(1-(j/ry)**2);P(f,x-w,y+j,bio.floor[1],w*2,1)}
   line(f,x-rx,y+ry*0.2,x+rx*0.2,y+ry,bio.floor[3]);}}
  /* cracks */
  for(let i=0;i<22;i++){let x=rng()*W,y=rng()*H,a=rng()*TAU;for(let k=0;k<R(8,26);k++){P(f,x,y,'rgba(10,6,12,.55)');a+=R(-0.6,0.6);x+=Math.cos(a)*2;y+=Math.sin(a)*1.4}}
@@ -650,7 +650,10 @@ function genRoom(kind,seed){
   for(let k=0;k<n;k++){const mx=x+R(-9,9),my=y+R(-5,5),s=rndSeed(rng,2,5);if(visible&&!native)drawMushroom(c,mx,my,s,bio.mush)}
   const light={x,y:y-4,r:R(34,56),col:bio.glow,a:0.55,fl:rng()*6};if(visible)lights.push(light)}
  /* resin puddles + husks */
- for(let i=0;i<(kind==='hub'?4:2);i++){const x=R(80,560),y=R(90,320);if(!inside(x,y,16))continue;const rx=R(8,16),ry=R(4,8);if(kind==='hub'||!window.__AZ_UI_BG5?.object?.(c,kind,'resin',x,y,Math.round(rx*2.7)))pEll(c,x,y,rx,ry,pal('rgba(232,150,44,.55)','rgba(120,60,10,.6)','rgba(255,230,140,.7)'),true)}
+ // Decorative resin ellipses used to appear as orange UI-like spots on the
+ // expedition floor. Actual resin pickups and resource props are separate.
+ for(let i=0;i<(kind==='hub'?4:2);i++){const x=R(80,560),y=R(90,320);if(!inside(x,y,16))continue;const rx=R(8,16),ry=R(4,8);
+  if(kind==='hub')pEll(c,x,y,rx,ry,pal('rgba(232,150,44,.55)','rgba(120,60,10,.6)','rgba(255,230,140,.7)'),true)}
  for(let i=0;i<(kind==='hub'?5:2);i++){const x=R(70,570),y=R(90,330);if(!inside(x,y,12))continue;if(kind!=='hub'&&window.__AZ_UI_BG5?.object?.(c,kind,'husk',x,y,25+(i%3)*4))continue;const s=SPEC.worker;c.globalAlpha=0.5;drawAnt(c,x,y,{...s,pal:pal('#3a2a34','#24181e','#4a3a44',{acc:'#4a3a44',eye:'#24181e',glint:'#24181e'}),f:[]},0,false,false);c.globalAlpha=1}
  /* kind-specific */
  if(kind==='boss'||kind==='heart'){for(let i=0;i<14;i++){const t=rng()*TAU,r=B.R(t)*R(0.6,0.88),x=B.cx+Math.cos(t)*B.rx*r,y=B.cy+Math.sin(t)*B.ry*r;if(!inside(x,y,10))continue;c.globalAlpha=0.9;if(!window.__AZ_UI_BG5?.object?.(c,kind,'egg',x,y,26+(i%3)*4))c.drawImage(Spr.icon('egg'),Math.round(x-6),Math.round(y-6));c.globalAlpha=1}
@@ -7758,7 +7761,6 @@ const FrontierArt46=(()=>{
  };
  function pixel(c,x,y,w,h,col){c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.max(1,Math.round(w)),Math.max(1,Math.round(h)))}
  function seg(c,a,b,x,y,col,width=1){c.strokeStyle=col;c.lineWidth=width;c.beginPath();c.moveTo(Math.round(a)+.5,Math.round(b)+.5);c.lineTo(Math.round(x)+.5,Math.round(y)+.5);c.stroke()}
- function ring(c,x,y,rx,ry,clr,steps=40,thick=1){c.strokeStyle=clr;c.lineWidth=thick;c.beginPath();for(let i=0;i<=steps;i++){const a=i*TAU/steps,xx=x+Math.cos(a)*rx,yy=y+Math.sin(a)*ry;i?c.lineTo(xx,yy):c.moveTo(xx,yy)}c.stroke()}
  function inside(r,x,y,margin=4){return r.inside(x,y,margin)}
  function glyph(c,x,y,R,theme,seed){
   // Broken, carved mineral rune: strong silhouette but never a danger circle.
@@ -7831,22 +7833,12 @@ const FrontierArt46=(()=>{
    stat.details++;
   }
  }
- function floorInlays(c,r,theme,kind){
-  if(kind==='hub'||kind==='acid'||kind==='flood')return;const {B}=r;
-  const k=kind==='ancient'||kind==='royal'?1:0.62;
-  c.save();c.globalAlpha=k*.35;
-  // Asymmetrically broken inlay, not a collision or damage-ring telegraph.
-  for(let i=0;i<5;i++){
-   const a=(i+1)*.86,px=B.cx+Math.cos(a)*75,py=B.cy+Math.sin(a)*39;
-   if(inside(r,px,py,22))ring(c,px,py,11+i%3*4,6+i%3*3,theme.light,22);
-  }c.restore();
- }
  function paint(r,kind,seed){
   const theme=variants[kind]||variants.combat,rng=mulberry32((seed^0x79C6A1)|0),c=r.bg.getContext('2d');
   c.save();c.imageSmoothingEnabled=false;
   // RGB ambiance is applied once, not a fragment shader every frame.
   c.fillStyle=theme.wash;c.fillRect(0,0,W,H);
-  dust(c,r,theme,rng,kind);edgeArchitecture(c,r,theme,rng,kind);floorInlays(c,r,theme,kind);
+  dust(c,r,theme,rng,kind);edgeArchitecture(c,r,theme,rng,kind);
   c.restore();stat.painted++;stat.regions[kind]=(stat.regions[kind]||0)+1;
  }
  const orig=genRoom;

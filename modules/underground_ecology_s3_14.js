@@ -4,7 +4,7 @@
  * loot, enemy, or save state. */
 (()=>{
  if(window.__AZ_UNDERGROUND_ECOLOGY_S314)return;
- const types=['fungus','roots','mineral','moss'];
+ const types=['fungus','roots','mineral','moss','water','soil'];
  const colors={
   soil:['#30271e','#69543b','#a38455','#c5ab74'],sand:['#352719','#82623c','#c49856','#dfbf78'],
   mud:['#302923','#635b4a','#9a9872','#c3c5a0'],gravel:['#2c2928','#625b55','#a59a81','#d2c4a0'],
@@ -19,46 +19,50 @@
  const px=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),w,h)};
  function plan(room,kind,seed){
   if(!room?.B||typeof room.inside!=='function'||kind==='hub')return[];
-  const rng=random((seed|0)^0x314ec0),B=room.B,list=[],count=2+Math.floor(rng()*3);
+  const rng=random((seed|0)^0x314ec0),B=room.B,list=[],count=5+Math.floor(rng()*3);
   for(let attempt=0;attempt<96&&list.length<count;attempt++){
    const a=rng()*Math.PI*2,depth=.73+rng()*.14,r=B.R(a)*depth;
    const x=Math.round(B.cx+Math.cos(a)*B.rx*r),y=Math.round(B.cy+Math.sin(a)*B.ry*r);
    if(!room.inside(x,y,18)||Math.hypot(x-B.cx,y-B.cy)<102)continue;
    if(Math.abs(x-B.cx)<72&&(y<B.cy-B.ry*.57||y>B.cy+B.ry*.57))continue;
    if(Math.abs(y-B.cy)<52&&(x<B.cx-B.rx*.62||x>B.cx+B.rx*.62))continue;
-   if(list.some(o=>Math.hypot(o.x-x,o.y-y)<80))continue;
+   if(list.some(o=>Math.hypot(o.x-x,o.y-y)<58))continue;
    if((room.obstacles||[]).some(o=>Math.hypot(o.x-x,o.y-y)<o.r+27))continue;
    if((room.hazards||[]).some(o=>Math.hypot(o.x-x,o.y-y)<o.r+23))continue;
    if((room.props||[]).some(o=>Math.hypot(o.x-x,o.y-y)<(o.r||10)+22))continue;
    list.push({x,y,type:types[(list.length+Math.floor(rng()*types.length))%types.length],variant:Math.floor(rng()*16),phase:rng()*40,
-    life:rng()<.38?'fly':rng()<.26?'crawler':null,wallBug:rng()<.22,
+    life:rng()<.09?'fly':rng()<.06?'crawler':null,wallBug:rng()<.06,
     wallX:Math.round(B.cx+Math.cos(a)*B.rx*B.R(a)*.94),wallY:Math.round(B.cy+Math.sin(a)*B.ry*B.R(a)*.94)});
   }
   return list;
  }
- function fungus(c,o,p){const {x,y,variant}=o;for(let i=0;i<4;i++){
-  const dx=[-16,-5,7,17][i]+((variant>>i)&1),h=[8,15,11,7][i]+((variant>>(i+2))&1)*2,
-   cap=i===1?12:i===2?10:8;
-  px(c,x+dx,y-h+3,2,h-2,p[1]);px(c,x+dx-Math.floor(cap/2),y-h,cap,4,p[0]);
-  px(c,x+dx-Math.floor(cap/2)+1,y-h-2,cap-2,3,p[2]);
-  px(c,x+dx-2,y-h-2,2,1,p[3]);px(c,x+dx+2,y-h-1,1,1,p[3]);
- }px(c,x-20,y+3,41,2,p[0]);}
- function roots(c,o,p){const {x,y,variant}=o,sg=variant&1?1:-1;
-  for(let i=0;i<4;i++){const sx=x-17+i*11,ey=y-2-i%2*4;
-   px(c,sx,ey-19,3,11,p[0]);px(c,sx+sg*2,ey-10,10,3,p[1]);px(c,sx+sg*9,ey-7,2,8,p[0]);
-   px(c,sx+sg*3,ey-10,6,1,p[2]);px(c,sx+sg*7,ey-13,2,4,p[0]);
-  }px(c,x-21,y+2,43,2,p[0]);}
- function mineral(c,o,p){const {x,y,variant}=o;for(let i=0;i<4;i++){
-  const dx=[-15,-5,5,14][i]+((variant>>i)&1)*2,h=[5,12,8,4][i]+((variant>>(i+1))&1)*2;
-  px(c,x+dx-2,y-3,9,4,p[0]);px(c,x+dx,y-h+3,5,h-3,p[1]);
-  px(c,x+dx+1,y-h+1,3,3,p[0]);px(c,x+dx+2,y-h,1,2,p[2]);
-  px(c,x+dx+4,y-h+4,1,Math.max(1,h-7),p[0]);
- }px(c,x-19,y+1,6,1,p[0]);px(c,x+8,y+2,12,1,p[0]);}
- function moss(c,o,p){const {x,y,variant}=o;
-  for(let i=0;i<12;i++){const dx=-19+i*3+((i*5+variant)%3),h=2+(i*7+variant)%6;
-   px(c,x+dx,y-h,2,h,p[i%4===0?2:1]);if(i%5===0)px(c,x+dx,y-h,1,1,p[3]);
-   if(i%3===0)px(c,x+dx-1,y+1,5,1,p[0]);
-  }}
+ const ec={dark:'#28211e',soil:'#765d45',soilHi:'#a18762',moss:'#566b52',leaf:'#8aa27b',cap:'#a98ba7',capHi:'#d0b6c0',ore:'#538f95',oreHi:'#a2d2c4',water:'#315d66',waterHi:'#75b1af'};
+ const motifImages={};for(const [kind,file] of Object.entries({fungus:'fungal_cluster_32.png',roots:'root_cluster_32.png'})){
+  if(typeof Image==='function'){const im=new Image();im.src='assets/ecology_s3_15/'+file;motifImages[kind]=im}
+ }
+ // Small top-down material marks. A motif is 10–27px, not a resized source painting.
+ function specimen(c,type,x,y,v){
+  const source=motifImages[type];
+  if(source?.complete&&source.naturalWidth===32){c.save();c.imageSmoothingEnabled=false;c.drawImage(source,Math.round(x-16),Math.round(y-16));c.restore();return}
+  if(type==='mineral'){
+   for(const [dx,dy,w,h,col] of [[-11,5,22,3,ec.dark],[-8,-4,5,12,ec.ore],[-6,-9,3,6,ec.oreHi],[-1,-1,6,13,ec.ore],[1,-8,3,6,ec.oreHi],[7,1,4,9,ec.ore],[8,-5,2,7,ec.oreHi]])px(c,x+dx,y+dy,w,h,col);
+   return;
+  }
+  if(type==='moss'){for(let i=0;i<18;i++){const dx=((i*11+v*3)%25)-12,dy=((i*7+v)%15)-7;
+   px(c,x+dx,y+dy,2+(i%3===0?1:0),2,ec.moss);if(i%4===0)px(c,x+dx+1,y+dy-1,2,1,ec.leaf)}return}
+  if(type==='water'){
+   for(const [dy,w,shift] of [[-10,4,-3],[-9,8,-2],[-8,11,-2],[-7,14,-1],[-6,17,-1],[-5,19,0],[-4,21,0],[-3,22,1],[-2,22,1],[-1,21,1],[0,20,0],[1,19,0],[2,18,1],[3,17,2],[4,15,2],[5,13,2],[6,11,3],[7,8,3],[8,5,4],[9,2,4]]){
+    px(c,x-Math.floor(w/2)+shift,y+dy,w,1,dy===-10||dy===9?ec.dark:ec.water)}
+   px(c,x-6,y-5,3,1,ec.waterHi);px(c,x+3,y+2,2,1,ec.oreHi);return}
+  for(let i=0;i<8;i++){const dx=-12+i*3,dy=((v+i*7)%8)-4;
+   px(c,x+dx,y+dy,4,2,i%3?ec.soil:ec.dark);if(i%3===0)px(c,x+dx+1,y+dy-1,2,1,ec.soilHi)}
+ }
+ function groundMotif(c,o,p){const {x,y,variant:v}=o,rng=random((v+1)*131+Math.round(x)*17+Math.round(y)*29);
+  // Patchy wet soil under organisms merges them into the existing R02 floor.
+  for(let i=0;i<35;i++){const dx=Math.round((rng()-.5)*36),dy=Math.round((rng()-.5)*22);
+   if((dx/19)**2+(dy/12)**2>1)continue;px(c,x+dx,y+dy,2+rng()*3|0,1+rng()*2|0,rng()<.38?ec.dark:p[rng()*2|0])}
+  specimen(c,o.type,x-9,y-2,v);specimen(c,types[(types.indexOf(o.type)+2+v%3)%types.length],x+10,y+5,v+3);
+ }
  function wallPlan(room,seed){
   const poly=room?.poly;if(!poly?.length)return{patches:[],coverage:0,perimeter:0};
   const segments=[];let perimeter=0;
@@ -84,22 +88,18 @@
  }
  function wallMotif(c,o,p){
   c.save();c.translate(o.x,o.y);c.rotate({top:0,right:Math.PI/2,bottom:Math.PI,left:-Math.PI/2}[o.side]);
-  c.globalAlpha=.76;const v=o.variant,kind=o.type==='fungus'?(v&1?'fungal_tower':'mushroom'):
-   o.type==='roots'?'thorn_root':o.type==='mineral'?'crystal_vein':null;
-  // An uneven lichen shelf gives each selected 52px wall span real coverage;
-  // the native specimen is the focal point, not a row of separate fence posts.
-  for(let i=0;i<13;i++){const u=-26+i*4,depth=5+((i*7+v*3)%8);
-   px(c,u,-4,5,depth+4,p[0]);
-   if(i%3!==1)px(c,u+1,depth-1,3,2,p[1]);
-   if(i%6===0)px(c,u+2,depth,1,1,p[2]);
-  }
-  const source=kind&&window.__AZ_PIXEL_ECO340?.sprite(kind,0);
-  if(source){const size=o.type==='roots'?40+(v%3)*2:o.type==='mineral'?28+(v%3)*2:34+(v%3)*2;
-   c.imageSmoothingEnabled=false;c.filter='brightness(.8) saturate(.72)';c.drawImage(source,-Math.round(size/2),-8,size,size);c.filter='none'}
-  else if(o.type==='moss')for(let i=0;i<15;i++){const u=-24+i*3+((i+v)%2),h=2+(i*7+v)%5;
-   px(c,u,-1+i%2,4,2,p[0]);if(i%2===0)px(c,u+1,2,3,h,p[0]);
-   if(i%3===0)px(c,u+1,3+h,2,2,p[1]);if(i%7===0)px(c,u+2,4+h,1,1,p[2]);
-  }
+  const v=o.variant,rng=random((o.slot+1)*1711+v*37);
+  // Soil freckles occupy irregular rock cracks rather than a solid topper strip.
+  c.globalAlpha=.85;for(let i=0;i<42;i++){const x=Math.round((rng()-.5)*48),y=-20+Math.round(rng()*25);
+   if(Math.abs(x)>23-Math.max(0,y+13)*.2)continue;
+   px(c,x,y,1+(rng()*3|0),1+(rng()*2|0),rng()<.55?ec.dark:p[rng()*3|0])}
+  const a=types.indexOf(o.type),secondary=types[(a+2+v%3)%types.length];
+  const onWall=(type,x,y,n)=>{if(type!=='water'){specimen(c,type,x,y,n);return}
+   // Seepage follows the cut face; a complete round puddle belongs on the floor.
+   for(let d=-20;d<=3;d+=2){const xx=x+Math.round(Math.sin(d*.38+n)*3);
+    px(c,xx,d,2,d%4===0?3:2,ec.water);if(d%8===0)px(c,xx+1,d,1,1,ec.waterHi)}
+   px(c,x-3,2,9,2,ec.dark);px(c,x-2,2,6,1,ec.water)};
+  onWall(o.type,-11+v%4,-10,v);onWall(secondary,12-v%4,-4,v+4);
   c.restore();
  }
  function paint(room,kind,seed){const clusters=plan(room,kind,seed),c=room.bg.getContext('2d'),ground=window.__AZ_RANDOM_GROUND_R02?.stats?.last;
@@ -107,7 +107,7 @@
   for(const o of clusters)o.tone=tone;
   c.save();c.imageSmoothingEnabled=false;
   if(room.poly?.length){c.beginPath();room.poly.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.clip()}
-  for(const o of clusters){({fungus,roots,mineral,moss})[o.type](c,o,p)}c.restore();
+  for(const o of clusters)groundMotif(c,o,p);c.restore();
   const wall=wallPlan(room,seed);for(const o of wall.patches)o.tone=tone;
   for(const o of wall.patches)wallMotif(c,o,p);
   room.undergroundEcology=clusters;room.undergroundWalls=wall.patches;

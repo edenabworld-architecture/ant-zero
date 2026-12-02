@@ -15,7 +15,8 @@
  function icon(g,k,x,y,s=24){const im=ready('icon_'+k);if(!im)return false;g.save();g.imageSmoothingEnabled=false;g.drawImage(im,Math.round(x),Math.round(y),s,s);g.restore();stats.icons++;return true}
  const rune0=rune;rune=function(k,c){const im=ready('icon_'+k);return im||rune0.apply(this,arguments)};
  // Retain original room artwork and props. Ground treatment is bounded to native walkable space.
- const room0=genRoom;genRoom=function(kind,seed){const r=room0.apply(this,arguments);if(!r?.bg||typeof r.inside!=='function'||!ready('floor_0')||ready('env34_'+kind+'_ground'))return r;
+ const room0=genRoom;genRoom=function(kind,seed){const r=room0.apply(this,arguments);const authored=window.__AZ_RANDOM_GROUND_R02?.stats?.last;
+  if(!r?.bg||typeof r.inside!=='function'||!ready('floor_0')||ready('env34_'+kind+'_ground')||authored?.kind===kind&&authored?.seed===seed)return r;
   const g=r.bg.getContext('2d');g.save();g.imageSmoothingEnabled=false;for(let y=16;y<r.bg.height-32;y+=32)for(let x=16;x<r.bg.width-32;x+=32){if(!r.inside(x+16,y+16,24)||!r.inside(x,y,3)||!r.inside(x+31,y+31,3))continue;const im=ready('floor_'+(((x*31+y*17+(seed|0))>>>5)&3));if(im)g.drawImage(im,x,y)}g.restore();stats.rooms++;return r;
  };
  function ground(g,kind,seed){const im=ready('env34_'+kind+'_ground')||ready('env32_'+kind+'_ground')||ready('terrain31_'+kind+'_ground');if(!im)return false;g.save();g.imageSmoothingEnabled=false;for(let y=0;y<g.canvas.height;y+=128)for(let x=0;x<g.canvas.width;x+=128){const v=((Math.imul(x+1,73)^Math.imul(y+1,131)^(seed|0))>>>7)&3;const w=Math.min(128,g.canvas.width-x),h=Math.min(128,g.canvas.height-y);g.drawImage(im,v*128,0,w,h,x,y,w,h)}g.restore();stats.grounds=(stats.grounds||0)+1;return true;}
