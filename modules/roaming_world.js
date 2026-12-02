@@ -60,7 +60,7 @@ const SliceRoamingWorld=(()=>{
  function create(kind,seed,player,options={}){
   const world=options.baseWorld||new World(kind,seed),plan=layout(seed,options.start===0?0:2,options.shape);
   const {cols,rows,width,height,count}=plan;
-  const nativeFirst={bg:world.bg,inside:world.inside,bio:world.bio,B:world.B,obstacles:world.obstacles,hazards:world.hazards,props:world.props,lights:world.lights,undergroundEcology:world.undergroundEcology};
+  const nativeFirst={bg:world.bg,inside:world.inside,bio:world.bio,B:world.B,obstacles:world.obstacles,hazards:world.hazards,props:world.props,lights:world.lights,undergroundEcology:world.undergroundEcology,undergroundWalls:world.undergroundWalls};
   world.obstacles=[];world.hazards=[];world.props=[];world.lights=[];
   const canvas=mkCanvas(width,height),g=canvas.getContext('2d');g.imageSmoothingEnabled=false;
   const rooms=Array.from({length:count},(_,id)=>{
@@ -71,7 +71,8 @@ const SliceRoamingWorld=(()=>{
    for(const item of source.hazards){world.hazards.push({...item,x:item.x+t.x,y:item.y+t.y})}
    for(const item of source.props||[]){item.x+=t.x;item.y+=t.y;world.props.push(item)}
    return {...t,inside:source.inside,bio:source.bio,B:source.B,background:source.bg,
-    ecology:(source.undergroundEcology||[]).map(o=>({...o,x:o.x+t.x,y:o.y+t.y,wallX:o.wallX+t.x,wallY:o.wallY+t.y}))};
+    ecology:(source.undergroundEcology||[]).map(o=>({...o,x:o.x+t.x,y:o.y+t.y,wallX:o.wallX+t.x,wallY:o.wallY+t.y})),
+    walls:(source.undergroundWalls||[]).map(o=>({...o,x:o.x+t.x,y:o.y+t.y}))};
   });
   const paths=[];
   for(const [a,b] of plan.links){

@@ -4,13 +4,19 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const src=fs.readFileSync(path.join(__dirname,'../modules/underground_ecology_s3_14.js'),'utf8');
 const room={B:{cx:320,cy:204,rx:278,ry:130,R:()=>1},
  inside:(x,y,m=0)=>x>42+m&&x<598-m&&y>74+m&&y<334-m,
- obstacles:[{x:112,y:130,r:12}],hazards:[{x:490,y:160,r:18}],props:[{x:180,y:292,r:10}]};
+ obstacles:[{x:112,y:130,r:12}],hazards:[{x:490,y:160,r:18}],props:[{x:180,y:292,r:10}],
+ poly:[[42,74],[598,74],[598,334],[42,334]]};
 const context={window:{},Save:{data:{opt:{reducedMotion:false}}},RunScene:function(){},genRoom:()=>room};
 vm.runInNewContext(src,context);
 const plan=context.window.__AZ_UNDERGROUND_ECOLOGY_S314.plan;
+const wallPlan=context.window.__AZ_UNDERGROUND_ECOLOGY_S314.wallPlan;
 let total=0,signature=new Set(),insects=0;
 for(let seed=0;seed<500;seed++){
  const a=plan(room,'combat',seed),b=plan(room,'combat',seed);
+ const wall=wallPlan(room,seed),wallAgain=wallPlan(room,seed);
+ assert.equal(JSON.stringify(wall),JSON.stringify(wallAgain),'same seed changed wall ecology');
+ assert.ok(wall.coverage>=.55&&wall.coverage<=.65,'wall coverage outside 55–65%: '+wall.coverage);
+ assert.ok(wall.patches.every(o=>o.side==='top'||o.side==='bottom'?Math.abs(o.x-320)>=70:Math.abs(o.y-204)>=52),'wall art covered a doorway');
  assert.equal(JSON.stringify(a),JSON.stringify(b),'same seed changed decoration');
  assert.ok(a.length>=2&&a.length<=4,'cluster density out of range');
  signature.add(a.map(o=>`${o.type}:${o.x}:${o.y}`).join('|'));total+=a.length;insects+=a.filter(o=>o.life).length;
