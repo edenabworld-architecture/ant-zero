@@ -8933,6 +8933,7 @@ const AZStability265=(()=>{
  const api={version:stats.version,stats,events,report,notice,clearNotice(){noticeEl?.remove();noticeEl=null}};window.__AZ_STABILITY265=api;return api;
 })();
 async function boot(){
+ await window.__AZ_WALL_ECOLOGY_S31502.ready;
  await AZArtLock68.initialize();await AZArtLock68.prewarmHub();
  cv=document.getElementById('game');X=cv.getContext('2d');worldCanvas=document.getElementById('az-world');worldCtx=worldCanvas.getContext('2d',{alpha:false});worldCtx.imageSmoothingEnabled=false;LO=worldCanvas;lox=worldCtx;Input.init(cv);Save.load();FX.reset();
  try{await Promise.race([Promise.all([document.fonts.load('700 20px "AZ KR UI"','군체 원정'),document.fonts.load('700 16px "AZ Pixel Latin"','ANT//ZERO 0123')]),new Promise(r=>setTimeout(r,1500))])}catch(e){}

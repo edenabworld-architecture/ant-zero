@@ -1,0 +1,38 @@
+{
+  "contract": "ANT-ZERO-ECOLOGY-NATIVE16-V1",
+  "status": "ART_IMPLEMENTED_MANUAL_PENDING",
+  "runtime": "R04 source-opaque-pixel tint only",
+  "pipeline": "code-authored native 16x16 -> PixelForge same-size 16x16, 8-color limit, hard alpha",
+  "sprites": [
+    {
+      "sha256": "DE202645D6CA7D3B182FACCA1E6AFE88D3B47C4EE46ACDEA54F1B220511B5AAF",
+      "type": "fungus",
+      "path": "assets/ecology_s3_15/native16/fungus.png"
+    },
+    {
+      "sha256": "5F585E2AE64C8426C1BE9314CCB2EB22E1FBC79527AD304239245E7CB543659A",
+      "type": "roots",
+      "path": "assets/ecology_s3_15/native16/roots.png"
+    },
+    {
+      "sha256": "23239A1151E39215191411F75D817F164722C25D6510104784D5496014292DDA",
+      "type": "moss",
+      "path": "assets/ecology_s3_15/native16/moss.png"
+    },
+    {
+      "sha256": "FECA239CE47D39F0DE8AC2D751EE84C5C224F3EB57561D2B161683E91FD311D9",
+      "type": "mineral",
+      "path": "assets/ecology_s3_15/native16/mineral.png"
+    },
+    {
+      "sha256": "E6DB0E5F3BFE6DCD9A0211D18533A513ADEE22081BC8935A41894E9E661A3C07",
+      "type": "water",
+      "path": "assets/ecology_s3_15/native16/water.png"
+    },
+    {
+      "sha256": "EAD78271AD3C07A0304540B76BC6A31B8E044595727B78942A8093A967844ED7",
+      "type": "soil",
+      "path": "assets/ecology_s3_15/native16/soil.png"
+    }
+  ]
+}

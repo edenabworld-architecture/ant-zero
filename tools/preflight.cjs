@@ -53,6 +53,13 @@ require('./verify_s1_04_visual.cjs');
 const pixelGate=require('./check_pixel_art.cjs').approved();
 if(pixelGate.errors.length)throw Error('Approved pixel art failed: '+pixelGate.errors.join('; '));
 console.log('Pixel art gate OK: '+pixelGate.frames.length+' approved frames');
+for(const type of ['fungus','roots','moss','mineral','water','soil']){
+ const file=path.join(root,'assets/ecology_s3_15/native16',type+'.png');
+ if(!fs.existsSync(file))throw Error('Missing ecology sprite: '+file);
+ const audit=require('./check_pixel_art.cjs').checkImage(file,require('./check_pixel_art.cjs').PROFILES.ecology);
+ if(audit.errors.length)throw Error(type+' ecology pixel gate: '+audit.errors.join('; '));
+}
+console.log('Ecology native pixel gate OK: 6 materials');
 require('./verify_s3_terrain_flow.cjs');
 require('./verify_s3_room_routes.cjs');
 require('./verify_v331_rect_rooms.cjs');

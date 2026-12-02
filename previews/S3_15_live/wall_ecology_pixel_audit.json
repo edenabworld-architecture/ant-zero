@@ -7,33 +7,33 @@
     "rows": [
       {
         "type": "fungus",
-        "changed": 41,
+        "changed": 51,
         "opaque": 851,
-        "ratio": 0.0481786133960047
+        "ratio": 0.05992949471210341
       },
       {
         "type": "roots",
-        "changed": 32,
+        "changed": 36,
         "opaque": 851,
-        "ratio": 0.03760282021151586
+        "ratio": 0.04230317273795535
       },
       {
         "type": "moss",
-        "changed": 33,
+        "changed": 38,
         "opaque": 851,
-        "ratio": 0.038777908343125736
+        "ratio": 0.04465334900117509
       },
       {
         "type": "mineral",
-        "changed": 27,
+        "changed": 39,
         "opaque": 851,
-        "ratio": 0.03172737955346651
+        "ratio": 0.045828437132784956
       },
       {
         "type": "water",
-        "changed": 27,
+        "changed": 21,
         "opaque": 851,
-        "ratio": 0.03172737955346651
+        "ratio": 0.024676850763807285
       },
       {
         "type": "soil",
@@ -51,39 +51,39 @@
     "rows": [
       {
         "type": "fungus",
-        "changed": 69,
+        "changed": 55,
         "opaque": 521,
-        "ratio": 0.1324376199616123
+        "ratio": 0.10556621880998081
       },
       {
         "type": "roots",
+        "changed": 26,
+        "opaque": 521,
+        "ratio": 0.04990403071017274
+      },
+      {
+        "type": "moss",
+        "changed": 42,
+        "opaque": 521,
+        "ratio": 0.08061420345489444
+      },
+      {
+        "type": "mineral",
         "changed": 49,
         "opaque": 521,
         "ratio": 0.09404990403071017
       },
       {
-        "type": "moss",
-        "changed": 67,
-        "opaque": 521,
-        "ratio": 0.12859884836852206
-      },
-      {
-        "type": "mineral",
-        "changed": 54,
-        "opaque": 521,
-        "ratio": 0.1036468330134357
-      },
-      {
         "type": "water",
-        "changed": 54,
+        "changed": 18,
         "opaque": 521,
-        "ratio": 0.1036468330134357
+        "ratio": 0.0345489443378119
       },
       {
         "type": "soil",
-        "changed": 56,
+        "changed": 45,
         "opaque": 521,
-        "ratio": 0.10748560460652591
+        "ratio": 0.08637236084452975
       }
     ]
   },
@@ -95,39 +95,39 @@
     "rows": [
       {
         "type": "fungus",
-        "changed": 69,
+        "changed": 80,
         "opaque": 848,
-        "ratio": 0.08136792452830188
+        "ratio": 0.09433962264150944
       },
       {
         "type": "roots",
-        "changed": 56,
+        "changed": 42,
         "opaque": 848,
-        "ratio": 0.0660377358490566
+        "ratio": 0.049528301886792456
       },
       {
         "type": "moss",
-        "changed": 69,
+        "changed": 59,
         "opaque": 848,
-        "ratio": 0.08136792452830188
+        "ratio": 0.0695754716981132
       },
       {
         "type": "mineral",
-        "changed": 54,
+        "changed": 66,
         "opaque": 848,
-        "ratio": 0.06367924528301887
+        "ratio": 0.07783018867924528
       },
       {
         "type": "water",
-        "changed": 54,
+        "changed": 26,
         "opaque": 848,
-        "ratio": 0.06367924528301887
+        "ratio": 0.030660377358490566
       },
       {
         "type": "soil",
-        "changed": 60,
+        "changed": 61,
         "opaque": 848,
-        "ratio": 0.07075471698113207
+        "ratio": 0.07193396226415094
       }
     ]
   },
@@ -139,39 +139,39 @@
     "rows": [
       {
         "type": "fungus",
-        "changed": 51,
-        "opaque": 496,
-        "ratio": 0.1028225806451613
-      },
-      {
-        "type": "roots",
         "changed": 43,
         "opaque": 496,
         "ratio": 0.08669354838709678
       },
       {
-        "type": "moss",
-        "changed": 51,
+        "type": "roots",
+        "changed": 23,
         "opaque": 496,
-        "ratio": 0.1028225806451613
+        "ratio": 0.046370967741935484
+      },
+      {
+        "type": "moss",
+        "changed": 26,
+        "opaque": 496,
+        "ratio": 0.05241935483870968
       },
       {
         "type": "mineral",
-        "changed": 37,
+        "changed": 34,
         "opaque": 496,
-        "ratio": 0.07459677419354839
+        "ratio": 0.06854838709677419
       },
       {
         "type": "water",
-        "changed": 42,
+        "changed": 15,
         "opaque": 496,
-        "ratio": 0.0846774193548387
+        "ratio": 0.03024193548387097
       },
       {
         "type": "soil",
-        "changed": 48,
+        "changed": 34,
         "opaque": 496,
-        "ratio": 0.0967741935483871
+        "ratio": 0.06854838709677419
       }
     ]
   }
