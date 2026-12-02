@@ -55,6 +55,7 @@ if(pixelGate.errors.length)throw Error('Approved pixel art failed: '+pixelGate.e
 console.log('Pixel art gate OK: '+pixelGate.frames.length+' approved frames');
 require('./verify_s3_terrain_flow.cjs');
 require('./verify_s3_room_routes.cjs');
+require('./verify_v331_rect_rooms.cjs');
 require('./verify_s3_14_ecology.cjs');
 require('./verify_s3_15_edge_pockets.cjs');
 console.log('ANT//ZERO package preflight OK');

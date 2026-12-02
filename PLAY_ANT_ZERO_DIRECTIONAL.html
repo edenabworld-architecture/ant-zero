@@ -584,26 +584,25 @@ function genRoom(kind,seed){
  B.shape=kind==='hub'?'ancestral':(seed>>>0)%8;
  if(kind!=='hub'){
   const plans=[
-   {n:'standard',rx:278,ry:130,cut:.055,left:[-.55,.06],right:[.55,.07],top:[-.55,.05],bottom:[.55,.05]},
-   {n:'compact',rx:254,ry:123,cut:.083,left:[.48,.09],right:[-.55,.07],top:[.55,.07],bottom:[-.52,.07]},
-   {n:'wide',rx:283,ry:119,cut:.054,left:[-.58,.06],right:[.48,.12],top:[-.57,.05],bottom:[.49,.08]},
-   {n:'deep',rx:263,ry:133,cut:.068,left:[.56,.08],right:[-.48,.08],top:[.48,.11],bottom:[-.55,.06]},
-   {n:'fortress',rx:274,ry:127,cut:.095,left:[-.54,.12],right:[.52,.12],top:[-.57,.09],bottom:[.57,.09]},
-   {n:'gallery',rx:281,ry:124,cut:.040,left:[.48,.10],right:[-.50,.11],top:[.52,.05],bottom:[-.52,.05]},
-   {n:'vault',rx:259,ry:132,cut:.105,left:[-.51,.10],right:[-.53,.08],top:[.52,.12],bottom:[.50,.10]},
-   {n:'royal',rx:283,ry:132,cut:.046,left:[.55,.07],right:[-.55,.07],top:[-.52,.10],bottom:[.52,.10]}
+   {n:'standard',rx:278,ry:130,soft:.05},
+   {n:'compact',rx:254,ry:123,soft:.09},
+   {n:'wide',rx:283,ry:119,soft:.07},
+   {n:'deep',rx:263,ry:133,soft:.11},
+   {n:'fortress',rx:274,ry:127,soft:.15},
+   {n:'gallery',rx:281,ry:124,soft:.03},
+   {n:'vault',rx:259,ry:132,soft:.18},
+   {n:'royal',rx:283,ry:132,soft:.13}
   ];
   const plan=plans[B.shape];B.shapeName=plan.n;B.roomProfile='burrow-chamber-v390';
   B.rx=plan.rx;B.ry=plan.ry;
   B.p1=B.p2=B.p3=0;B.a1=B.a2=B.a3=0;
-  // Shallow side bays break up the eight repeated rectangles. Their centres
-  // stay outside all four cardinal tunnel mouths, so art and collision share
-  // one outline without narrowing entry or central combat space.
+  // One convex excavation curve for art and collision. Local side notches
+  // pinched the lower-right wall into the arena; corner softness now varies
+  // without any inward bay or protruding contour.
   B.R=t=>{
    const cx=Math.cos(t),sy=Math.sin(t),x=Math.abs(cx),y=Math.abs(sy);
-   const side=cx<0?plan.left:plan.right,cap=sy<0?plan.top:plan.bottom;
-   const notch=(v,p)=>{const q=Math.max(0,1-Math.abs(v-p[0])/.24);return p[1]*q*q};
-   return 1/Math.max(x/(1-notch(sy,side)),y/(1-notch(cx,cap)),(x+y)/(2-plan.cut));
+   const exponent=5.5+plan.soft*14;
+   return 1/Math.pow(x**exponent+y**exponent,1/exponent);
   };
  }
  const bg=mkCanvas(W,H),c=bg.getContext('2d');c.imageSmoothingEnabled=false;
@@ -9198,6 +9197,7 @@ async function boot(){
 <script src="modules/economy_save_integrity_v27.js"></script>
 <script src="modules/az_random_ground_r02.js"></script>
 <script src="modules/az_wall_r03r04_strata.js"></script>
+<script src="modules/wall_ecology_s3_15_02.js"></script>
 <script src="modules/underground_ecology_s3_14.js"></script>
 <script src="modules/edge_ecology_s3_15_01.js"></script>
 <script src="modules/individual_continuity_v1.js"></script>
