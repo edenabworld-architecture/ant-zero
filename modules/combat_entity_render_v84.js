@@ -64,7 +64,7 @@ const AZEntityRender84 = (() => {
  function draw(c,w,player,extra){
   if(window.__AZ_V84_ENTITY_COMPOSITOR===false){
    const arr=[...w.enemies,...w.comps];if(player)arr.push(player);if(extra)arr.push(...extra);
-   arr.sort((a,b)=>a.y-b.y);for(const e of arr)e.draw(c);return;
+   arr.sort((a,b)=>a===player?1:b===player?-1:a.y-b.y);for(const e of arr)e.draw(c);return;
   }
   let arr=ordered.get(w);
   if(!arr){arr=[];ordered.set(w,arr)}else stats.reusedLists++;
@@ -73,9 +73,9 @@ const AZEntityRender84 = (() => {
   for(const e of w.comps)arr.push(e);
   if(player)arr.push(player);
   if(extra)for(const e of extra)arr.push(e);
-  // Stable native sort preserves the previous enemy → companion → player
-  // tie ordering; data remains fully alive and unchanged after sorting.
-  arr.sort((a,b)=>a.y-b.y);
+  // The controlled ant must remain visible when a lower-screen enemy overlaps
+  // it. Away from overlap, moving it to the last actor pass changes no pixels.
+  arr.sort((a,b)=>a===player?1:b===player?-1:a.y-b.y);
   stats.frames++;
   for(const e of arr){
    // Conservative world-space culling affects only visually invisible actors.

@@ -216,7 +216,9 @@
    n.actor.face=Math.atan2(this.player.y-n.y,this.player.x-n.x);n.actor.walk=h.t*.3;actors.push(n.actor)
   }
   for(const q of this.comps||[]){if(visible(q))actors.push(q);else stats.culledActors++}
-  actors.push(this.player);actors.sort((a,b)=>a.y-b.y);for(const a of actors)try{a.draw(c)}catch(_){}
+  // Facility ants and companions may stand below the player in world space;
+  // keep the controlled ant's silhouette readable at every overlap.
+  actors.push(this.player);actors.sort((a,b)=>a===this.player?1:b===this.player?-1:a.y-b.y);for(const a of actors)try{a.draw(c)}catch(_){}
   for(const n of this.npcs||[])if(n===this.near){c.globalAlpha=.7+.2*Math.sin(h.t*6);c.fillStyle=n.room350?.color||'#edcf91';c.fillRect(Math.round(n.x-5),Math.round(n.y-27),11,2)}
   c.globalAlpha=1;try{FX.draw(c);FX.drawText(c)}catch(_){}c.restore();
  };
