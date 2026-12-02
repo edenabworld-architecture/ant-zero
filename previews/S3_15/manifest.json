@@ -1,0 +1,35 @@
+[
+  {
+    "name": "A_균류_수변",
+    "seed": 101,
+    "wallBand": 22,
+    "maximumAllowed": 27.94,
+    "maxWidth": 27,
+    "maxDepth": 24,
+    "pieces": 70,
+    "collisionPoints": 204,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15\\S3_15_A_640x360.png"
+  },
+  {
+    "name": "B_젖은_뿌리",
+    "seed": 101,
+    "wallBand": 22,
+    "maximumAllowed": 27.94,
+    "maxWidth": 27,
+    "maxDepth": 24,
+    "pieces": 69,
+    "collisionPoints": 204,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15\\S3_15_B_640x360.png"
+  },
+  {
+    "name": "C_광물_정원",
+    "seed": 101,
+    "wallBand": 22,
+    "maximumAllowed": 27.94,
+    "maxWidth": 27,
+    "maxDepth": 24,
+    "pieces": 70,
+    "collisionPoints": 204,
+    "file": "C:\\Users\\user\\Documents\\ChatGPT\\파리채게임\\ant-zero-github-sync\\previews\\S3_15\\S3_15_C_640x360.png"
+  }
+]

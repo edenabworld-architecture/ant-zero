@@ -93,6 +93,16 @@ function paintStrata(ctx,poly,atlas){
 }
 function render(ctx,poly,ims,theme,strata,sideFaces){
  if(!ims||!['N','E','S','W'].every(k=>ims[k]?.naturalWidth)||!Object.values(ims).every(im=>im?.naturalWidth))return false;
+ // S3-15 review only: make the native R04 faces shallower without touching
+ // the collision polygon or the shipped default wall. 22px is the preview band.
+ const preview=typeof window!=='undefined'?Number(window.__AZ_WALL_R04?.previewBand)||0:0;
+ if(preview&&!ctx.__azThinWallPass){const cv=document.createElement('canvas');cv.width=ctx.canvas.width;cv.height=ctx.canvas.height;
+  const g=cv.getContext('2d');g.imageSmoothingEnabled=false;g.__azThinWallPass=true;
+  if(!render(g,poly,ims,theme,strata,sideFaces))return false;
+  g.globalCompositeOperation='destination-in';g.beginPath();poly.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.lineWidth=preview*2;g.lineJoin='round';g.strokeStyle='#fff';g.stroke();
+  g.globalCompositeOperation='destination-out';g.fillStyle='#fff';g.fill();g.globalCompositeOperation='source-over';
+  shade(ctx,poly);ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(cv,0,0);ctx.restore();return true;
+ }
  shade(ctx,poly);paintStrata(ctx,poly,strata);const plan=adaptivePlan(ctx.canvas.width,ctx.canvas.height,poly,ims,...(joinSettings[theme]||[.35,8])).sort((a,b)=>a.py-b.py||a.px-b.px);
  const visualPoly=simplifyRim(poly),faces=plan.map(t=>facePlacement(t,ims,visualPoly,ctx.canvas.width,ctx.canvas.height));
  // Side-specific cut faces: keep parent pixels native; added geological layer is outside the walkable region.

@@ -70,7 +70,8 @@
    const nx=(x-B.cx)/B.rx,ny=(y-B.cy)/B.ry,side=Math.abs(nx)>Math.abs(ny)?nx>0?'right':'left':ny>0?'bottom':'top';
    if((side==='top'||side==='bottom')&&Math.abs(x-B.cx)<70)continue;
    if((side==='left'||side==='right')&&Math.abs(y-B.cy)<52)continue;
-   const roll=rng(),type=roll<.44?'roots':roll<.80?'moss':roll<.93?'fungus':'mineral';
+   // No dominant plant family: only crawling and flying insects are rare.
+   const type=types[Math.floor(rng()*types.length)];
    candidates.push({x,y,side,slot:i,variant:Math.floor(rng()*16),phase:rng()*6.28,type});
   }
   const target=Math.ceil(perimeter*.6/span),selected=[];let active=true,run=2+Math.floor(rng()*4);
