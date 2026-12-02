@@ -6,12 +6,11 @@
  */
 (()=>{
  if(window.__AZ_CAVE330)return;
- const TYPES=Object.freeze(['earth_tunnel','root_corridor','resin_seal','mycelium_membrane','guard_head_gate']);
- // All map transitions share one neutral opening. The other five names stay
- // in the API for old saves/tests, but are legacy art and never render.
- const COMMON='earth_tunnel';
- const DESCRIPTIONS=Object.freeze({earth_tunnel:'공통 굴목',root_corridor:'공통 굴목',resin_seal:'공통 굴목',
-  mycelium_membrane:'공통 굴목',guard_head_gate:'공통 굴목'});
+ const TYPES=Object.freeze(['common_cave_gate']);
+ // Every transition uses one deliberately simple, neutral pixel opening.
+ // Destination, faction and boss state never swap the art.
+ const COMMON='common_cave_gate';
+ const DESCRIPTIONS=Object.freeze({common_cave_gate:'공통 굴목'});
  const images=Object.create(null),stats={loads:0,failed:0,draws:0,interactions:0,cleared:0};
  const hash=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return h>>>0};
  const choose=()=>COMMON;
@@ -52,5 +51,5 @@
   const yy=Math.max(17,Math.min(336,d.y-34));
   if(typeof T==='function')T(c,label,d.x,yy,{s:11,a:'center',c:near?'#ffdda7':'#c5bba2'});
  }
- window.__AZ_CAVE330=Object.freeze({version:'30.30-common-cave-opening',COMMON,TYPES,DESCRIPTIONS,stats,choose,drawSprite,drawLabel,images});
+  window.__AZ_CAVE330=Object.freeze({version:'30.30-common-cave-opening',COMMON,TYPES,DESCRIPTIONS,stats,choose,drawSprite,drawLabel,images});
 })();

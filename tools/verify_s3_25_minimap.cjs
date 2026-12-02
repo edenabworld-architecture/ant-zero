@@ -8,7 +8,7 @@ function RunScene(){}
 for(const name of ['snapshot','enterNode','enterResume','update','drawBack','drawFront','openMap','hud'])RunScene.prototype[name]=function(){};
 const c={RunScene,UI:{draw_map(){}},genMap:()=>({}),FX:{ring(){}},HUD:{say(){}},Input:{hit:()=>false},Sfx:{play(){}},Save:{},RunState:{},BREAKABLE_PROP_DATA:{},Pickup:function(){}};
 c.window=c;c.__AZ_ROUTE342={plan(_sc,edges){return edges.map(({d})=>({x:320+d.dx*160,y:180+d.dy*95}))}};
-c.__AZ_CAVE330={choose:()=> 'earth_tunnel'};
+c.__AZ_CAVE330={choose:()=> 'common_cave_gate'};
 vm.runInNewContext(source,c,{filename:'isaac_grid_dungeon_v326.js'});
 const specs=[['north',0,-1],['east',1,0],['south',0,1],['west',-1,0]];
 const center={id:'center',gridX:0,gridY:0,layer:0,type:'combat',next:specs.map(v=>v[0]),visited:true};
