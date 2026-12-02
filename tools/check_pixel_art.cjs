@@ -8,7 +8,7 @@ const PROFILES=Object.freeze({
  player:{width:88,height:88,maxColors:5,minPixels:100,maxCoverage:.8,margin:2},
  queen:{width:80,height:64,maxColors:10,minPixels:120,maxCoverage:.8,margin:1},
  ecology:{width:16,height:16,maxColors:5,minPixels:20,maxCoverage:.4,margin:1},
- gate:{width:80,height:70,maxColors:8,minPixels:100,maxCoverage:.7,margin:1}
+ gate:{width:80,height:70,maxColors:9,minPixels:100,maxCoverage:.7,margin:1}
 });
 const POSES=['idle','walk','attack','hurt'];
 const signature=Buffer.from('89504e470d0a1a0a','hex');

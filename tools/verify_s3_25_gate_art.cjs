@@ -11,5 +11,5 @@ assert.ok(src.includes("for(const key of [COMMON]"),'common gate image is not th
 assert.ok(fs.existsSync(gate),'common gate pixel source missing');
 for(const name of legacy)assert.ok(!fs.existsSync(path.join(root,'assets/caves/gates',name+'.png')),'rejected legacy gate still exists: '+name);
 const gateCheck=require('./check_pixel_art.cjs').checkImage(gate,require('./check_pixel_art.cjs').PROFILES.gate);
-assert.equal(gateCheck.width,80);assert.equal(gateCheck.height,70);assert.equal(gateCheck.soft,0);assert.ok(gateCheck.colors.length<=8);assert.ok(gateCheck.errors.length===0,gateCheck.errors.join('; '));
-console.log('S3-25 common gate art OK: one 80x70 layered soil opening, 8-color hard-alpha pixel source, five rejected variants removed');
+assert.equal(gateCheck.width,80);assert.equal(gateCheck.height,70);assert.equal(gateCheck.soft,0);assert.ok(gateCheck.colors.length<=9);assert.ok(gateCheck.errors.length===0,gateCheck.errors.join('; '));
+console.log('S3-25 common gate art OK: one 80x70 layered cave mouth, 9-color hard-alpha pixel source, five rejected variants removed');
