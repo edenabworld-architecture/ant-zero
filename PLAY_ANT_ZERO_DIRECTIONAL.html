@@ -2313,10 +2313,11 @@ Enemy.prototype.draw=function(c){
  if(this.invul>0)c.globalAlpha=0.80+0.20*Math.sin(G.time*40);
  Spr.draw(c,s,this.x+ox,this.y+oy);c.globalAlpha=1;
  if(this.type==='centurion'||this.type==='captain'||this.D.caste==='commander'){ 
-  // Legible rank marker and faint 84px command circle.
-  c.save();c.globalAlpha=0.13+0.06*Math.sin(G.time*3);c.strokeStyle='#ffd878';c.lineWidth=1;
-  c.beginPath();c.ellipse(Math.round(this.x),Math.round(this.y),this.type==='captain'?124:(this.D.caste==='commander'?108:84),this.type==='captain'?100:(this.D.caste==='commander'?90:70),0,0,TAU);c.stroke();c.restore();
-  P(c,this.x-5,this.y-this.r-13,'#ffda73',10,2);P(c,this.x-2,this.y-this.r-17,'#fff2b0',4,4);if(this.type==='captain'){P(c,this.x-8,this.y-this.r-22,'#d88b3a',16,3);P(c,this.x-5,this.y-this.r-26,'#fff2b0',10,4);P(c,this.x-1,this.y-this.r-31,'#ffd96a',3,5)}
+  // Rank signal stays close to the actor; arena-sized circles hid other ants.
+  const yy=Math.round(this.y-this.r*1.8-11),xx=Math.round(this.x);
+  P(c,xx-2,yy,'#33271e',5,5);P(c,xx-1,yy+1,'#ffda73',3,3);
+  if(this.type==='centurion'||this.type==='captain')P(c,xx-6,yy+2,'#d9a95c',3,2);
+  if(this.type==='captain')P(c,xx+4,yy+2,'#d9a95c',3,2);
  }
  if(this.dnaCarrier&&(this.type==='elite'||this.D.eliteGate)){const pu=0.5+0.5*Math.sin(G.time*5),bx=this.x-Math.cos(this.face)*this.r*0.9,by=this.y-Math.sin(this.face)*this.r*0.9;c.globalCompositeOperation='lighter';c.drawImage(glow(14,`rgba(185,255,114,${0.4+0.4*pu})`),Math.round(bx-14),Math.round(by-14));c.globalCompositeOperation='source-over'}
  if(this.stun>0){for(let i=0;i<3;i++){const a=G.time*6+i*2.1;P(c,this.x+Math.cos(a)*7,this.y-this.r-4+Math.sin(a)*2,'#fff25c',2,2)}}
@@ -8238,14 +8239,21 @@ const AZFocus47=(()=>{
  const pref='antzero_focus_hud_v47';let enabled=true;
  try{const v=localStorage.getItem(pref);if(v==='0')enabled=false}catch(_){}
  const stats={focusFrames:0,fullFrames:0,toggles:0,radarSamples:0,hudMs:0};
- const ink='#0c1420',fg='#f3eddd',gold='#f5d38c',teal='#96e4de',red='#f28b92',grey='#a0b8ba',green='#a8e8ad';
+ const ink='#1b1718',fg='#f3e9d9',gold='#e9c789',teal='#a8c6aa',red='#e99691',grey='#b8aa9c',green='#b6d5a3';
  const weapon=Object.fromEntries(AZ_WEAPONS.keys.map(k=>[k,AZ_WEAPONS.get(k).name]));
  const col={...Object.fromEntries(AZ_WEAPONS.keys.map(k=>[k,AZ_WEAPONS.get(k).color])),jaw:gold,spit:'#b8eda1',ram:'#b6cffa',lance:'#a6eef7'};
  function text(g,v,x,y,size=16,c=fg,align='left',bold=false){g.font=`${bold?'bold ':''}${size}px ${FONT}`;g.textAlign=align;g.fillStyle=c;g.fillText(String(v),x,y)}
  function rect(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
- function panel(g,x,y,w,h,tone=teal){if(window.__AZ_UI_BG5?.frame(g,x,y,w,h,{bd:tone}))return;g.fillStyle='rgba(7,14,23,.82)';g.fillRect(x,y,w,h);
-  g.strokeStyle=tone;g.lineWidth=1;g.strokeRect(x+.5,y+.5,w-1,h-1);
-  rect(g,x,y,24,2,tone);rect(g,x+w-12,y+h-2,12,2,tone)}
+ function panel(g,x,y,w,h,tone=teal){
+  // Stepped shell edge and excavated-earth inset match the expedition ground.
+  g.save();g.fillStyle='rgba(24,20,20,.93)';g.fillRect(x+7,y,w-14,h);
+  g.fillRect(x+3,y+3,w-6,h-6);g.fillRect(x,y+7,w,h-14);
+  g.fillStyle='rgba(65,47,39,.76)';g.fillRect(x+7,y+3,w-14,h-6);
+  g.fillStyle='rgba(25,23,23,.88)';g.fillRect(x+8,y+5,w-16,h-10);
+  rect(g,x+8,y,w-16,2,tone);rect(g,x,y+8,2,h-16,tone);
+  rect(g,x+w-2,y+8,2,h-16,'#6b5a48');rect(g,x+8,y+h-2,w-16,2,'#6b5a48');
+  rect(g,x+3,y+3,4,4,'#8b6e4d');rect(g,x+w-7,y+h-7,4,4,'#8b6e4d');
+  g.restore();}
  function bar(g,x,y,w,h,v,c){v=clamp(Number(v)||0,0,1);rect(g,x,y,w,h,'#34283d');
   const n=(w*v)|0;if(n>0){rect(g,x,y,n,h,c);rect(g,x,y,Math.min(n,w),2,'rgba(255,255,255,.25)')}}
  function radar(g,sc){const w=sc.world;if(!w||window.__AZ_HUD_V4?.radar===false)return;

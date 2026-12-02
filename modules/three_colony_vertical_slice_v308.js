@@ -133,8 +133,9 @@
   }finally{c.restore();stats.draws++;}return out;};
  const drawEnemy0=Enemy.prototype.draw;
  Enemy.prototype.draw=function(c){const out=drawEnemy0.apply(this,arguments);if(!this.D?.targetColony||!PROFILES[this.D.targetColony]||this.dead)return out;const C=PROFILES[this.D.targetColony],rank=this.D.caste;
-  if(['commander','elite','midboss','queen'].includes(rank)){c.save();c.globalAlpha=.65;c.strokeStyle=C.color;c.lineWidth=1;const r=this.r+5+(rank==='queen'?4:0);c.beginPath();c.arc(Math.round(this.x),Math.round(this.y),r,0,6.28);c.stroke();
-   const n=rank==='queen'?clamp(this.azPhase||this.phase||1,1,3):rank==='midboss'?2:1;c.fillStyle=C.color;for(let i=0;i<n;i++)c.fillRect(Math.round(this.x+(i-(n-1)/2)*5-1),Math.round(this.y-this.r-9),3,3);c.restore();}return out;};
+  // The caste is carried by its body silhouette and attack windup. Extra
+  // rings/pips duplicated the hierarchy cue and obscured adjacent ants.
+  return out;};
  const objective0=RunScene.prototype.objective;
  RunScene.prototype.objective=function(){const text=objective0.apply(this,arguments),C=cfg(this);if(!C||!this.__az308)return text;return `${text} · ${C.stages[stageOf(this)][0]}`;};
  const hud0=RunScene.prototype.hud;
