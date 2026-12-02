@@ -578,31 +578,32 @@ function genRoom(kind,seed){
  const bio=BIOME[kind],rng=mulberry32(seed),R=(a,b)=>a+rng()*(b-a);
  const B={cx:320,cy:kind==='hub'?204:204,rx:kind==='hub'?306:286,ry:kind==='hub'?146:140,p1:R(0,TAU),p2:R(0,TAU),p3:R(0,TAU),a1:kind==='hub'?0.03:0.05,a2:0.035,a3:0.028};
  B.R=t=>1+B.a1*Math.sin(3*t+B.p1)+B.a2*Math.sin(5*t+B.p2)+B.a3*Math.sin(2*t+B.p3);
- // v30.31: Isaac-scale *rectilinear* chambers. The previous eight
- // silhouettes were all radial ovals, which left the playable map feeling
- // unchanged even after topology became a cardinal grid. Geometry, clipping,
- // damage/door constraints and the painted floor all use the same B.R curve.
+ // Isaac-scale chambers with shallow, seeded excavation bays. Geometry,
+ // clipping, door constraints and the painted floor share the same B.R curve.
  // Locked Claude art and every generated biome texture remain unchanged.
  B.shape=kind==='hub'?'ancestral':(seed>>>0)%8;
  if(kind!=='hub'){
   const plans=[
-   {n:'standard',rx:278,ry:130,cut:.055},
-   {n:'compact',rx:254,ry:123,cut:.083},
-   {n:'wide',rx:283,ry:119,cut:.054},
-   {n:'deep',rx:263,ry:133,cut:.068},
-   {n:'fortress',rx:274,ry:127,cut:.095},
-   {n:'gallery',rx:281,ry:124,cut:.040},
-   {n:'vault',rx:259,ry:132,cut:.105},
-   {n:'royal',rx:283,ry:132,cut:.046}
+   {n:'standard',rx:278,ry:130,cut:.055,left:[-.55,.06],right:[.55,.07],top:[-.55,.05],bottom:[.55,.05]},
+   {n:'compact',rx:254,ry:123,cut:.083,left:[.48,.09],right:[-.55,.07],top:[.55,.07],bottom:[-.52,.07]},
+   {n:'wide',rx:283,ry:119,cut:.054,left:[-.58,.06],right:[.48,.12],top:[-.57,.05],bottom:[.49,.08]},
+   {n:'deep',rx:263,ry:133,cut:.068,left:[.56,.08],right:[-.48,.08],top:[.48,.11],bottom:[-.55,.06]},
+   {n:'fortress',rx:274,ry:127,cut:.095,left:[-.54,.12],right:[.52,.12],top:[-.57,.09],bottom:[.57,.09]},
+   {n:'gallery',rx:281,ry:124,cut:.040,left:[.48,.10],right:[-.50,.11],top:[.52,.05],bottom:[-.52,.05]},
+   {n:'vault',rx:259,ry:132,cut:.105,left:[-.51,.10],right:[-.53,.08],top:[.52,.12],bottom:[.50,.10]},
+   {n:'royal',rx:283,ry:132,cut:.046,left:[.55,.07],right:[-.55,.07],top:[-.52,.10],bottom:[.52,.10]}
   ];
-  const plan=plans[B.shape];B.shapeName=plan.n;B.roomProfile='rect-chamber-v331';
+  const plan=plans[B.shape];B.shapeName=plan.n;B.roomProfile='burrow-chamber-v390';
   B.rx=plan.rx;B.ry=plan.ry;
   B.p1=B.p2=B.p3=0;B.a1=B.a2=B.a3=0;
-  // Angle-to-rectangle intersection with a small *clipped* stone corner.
-  // The third term clips just the four corners; no circular outline remains.
+  // Shallow side bays break up the eight repeated rectangles. Their centres
+  // stay outside all four cardinal tunnel mouths, so art and collision share
+  // one outline without narrowing entry or central combat space.
   B.R=t=>{
-   const x=Math.abs(Math.cos(t)),y=Math.abs(Math.sin(t));
-   return 1/Math.max(x,y,(x+y)/(2-plan.cut));
+   const cx=Math.cos(t),sy=Math.sin(t),x=Math.abs(cx),y=Math.abs(sy);
+   const side=cx<0?plan.left:plan.right,cap=sy<0?plan.top:plan.bottom;
+   const notch=(v,p)=>{const q=Math.max(0,1-Math.abs(v-p[0])/.24);return p[1]*q*q};
+   return 1/Math.max(x/(1-notch(sy,side)),y/(1-notch(cx,cap)),(x+y)/(2-plan.cut));
   };
  }
  const bg=mkCanvas(W,H),c=bg.getContext('2d');c.imageSmoothingEnabled=false;

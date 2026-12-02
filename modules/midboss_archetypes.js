@@ -198,10 +198,7 @@ const AZMidboss = (()=>{
   oldRender.call(this,c);
   if(!this.D.rankMidboss)return;
   const cc=ANT_COLONIES[this.D.family].color;
-  const flicker=.5+.5*Math.sin(G.time*3+this.x*.025);
-  c.save();c.globalAlpha=.12+.09*flicker;c.strokeStyle=cc;c.lineWidth=1;
-  c.beginPath();c.ellipse(this.x,this.y+5,26,18,0,0,TAU);c.stroke();
-  c.restore();
+  c.save();c.globalAlpha=.72;c.fillStyle=cc;c.fillRect(Math.round(this.x-2),Math.round(this.y-this.r-18),5,2);c.restore();
   if(this.mbPhase===2){c.fillStyle=cc;c.fillRect(Math.round(this.x-2),Math.round(this.y-this.r-15),4,3)}
  };
  const oldGateText=RunScene.prototype.objective;

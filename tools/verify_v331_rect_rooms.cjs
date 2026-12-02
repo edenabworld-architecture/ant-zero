@@ -21,10 +21,11 @@ const inRoom=(B,x,y,margin=0)=>{const nx=(x-B.cx)/B.rx,ny=(y-B.cy)/B.ry,a=Math.a
  const radius=Math.hypot(nx,ny),screenRadius=Math.hypot(B.rx*Math.cos(a),B.ry*Math.sin(a));
  return radius<B.R(a)-margin/screenRadius;
 };
-let samples=0,totalCells=0,profiles=new Set(),smallest=Infinity,largest=0;
+let samples=0,totalCells=0,profiles=new Set(),silhouettes=new Set(),smallest=Infinity,largest=0;
 for(let seed=0;seed<2048;seed++){
  const B=make('acid',seed);profiles.add(B.shapeName);
- assert.equal(B.roomProfile,'rect-chamber-v331');
+ if(seed<8)silhouettes.add(Array.from({length:32},(_,i)=>Math.round(B.R(i*Math.PI/16)*1000)).join(','));
+ assert.equal(B.roomProfile,'burrow-chamber-v390');
  assert.ok(B.rx>=250&&B.rx<=285&&B.ry>=115&&B.ry<=135,'bounded view and physical floor');
  assert.ok(inRoom(B,320,292,9),'player spawn cut off');
  assert.ok(inRoom(B,320,110,14),'guardian spawn cut off');
@@ -45,10 +46,13 @@ for(let seed=0;seed<2048;seed++){
  smallest=Math.min(smallest,coverage);largest=Math.max(largest,coverage);
  assert.ok(coverage>.91&&coverage<1.05,'room has an oval/small playfield: '+seed+' '+coverage);
  assert.ok(!inRoom(B,B.cx+B.rx*.995,B.cy+B.ry*.995,0),'unclipped corner: '+seed);
- assert.ok(inRoom(B,B.cx+B.rx*.50,B.cy+B.ry*.96,0),'side is not rectangular: '+seed);
+ assert.ok(inRoom(B,B.cx+B.rx*.50,B.cy+B.ry*.85,0),'side bay cuts too deep: '+seed);
+ const straight=[[-1,0],[1,0],[0,-1],[0,1]].every(([dx,dy])=>inRoom(B,B.cx+dx*B.rx*.78,B.cy+dy*B.ry*.78,23));
+ assert.ok(straight,'cardinal tunnel approach blocked: '+seed);
  samples++;totalCells+=occupied;
 }
 assert.equal(profiles.size,8,'eight distinct seeded room size plans not found');
+assert.equal(silhouettes.size,8,'eight room contours are not distinct');
 const hub=make('hub',1234);assert.equal(hub.shape,'ancestral');
 assert.ok(hub.rx===286&&hub.ry===140,'hub art footprint modified');
 const arts=['assets/player/atlases/player.png',
@@ -61,7 +65,6 @@ assert.equal(hiveBody.readUInt32BE(16),64,'shared hive body width');
 assert.equal(hiveBody.readUInt32BE(20),64,'shared hive body height');
 const playerPath=fs.readFileSync(path.join(root,'modules/player_directional.js'),'utf8');
 assert.ok(playerPath.includes('assets/player/base/hive_base_a1.png'),'hive body not connected to directional renderer');
-const html=fs.readFileSync(path.join(root,'PLAY_ANT_ZERO_DIRECTIONAL.html'),'utf8');
 assert.ok(html.includes('modules/player_hive_base_parity_v364.js')&&html.includes("get sprite(){return 'player'}"),'shared hive player runtime missing');
 const sizes=fs.readFileSync(path.join(root,'modules/combat_visual_harmony_v294.js'),'utf8');
 assert.ok(sizes.includes('heroMultiplier:1.32')&&sizes.includes("name.startsWith('thorn20_')"),'readable hero or golden thorn size not applied');

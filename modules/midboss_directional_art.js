@@ -118,11 +118,10 @@ const AZMidbossArt=(()=>{
   }
   c.globalCompositeOperation='source-over';c.globalAlpha=appear;
   if(e.pois>0){c.fillStyle='rgba(145,235,90,.65)';c.fillRect(Math.round(e.x-2),Math.round(e.y-4),4,3)}
-  // Original old-render boss-level indicators, but no duplicate ant bitmap.
+  // Keep rank recognition above the body; the ground needs only its shadow.
   const cc=ANT_COLONIES[e.D.family]?.color||'#e6c38c';
-  c.strokeStyle=cc;c.lineWidth=1;c.globalAlpha=.2+.14*Math.sin(G.time*3+e.x*.02);
-  c.beginPath();c.ellipse(Math.round(e.x),Math.round(e.y+5),26,18,0,0,TAU);c.stroke();
-  if(e.mbPhase===2){c.strokeStyle='#ffad70';c.globalAlpha=.44;c.beginPath();c.ellipse(e.x,e.y+4,30,21,0,0,TAU);c.stroke()}
+  c.fillStyle=e.mbPhase===2?'#ffad70':cc;c.globalAlpha=.8;
+  c.fillRect(Math.round(e.x-2),Math.round(e.y-e.r-16),5,2);
   c.globalAlpha=1;
   if(e.stun>0){for(let i=0;i<3;i++){const a=G.time*6+i*TAU/3;P(c,e.x+Math.cos(a)*9,e.y-e.r-7+Math.sin(a)*3,'#fff3a6',2,2)}}
   if(e.spawnT<=0){

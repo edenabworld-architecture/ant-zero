@@ -192,8 +192,8 @@
  const prevEnemyDraw=Enemy.prototype.draw;
  Enemy.prototype.draw=function(c){const out=prevEnemyDraw.apply(this,arguments),sc=G.sc;
   if(sc?.command==='focus'&&sc.__az279?.target===this&&!this.dead&&this.spawnT<=0){
-   try{c.save();c.strokeStyle='#ffe195';c.lineWidth=1;
-    c.beginPath();c.ellipse(this.x,this.y,this.r+6,(this.r+6)*.68,0,0,Math.PI*2);c.stroke();c.restore()}catch(_){}}
+   try{c.save();c.fillStyle='#ffe195';c.globalAlpha=.9;
+    c.fillRect(Math.round(this.x-3),Math.round(this.y-this.r-20),7,3);c.restore()}catch(_){}}
   return out;
  };
  const API={version:VERSION,stats,ORDERS,NAMES,authority,permitted,context,issue,signal,serialize:serial,normalize,

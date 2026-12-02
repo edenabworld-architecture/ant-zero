@@ -255,8 +255,8 @@
  };
  const draw0=Enemy.prototype.draw;Enemy.prototype.draw=function(ctx){draw0.apply(this,arguments);
   if(!this.dead&&this.spawnT<=0&&this.azDirSquad&&this.azDirRole==='leader'&&eligible(G.sc)){
-   const col=PLAN[this.D?.family]?.color||'#a8d6c9';ctx.save();ctx.strokeStyle=col;ctx.globalAlpha=.42;ctx.lineWidth=1;
-   ctx.beginPath();ctx.ellipse(this.x,this.y+this.r*.85,this.r+6,Math.max(4,this.r*.44),0,0,TAU);ctx.stroke();ctx.restore();
+   const col=PLAN[this.D?.family]?.color||'#a8d6c9',x=Math.round(this.x),y=Math.round(this.y-this.r-17);
+   ctx.save();ctx.globalAlpha=.8;ctx.fillStyle=col;ctx.fillRect(x-2,y,5,3);ctx.restore();
   }
  };
  window.__AZ_DIRECTOR190={version:VERSION,PHASES,PLAN,stats,eligible,seedOf,get,phaseFor,describe,threat,budget,spawnGroup,tickCombat,orderTick,telemetry,exportTelemetry:()=>JSON.stringify({version:VERSION,stats:{...stats},rooms:telemetry},null,2)};

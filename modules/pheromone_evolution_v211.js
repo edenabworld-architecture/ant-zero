@@ -156,8 +156,8 @@
 
  const draw0=Enemy.prototype.draw;
  Enemy.prototype.draw=function(c){const out=draw0.apply(this,arguments),lo=this.__phLoyalty||0;if(!lo&&!converted(this)&&!(this.__phFear>0)&&!(this.__phConfuse>0)&&!(this.__phExpose>0))return out;
-  c.save();c.globalCompositeOperation='lighter';c.globalAlpha=converted(this)?.65:this.__phExpose>0?.5:.28;c.strokeStyle=converted(this)?ALLY:this.__phConfuse>0?CHAOS:COLOR;c.lineWidth=converted(this)||this.__phExpose>0?2:1;
-  c.beginPath();c.ellipse(this.x,this.y+2,this.r+8,(this.r+8)*.62,0,0,TAU);c.stroke();
+  c.save();c.globalCompositeOperation='lighter';c.globalAlpha=converted(this)?.8:this.__phExpose>0?.65:.5;c.fillStyle=converted(this)?ALLY:this.__phConfuse>0?CHAOS:COLOR;
+  c.fillRect(Math.round(this.x-2),Math.round(this.y-this.r-17),5,2);
   if(converted(this)){c.globalAlpha=.35;c.drawImage(glow(24,'rgba(120,255,205,.35)'),Math.round(this.x-24),Math.round(this.y-24));}
   c.globalCompositeOperation='source-over';if(lo>0&&!converted(this)){c.globalAlpha=.9;c.fillStyle='#160c1d';c.fillRect(Math.round(this.x-14),Math.round(this.y-this.r-11),28,3);c.fillStyle=COLOR;c.fillRect(Math.round(this.x-13),Math.round(this.y-this.r-10),Math.round(26*cap(lo/100,0,1)),1)}c.restore();return out};
 
