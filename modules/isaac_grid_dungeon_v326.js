@@ -255,46 +255,62 @@
   const shown=ns.filter(n=>n.visited||n.id===cur.id||around.has(n.id));
   const minX=Math.min(...shown.map(n=>n.gridX)),maxX=Math.max(...shown.map(n=>n.gridX)),
    minY=Math.min(...shown.map(n=>n.gridY)),maxY=Math.max(...shown.map(n=>n.gridY));
-  const step=Math.min(90,850/(maxX-minX+2),350/(maxY-minY+2));
-  return {step,xy:n=>({x:625+(n.gridX-(minX+maxX)/2)*step,
+  const spanX=Math.max(1,maxX-minX),spanY=Math.max(1,maxY-minY),step=Math.min(140,820/spanX,270/spanY);
+  return {step,xy:n=>({x:640+(n.gridX-(minX+maxX)/2)*step,
    y:350+(n.gridY-(minY+maxY)/2)*step})};
+ }
+ function caveGlyph(g,x,y,s,bd,fill){
+  const w=Math.round(s),h=Math.round(s*.72),l=Math.round(x-w/2),t=Math.round(y-h/2),r=l+w,b=t+h;
+  const path=(dx,dy)=>{g.beginPath();g.moveTo(l+10+dx,t+dy);g.lineTo(r-10+dx,t+dy);g.lineTo(r-2+dx,t+8+dy);g.lineTo(r-2+dx,b-8+dy);g.lineTo(r-10+dx,b+dy);g.lineTo(l+10+dx,b+dy);g.lineTo(l+2+dx,b-8+dy);g.lineTo(l+2+dx,t+8+dy);g.closePath()};
+  g.save();path(3,4);g.fillStyle='#09070b';g.fill();path(0,0);g.fillStyle=fill;g.fill();g.lineWidth=2;g.strokeStyle=bd;g.stroke();
+  g.fillStyle='rgba(231,191,131,.16)';g.fillRect(l+12,t+7,w-24,2);g.fillStyle='rgba(9,7,11,.55)';g.fillRect(l+10,b-9,w-20,2);
+  g.fillStyle=bd;g.fillRect(l+8,t+2,12,2);g.fillRect(r-20,b-4,12,2);g.restore();
  }
  const map0=UI.draw_map;
  UI.draw_map=function(g,m){if(!spatial(m.map))return map0.call(this,g,m);
   stat.mapViews++;const map=m.map,cur=m.cur,nodes=all(map),possible=m.reach(),f=mapViewFrame(map,cur);
-  g.fillStyle='rgba(2,7,12,.95)';g.fillRect(0,0,1280,720);
-  box(g,32,20,1216,675,{bd:'#9c926e',f1:'#121e2b',cut:13});
-  T(g,'굴 탐사 · 2D 공간 지도',65,63,{s:31,c:COL.gold});
-  T(g,`방 ${nodes.filter(n=>n.visited).length}/${nodes.length} 탐사 · 굴목을 직접 통해 이동 · Enter 목적지 표시 · Esc 복귀`,65,91,{s:15,c:'#b0c8c9',b:false});
+  // The map is a game surface: use the same stepped shell, soil-black fill,
+  // five-color accents and nearest-pixel marks as the expedition HUD.
+  g.fillStyle='#0f0b11';g.fillRect(0,0,1280,720);
+  for(let y=112;y<590;y+=22){g.fillStyle=y%44?'rgba(141,111,76,.07)':'rgba(233,199,134,.09)';g.fillRect(52,y,1176,1)}
+  box(g,32,20,1216,675,{bd:'#b08b5e',f1:'#1c171b',f2:'#0d0a10',cut:13});
+  T(g,'굴 탐사',65,61,{s:30,c:'#e7bf83'});T(g,'/ 2D 공간 지도',193,61,{s:22,c:'#b6c6b1',b:false});
+  T(g,`방 ${nodes.filter(n=>n.visited).length}/${nodes.length} 탐사`,65,91,{s:15,c:'#a8c6aa',b:false});
+  T(g,'굴목을 따라 이동  ·  Enter 목적지 표시  ·  Esc 복귀',246,91,{s:14,c:'#9c8d7c',b:false});
+  box(g,128,145,1024,410,{bd:'#6e8d7d',f1:'#171318',f2:'#0e0b10',cut:11});
+  T(g,'현재 탐사 구역',157,180,{s:13,c:'#b08b5e'});
   const adjacent=new Set(adj(map,cur).map(n=>n.id)),routes=m.routeState?.()||[];
   const visible=n=>n.visited||n.id===cur.id||adjacent.has(n.id);
   for(const n of nodes)for(const dest of adj(map,n))if(n.id<dest.id){if((n.secret||dest.secret)&&!m.secretUnlocked)continue;
    if(!visible(n)||!visible(dest))continue;
    const a=f.xy(n),b=f.xy(dest),route=n.id===cur.id?routes.find(v=>v.id===dest.id):dest.id===cur.id?routes.find(v=>v.id===n.id):null;
    const open=route?.open,glow=n.visited&&dest.visited;
-   g.strokeStyle=route?(open?'#94d5c2':'#756d69'):glow?'#94d5c2':'#647c89';g.lineWidth=glow?5:3;g.setLineDash(route&&!open?[5,6]:glow?[]:[5,6]);
-   g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();g.setLineDash([]);
+   const col=route?(open?'#9ac9aa':'#756d69'):glow?'#7ea991':'#665b56';
+   g.save();g.lineCap='square';g.strokeStyle='#09070b';g.lineWidth=15;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();
+   g.strokeStyle='#3d2d28';g.lineWidth=9;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();
+   g.strokeStyle=col;g.lineWidth=route&&!open?3:4;g.setLineDash(route&&!open?[6,7]:glow?[]:[3,7]);g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();g.setLineDash([]);
+   g.fillStyle=col;g.fillRect(Math.round(a.x)-3,Math.round(a.y)-3,6,6);g.fillRect(Math.round(b.x)-3,Math.round(b.y)-3,6,6);g.restore();
   }
-  this.rects=possible.map(n=>{const a=f.xy(n),sz=Math.min(58,f.step*.77);return{x:a.x-sz/2,y:a.y-sz/2,w:sz,h:sz,node:n}});
+  this.rects=possible.map(n=>{const a=f.xy(n),sz=Math.min(76,f.step*.56);return{x:a.x-sz/2,y:a.y-sz/2,w:sz,h:sz,node:n}});
   for(const n of nodes){if(n.secret&&!m.secretUnlocked||!visible(n))continue;
    const a=f.xy(n),current=n.id===cur.id,discovered=current||n.visited,
     allowed=adjacent.has(n.id),sel=allowed&&possible[this.sel]?.id===n.id,
-    colour=discovered?runeCol(n.type):'#658391',s=Math.min(54,f.step*.7);
-   box(g,a.x-s/2,a.y-s/2,s,s,{bd:sel?'#fff1c6':current?'#ffe59e':colour,
-    f1:current?'#53432d':n.visited?'#173631':'#1c2939',cut:6});
-   if(discovered){g.drawImage(rune(n.type,colour),a.x-13,a.y-13,26,26);
-    if(n.visited&&!current)T(g,'✓',a.x+s/2-7,a.y-s/2+11,{s:12,a:'right',c:'#9ce8be'});
-   }else T(g,'?',a.x,a.y+6,{s:22,a:'center',c:'#9daebd'});
-   if(n.id===m.marked?.())T(g,'★',a.x+s/2+3,a.y-s/2+2,{s:16,c:'#ffe2a4'});
-   if(current)T(g,'현재',a.x,a.y+s/2+18,{s:14,a:'center',c:'#ffe1a1'});
-   else if(sel)T(g,'선택',a.x,a.y+s/2+18,{s:14,a:'center',c:'#f4deb1'});
+    colour=discovered?runeCol(n.type):'#756d69',s=Math.min(76,f.step*.56);
+   caveGlyph(g,a.x,a.y,s,sel?'#fff1c6':current?'#e7bf83':colour,current?'#4b3828':n.visited?'#20352f':'#211a1d');
+   if(discovered){g.drawImage(rune(n.type,colour),a.x-17,a.y-17,34,34);
+    if(n.visited&&!current)T(g,'✓',a.x+s/2-8,a.y-s/2+14,{s:13,a:'right',c:'#a8d7b0'});
+   }else {g.fillStyle='#756d69';g.fillRect(a.x-1,a.y-12,2,24);g.fillRect(a.x-12,a.y-1,24,2);T(g,'?',a.x,a.y+7,{s:18,a:'center',c:'#d0b78f'})}
+   if(n.id===m.marked?.()){g.fillStyle='#ffe2a4';g.fillRect(a.x+s/2-4,a.y-s/2+4,7,7);T(g,'목적지',a.x,a.y-s/2-10,{s:11,a:'center',c:'#ffe2a4',b:false})}
+   if(current)T(g,'현재',a.x,a.y+s/2+20,{s:13,a:'center',c:'#e7bf83'});
+   else if(sel)T(g,'선택',a.x,a.y+s/2+20,{s:13,a:'center',c:'#f4deb1'});
   }
-  box(g,59,596,1162,80,{bd:'#758d9c',f1:'#142535',cut:8});
+  box(g,59,575,1162,101,{bd:'#8b7352',f1:'#211a1b',f2:'#120d12',cut:8});
   const n=possible[this.sel];const labels={combat:'전투',elite:'정예',relic:'유물',rest:'회복',shop:'상점',event:'사건',secret:'비밀',midboss:'수호자',boss:'여왕'};
   if(n){const d=dir(cur,n),route=routes.find(v=>v.id===n.id);T(g,`${d.word}쪽 · ${labels[n.type]||n.type} ${n.visited?'· 재방문':'· 미탐사'}`,82,630,{s:23,c:runeCol(n.type)});
    T(g,route?.open?(n.visited?'굴목 열림 · 기존 상태 복원 · 추가 보상 없음':'굴목 열림 · 직접 이동해 새 방 진입'):'굴목 잠김 · 현재 방 전투를 마치면 개방',83,656,{s:16,c:'#bed1ce',b:false});
   }else T(g,'인접한 방이 없습니다',83,635,{s:20,c:'#bbbec5'});
-  T(g,'M · 지도  /  E · 굴목 진입',1191,649,{s:14,c:'#d9d1b2',a:'right'});
+  T(g,'실선 열린 굴목  ·  점선 잠김  ·  ◆ 현재  ·  ✦ 목적지',83,689,{s:12,c:'#9c8d7c',b:false});
+  T(g,'M · 지도  /  E · 굴목 진입',1191,689,{s:14,c:'#d9d1b2',a:'right'});
  };
  const mapOpen0=RunScene.prototype.openMap;
  RunScene.prototype.openMap=function(){if(!spatial(this.map))return mapOpen0.apply(this,arguments);
