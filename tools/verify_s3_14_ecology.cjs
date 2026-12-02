@@ -2,13 +2,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const src=fs.readFileSync(path.join(__dirname,'../modules/underground_ecology_s3_14.js'),'utf8');
-for(const file of ['fungal_cluster_32.png','root_cluster_32.png']){
- const png=fs.readFileSync(path.join(__dirname,'../assets/ecology_s3_15',file));
- assert.equal(png.toString('hex',0,8),'89504e470d0a1a0a',`${file}: invalid PNG`);
- assert.equal(png.readUInt32BE(16),32,`${file}: source width changed`);
- assert.equal(png.readUInt32BE(20),32,`${file}: source height changed`);
- assert.equal(png[25],6,`${file}: transparent RGBA required`);
-}
 assert.ok(!src.includes('__AZ_ECO_ATELIER347'), 'rejected legacy source gallery used in underground decoration');
 const room={B:{cx:320,cy:204,rx:278,ry:130,R:()=>1},
  inside:(x,y,m=0)=>x>42+m&&x<598-m&&y>74+m&&y<334-m,
@@ -18,6 +11,7 @@ const context={window:{},Save:{data:{opt:{reducedMotion:false}}},RunScene:functi
 vm.runInNewContext(src,context);
 const plan=context.window.__AZ_UNDERGROUND_ECOLOGY_S314.plan;
 const wallPlan=context.window.__AZ_UNDERGROUND_ECOLOGY_S314.wallPlan;
+assert.equal(context.window.__AZ_UNDERGROUND_ECOLOGY_S314.artApproved,false,'unapproved ecology art entered live rooms');
 let total=0,signature=new Set(),insects=0;
 for(let seed=0;seed<500;seed++){
  const a=plan(room,'combat',seed),b=plan(room,'combat',seed);
@@ -41,4 +35,4 @@ assert.ok(signature.size>450&&insects<total,'insufficient seed variation or all 
 assert.equal(plan(room,'hub',42).length,0,'hive room changed');
 const wide=fs.readFileSync(path.join(__dirname,'../modules/roaming_world.js'),'utf8');
 assert.ok(wide.includes('undergroundEcology:world.undergroundEcology')&&wide.includes('ecology:(source.undergroundEcology||[])'),'room decoration lost in wide expedition');
-console.log(`S3-14 ecology OK: 500 seeds, ${signature.size} layouts, ${total} clusters, ${insects} rare creature anchors`);
+console.log(`S3-14 placement only (art disabled): 500 seeds, ${signature.size} layouts, ${total} planned clusters, ${insects} rare creature anchors`);

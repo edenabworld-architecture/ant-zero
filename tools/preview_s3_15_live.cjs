@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 'use strict';
-// Live 640x360 room captures from the shipped genRoom pipeline, not concept art.
+// Baseline-only 640x360 room background captures. This does not render actors,
+// attacks, HUD or gameplay and must not be presented as a finished map review.
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{spawn}=require('node:child_process');
 const chrome=[process.env.CHROME_BIN,path.join(process.env.PROGRAMFILES||'C:\\Program Files','Google','Chrome','Application','chrome.exe'),path.join(process.env.PROGRAMFILES||'C:\\Program Files','Microsoft','Edge','Application','msedge.exe')].find(p=>p&&fs.existsSync(p));
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'antzero-s315-'));let child,ws,seq=0;const pending=new Map(),wait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -13,7 +14,7 @@ async function main(){if(!chrome)throw Error('Chrome/Edge unavailable');child=sp
  let ready=false;for(let i=0;i<300;i++){ready=await evaluate('typeof Save!=="undefined"&&!!Save.data&&window.__AZ_RANDOM_GROUND_R02?.stats?.loaded===6&&window.__AZ_WALL_R04?.stats?.ready>100');if(ready)break;await wait(100)}if(!ready)throw Error('Game terrain art did not load');
  const dir=path.resolve(__dirname,'../previews/S3_15_live');fs.mkdirSync(dir,{recursive:true});const rows=[];
  for(const seed of [101,202,303]){const r=await evaluate(`(()=>{const before=window.__AZ_UI_BG5.stats.rooms;const room=window.__AZ_RANDOM_GROUND_R02.withTheme('sand',()=>genRoom('combat',${seed}));return{png:room.bg.toDataURL('image/png'),walls:room.undergroundWalls?.length,ecology:room.undergroundEcology?.length,shape:room.B.shapeName,ground:window.__AZ_RANDOM_GROUND_R02.stats.last?.theme,legacyFloorDraws:window.__AZ_UI_BG5.stats.rooms-before}})()`);
-  if(!r.png||r.walls<10||r.ecology<4||r.ground!=='sand')throw Error('Game room incomplete: '+JSON.stringify({...r,png:undefined}));
+  if(!r.png||r.walls!==0||r.ecology!==0||r.ground!=='sand')throw Error('Rejected decoration still active or room incomplete: '+JSON.stringify({...r,png:undefined}));
   const file=path.join(dir,`S3_15_GAME_ROOM_${seed}_640x360.png`);fs.writeFileSync(file,Buffer.from(r.png.split(',')[1],'base64'));delete r.png;rows.push({seed,...r,file})}
  fs.writeFileSync(path.join(dir,'manifest.json'),JSON.stringify(rows,null,2)+'\n');console.log(JSON.stringify(rows,null,2));
 }

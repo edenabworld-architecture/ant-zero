@@ -1,8 +1,8 @@
 [
   {
     "seed": 101,
-    "walls": 19,
-    "ecology": 5,
+    "walls": 0,
+    "ecology": 0,
     "shape": "gallery",
     "ground": "sand",
     "legacyFloorDraws": 0,
@@ -10,8 +10,8 @@
   },
   {
     "seed": 202,
-    "walls": 19,
-    "ecology": 5,
+    "walls": 0,
+    "ecology": 0,
     "shape": "wide",
     "ground": "sand",
     "legacyFloorDraws": 0,
@@ -19,8 +19,8 @@
   },
   {
     "seed": 303,
-    "walls": 20,
-    "ecology": 5,
+    "walls": 0,
+    "ecology": 0,
     "shape": "royal",
     "ground": "sand",
     "legacyFloorDraws": 0,

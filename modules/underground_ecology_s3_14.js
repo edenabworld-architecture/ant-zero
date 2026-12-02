@@ -4,6 +4,10 @@
  * loot, enemy, or save state. */
 (()=>{
  if(window.__AZ_UNDERGROUND_ECOLOGY_S314)return;
+ // S3-15 art gate: the previous motifs sat outside the actual wall and failed
+ // pixel-style review. Retain deterministic planning for rework, but never
+ // paint an unapproved candidate into playable rooms.
+ const ART_APPROVED=false;
  const types=['fungus','roots','mineral','moss','water','soil'];
  const colors={
   soil:['#30271e','#69543b','#a38455','#c5ab74'],sand:['#352719','#82623c','#c49856','#dfbf78'],
@@ -102,7 +106,9 @@
   onWall(o.type,-11+v%4,-10,v);onWall(secondary,12-v%4,-4,v+4);
   c.restore();
  }
- function paint(room,kind,seed){const clusters=plan(room,kind,seed),c=room.bg.getContext('2d'),ground=window.__AZ_RANDOM_GROUND_R02?.stats?.last;
+ function paint(room,kind,seed){
+  if(!ART_APPROVED){room.undergroundEcology=[];room.undergroundWalls=[];stats.rooms++;return room}
+  const clusters=plan(room,kind,seed),c=room.bg.getContext('2d'),ground=window.__AZ_RANDOM_GROUND_R02?.stats?.last;
   const tone=kind==='combat'&&ground?.seed===seed&&ground?.kind==='combat'?ground.theme:kind,p=colors[tone]||colors.combat;
   for(const o of clusters)o.tone=tone;
   c.save();c.imageSmoothingEnabled=false;
@@ -144,5 +150,5 @@
   }c.restore();stats.animatedFrames++;
  }
  const drawBack=RunScene.prototype.drawBack;RunScene.prototype.drawBack=function(c){const out=drawBack?.apply(this,arguments);if(this.world)animate(c,this.world);return out};
- window.__AZ_UNDERGROUND_ECOLOGY_S314={plan,wallPlan,stats};
+ window.__AZ_UNDERGROUND_ECOLOGY_S314={plan,wallPlan,stats,artApproved:ART_APPROVED};
 })();
