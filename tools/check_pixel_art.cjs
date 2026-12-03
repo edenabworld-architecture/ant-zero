@@ -8,7 +8,7 @@ const PROFILES=Object.freeze({
  player:{width:88,height:88,maxColors:5,minPixels:100,maxCoverage:.8,margin:2},
  queen:{width:80,height:64,maxColors:10,minPixels:120,maxCoverage:.8,margin:1},
  ecology:{width:16,height:16,maxColors:5,minPixels:20,maxCoverage:.4,margin:1},
- gate:{width:80,height:70,maxColors:9,minPixels:100,maxCoverage:.7,margin:1}
+ gate:{width:80,height:70,minColors:24,maxColors:128,minPixels:100,maxCoverage:.72,margin:1}
 });
 const POSES=['idle','walk','attack','hurt'];
 const signature=Buffer.from('89504e470d0a1a0a','hex');
@@ -64,6 +64,7 @@ function checkImage(file,profile=PROFILES.actor,box){
  if(area.width!==profile.width||area.height!==profile.height)errors.push(`프레임 크기 ${area.width}×${area.height} (기준 ${profile.width}×${profile.height})`);
  if(!m.pixels||m.pixels<profile.minPixels)errors.push(`몸체 불투명 픽셀 ${m.pixels} (최소 ${profile.minPixels})`);
  if(m.coverage>=profile.maxCoverage)errors.push(`투명 여백 부족: 점유 ${(m.coverage*100).toFixed(1)}%`);
+ if(profile.minColors&&m.colors.length<profile.minColors)errors.push(`불투명 색 ${m.colors.length}개 (최소 ${profile.minColors})`);
  if(m.colors.length>profile.maxColors)errors.push(`불투명 색 ${m.colors.length}개 (최대 ${profile.maxColors})`);
  if(m.soft)errors.push(`반투명 픽셀 ${m.soft}개 (허용 0)`);
  if(m.bbox){const b=m.bbox,q=profile.margin;

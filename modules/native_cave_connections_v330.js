@@ -26,11 +26,14 @@
   c.save();
   try{
    c.translate(Math.round(d.x),Math.round(d.y));
-   // Sprite artwork is an overhead opening. Keep directional soil strata in
-   // the room's natural orientation; do not rotate the wormhole shape.
+  // The source is an actual entrance-gallery profile: broad mouth outside,
+  // narrow shaft toward the colony. Rotate the same source to the physical
+  // cardinal door; art identity never changes by faction or room type.
    c.imageSmoothingEnabled=false;
    if(img?.complete&&img.naturalWidth>0){
     c.globalAlpha=1;
+   const angle=d.dx===1?0:d.dy===1?Math.PI/2:d.dx===-1?Math.PI:-Math.PI/2;
+   if(typeof c.rotate==='function')c.rotate(angle);
     c.drawImage(img,-40,-35,80,70);
     stats.draws++;
    }
